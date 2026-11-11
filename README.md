@@ -104,6 +104,26 @@ python src/laliga/simulador.py
 
 Ejecuta una simulacion retrospectiva sobre las ultimas 5 temporadas de La Liga empleando un modelo XGBoost con ingenieria de caracteristicas avanzada (medias moviles de goles, tiros, corners y faltas) y el criterio de Kelly Fraccional para la gestion del bankroll.
 
+### Modulo LaLiga — Dataset de entrenamiento 1-X-2
+
+```bash
+python src/laliga/integrar_cuotas_1x2.py
+python src/laliga/preparar_dataset_1x2.py
+python src/laliga/evaluar_1x2_temporadas.py
+```
+
+Integra las cuotas 1-X-2 de Bet365, promedio del mercado y Bet365 de cierre para las jornadas 1–7 de 2026/27, y prepara un dataset con las temporadas 2021/22–2026/27. La fuente de cuotas es Football-Data.co.uk; el archivo original descargado se conserva en `data/laliga/SP1_26-27_football-data.csv`.
+
+El evaluador entrena con las temporadas anteriores y mide el rendimiento fuera de muestra en las jornadas 1–7 de la temporada actual, comparándolo con el promedio de mercado sin margen. Consulta `docs/evaluacion_modelo_1x2_2026-27.md` para los resultados de esta ejecución.
+
+### Módulo LaLiga — Marcadores Poisson para 1-X-2
+
+```bash
+python src/laliga/evaluar_scoreline_1x2.py
+```
+
+Estima goles esperados por equipo mediante un modelo Poisson de ataque/defensa ajustado a 2021/22–2024/25. Deja toda 2025/26 fuera para una prueba de temporada completa y también evalúa las jornadas 1–7 de 2026/27. Suma las probabilidades de los marcadores para producir probabilidades 1-X-2 y las compara con el mercado. Usa SciPy para el ajuste y no requiere scikit-learn. Genera `data/laliga/predicciones_scoreline_1x2_2025-26_holdout.csv`, las predicciones 2026/27 y el informe `docs/evaluacion_scoreline_1x2_2025-26_holdout.md`.
+
 ### Modulo Tenis — Simulador financiero con calibracion
 
 ```bash
@@ -190,6 +210,32 @@ Entrena un regresor XGBoost para predecir el numero total de juegos en un partid
 ### Datos locales incluidos
 
 Los archivos CSV de La Liga (`data/laliga/`) y los XLSX de tenis (`data/tenis/`) estan incluidos en el repositorio para facilitar la reproducibilidad. Si los datos fueran privados o de tamano excesivo, las rutas correspondientes deberian anadirse al `.gitignore`.
+
+### Modulo Quiniela — backtest inicial de los 14 signos
+
+```bash
+python src/quiniela/backtest_14_signos.py
+```
+
+Este backtest histórico es anterior al filtro de competición: el master no identifica la competición en la mayoría de sus filas (`UNKNOWN`), así que sus métricas de tarjetas pueden mezclar Primera, Segunda y otros partidos. No lo uses para afirmar rendimiento del modelo limitado a SP1/SP2. Para evaluar 1-X-2 de liga con todos los partidos disponibles, usa `src/laliga/evaluar_historico_sp1_sp2.py`.
+
+### Backtest 1-X-2 de Primera y Segunda españolas
+
+```bash
+python src/laliga/evaluar_historico_sp1_sp2.py
+```
+
+Entrena y evalúa con todos los partidos de Primera (`SP1`) y Segunda (`SP2`) disponibles entre 2008/09 y 2025/26, independientemente de si aparecieron en la Quiniela. El primer curso sirve como historial inicial; los 14.314 partidos siguientes se predicen en orden temporal, sin cuotas como variables. Compara Elo, Elo+forma/goles y frecuencia previa. Consulta `docs/laliga/evaluacion_modelo_sp1_sp2.md`; las predicciones partido a partido están en `data/laliga/predicciones_sp1_sp2_walk_forward.csv`.
+
+### Quiniela — experimento archivado de 22 divisiones
+
+```bash
+python src/quiniela/modelo_todos_partidos.py
+```
+
+Este diagnóstico histórico mezcla 22 divisiones de varios países. No debe usarse para pronosticar la Quiniela española. Se conserva para documentar por qué se descartó: no superó al predictor anterior y su cobertura del 20,9% significaba coincidencias con el archivo disponible, no que solo el 20,9% de la Quiniela fueran partidos de liga. Consulta `docs/quiniela/evaluacion_todos_partidos.md`.
+
+El histórico Quiniela marca la competición como `UNKNOWN` para 15.344 de sus 15.484 filas de los signos 1–14. No se usa como fuente ni como evaluación en este backtest de ligas.
 
 ---
 
