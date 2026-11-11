@@ -253,17 +253,17 @@ def main() -> None:
              f"Se evaluaron {len(joined):,} partidos de 2009/10–2025/26. Para cada temporada, los modelos de goles se ajustaron solo con temporadas anteriores y predijeron la temporada completa siguiente. Se ajustaron por separado para SP1 y SP2. La regularización se eligió, cuando había historial suficiente, validando únicamente en la última temporada previa; el modelo final se reentrenó con todo el historial disponible antes del test. No se usaron cuotas.", "",
              "Los modelos estiman ataque y defensa de cada equipo, ventaja local y una tendencia temporal. El Poisson independiente supone independencia entre goles; Dixon-Coles multiplica por un factor rho las probabilidades de 0-0, 0-1, 1-0 y 1-1. rho se aprende exclusivamente de predicciones de marcador fuera de muestra de temporadas anteriores de la misma división. Ambos generan marcadores 0–10 y suman las probabilidades de victoria local, empate y victoria visitante. La comparación usa exactamente los mismos partidos y resultados que el modelo Elo + forma/goles.", "",
              "## Resultado total fuera de muestra", "",
-             "| Modelo | Partidos | Acierto | Log loss ↓ | Brier ↓ | Recall de X | Pronóstico X |", "|---|---:|---:|---:|---:|---:|---:|"]
+             "| Modelo | Partidos | Acierto | Log loss ↓ | Brier ↓ |", "|---|---:|---:|---:|---:|"]
     for r in overall.itertuples(index=False):
-        lines.append(f"| {r.model} | {r.matches:,} | {r.accuracy:.2%} | {r.log_loss:.4f} | {r.brier:.4f} | {r.draw_recall:.2%} | {r.draw_pick_rate:.2%} |")
+        lines.append(f"| {r.model} | {r.matches:,} | {r.accuracy:.2%} | {r.log_loss:.4f} | {r.brier:.4f} |")
     lines += ["", "## Resultado por división", "",
-              "| División | Modelo | Partidos | Acierto | Log loss ↓ | Brier ↓ | Recall de X | Pronóstico X |", "|---|---|---:|---:|---:|---:|---:|---:|"]
+              "| División | Modelo | Partidos | Acierto | Log loss ↓ | Brier ↓ |", "|---|---|---:|---:|---:|---:|"]
     for r in by_div.itertuples(index=False):
-        lines.append(f"| {r.division} | {r.model} | {r.matches:,} | {r.accuracy:.2%} | {r.log_loss:.4f} | {r.brier:.4f} | {r.draw_recall:.2%} | {r.draw_pick_rate:.2%} |")
+        lines.append(f"| {r.division} | {r.model} | {r.matches:,} | {r.accuracy:.2%} | {r.log_loss:.4f} | {r.brier:.4f} |")
     lines += ["", "## Métricas por temporada y división", "",
-              "| Temporada | División | Modelo | Partidos | Acierto | Log loss ↓ | Brier ↓ | Recall de X | Pronóstico X |", "|---|---|---|---:|---:|---:|---:|---:|---:|"]
+              "| Temporada | División | Modelo | Partidos | Acierto | Log loss ↓ | Brier ↓ |", "|---|---|---|---:|---:|---:|---:|"]
     for r in seasonal.itertuples(index=False):
-        lines.append(f"| {r.season} | {r.division} | {r.model} | {r.matches:,} | {r.accuracy:.2%} | {r.log_loss:.4f} | {r.brier:.4f} | {r.draw_recall:.2%} | {r.draw_pick_rate:.2%} |")
+        lines.append(f"| {r.season} | {r.division} | {r.model} | {r.matches:,} | {r.accuracy:.2%} | {r.log_loss:.4f} | {r.brier:.4f} |")
     lines += ["", f"Predicciones comparables partido a partido: `{OUT.relative_to(ROOT)}`."]
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     REPORT.write_text("\n".join(lines) + "\n", encoding="utf-8")

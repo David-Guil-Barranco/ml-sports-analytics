@@ -12,6 +12,22 @@ Fuente: 15,156 partidos finalizados de los CSV Football-Data SP1/SP2, temporadas
 | Elo + forma/goles (solo división) | 14,314 | 48.49% | 1.0251 | 0.6148 |
 | Frecuencia histórica división | 14,314 | 46.05% | 1.0632 | 0.6420 |
 
+## Referencia de mercado (mismos partidos)
+
+Partidos con cuota media disponible: 14,293 de 14,314. Las cuotas solo se usan para evaluar, nunca como variables del modelo; Football-Data no guarda la hora de captura de la cuota media, así que es una referencia orientativa.
+
+| Predictor | Partidos | Acierto 1-X-2 | Log loss ↓ | Brier ↓ |
+|---|---:|---:|---:|---:|
+| Mercado (cuota media sin margen) | 14,293 | 50.48% | 0.9992 | 0.5974 |
+| Elo + forma/goles (SP1+SP2) | 14,293 | 48.52% | 1.0245 | 0.6144 |
+| Elo (SP1+SP2) | 14,293 | 48.61% | 1.0259 | 0.6155 |
+
+Peso óptimo del modelo en una mezcla log-lineal con el mercado, elegido solo con temporadas anteriores (0 = el modelo no añade información al mercado):
+
+12-13: 0.00, 13-14: 0.00, 14-15: 0.00, 15-16: 0.00, 16-17: 0.00, 17-18: 0.00, 18-19: 0.00, 19-20: 0.00, 20-21: 0.00, 21-22: 0.00, 22-23: 0.00, 23-24: 0.00, 24-25: 0.00, 25-26: 0.00
+
+Signo X como más probable: mercado 0.34%, modelo 2.79%, frente a una tasa real de empates de 27.44%. Que la X casi nunca sea el signo modal es lo esperable también para el mercado, no un defecto del modelo.
+
 ## Resultados por temporada y división
 
 | Temporada | División | Modelo | Partidos | Acierto | Log loss ↓ | Brier ↓ |
@@ -195,4 +211,4 @@ Se añade un experimento que aprende tres correcciones pequeñas de logit por di
 
 La prueba responde al rendimiento 1-X-2 en partidos reales de Primera y Segunda, no a resultados de tarjetas de Quiniela ni a la rentabilidad de apuestas. Se incluyen todos los partidos con marcador disponible en esos dos archivos, aunque nunca aparecieran en la Quiniela. La referencia de frecuencia usa solo resultados previos de la división. Los porcentajes no garantizan el rendimiento futuro; las métricas de log loss y Brier evalúan además si las probabilidades asignadas son razonables.
 
-Predicciones partido a partido: `data\laliga\predicciones_sp1_sp2_walk_forward.csv`. Métricas por temporada/división: `data\laliga\evaluacion_sp1_sp2_walk_forward.csv`.
+Predicciones partido a partido: `data/laliga/predicciones_sp1_sp2_walk_forward.csv`. Métricas por temporada/división: `data/laliga/evaluacion_sp1_sp2_walk_forward.csv`.

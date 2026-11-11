@@ -15,8 +15,8 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[2]
 UNDERSTAT_FILE = ROOT / "data/laliga/understat_xg_per_team_match_2014-2020.csv"
 
-sys.path.insert(0, str(ROOT / "src/quiniela"))
-import modelo_todos_partidos as common  # noqa: E402
+sys.path.insert(0, str(ROOT / "src/laliga"))
+import modelo_base as common  # noqa: E402
 
 XG_TEAM_ALIASES = {
     "celta": "celta vigo", "sociedad": "real sociedad",

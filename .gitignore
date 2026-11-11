@@ -131,3 +131,14 @@ logs/
 *.bak
 *.orig
 .cache/
+
+# --- Datos del proyecto ---
+# Salidas grandes que se regeneran con el pipeline (ver README)
+data/laliga/predicciones_sp1_sp2_walk_forward.csv
+data/laliga/predicciones_poisson_sp1_sp2_walk_forward.csv
+data/laliga/analisis_partido_partido_2023-2026.csv
+# Libros completos de Football-Data (22 divisiones); se versiona solo la versión reducida
+data/quiniela/football_data/
+# Hojas de trabajo semanales
+outputs/
+/*.xlsx

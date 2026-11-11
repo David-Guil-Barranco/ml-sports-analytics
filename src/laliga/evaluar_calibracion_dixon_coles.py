@@ -197,22 +197,21 @@ def main() -> None:
              "En la validación temporal de desarrollo, cada temporada se calibra usando únicamente pronósticos fuera de muestra de temporadas anteriores. Se comparan el modelo sin calibrar, escalado de temperatura (ajusta confianza global) y sesgo regularizado por signo (ajusta la frecuencia general de 1/X/2). La familia se selecciona solo en desarrollo hasta 2020/21; sus parámetros se vuelven a ajustar con todo ese periodo y se aplican sin cambios a 2021/22–2025/26.", "",
              "El bloque 2021/22–2025/26 ya se había inspeccionado en análisis previos de Quiniela; por tanto, aquí es un diagnóstico retrospectivo, no una prueba final intacta. No se usa para elegir calibrador ni sus parámetros.", "",
              "## Validación temporal de desarrollo", "",
-             "| Método | Partidos | Acierto | Log loss ↓ | Brier ↓ | Frecuencia real X | P(X) media | % picks X |", "|---|---:|---:|---:|---:|---:|---:|---:|"]
+             "| Método | Partidos | Acierto | Log loss ↓ | Brier ↓ | Frecuencia real X | P(X) media |", "|---|---:|---:|---:|---:|---:|---:|"]
     for r in dev_table.itertuples(index=False):
         # Fold metrics are already aggregated from disjoint validation seasons.
         groups = dev_scored[dev_scored.metodo.eq(r.metodo)]
         w = groups.partidos.to_numpy(float)
         actual_draw = np.average(groups.empates_reales, weights=w)
         avg_draw_p = np.average(groups.probabilidad_media_X, weights=w)
-        draw_pick = np.average(groups.signo_X_predicho, weights=w)
-        lines.append(f"| {r.metodo} | {int(r.partidos):,} | {r.acierto_ponderado:.2%} | {r.log_loss_ponderado:.4f} | {r.brier_ponderado:.4f} | {actual_draw:.2%} | {avg_draw_p:.2%} | {draw_pick:.2%} |")
+        lines.append(f"| {r.metodo} | {int(r.partidos):,} | {r.acierto_ponderado:.2%} | {r.log_loss_ponderado:.4f} | {r.brier_ponderado:.4f} | {actual_draw:.2%} | {avg_draw_p:.2%} |")
     lines += ["", f"Calibrador elegido únicamente con desarrollo: **{selected}**" +
               (f" (T={fitted_params:.3f})." if selected == "Temperatura" else
                (f" (sesgos 1/X/2={','.join(f'{v:.3f}' for v in fitted_params)})." if selected == "Sesgo por signo" else ".")),
               "", "## Diagnóstico en 2021/22–2025/26", "",
-              "| Método | Partidos | Acierto | Log loss ↓ | Brier ↓ | Frecuencia real X | P(X) media | % picks X |", "|---|---:|---:|---:|---:|---:|---:|---:|"]
+              "| Método | Partidos | Acierto | Log loss ↓ | Brier ↓ | Frecuencia real X | P(X) media |", "|---|---:|---:|---:|---:|---:|---:|"]
     for r in hold_rows.itertuples(index=False):
-        lines.append(f"| {r.metodo} | {int(r.partidos):,} | {r.acierto:.2%} | {r.log_loss:.4f} | {r.brier:.4f} | {r.empates_reales:.2%} | {r.probabilidad_media_X:.2%} | {r.signo_X_predicho:.2%} |")
+        lines.append(f"| {r.metodo} | {int(r.partidos):,} | {r.acierto:.2%} | {r.log_loss:.4f} | {r.brier:.4f} | {r.empates_reales:.2%} | {r.probabilidad_media_X:.2%} |")
     lines += ["", "## Fiabilidad por bandas", "",
               f"El archivo `{RELIABILITY.relative_to(ROOT)}` compara probabilidad y frecuencia observada por signo en bandas de 10 puntos usando el calibrador seleccionado ({selected}). Las bandas con pocas observaciones son ruidosas; no deben leerse como tasas exactas.", "",
               "## Límite y siguiente evaluación", "",

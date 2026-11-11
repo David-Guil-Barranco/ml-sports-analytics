@@ -29,6 +29,4 @@ Solo hay 62 tarjetas válidas, repartidas entre dos temporadas, y los premios pr
 
 El P(13+) calculado suma probabilidades independientes por partido y sirve como estimación del modelo, no como frecuencia observada garantizada. Los modelos y las reglas de selección deben quedar congelados antes de una evaluación prospectiva 2026/27. No se incluyen gastos adicionales de Elige8 ni premios del Pleno al 15.
 
-La comparación contra carteras aleatorias, la distribución predictiva del máximo de aciertos y el benchmark orientativo de cuotas medias están en [`comparacion_baselines_2024_2026.md`](comparacion_baselines_2024_2026.md). Esa ampliación encuentra que el máximo de aciertos observado está dentro de lo que predice el modelo; la comparación con el mercado debe tomarse como orientativa porque las cuotas históricas no incluyen sello horario de cierre de la tarjeta.
-
-Detalle por tarjeta y presupuesto: `data\quiniela\backtest_premios_modelo_por_tarjeta.csv`. Predicciones partido a partido con fecha de corte: `data\quiniela\predicciones_tarjetas_oficiales_walk_forward.csv`. Resumen reproducible: `data\quiniela\backtest_premios_modelo_resumen.csv`.
+Detalle por tarjeta y presupuesto: `data/quiniela/backtest_premios_modelo_por_tarjeta.csv`. Predicciones partido a partido con fecha de corte: `data/quiniela/predicciones_tarjetas_oficiales_walk_forward.csv`. Resumen reproducible: `data/quiniela/backtest_premios_modelo_resumen.csv`.

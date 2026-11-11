@@ -48,8 +48,7 @@ CARD_ALIASES = {
 sys.path.insert(0, str(ROOT / "src/laliga"))
 sys.path.insert(0, str(ROOT / "src/quiniela"))
 import evaluar_historico_sp1_sp2 as base  # noqa: E402
-import backtest_quiniela_optimizacion_sp1_sp2 as card_model  # noqa: E402
-import backtest_14_signos as quiniela  # noqa: E402
+import cartera as quiniela  # noqa: E402
 
 
 def card_team_key(value: object) -> str:
@@ -241,7 +240,7 @@ def settle_portfolio(
 
 def main() -> None:
     matches = base.load_spain()
-    week_matches = card_model.add_week_card_dates(matches)
+    week_matches = base.common.add_week_card_dates(matches)
     features = base.common.build_features(week_matches)
     cards = load_official_cards(matches, week_matches)
     snapshots = make_card_queries(cards, week_matches, features)

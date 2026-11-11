@@ -36,4 +36,4 @@ La línea aleatoria responde si las carteras del modelo superan a combinaciones 
 
 Esto no optimiza el premio esperado: no hay una proyección fiable de cuántas columnas jugará el público en cada combinación. El Pleno al 15 sigue excluido. No se debe interpretar ninguna de estas simulaciones como recomendación de aumentar el gasto.
 
-Semilla aleatoria fija: `20261019`. Resultados: `data\quiniela\baseline_azar_premios_2024_2026.csv`, `data\quiniela\calibracion_maximo_aciertos_2024_2026.csv` y `data\quiniela\benchmark_favoritos_mercado_2024_2026.csv`.
+Semilla aleatoria fija: `20261019`. Resultados: `data/quiniela/baseline_azar_premios_2024_2026.csv`, `data/quiniela/calibracion_maximo_aciertos_2024_2026.csv` y `data/quiniela/benchmark_favoritos_mercado_2024_2026.csv`.

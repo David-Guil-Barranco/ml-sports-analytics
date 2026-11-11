@@ -1,6 +1,6 @@
 """Create a current Primera + Segunda Elo ranking from the project's results.
 
-Ratings reproduce the Elo state used by modelo_todos_partidos.build_features:
+Ratings reproduce the Elo state used by modelo_base.build_features (mismas constantes):
 1500 initial rating, K=20, +55 home advantage in expectation, and a 365-day
 half-life toward 1500. Historical Spanish league results seed the state; only
 completed 2026/27 matches update it. Odds and non-Spanish competitions are not
@@ -23,10 +23,11 @@ SNAPSHOT = pd.Timestamp.today().normalize()
 sys.path.insert(0, str(ROOT / "src/laliga"))
 import evaluar_historico_sp1_sp2 as source  # noqa: E402
 
-START = 1500.0
-K = 20.0
-HOME_ADVANTAGE = 55.0
-HALF_LIFE_DAYS = 365.0
+# Constantes únicas del núcleo: no las dupliquéis aquí.
+START = source.common.START_RATING
+K = source.common.ELO_K
+HOME_ADVANTAGE = source.common.ELO_HOME_ADVANTAGE
+HALF_LIFE_DAYS = source.common.ELO_HALF_LIFE_DAYS
 DISPLAY_NAMES = {
     "alaves": "Alavés", "almeria": "Almería", "athletic bilbao": "Athletic Club",
     "atletico madrid": "Atlético de Madrid", "barcelona": "Barcelona", "betis": "Real Betis",
@@ -148,7 +149,7 @@ def main() -> None:
 
     lines = ["# Clasificación Elo actual: Primera y Segunda", "",
              f"**Corte:** {SNAPSHOT.date().isoformat()}. Se incluyen {len(result)} equipos que aparecen en el calendario 2026/27 de Primera o Segunda. El último resultado disponible del curso es {current_cutoff.date().isoformat()}; los ratings decaen hacia 1500 durante el tiempo sin partidos.", "",
-             "El cálculo reproduce la configuración del estado Elo usado en el predictor: inicio en 1500, K=20, ventaja local de 55 puntos en la expectativa y semivida de 365 días. La expectativa de partido se actualiza con victoria/empate/derrota, no con margen de goles. Se procesan todos los resultados históricos españoles disponibles desde 2008/09 y después los partidos finalizados de 2026/27. Los partidos futuros del calendario solo sirven para listar equipos; no alteran sus ratings. No se usan cuotas.", "",
+             f"El cálculo reproduce la configuración del estado Elo usado en el predictor: inicio en {START:.0f}, K={K:g}, ventaja local de {HOME_ADVANTAGE:g} puntos en la expectativa y semivida de {HALF_LIFE_DAYS:g} días. La expectativa de partido se actualiza con victoria/empate/derrota, no con margen de goles. Se procesan todos los resultados históricos españoles disponibles desde 2008/09 y después los partidos finalizados de 2026/27. Los partidos futuros del calendario solo sirven para listar equipos; no alteran sus ratings. No se usan cuotas.", "",
              "Elo no es una probabilidad de ganar ni una clasificación oficial: mide fuerza relativa según resultados pasados. Para convertir la diferencia de Elo en probabilidad de un enfrentamiento hay que añadir localía y calibrar el modelo. Equipos con pocos partidos de esta temporada conservan más incertidumbre; los recién ascendidos heredan sus resultados históricos de Segunda y no empiezan de cero.", "",
              "| Puesto global | Puesto división | Equipo | División | Elo | PJ 26/27 | Último partido | Días desde partido |", "|---:|---:|---|---|---:|---:|---|---:|"]
     for row in result.itertuples(index=False):

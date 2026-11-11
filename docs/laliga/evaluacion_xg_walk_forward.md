@@ -4,25 +4,25 @@ Se comparan dos modelos de goles: uno entrenado con los goles reales y otro con 
 
 ## Resultado agregado (promedio ponderado por partidos)
 
-| Modelo | Partidos | Acierto | Log loss ↓ | Brier ↓ | Recall X | Pronóstico X |
-|---|---:|---:|---:|---:|---:|---:|
-| Poisson entrenado con goles | 1,900 | 52.74% | 0.9778 | 0.5825 | 0.00% | 0.00% |
-| Poisson entrenado con xG | 1,900 | 51.63% | 0.9836 | 0.5858 | 0.00% | 0.00% |
+| Modelo | Partidos | Acierto | Log loss ↓ | Brier ↓ |
+|---|---:|---:|---:|---:|
+| Poisson entrenado con goles | 1,900 | 52.74% | 0.9778 | 0.5825 |
+| Poisson entrenado con xG | 1,900 | 51.63% | 0.9836 | 0.5858 |
 
 ## Por temporada
 
-| Temporada | Modelo | Partidos | Acierto | Log loss ↓ | Brier ↓ | Recall X | Pronóstico X | Entrenamiento xG |
-|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 15-16 | Poisson entrenado con goles | 380 | 53.95% | 0.9516 | 0.5657 | 0.00% | 0.00% | 380 |
-| 15-16 | Poisson entrenado con xG | 380 | 52.63% | 0.9510 | 0.5635 | 0.00% | 0.00% | 380 |
-| 16-17 | Poisson entrenado con goles | 380 | 57.37% | 0.9318 | 0.5509 | 0.00% | 0.00% | 760 |
-| 16-17 | Poisson entrenado con xG | 380 | 55.53% | 0.9389 | 0.5549 | 0.00% | 0.00% | 760 |
-| 17-18 | Poisson entrenado con goles | 380 | 53.16% | 0.9798 | 0.5839 | 0.00% | 0.00% | 1,140 |
-| 17-18 | Poisson entrenado con xG | 380 | 51.32% | 0.9888 | 0.5901 | 0.00% | 0.00% | 1,140 |
-| 18-19 | Poisson entrenado con goles | 380 | 48.68% | 1.0242 | 0.6126 | 0.00% | 0.00% | 1,520 |
-| 18-19 | Poisson entrenado con xG | 380 | 48.42% | 1.0280 | 0.6156 | 0.00% | 0.00% | 1,520 |
-| 19-20 | Poisson entrenado con goles | 380 | 50.53% | 1.0016 | 0.5992 | 0.00% | 0.00% | 1,900 |
-| 19-20 | Poisson entrenado con xG | 380 | 50.26% | 1.0114 | 0.6050 | 0.00% | 0.00% | 1,900 |
+| Temporada | Modelo | Partidos | Acierto | Log loss ↓ | Brier ↓ | Entrenamiento xG |
+|---|---|---:|---:|---:|---:|---:|
+| 15-16 | Poisson entrenado con goles | 380 | 53.95% | 0.9516 | 0.5657 | 380 |
+| 15-16 | Poisson entrenado con xG | 380 | 52.63% | 0.9510 | 0.5635 | 380 |
+| 16-17 | Poisson entrenado con goles | 380 | 57.37% | 0.9318 | 0.5509 | 760 |
+| 16-17 | Poisson entrenado con xG | 380 | 55.53% | 0.9389 | 0.5549 | 760 |
+| 17-18 | Poisson entrenado con goles | 380 | 53.16% | 0.9798 | 0.5839 | 1,140 |
+| 17-18 | Poisson entrenado con xG | 380 | 51.32% | 0.9888 | 0.5901 | 1,140 |
+| 18-19 | Poisson entrenado con goles | 380 | 48.68% | 1.0242 | 0.6126 | 1,520 |
+| 18-19 | Poisson entrenado con xG | 380 | 48.42% | 1.0280 | 0.6156 | 1,520 |
+| 19-20 | Poisson entrenado con goles | 380 | 50.53% | 1.0016 | 0.5992 | 1,900 |
+| 19-20 | Poisson entrenado con xG | 380 | 50.26% | 1.0114 | 0.6050 | 1,900 |
 
 ## Cobertura disponible
 
@@ -58,4 +58,4 @@ El conjunto descargado procede del repositorio de análisis Understat cuyo READM
 - Dataset y xG de Segunda en FootyStats: https://footystats.org/spain/segunda-division/datasets y https://footystats.org/spain/segunda-division/xg
 - Archivo español de Football-Data: https://football-data.co.uk/spainm.php
 
-Resumen por temporada: `data\laliga\evaluacion_xg_walk_forward.csv`. Predicción partido a partido (incluye probabilidades y signo elegido): `data\laliga\predicciones_xg_walk_forward.csv`.
+Resumen por temporada: `data/laliga/evaluacion_xg_walk_forward.csv`. Predicción partido a partido (incluye probabilidades y signo elegido): `data/laliga/predicciones_xg_walk_forward.csv`.

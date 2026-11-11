@@ -17,8 +17,8 @@ OUT_PRED = DATA / "predicciones_sp1_sp2_walk_forward.csv"
 OUT_METRICS = DATA / "evaluacion_sp1_sp2_walk_forward.csv"
 REPORT = ROOT / "docs/laliga/evaluacion_modelo_sp1_sp2.md"
 
-sys.path.insert(0, str(ROOT / "src/quiniela"))
-import modelo_todos_partidos as common  # noqa: E402
+sys.path.insert(0, str(ROOT / "src/laliga"))
+import modelo_base as common  # noqa: E402
 
 SEASONS = tuple(f"{year:02d}-{(year + 1) % 100:02d}" for year in range(8, 26))
 CLASS = {"H": 0, "D": 1, "A": 2}
@@ -111,6 +111,55 @@ def apply_logit_bias(probs: np.ndarray, bias: np.ndarray) -> np.ndarray:
     logits -= logits.max(axis=1, keepdims=True)
     adjusted = np.exp(logits)
     return adjusted / adjusted.sum(axis=1, keepdims=True)
+
+
+MARKET_COLUMNS = (("AvgH", "AvgD", "AvgA"), ("BbAvH", "BbAvD", "BbAvA"), ("B365H", "B365D", "B365A"))
+
+
+def market_probabilities() -> pd.DataFrame:
+    """Probabilidades implícitas del mercado (cuota media, margen quitado de forma proporcional).
+
+    Solo se usan como referencia de evaluación, nunca como variables del modelo.
+    Football-Data no guarda la hora de captura de la cuota media: es un benchmark
+    orientativo, no estrictamente disponible al cierre de cada tarjeta.
+    """
+    rows = []
+    for season in SEASONS[1:]:
+        for division in ("SP1", "SP2"):
+            frame = pd.read_csv(input_path(division, season), encoding="latin-1")
+            columns = next((c for c in MARKET_COLUMNS if set(c).issubset(frame.columns)), None)
+            if columns is None:
+                continue
+            odds = frame[list(columns)].apply(pd.to_numeric, errors="coerce").to_numpy(float)
+            inverse = 1.0 / odds
+            probs = inverse / inverse.sum(axis=1, keepdims=True)
+            rows.append(pd.DataFrame({
+                "season": season, "division": division,
+                "home_team": frame.HomeTeam, "away_team": frame.AwayTeam,
+                "m_1": probs[:, 0], "m_X": probs[:, 1], "m_2": probs[:, 2],
+            }))
+    market = pd.concat(rows, ignore_index=True).dropna(subset=["m_1", "m_X", "m_2"])
+    return market.drop_duplicates(["season", "division", "home_team", "away_team"])
+
+
+def market_blend_weights(frame: pd.DataFrame, model_columns: list[str]) -> list[tuple[str, float]]:
+    """Peso del modelo en una mezcla log-lineal con el mercado, elegido solo con temporadas previas."""
+    seasons = sorted(frame.season.unique())
+    grid = np.linspace(0.0, 1.0, 21)
+    out = []
+    for index in range(3, len(seasons)):
+        train = frame[frame.season.isin(seasons[:index])]
+        y = train.target.to_numpy(int)
+        log_model = np.log(np.clip(train[model_columns].to_numpy(float), 1e-12, 1.0))
+        log_market = np.log(np.clip(train[["m_1", "m_X", "m_2"]].to_numpy(float), 1e-12, 1.0))
+        losses = []
+        for w in grid:
+            logits = w * log_model + (1.0 - w) * log_market
+            probs = np.exp(logits - logits.max(axis=1, keepdims=True))
+            probs /= probs.sum(axis=1, keepdims=True)
+            losses.append(-np.log(probs[np.arange(len(y)), y]).mean())
+        out.append((seasons[index], float(grid[int(np.argmin(losses))])))
+    return out
 
 
 def main() -> None:
@@ -219,12 +268,32 @@ def main() -> None:
         pred.target.to_numpy(int), p_frequency)})
     overall_df = pd.DataFrame(overall)
 
+    market = market_probabilities()
+    paired = pred.merge(market, on=["season", "division", "home_team", "away_team"], how="inner")
+    y_paired = paired.target.to_numpy(int)
+    market_rows = [
+        {"model": "Mercado (cuota media sin margen)", **metrics_for(y_paired, paired[["m_1", "m_X", "m_2"]].to_numpy(float))},
+        {"model": "Elo + forma/goles (SP1+SP2)", **metrics_for(y_paired, paired[["p_1", "p_X", "p_2"]].to_numpy(float))},
+        {"model": "Elo (SP1+SP2)", **metrics_for(y_paired, paired[["p_1_elo", "p_X_elo", "p_2_elo"]].to_numpy(float))},
+    ]
+    blend = market_blend_weights(paired, ["p_1", "p_X", "p_2"])
+    modal_x_market = float((paired[["m_1", "m_X", "m_2"]].to_numpy().argmax(axis=1) == 1).mean())
+    modal_x_model = float((paired[["p_1", "p_X", "p_2"]].to_numpy().argmax(axis=1) == 1).mean())
+
     lines = ["# Backtest 1-X-2 de Primera y Segunda españolas", "",
              f"Fuente: {len(matches):,} partidos finalizados de los CSV Football-Data SP1/SP2, temporadas 2008/09–2025/26. No se lee el histórico Quiniela ni se usan cuotas como variables. La temporada 2008/09 se usa como historial inicial; se generan {len(pred):,} predicciones walk-forward para 2009/10–2025/26. Cada predicción se calcula antes de actualizar los ratings con el resultado del partido (y los partidos simultáneos se predicen juntos).", "",
              "## Resultado total fuera de muestra", "",
              "| Modelo | Partidos evaluados | Acierto 1-X-2 | Log loss ↓ | Brier ↓ |", "|---|---:|---:|---:|---:|"]
     for r in overall_df.itertuples(index=False):
         lines.append(f"| {r.model} | {r.matches:,} | {r.accuracy:.2%} | {r.log_loss:.4f} | {r.brier:.4f} |")
+    lines += ["", "## Referencia de mercado (mismos partidos)", "",
+              f"Partidos con cuota media disponible: {len(paired):,} de {len(pred):,}. Las cuotas solo se usan para evaluar, nunca como variables del modelo; Football-Data no guarda la hora de captura de la cuota media, así que es una referencia orientativa.", "",
+              "| Predictor | Partidos | Acierto 1-X-2 | Log loss ↓ | Brier ↓ |", "|---|---:|---:|---:|---:|"]
+    for r in market_rows:
+        lines.append(f"| {r['model']} | {r['matches']:,} | {r['accuracy']:.2%} | {r['log_loss']:.4f} | {r['brier']:.4f} |")
+    lines += ["", "Peso óptimo del modelo en una mezcla log-lineal con el mercado, elegido solo con temporadas anteriores (0 = el modelo no añade información al mercado):", "",
+              ", ".join(f"{season}: {weight:.2f}" for season, weight in blend), "",
+              f"Signo X como más probable: mercado {modal_x_market:.2%}, modelo {modal_x_model:.2%}, frente a una tasa real de empates de {(y_paired == 1).mean():.2%}. Que la X casi nunca sea el signo modal es lo esperable también para el mercado, no un defecto del modelo."]
     lines += ["", "## Resultados por temporada y división", "",
               "| Temporada | División | Modelo | Partidos | Acierto | Log loss ↓ | Brier ↓ |", "|---|---|---|---:|---:|---:|---:|"]
     for r in metrics.itertuples(index=False):

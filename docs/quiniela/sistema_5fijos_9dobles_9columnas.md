@@ -28,4 +28,4 @@ Si suponemos que los cinco fijos salen bien, pero dejamos que los otros nueve pa
 
 El diseño no crea probabilidades: concentra nueve columnas en patrones cercanos. El método voraz no demuestra encontrar la tabla óptima global; es una heurística reproducible. La muestra sigue siendo de 62 tarjetas y los premios son del archivo de terceros. Se necesita backtest prospectivo congelado antes de considerar cualquier uso con dinero.
 
-Detalle reproducible: `data\quiniela\backtest_5fijos_9dobles_9columnas.csv`; resumen por presencia de aplazados: `data\quiniela\resumen_5fijos_9dobles_9columnas.csv`.
+Detalle reproducible: `data/quiniela/backtest_5fijos_9dobles_9columnas.csv`; resumen por presencia de aplazados: `data/quiniela/resumen_5fijos_9dobles_9columnas.csv`.

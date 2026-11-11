@@ -79,13 +79,13 @@ def main() -> None:
     lines = ["# Evaluación walk-forward de xG para Primera", "",
              "Se comparan dos modelos de goles: uno entrenado con los goles reales y otro con xG partido a partido. Ambos estiman ataque/defensa por equipo y convierten las tasas esperadas en probabilidades 1-X-2 mediante Poisson. En cada test se entrena solo con temporadas anteriores; el xG del propio partido nunca se usa para predecirlo. La comparación queda limitada a temporadas con datos verificables de Understat, 2015/16–2019/20, porque 2014/15 sirve como entrenamiento inicial pero no tiene temporada previa con xG.", "",
              "## Resultado agregado (promedio ponderado por partidos)", "",
-             "| Modelo | Partidos | Acierto | Log loss ↓ | Brier ↓ | Recall X | Pronóstico X |", "|---|---:|---:|---:|---:|---:|---:|"]
+             "| Modelo | Partidos | Acierto | Log loss ↓ | Brier ↓ |", "|---|---:|---:|---:|---:|"]
     for r in overall_df.itertuples(index=False):
-        lines.append(f"| {r.model} | {r.matches:,} | {r.accuracy:.2%} | {r.log_loss:.4f} | {r.brier:.4f} | {r.draw_recall:.2%} | {r.draw_pick_rate:.2%} |")
+        lines.append(f"| {r.model} | {r.matches:,} | {r.accuracy:.2%} | {r.log_loss:.4f} | {r.brier:.4f} |")
     lines += ["", "## Por temporada", "",
-              "| Temporada | Modelo | Partidos | Acierto | Log loss ↓ | Brier ↓ | Recall X | Pronóstico X | Entrenamiento xG |", "|---|---|---:|---:|---:|---:|---:|---:|---:|"]
+              "| Temporada | Modelo | Partidos | Acierto | Log loss ↓ | Brier ↓ | Entrenamiento xG |", "|---|---|---:|---:|---:|---:|---:|"]
     for r in result.itertuples(index=False):
-        lines.append(f"| {r.season} | {r.model} | {r.matches:,} | {r.accuracy:.2%} | {r.log_loss:.4f} | {r.brier:.4f} | {r.draw_recall:.2%} | {r.draw_pick_rate:.2%} | {r.xg_train_matches:,} |")
+        lines.append(f"| {r.season} | {r.model} | {r.matches:,} | {r.accuracy:.2%} | {r.log_loss:.4f} | {r.brier:.4f} | {r.xg_train_matches:,} |")
     lines += ["", "## Cobertura disponible", "",
               "El archivo local de Understat contiene filas por equipo y partido, por lo que cada fixture se enlazó por fecha (con tolerancia de un día), club y lado local/visitante; la coincidencia de marcador sirve para desempatar, no para descartar. La cobertura lograda es 2.280 partidos de Primera entre 2014/15 y 2019/20. No incluye Segunda ni temporadas posteriores. Los CSV locales de Football-Data incluyen HxG/AxG en SP1/SP2 2026/27, pero esa fuente no se mezcla con Understat en este backtest. Por tanto, esto implementa y evalúa xG para Primera con una muestra histórica real; aún no permite afirmar que xG mejore la predicción de Segunda ni temporadas más recientes.", "",
               "## Cómo leer el resultado", "",

@@ -19,8 +19,8 @@ OUT_XG = DATA / "backtest_xg_features_holdout.csv"
 OUT_ERRORS = DATA / "analisis_partido_partido_2023-2026.csv"
 sys.path.insert(0, str(ROOT / "src/laliga"))
 import evaluar_historico_sp1_sp2 as source  # noqa: E402
-sys.path.insert(0, str(ROOT / "src/quiniela"))
-import modelo_todos_partidos as common  # noqa: E402
+sys.path.insert(0, str(ROOT / "src/laliga"))
+import modelo_base as common  # noqa: E402
 
 BASE_FEATURES = source.FEATURES
 XG_FEATURES = ["xg_edge", "home_xg_attack", "away_xg_attack", "home_xg_defence",
@@ -151,27 +151,24 @@ def main() -> None:
              "## Qué se evaluó", "",
              "Se revisaron los errores partido a partido de las predicciones walk-forward 2023/24–2025/26. Son predicciones calculadas con temporadas anteriores, no cuotas. Se cruzaron con tasas de goles esperados del Poisson entrenado con goles solo para agrupar partidos por total esperado. Además, se probó una variante 1-X-2 que añade forma xG previa (xGF/xGA de partidos anteriores) a Elo+forma/goles. La prueba final de xG quedó reservada en 2018/19 y 2019/20; cada año se entrenó exclusivamente con temporadas previas y ambos modelos se midieron en los mismos partidos, tras exigir al menos tres apariciones xG previas por equipo.", "",
              "## Resultado del test reservado de forma xG", "",
-             "| Temporada | Modelo | Partidos | Acierto | Log loss ↓ | Brier ↓ | Recall X | Predice X |", "|---|---|---:|---:|---:|---:|---:|---:|"]
+             "| Temporada | Modelo | Partidos | Acierto | Log loss ↓ | Brier ↓ |", "|---|---|---:|---:|---:|---:|"]
     for r in xg_metrics.itertuples(index=False):
-        lines.append(f"| {r.season} | {r.model} | {r.n:,} | {r.accuracy:.2%} | {r.logloss:.4f} | {r.brier:.4f} | {r.draw_recall:.2%} | {r.draw_pick_rate:.2%} |")
+        lines.append(f"| {r.season} | {r.model} | {r.n:,} | {r.accuracy:.2%} | {r.logloss:.4f} | {r.brier:.4f} |")
     lines += ["", "## En qué situaciones falla más el modelo actual", "",
               "El modelo actual en esta tabla es Elo+forma/goles. `Acierto` es la proporción de signos más probables acertados; `Log loss` y `Brier` miden también la calidad de las probabilidades. La confianza del favorito se compara con su tasa real de acierto. La categoría de recién ascendido usa clubes que estaban en SP2 pero no SP1 la temporada anterior. Las bandas de goles esperados usan lambdas del modelo de goles previo al partido.", "",
-              "| Situación | Partidos | Acierto | Log loss ↓ | Brier ↓ | Confianza media | Acierto favorito real | X elegida | Empates reales |", "|---|---:|---:|---:|---:|---:|---:|---:|---:|"]
+              "| Situación | Partidos | Acierto | Log loss ↓ | Brier ↓ | Confianza media | Acierto favorito real | Empates reales |", "|---|---:|---:|---:|---:|---:|---:|---:|"]
     for r in slices.itertuples(index=False):
         real = getattr(r, "actual_favorite_hit_rate", np.nan)
         real_text = f"{real:.2%}" if np.isfinite(real) else "—"
-        lines.append(f"| {r.segment} | {r.n:,} | {r.accuracy:.2%} | {r.logloss:.4f} | {r.brier:.4f} | {r.mean_confidence:.2%} | {real_text} | {r.predicted_draw_rate:.2%} | {r.actual_draw_rate:.2%} |")
-    lines += ["", "## Frecuencia y selección de empates", "",
-              "| División | Prob. media estimada 1/X/2 | Frecuencia real 1/X/2 | X elegida como signo principal | Recall de empates |", "|---|---:|---:|---:|---:|"]
+        lines.append(f"| {r.segment} | {r.n:,} | {r.accuracy:.2%} | {r.logloss:.4f} | {r.brier:.4f} | {r.mean_confidence:.2%} | {real_text} | {r.actual_draw_rate:.2%} |")
+    lines += ["", "## Calibración media por división", "",
+              "| División | Prob. media estimada 1/X/2 | Frecuencia real 1/X/2 |", "|---|---:|---:|"]
     for r in mean_prob.itertuples(index=False):
         freqs = outcome.loc[r.division].reindex(range(3), fill_value=0).to_numpy()
-        group = merged[merged.division.eq(r.division)]
-        draw_pick = float(group.model_pick.eq("X").mean())
-        draw_recall = float(group.loc[group.target.eq(1), "model_pick"].eq("X").mean())
-        lines.append(f"| {r.division} | {r.p_1:.2%}/{r.p_X:.2%}/{r.p_2:.2%} | {freqs[0]:.2%}/{freqs[1]:.2%}/{freqs[2]:.2%} | {draw_pick:.2%} | {draw_recall:.2%} |")
+        lines.append(f"| {r.division} | {r.p_1:.2%}/{r.p_X:.2%}/{r.p_2:.2%} | {freqs[0]:.2%}/{freqs[1]:.2%}/{freqs[2]:.2%} |")
     lines += ["", "## Lectura y decisión sobre xG", "",
               "La prueba anterior del modelo que entrenaba directamente las tasas de ataque/defensa con xG quedó por debajo del modelo entrenado con goles (1.900 partidos: 51.63% vs 52.74% de acierto; log loss 0.9836 vs 0.9778; Brier 0.5858 vs 0.5825). Esta prueba adicional es más fiel a xG como predictor: agrega solo xG pasado a las variables, nunca el xG del propio partido. En las dos temporadas reservadas la forma xG mejora el acierto y Brier en cada temporada; el log loss es un poco peor en 2018/19 y mejor en 2019/20. Ponderando ambos años (643 partidos), el acierto sube de 48.83% a 49.77%, el log loss baja de 1.0157 a 1.0144 y Brier de 0.6071 a 0.6055. Es una señal positiva pequeña, basada en solo dos temporadas y solo Primera. Conservo xG como candidato experimental para Primera; no lo activo como predictor general de SP1/SP2 ni afirmo que ya sea una mejora robusta.", "",
-              "El problema más claro que revela la muestra reciente no es la probabilidad media del empate: el modelo asigna a X una probabilidad media parecida a su frecuencia real, pero casi nunca la escoge como signo principal. En Primera estima 25.0% para X, frente a 26.1% de empates; aun así, selecciona X en 0% de los partidos. En Segunda estima 29.3%, frente a 27.7% reales; la escoge en 2.7% y detecta solo 3.4% de los empates. En partidos con ≤2.2 goles esperados asigna 29.2% a X frente al 29.4% real, pero su precisión de signo es 45.1%. La siguiente mejora prioritaria es comparar reglas de selección/cobertura de X cuando está cerca del signo más probable, sin inflar sus probabilidades a ciegas.", "",
+              "La probabilidad media de cada signo está bien calibrada por división (tabla anterior). Que la X casi nunca sea el signo más probable no es un defecto: también el mercado la elige como signo modal en menos del 1% de los partidos (ver `docs/laliga/evaluacion_modelo_sp1_sp2.md`).", "",
               "La confianza tampoco parece sobrevalorar sistemáticamente a los favoritos en estas temporadas: entre picks con 60–70% de confianza, acierta 64.7%; en los 96 picks superiores al 70%, acierta 83.3%. Segunda sí rinde peor que Primera (46.3% frente a 51.8%). Los partidos con un equipo recién ascendido no fueron el segmento más débil (55.2%, n=324), aunque esa muestra es menor y no permite concluir que el ascenso ayude.", "",
               "## Archivos", "",
               f"- Errores 2023/24–2025/26 partido a partido: `{OUT_ERRORS.relative_to(ROOT)}`\n- Predicciones y comparación xG partido a partido: `{OUT_XG.relative_to(ROOT)}`\n- Métricas del test xG: `{OUT_XG.relative_to(ROOT)}`."]
