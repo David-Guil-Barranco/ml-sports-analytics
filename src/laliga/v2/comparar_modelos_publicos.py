@@ -23,6 +23,8 @@ import pandas as pd
 from scipy.special import gammaln
 
 warnings.filterwarnings("ignore")
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "src/laliga"))
 import evaluar_historico_sp1_sp2 as ev  # noqa: E402
@@ -80,35 +82,38 @@ def moda(lh, la, rho=0.0):
     return int(i), int(j)
 
 
-def cargar_spi(base: pd.DataFrame) -> pd.DataFrame:
-    """Empareja SPI con nuestros partidos por fecha (+-1 dia), marcador y similitud de nombres."""
+def cargar_spi(base: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
+    """Empareja por fecha y nombres, sin usar el resultado (evita fuga de información)."""
     s = pd.read_csv(ROOT / "data/externos/spi/spi_matches_espana_2016-2020.csv", parse_dates=["date"])
     s["division"] = s.league.map({"Spanish Primera Division": "SP1", "Spanish Segunda Division": "SP2"})
-    s = s.dropna(subset=["score1", "score2", "prob1"])
-    b = base[["kickoff", "division", "home_key", "away_key", "home_goals", "away_goals"]].copy()
+    s = s.dropna(subset=["division", "prob1", "probtie", "prob2"])
+    b = base[["kickoff", "division", "home_key", "away_key"]].copy()
     b["fecha"] = b.kickoff.dt.normalize()
     b = b[b.fecha.between(s.date.min() - pd.Timedelta(days=1), s.date.max() + pd.Timedelta(days=1))]
-    por_clave = {k: g for k, g in b.groupby(["division", "home_goals", "away_goals"])}
-    nombre = lambda k: k.split(":", 1)[1]  # noqa: E731
-    sim = lambda a, c: difflib.SequenceMatcher(None, a.lower(), c.lower()).ratio()  # noqa: E731
+    por_clave = {k: g for k, g in b.groupby("division")}
+    nombre = lambda k: common.team_key(k.split(":", 1)[-1])  # noqa: E731
+    sim = lambda a, c: difflib.SequenceMatcher(None, nombre(a), common.team_key(c)).ratio()  # noqa: E731
     res, usados = [], set()
     for r in s.itertuples():
-        g = por_clave.get((r.division, r.score1, r.score2))
+        g = por_clave.get(r.division)
         if g is None:
             continue
         c = g[(g.fecha - r.date).abs() <= pd.Timedelta(days=1)]
         c = c[[idx not in usados for idx in c.index]]
         if c.empty:
             continue
-        pts = [sim(nombre(x.home_key), r.team1) + sim(nombre(x.away_key), r.team2) for x in c.itertuples()]
+        pares = [(sim(x.home_key, r.team1), sim(x.away_key, r.team2)) for x in c.itertuples()]
+        pts = [a + b for a, b in pares]
         j = int(np.argmax(pts))
-        if (pts[j] < 0.8 and len(c) > 1) or pts[j] < 0.3:
+        if pts[j] < 1.55 or min(pares[j]) < 0.7:
             continue
         x = c.iloc[j]
         usados.add(c.index[j])
         res.append({"division": x.division, "home_key": x.home_key, "away_key": x.away_key, "kickoff": x.kickoff,
                     "SPI|1": r.prob1, "SPI|X": r.probtie, "SPI|2": r.prob2, "spi_l1": r.proj_score1, "spi_l2": r.proj_score2})
-    return pd.DataFrame(res)
+    # Fecha por nombres; la fecha tolerada es solo para diferencias de zona horaria.
+    return pd.DataFrame(res), {"spi_filas": len(s), "spi_emparejadas": len(res),
+                              "cobertura_spi_pct": 100 * len(res) / len(s) if len(s) else 0.0}
 
 
 def metricas(P: np.ndarray, y: np.ndarray) -> dict:
@@ -164,7 +169,8 @@ def main():
     dc = pd.read_csv(ROOT / "data/laliga/predicciones_poisson_sp1_sp2_walk_forward.csv", parse_dates=["kickoff"])
     pred = pred.merge(dc[KEYS + ["lambda_home", "lambda_away", "rho", "p_1_dc", "p_X_dc", "p_2_dc"]], on=KEYS, how="left")
     pred = pred.merge(cargar_cuotas(), on=["season", "division", "home_key", "away_key"], how="left")
-    pred = pred.merge(cargar_spi(base), on=KEYS, how="left")
+    spi, cobertura_spi = cargar_spi(base)
+    pred = pred.merge(spi, on=KEYS, how="left")
     hg, ag = pred.home_goals.to_numpy(float), pred.away_goals.to_numpy(float)
 
     def acierto_moda(a, b, rho=None):
@@ -194,7 +200,7 @@ def main():
          "Δ log loss negativo = la fuente es mejor que v2.", "",
          "Marcador modal: v1/v2 no producen marcador; se usa el componente Dixon-Coles (lambdas y rho de `predicciones_poisson_sp1_sp2_walk_forward.csv`). "
          "SPI solo publica goles esperados (Poisson independiente aproximada). Football-Data no trae cuotas de marcador exacto ('n/d').", "",
-         f"Partidos con predicción v2: {int(ok2.sum()):,}. Marcador modal más frecuente del DC: "
+         f"Partidos con predicción v2: {int(ok2.sum()):,}. Emparejado SPI por fecha y nombres (sin usar resultado): {cobertura_spi['spi_emparejadas']}/{cobertura_spi['spi_filas']} ({cobertura_spi['cobertura_spi_pct']:.1f} %). Marcador modal más frecuente del DC: "
          + ", ".join(f"{k} ({100 * v:.0f} %)" for k, v in dist.items()) + ".", ""]
 
     def bloque(titulo, mask, Pf, fuente, mo_f, nota=""):

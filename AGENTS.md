@@ -73,3 +73,6 @@ Informe y conclusión: `docs/quiniela/ev_pari_mutuel.md` (**no hay evidencia de 
 - `predecir_jornada` registra v1/v2 automáticamente antes del cierre; `--registrar` permite forzarlo después y `--no-registrar` lo desactiva. Usa Europe/Madrid. Para pruebas, inyectar hora y ruta CSV temporal.
 - `--descargar-resultados` solo actualiza SP1/SP2 26-27 tras validar datos, con backup `.bak` y reemplazo atómico.
 - Recaudación/apuestas pueden leerse de la nota de prensa PDF SELAE; apuestas estimadas = recaudación / 0,75. El PDF observado no siempre incluye bote: si falta, se usa bote manual o 0 por defecto. Formato revisado en la nota real del 08/11/2026 ([PDF](https://www.loteriasyapuestas.es/f/loterias/documentos/Quiniela/Notas%20de%20prensa/NOTA_DE_PRENSA_LA_QUINIELA_08_11_26.pdf)); la descarga/parsing local y otros formatos quedan pendientes de probar.
+
+## Commits y autoría
+- Los commits deben aparecer hechos solo por David: NO añadir líneas `Co-Authored-By: Claude ...` ni "Generated with Claude Code" ni ninguna otra atribución a un agente en commits ni PRs.
