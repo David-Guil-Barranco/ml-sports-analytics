@@ -83,4 +83,4 @@ Informe y conclusión: `docs/quiniela/ev_pari_mutuel.md` (**no hay evidencia de 
 - Recaudación/apuestas pueden leerse de la nota de prensa PDF SELAE; apuestas estimadas = recaudación / 0,75. El PDF observado no siempre incluye bote: si falta, se usa bote manual o 0 por defecto. Formato revisado en la nota real del 08/11/2026 ([PDF](https://www.loteriasyapuestas.es/f/loterias/documentos/Quiniela/Notas%20de%20prensa/NOTA_DE_PRENSA_LA_QUINIELA_08_11_26.pdf)); la descarga/parsing local y otros formatos quedan pendientes de probar.
 
 ## Commits y autoría
-- Los commits deben aparecer hechos solo por David: NO añadir líneas `Co-Authored-By: Claude ...` ni "Generated with Claude Code" ni ninguna otra atribución a un agente en commits ni PRs.
+- Los commits deben aparecer hechos solo por David: NO añadir líneas `Co-Authored-By: Claude ...` ni "Generated with Claude Code" ni `Claude-Session: ...` ni ninguna otra atribución a Claude o a cualquier otro agente (Codex, Gemini...) en mensajes de commit ni en descripciones de PR. Se reescribió el historial el 2026-11-12 para eliminarlas; no volver a introducirlas.

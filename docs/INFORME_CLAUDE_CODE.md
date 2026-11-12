@@ -44,12 +44,12 @@ Limitaciones: ClubElo devuelve HTTP 502 (comprobado también desde esta máquina
 - Primer intento de Codex: texto con codificación corrupta (`congelaci?n`), zona horaria fija +1 h para el cierre (corregido a Europe/Madrid) y dos tests de v2 rotos.
 - Primer arnés v3: candidatos de variables sin partir de v2, comparaciones de mercado con la variable equivocada, stacking que fallaba con NaN, constantes inventadas en el Poisson bivariado e hiperparámetros sin seleccionar. Se devolvió a Codex y se rehízo.
 - Dos arreglos menores hechos por Claude Code: columna `season` en el fixture de `tests/test_v3.py` y un array de solo lectura en pandas 3 (`evaluar_v3.py`). Más una salida UTF-8 en `comparar_modelos_publicos.py`.
-- Apareció en `AGENTS.md` una sección «Commits y autoría» (no añadida por Claude Code) que prohíbe líneas `Co-Authored-By`. Se respeta desde entonces; los cuatro primeros commits de la rama sí llevan esa línea.
+- Apareció en `AGENTS.md` una sección «Commits y autoría» (no añadida por Claude Code) que prohíbe líneas `Co-Authored-By`. Se respeta desde entonces. A petición de David se reescribió después el historial de todas las ramas para eliminar las líneas de atribución (`Co-Authored-By`, `Generated with`, `Claude-Session`) y se subió con `--force-with-lease`; copia previa en un bundle local fuera del repo. Los hashes de los commits cambiaron.
 
 ## Pendiente para David
 
 1. Probar con datos reales: `predecir_jornada.py --descargar-resultados` (Football-Data y PDF de SELAE) y un registro prospectivo en una jornada abierta.
-2. Decidir si se reescriben los commits con `Co-Authored-By` (requiere `force push` a la rama).
+2. (Hecho) Reescritura del historial sin atribuciones.
 3. Instalar en la `.venv` `streamlit`, `google-genai` y `python-dotenv` si se quiere que pase `tests/test_smoke.py`.
 4. Si se quiere xG real: validar la correspondencia de claves de Understat y obtener cobertura de más temporadas.
 5. Decidir si merece la pena seguir intentando batir al mercado con solo resultados: la evidencia de este trabajo indica que no.
