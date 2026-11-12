@@ -16,10 +16,18 @@ Predice el signo 1-X-2 de Primera (SP1) y Segunda (SP2) para quinielas con solo 
 - **v2 (informe `docs/informe_mejoras_2026-11-12.md`):** ensamble Elo v2 (margen de goles, K=16, ventaja local por equipo) + XGBoost + Poisson/Dixon-Coles. Mejora de log loss de ~0,007 frente a v1, 17/17 temporadas, IC95% (bootstrap por temporada) lejos de 0; mejora de acierto no demostrable. Código en `src/laliga/v2/` (`elo_v2.py`, `evaluar_v2.py`, `predecir_v2.py`), salidas en `data/laliga/v2/`.
 
 ## Comandos (desde la raíz)
-- Tests: `pytest tests/` (30 tests).
+- Tests: `pytest tests/` (44 tests; ~5 min la suite completa; `tests/test_smoke.py` falla en la .venv actual por faltar streamlit, google-genai y python-dotenv).
+- Experimentos v3: `python -W ignore src/laliga/v3/evaluar_v3.py --todos` (o `--candidato X`); salidas y veredicto en `data/laliga/v3/resumen_v3.md`.
+- Comparativa con modelos públicos: `python -I -W ignore src/laliga/v2/comparar_modelos_publicos.py` -> `docs/comparativa_modelos_2026-11-12_tablas.md`.
+- `gh` no está en el PATH de Git Bash: `C:\Program Files\GitHub CLI\gh.exe` (sesión iniciada).
 - Evaluar v2: `python src/laliga/v2/evaluar_v2.py` (con `--tuning`, repetir hasta completar la rejilla; reanudable).
 - Predecir con v2: `python src/laliga/v2/predecir_v2.py --temporada 26-27 --extra <CSV...> --partidos partidos.csv --salida out.csv`.
 - Pipeline v1: ver tabla en `README.md`.
+
+## Fase 4: intento de v3 (2026-11-12, rama `mejoras-modelo`) - RESULTADO NEGATIVO
+- Arnés `src/laliga/v3/` (`candidatos_v3.py`, `evaluar_v3.py`), 33 configuraciones: descanso/calendario, ratings ataque-defensa, proxy de xG (tiros a puerta), todas las variables juntas (modelos residuales sobre v2), Poisson bivariado, Dixon-Coles, calibración por división y stacking. Selección 2009/10-2020/21, confirmación ciega 2021/22-2025/26; criterio fijado antes de ejecutar (Δ log loss medio < 0, IC95% por temporada excluye 0, mejora en ≥4/5 temporadas).
+- **Ninguno supera a v2; v2 sigue oficial, no existe v3.** Mejor: stacking (Δ −0,0020, IC95% [−0,0053, +0,0005], 3/5). Residuales sobre v2: Δ ≈ 0. Poisson bivariado (+0,044) es una implementación floja, no evidencia contra el modelo. Understat y ClubElo no incorporados. No seguir ajustando mirando 2021/22-2025/26 (sería sobreajuste al periodo ciego).
+- **Comparativa** (`docs/comparativa_modelos_2026-11-12.md`): el mercado supera a v2 en 0,018-0,021 de log loss (IC95% lejos de 0); SPI 2016-2020 ≈ v2. ClubElo da HTTP 502; Opta, BeSoccer y Forebet sin histórico descargable verificado. `src/quiniela/recolector_modelos_publicos.py` es un esqueleto SIN PROBAR con adaptadores desactivados.
 
 ## Fase 2 (2026-11-12)
 - **Tarjetas oficiales v1 vs v2** (`python src/quiniela/backtest_tarjetas_v1_v2.py`, informe `docs/quiniela/backtest_tarjetas_v1_v2.md`, salidas en `data/quiniela/v2/`). Mismo protocolo que v1 (corte viernes 00:00, 0,75 €/columna). v2 mejora log loss por partido (1,0179 vs 1,0249 en las 868 posiciones) pero NO el acierto (47,9 % vs 48,3 %); el ROI sigue negativo en todo y las diferencias son ruido. **El archivo de premios es de terceros (ApuestaQuiniela), sin contraste con SELAE.**
