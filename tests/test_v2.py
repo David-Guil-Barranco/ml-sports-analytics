@@ -71,13 +71,37 @@ def test_registro_prospectivo_append_only_y_detecta_manipulacion(tmp_path, monke
     import registro_prospectivo as rp
     monkeypatch.setattr(rp, "REGISTRO", tmp_path / "reg.csv")
     assert rp.verificar()[0]
-    rp.registrar(_sample_json())
-    rp.registrar(_sample_json())
+    ahora = __import__("datetime").datetime(2026, 11, 12, 10, tzinfo=__import__("datetime").timezone.utc)
+    rp.registrar(_sample_json(), ahora=ahora)
+    rp.registrar(_sample_json(), ahora=ahora)
     ok, msg = rp.verificar()
-    assert ok and "28 filas" in msg and "2 congelaciones" in msg
+    assert ok and "14 filas" in msg and "1 congelaciones" in msg
     txt = (tmp_path / "reg.csv").read_text(encoding="utf-8").replace("0.45", "0.99", 1)
     (tmp_path / "reg.csv").write_text(txt, encoding="utf-8")
     assert not rp.verificar()[0]
+
+
+def test_registro_fecha_cierre_hash_y_forzado(tmp_path, monkeypatch):
+    import datetime as dt
+    sys.path.insert(0, str(ROOT / "src/quiniela"))
+    import registro_prospectivo as rp
+    ruta = tmp_path / "prospectivo.csv"
+    version = ["h1"]
+    monkeypatch.setattr(rp, "version_codigo", lambda: version[0])
+    muestra = _sample_json()
+    antes = dt.datetime(2026, 11, 14, 12, 59, tzinfo=dt.timezone.utc)  # 13:59 en Madrid (CET en invierno)
+    despues = dt.datetime(2026, 11, 14, 13, 1, tzinfo=dt.timezone.utc)
+    rp.registrar(muestra, ruta=ruta, ahora=antes)
+    with pytest.raises(ValueError, match="cierre ya pasó"):
+        rp.registrar({**muestra, "jornada": 100}, ruta=ruta, ahora=despues)
+    duplicado = rp.registrar(muestra, ruta=ruta, ahora=antes)
+    assert "no se duplica" in duplicado
+    version[0] = "h2"
+    rp.registrar(muestra, ruta=ruta, ahora=antes)
+    assert len(pd.read_csv(ruta)) == 28  # misma jornada, nuevo hash/código
+    assert rp.verificar(ruta)[0]
+    rp.registrar({**muestra, "jornada": 100}, ruta=ruta, ahora=despues, permitir_despues_cierre=True)
+    assert rp.verificar(ruta)[0]
 
 
 def test_resolver_equipos_y_viernes_de_corte():
@@ -96,6 +120,8 @@ def test_predecir_jornada_con_fixtures_sin_red(tmp_path, monkeypatch):
     sys.path.insert(0, str(ROOT / "src/quiniela"))
     import json
     import predecir_jornada as pj
+    import registro_prospectivo as registro
+    monkeypatch.setattr(registro, "REGISTRO", tmp_path / "registro.csv")
     monkeypatch.setattr(pj, "SALIDA_JSON", tmp_path / "j.json")
     monkeypatch.setattr(pj, "SALIDA_CSV", tmp_path / "j.csv")
     import recolector_publico as rp

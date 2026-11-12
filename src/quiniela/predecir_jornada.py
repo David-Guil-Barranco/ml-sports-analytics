@@ -24,6 +24,10 @@ import subprocess
 import sys
 import urllib.request
 import warnings
+import shutil
+import tempfile
+from datetime import date
+import re
 from pathlib import Path
 
 import numpy as np
@@ -51,16 +55,87 @@ def viernes_semana(fecha: dt.date) -> dt.datetime:
 
 
 def descargar_resultados(temporada: str) -> list[str]:
-    cod = f"{int(temporada[:2]):02d}{int(temporada[:2]) + 1:02d}"
+    if temporada != "26-27":
+        raise ValueError("La descarga automática solo está habilitada para la temporada 26-27.")
+    cod = "2627"
     hechos = []
     for div in ("SP1", "SP2"):
         url = f"https://www.football-data.co.uk/mmz4281/{cod}/{div}.csv"
         destino = ROOT / f"data/laliga/{div}_{temporada}_football-data.csv"
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
         with urllib.request.urlopen(req, timeout=30) as r:
-            destino.write_bytes(r.read())
+            contenido = r.read()
+        nuevo = pd.read_csv(pd.io.common.BytesIO(contenido))
+        requeridas = {"Date", "HomeTeam", "AwayTeam", "FTHG", "FTAG", "FTR"}
+        if not requeridas.issubset(nuevo.columns):
+            raise ValueError(f"{div}: faltan columnas requeridas en Football-Data.")
+        fechas = pd.to_datetime(nuevo["Date"], dayfirst=True, errors="coerce")
+        goles_l = pd.to_numeric(nuevo["FTHG"], errors="coerce")
+        goles_v = pd.to_numeric(nuevo["FTAG"], errors="coerce")
+        ftr = nuevo["FTR"].fillna("").astype(str).str.strip().str.upper()
+        pendiente = goles_l.isna() & goles_v.isna() & ftr.eq("")
+        esperado = np.where(goles_l > goles_v, "H", np.where(goles_l == goles_v, "D", "A"))
+        incoherente = (~pendiente) & (goles_l.isna() | goles_v.isna() | (ftr.to_numpy() != esperado))
+        if fechas.isna().any() or incoherente.any():
+            raise ValueError(f"{div}: fechas o resultados inválidos/incoherentes.")
+        if nuevo.duplicated(["Date", "HomeTeam", "AwayTeam"]).any():
+            raise ValueError(f"{div}: hay partidos duplicados.")
+        if destino.exists():
+            local = pd.read_csv(destino)
+            if len(nuevo) < len(local):
+                raise ValueError(f"{div}: descarga más corta que el archivo local ({len(nuevo)} < {len(local)}).")
+            backup = destino.with_suffix(destino.suffix + ".bak")
+            shutil.copy2(destino, backup)
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        fd, tmp = tempfile.mkstemp(prefix=destino.name, suffix=".tmp", dir=destino.parent)
+        try:
+            with open(fd, "wb") as f:
+                f.write(contenido)
+            Path(tmp).replace(destino)
+        finally:
+            Path(tmp).unlink(missing_ok=True)
         hechos.append(destino.name)
     return hechos
+
+
+def extraer_datos_nota(texto: str) -> dict:
+    """Extrae importes de una nota oficial de prensa de La Quiniela."""
+    m = re.search(r"La recaudación de esta jornada ascendió a\s*([\d.]+,\d{2})", texto, re.I)
+    if not m:
+        raise ValueError("La nota no contiene la línea de recaudación reconocida.")
+    recaudacion = float(m.group(1).replace(".", "").replace(",", "."))
+    bote = None
+    patrones = [r"BOTE[^\n\r]{0,180}?([\d.]+,\d{2})\s*(?:euros|€)",
+                r"BOTE[^\n\r]{0,180}?ganar\s+([\d.]+,\d{2})\s*(?:euros|€)"]
+    for patron in patrones:
+        bm = re.search(patron, texto, re.I)
+        if bm:
+            bote = float(bm.group(1).replace(".", "").replace(",", "."))
+            break
+    return {"recaudacion_eur": recaudacion, "bote_eur": bote,
+            "apuestas_estimadas": recaudacion / PRECIO, "fuente": "pdf"}
+
+
+def descargar_datos_nota(fecha_referencia: date) -> dict | None:
+    """Busca una nota reciente usando el patrón de URL observado en SELAE."""
+    try:
+        from pypdf import PdfReader
+    except ImportError:
+        return None
+    from io import BytesIO
+    for delta in range(1, 9):
+        f = fecha_referencia - dt.timedelta(days=delta)
+        nombre = f"NOTA_DE_PRENSA_LA_QUINIELA_{f.day:02d}_{f.month:02d}_{f:%y}.pdf"
+        url = "https://www.loteriasyapuestas.es/f/loterias/documentos/Quiniela/Notas%20de%20prensa/" + nombre
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=12) as r:
+                contenido = r.read()
+            texto = "\n".join(p.extract_text() or "" for p in PdfReader(BytesIO(contenido)).pages)
+            return {**extraer_datos_nota(texto), "url": url}
+        except Exception:  # noqa: BLE001
+            continue
+    return None
 
 
 def cargar_historial(temporada: str):
@@ -188,6 +263,9 @@ def propuesta_ev(P: np.ndarray, pct: list, pleno_in: dict | None, p15: dict | No
            "p13_estimada": None,
            "pleno15": None, "supuestos": {"apuestas_estimadas": T, "recaudacion_eur": round(m.recaudacion), "bote_eur": a.bote,
                                           "factor_concentracion_publico": [round(float(x), 2) for x in escala],
+                                          "fuente_bote_apuestas": a.fuente_bote_apuestas,
+                                          "fuentes": {"bote": a.fuente_bote, "apuestas": a.fuente_apuestas},
+                                          "nota_pdf": a.datos_nota_pdf,
                                           "reglas": "SELAE 2017/18: 47,5 % a categorías 14-10 (16/7,5/7,5/7,5/9) y 7,5 % + bote a Especial"}}
     if m.pleno_idx is not None:
         et = ["0", "1", "2", "M"]
@@ -210,7 +288,8 @@ def propuesta_ev(P: np.ndarray, pct: list, pleno_in: dict | None, p15: dict | No
 # ------------------------------------------------------------------ principal
 def generar(a) -> dict:
     import predecir_v2 as pv
-    ahora = dt.datetime.now(dt.timezone.utc) if not a.ahora else dt.datetime.fromisoformat(a.ahora).replace(tzinfo=dt.timezone.utc)
+    ahora = dt.datetime.now(dt.timezone.utc) if not a.ahora else dt.datetime.fromisoformat(a.ahora)
+    ahora = ahora.replace(tzinfo=dt.timezone.utc) if ahora.tzinfo is None else ahora.astimezone(dt.timezone.utc)
     avisos: list[str] = []
     if a.descargar_resultados:
         try:
@@ -218,13 +297,45 @@ def generar(a) -> dict:
         except Exception as e:  # noqa: BLE001
             avisos.append(f"No se pudieron descargar los resultados de Football-Data ({e}); se usan los CSV locales.")
     j = obtener_jornada(a)
+    fecha_sorteo = dt.date.fromisoformat(j["fecha_sorteo"]) if j.get("fecha_sorteo") else ahora.date()
+    datos_pdf = None if a.sin_red else descargar_datos_nota(fecha_sorteo)
+    if datos_pdf:
+        if a.bote_manual is None and datos_pdf["bote_eur"] is not None:
+            a.bote = datos_pdf["bote_eur"]
+            a.fuente_bote = "pdf"
+        elif a.bote_manual is None:
+            a.bote = 0.0
+            a.fuente_bote = "por_defecto"
+        else:
+            a.fuente_bote = "manual"
+        if a.apuestas is None:
+            a.apuestas = datos_pdf["apuestas_estimadas"]
+            a.fuente_apuestas = "pdf"
+        else:
+            a.fuente_apuestas = "manual"
+        a.datos_nota_pdf = {"url": datos_pdf["url"], "recaudacion_eur": datos_pdf["recaudacion_eur"],
+                            "bote_eur": datos_pdf["bote_eur"]}
+    else:
+        if a.apuestas is None:
+            a.apuestas = apuestas_por_defecto()
+            a.fuente_apuestas = "por_defecto"
+        else:
+            a.fuente_apuestas = "manual"
+        if a.bote_manual is None:
+            a.bote = 0.0
+            a.fuente_bote = "por_defecto"
+        else:
+            a.fuente_bote = "manual"
+        a.datos_nota_pdf = None
+        avisos.append("No se pudo obtener una nota PDF reciente de SELAE; bote/apuestas usan los valores manuales o por defecto.")
+    a.fuente_bote_apuestas = "pdf" if a.fuente_bote == a.fuente_apuestas == "pdf" else ("manual" if "manual" in (a.fuente_bote, a.fuente_apuestas) else "por_defecto")
+    avisos.append(f"Fuente de bote/apuestas: bote={a.fuente_bote}, apuestas={a.fuente_apuestas}.")
     hist = cargar_historial(a.temporada)
     ultimo = hist[hist.season == a.temporada].kickoff.max() if (hist.season == a.temporada).any() else hist.kickoff.max()
     dias = (ahora.replace(tzinfo=None) - ultimo.to_pydatetime()).days
     if dias > 10:
         avisos.append(f"Los resultados más recientes son del {ultimo:%d/%m/%Y} (hace {dias} días): actualiza "
                       f"data/laliga/SP1_{a.temporada}_*.csv y SP2 (o usa --descargar-resultados) antes de fiarte de las probabilidades.")
-    fecha_sorteo = dt.date.fromisoformat(j["fecha_sorteo"]) if j.get("fecha_sorteo") else ahora.date()
     corte = viernes_semana(fecha_sorteo)
     cat = catalogo_equipos(hist, a.temporada)
 
@@ -357,12 +468,14 @@ def main(argv=None) -> int:
     ap.add_argument("--sin-red", action="store_true"); ap.add_argument("--proximos"); ap.add_argument("--fecha")
     ap.add_argument("--estadisticas"); ap.add_argument("--ahora", help="fecha/hora UTC ISO para pruebas")
     ap.add_argument("--apuestas", type=float, default=None, help="nº de boletos estimado de la jornada (por defecto mediana de las últimas 20 del archivo de premios)")
-    ap.add_argument("--bote", type=float, default=0.0, help="bote de la Categoría Especial en euros (no lo da la API; mirar loteriasyapuestas.es)")
+    ap.add_argument("--bote", type=float, default=None, help="bote manual de la Categoría Especial; prevalece sobre el PDF")
     ap.add_argument("--lam-escala", type=float, nargs=5, default=None, help="factores de concentración del público para 10..14 aciertos")
     ap.add_argument("--sin-ev", action="store_true", help="omitir la propuesta por EV (más rápido)")
     ap.add_argument("--registrar", action="store_true",
-                    help="añade la predicción al registro prospectivo append-only (requiere confirmación de David)")
+                    help="fuerza el registro prospectivo aunque el cierre haya pasado")
+    ap.add_argument("--no-registrar", action="store_true", help="desactiva el registro prospectivo automático")
     a = ap.parse_args(argv)
+    a.bote_manual = a.bote
     logging.basicConfig(level=logging.INFO, format="%(message)s")
     try:
         res = generar(a)
@@ -372,10 +485,16 @@ def main(argv=None) -> int:
         escribir(res)
         print(res["error"], file=sys.stderr)
         return 1
-    escribir(res)
-    if a.registrar:
+    if not a.no_registrar:
         import registro_prospectivo as rp
-        print(rp.registrar(res))
+        try:
+            msg = rp.registrar(res, permitir_despues_cierre=a.registrar)
+            res.setdefault("avisos", []).append(msg)
+            print(msg)
+        except ValueError as e:
+            res.setdefault("avisos", []).append(str(e))
+            print("AVISO:", e)
+    escribir(res)
     print(f"Jornada {res['jornada']}: {SALIDA_JSON} y {SALIDA_CSV}")
     print("Propuesta máx. prob.", res["propuesta"]["modelo"], ":", " ".join(res["propuesta"]["signos_por_partido"]), "|",
           res["propuesta"]["columnas"], "columnas | P13+", f"{res['propuesta']['p13_estimada']:.2%}")

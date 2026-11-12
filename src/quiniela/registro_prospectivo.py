@@ -19,17 +19,19 @@ import hashlib
 import subprocess
 import sys
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
 REGISTRO = ROOT / "data/prospectivo_2026_27/registro_prospectivo.csv"
+ZONA_MADRID = ZoneInfo("Europe/Madrid")
 CAMPOS = ["reg_id", "congelado_utc", "temporada", "jornada", "fecha_corte", "cierre", "antes_del_cierre", "n",
           "local", "visitante", "division", "en_modelo", "fuente_prob", "p1_v1", "pX_v1", "p2_v1",
           "p1_v2", "pX_v2", "p2_v2", "version_codigo", "hash_prev", "hash"]
 ARCHIVOS_VERSION = ["src/laliga/modelo_base.py", "src/laliga/v2/elo_v2.py", "src/laliga/v2/evaluar_v2.py",
-                    "src/laliga/v2/predecir_v2.py", "src/laliga/v2/predecir_v2.py", "data/laliga/v2/params_elo_v2.json",
+                    "src/laliga/v2/predecir_v2.py", "data/laliga/v2/params_elo_v2.json",
                     "src/quiniela/predecir_jornada.py"]
 
 
@@ -54,8 +56,8 @@ def _leer() -> pd.DataFrame:
     return pd.read_csv(REGISTRO, dtype=str, keep_default_na=False)
 
 
-def verificar() -> tuple[bool, str]:
-    df = _leer()
+def verificar(ruta: Path | None = None) -> tuple[bool, str]:
+    df = _leer() if ruta is None else (pd.read_csv(ruta, dtype=str, keep_default_na=False) if ruta.exists() else pd.DataFrame(columns=CAMPOS))
     prev = "GENESIS"
     for i, r in enumerate(df.itertuples(index=False)):
         if r.hash_prev != prev or _hash(prev, [getattr(r, c) for c in CAMPOS[:-2]]) != r.hash:
@@ -64,24 +66,41 @@ def verificar() -> tuple[bool, str]:
     return True, f"Registro íntegro: {len(df)} filas, {df.reg_id.nunique() if len(df) else 0} congelaciones."
 
 
-def registrar(res: dict) -> str:
+def registrar(res: dict, *, permitir_despues_cierre: bool = False, ahora: dt.datetime | None = None, ruta: Path | None = None) -> str:
     if res.get("estado") != "ok":
         raise ValueError("Solo se registra una predicción con estado 'ok'.")
-    ok, msg = verificar()
+    ruta = ruta or REGISTRO
+    ok, msg = verificar(ruta)
     if not ok:
         raise RuntimeError(msg)
-    df = _leer()
-    reg_id = f"R{len(df.reg_id.unique()) + 1:04d}" if len(df) else "R0001"
-    prev = df.hash.iloc[-1] if len(df) else "GENESIS"
-    ahora = dt.datetime.now(dt.timezone.utc)
+    df = _leer() if ruta == REGISTRO else (pd.read_csv(ruta, dtype=str, keep_default_na=False) if ruta.exists() else pd.DataFrame(columns=CAMPOS))
+    ver = version_codigo()
+    jornada = str(res.get("jornada", ""))
+    temporada = str(res.get("temporada", ""))
+    previos = df[(df.temporada == temporada) & (df.jornada == jornada)] if len(df) else df
+    if len(previos) and previos.version_codigo.iloc[-1] == ver:
+        return f"Ya existe una congelación para jornada {jornada} con este código ({ver}); no se duplica."
+    if ahora is None:
+        generado = res.get("generado_utc")
+        ahora = dt.datetime.fromisoformat(generado.replace("Z", "+00:00")) if generado else dt.datetime.now(dt.timezone.utc)
+    if ahora.tzinfo is None:
+        ahora = ahora.replace(tzinfo=dt.timezone.utc)
+    ahora = ahora.astimezone(dt.timezone.utc)
     cierre = res.get("cierre")
-    antes = ""
     if cierre:
         try:
-            antes = str(ahora.astimezone() .replace(tzinfo=None) < dt.datetime.strptime(cierre, "%d/%m/%Y %H:%M"))
-        except ValueError:
+            desde_cierre = dt.datetime.strptime(cierre, "%d/%m/%Y %H:%M").replace(tzinfo=ZONA_MADRID)
+            if ahora >= desde_cierre.astimezone(dt.timezone.utc) and not permitir_despues_cierre:
+                raise ValueError("El cierre ya pasó; no se registra la jornada.")
+            antes = str(ahora < desde_cierre.astimezone(dt.timezone.utc))
+        except ValueError as e:
+            if "ya pasó" in str(e):
+                raise
             antes = ""
-    ver = version_codigo()
+    reg_id = f"R{len(df.reg_id.unique()) + 1:04d}" if len(df) else "R0001"
+    prev = df.hash.iloc[-1] if len(df) else "GENESIS"
+    if not cierre:
+        antes = ""
     filas = []
     for d in res["partidos"]:
         vals = [reg_id, ahora.strftime("%Y-%m-%dT%H:%M:%SZ"), res["temporada"], res["jornada"], res["fecha_corte"],
@@ -90,13 +109,13 @@ def registrar(res: dict) -> str:
         h = _hash(prev, vals)
         filas.append(vals + [prev, h])
         prev = h
-    REGISTRO.parent.mkdir(parents=True, exist_ok=True)
-    nuevo = not REGISTRO.exists()
-    with open(REGISTRO, "a", encoding="utf-8", newline="") as f:  # modo append: nunca se reescribe
+    ruta.parent.mkdir(parents=True, exist_ok=True)
+    nuevo = not ruta.exists()
+    with open(ruta, "a", encoding="utf-8", newline="") as f:  # modo append: nunca se reescribe
         if nuevo:
             f.write(",".join(CAMPOS) + "\n")
         pd.DataFrame(filas, columns=CAMPOS).to_csv(f, header=False, index=False)
-    return f"Registrada la congelación {reg_id} (jornada {res['jornada']}, {len(filas)} partidos) en {REGISTRO}"
+    return f"Registrada la congelación {reg_id} (jornada {res['jornada']}, {len(filas)} partidos) en {ruta}"
 
 
 def evaluar() -> str:

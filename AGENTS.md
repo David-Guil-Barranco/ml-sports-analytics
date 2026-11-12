@@ -24,7 +24,7 @@ Predice el signo 1-X-2 de Primera (SP1) y Segunda (SP2) para quinielas con solo 
 ## Fase 2 (2026-11-12)
 - **Tarjetas oficiales v1 vs v2** (`python src/quiniela/backtest_tarjetas_v1_v2.py`, informe `docs/quiniela/backtest_tarjetas_v1_v2.md`, salidas en `data/quiniela/v2/`). Mismo protocolo que v1 (corte viernes 00:00, 0,75 €/columna). v2 mejora log loss por partido (1,0179 vs 1,0249 en las 868 posiciones) pero NO el acierto (47,9 % vs 48,3 %); el ROI sigue negativo en todo y las diferencias son ruido. **El archivo de premios es de terceros (ApuestaQuiniela), sin contraste con SELAE.**
 - **v2 vs mercado** (`python src/laliga/v2/comparar_mercado_v2.py`, `docs/laliga/v2_vs_mercado.md`): v2 sigue peor que el mercado (log loss 1,0173 vs 0,9992) y el peso óptimo de v2 en una mezcla con el mercado es 0.
-- **`predecir_jornada`** (abajo) y **registro prospectivo** (`src/quiniela/registro_prospectivo.py`, PENDIENTE de confirmación de David: no escribe nada salvo con `--registrar` / `registrar`).
+- **`predecir_jornada`** (abajo) y **registro prospectivo** (`src/quiniela/registro_prospectivo.py`): registra automáticamente antes del cierre; `--registrar` fuerza y `--no-registrar` desactiva.
 
 ## predecir_jornada: comando y formato de salida
 Lanzar desde la raíz (Windows, con la .venv del proyecto):
@@ -47,8 +47,8 @@ Parámetros útiles para el dashboard: `--presupuesto` (€), `--apuestas` (nº 
 ## Valor esperado y público (fase 3)
 Informe y conclusión: `docs/quiniela/ev_pari_mutuel.md` (**no hay evidencia de EV positivo**), `docs/quiniela/backtest_ev.md`, `docs/quiniela/ev_bote.md`. Código: `src/quiniela/reglas_premios.py` (reglas SELAE 2017/18 verificadas: 16/7,5/7,5/7,5/9 % + 7,5 % Especial), `ev_quiniela.py` (motor; usa numba si está, ver requirements), `backtest_ev.py`, `analisis_bote.py`. Los % del público por signo de jornadas pasadas NO existen en el repo: `recolector_publico.py` los captura (automático en cada `predecir_jornada` con jornada abierta, archivo `data/quiniela/publico/porcentajes_publico.csv`, append-only). Hay que ejecutar `predecir_jornada` (o el recolector) cada jornada, idealmente el día de cierre; `recolector_publico.py --historico` (sin probar) intenta traer jornadas pasadas.
 
-## Registro prospectivo 2026/27 (preparado, sin activar)
-`data/prospectivo_2026_27/registro_prospectivo.csv`: append-only, una fila por partido y congelación, con timestamp UTC, versión del código (hash de los archivos del modelo + git), probabilidades v1/v2 y hash encadenado (`registro_prospectivo.py verificar` detecta manipulaciones). Comandos: `registrar <json>`, `verificar`, `evaluar` (log loss/acierto v1 vs v2 con la primera congelación de cada jornada, solo partidos en modelo). Antes de activarlo David debe confirmar: congelar el código y `params_elo_v2.json`, registrar en cada jornada antes del cierre (`--registrar`), y qué hacer con los partidos fuera del modelo (se registran pero `evaluar` los ignora).
+## Registro prospectivo 2026/27
+`data/prospectivo_2026_27/registro_prospectivo.csv`: append-only, una fila por partido y congelación, con timestamp UTC, versión del código (hash de los archivos del modelo + git), probabilidades v1/v2 y hash encadenado (`registro_prospectivo.py verificar` detecta manipulaciones). Comandos: `registrar <json>`, `verificar`, `evaluar` (log loss/acierto v1 vs v2 con la primera congelación de cada jornada, solo partidos en modelo). El registro guarda fuera de la ventana de pruebas; el flujo de jornada lo activa automáticamente antes del cierre salvo con `--no-registrar`.
 
 ## Reglas
 - Constantes Elo y variables de v1 solo en `modelo_base.py`; v2 en `src/laliga/v2/`.
@@ -68,3 +68,8 @@ Informe y conclusión: `docs/quiniela/ev_pari_mutuel.md` (**no hay evidencia de 
 - Sesgo posible del Poisson/DC en tarjetas: se ajusta por temporada, sin actualización semanal.
 - Congelar v1 y v2 (parámetros en `data/laliga/v2/params_elo_v2.json`) y registrar ambos en paralelo en 2026/27.
 - Herramienta de jornada y análisis de valor esperado de la Quiniela (ver ESTADO.md).
+
+## Cambios operativos (2026-11-12)
+- `predecir_jornada` registra v1/v2 automáticamente antes del cierre; `--registrar` permite forzarlo después y `--no-registrar` lo desactiva. Usa Europe/Madrid. Para pruebas, inyectar hora y ruta CSV temporal.
+- `--descargar-resultados` solo actualiza SP1/SP2 26-27 tras validar datos, con backup `.bak` y reemplazo atómico.
+- Recaudación/apuestas pueden leerse de la nota de prensa PDF SELAE; apuestas estimadas = recaudación / 0,75. El PDF observado no siempre incluye bote: si falta, se usa bote manual o 0 por defecto. Formato revisado en la nota real del 08/11/2026 ([PDF](https://www.loteriasyapuestas.es/f/loterias/documentos/Quiniela/Notas%20de%20prensa/NOTA_DE_PRENSA_LA_QUINIELA_08_11_26.pdf)); la descarga/parsing local y otros formatos quedan pendientes de probar.
