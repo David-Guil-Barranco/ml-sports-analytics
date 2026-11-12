@@ -1,0 +1,9 @@
+{
+ "k": 16,
+ "lam": 0.0,
+ "margen": true,
+ "cruce": 0.5,
+ "ofs_nuevo": 60.0,
+ "hfa_prior": 30.0,
+ "hfa_escala": 1.0
+}

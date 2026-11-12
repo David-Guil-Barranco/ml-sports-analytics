@@ -1,0 +1,7 @@
+{
+ "modelo_oficial": "v2",
+ "modelo_archivado": "v1",
+ "fecha_decision": "2026-11-12",
+ "criterio": "log loss con bootstrap por temporada (v2 mejor en 17/17 temporadas, delta -0,007 [-0,0087, -0,0055]) y sin empeorar log loss en las 868 posiciones de tarjeta (1,0179 frente a 1,0249); ROI de tarjetas sin diferencias significativas",
+ "nota": "v1 (src/laliga/modelo_base.py + data/laliga/predicciones_sp1_sp2_walk_forward.csv) queda ARCHIVADO: no se borra, sigue en el registro prospectivo y en el JSON como propuesta_archivada. Sus rutas siguen funcionando."
+}

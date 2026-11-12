@@ -1,0 +1,70 @@
+# AGENTS.md - Predictor 1-X-2 de Primera y Segunda (Quiniela)
+
+Contexto para cualquier agente (Claude Code, Codex, Gemini CLI...). Idioma del proyecto: español (código, comentarios, informes). Dueño: David (docente en un instituto en España, Python en Windows).
+
+## Qué es
+Predice el signo 1-X-2 de Primera (SP1) y Segunda (SP2) para quinielas con solo resultados históricos (Football-Data, 2008/09-2025/26). Las cuotas nunca son variables del modelo; solo referencia de evaluación. Validación walk-forward por temporada (2009/10-2025/26, ~14.300 partidos).
+
+## Modelo oficial y archivado (decisión 2026-11-12, `src/quiniela/config_modelo.json`)
+- **Oficial: v2** (la usa `predecir_jornada` para `propuesta` y `propuesta_ev`). Criterio: log loss con bootstrap por temporada (mejor en 17/17) y sin empeorar log loss en las 868 posiciones de las tarjetas; ROI de tarjetas sin diferencias significativas.
+- **Archivado: v1** (Elo + forma/goles, `src/laliga/modelo_base.py`, `data/laliga/predicciones_sp1_sp2_walk_forward.csv`, `docs/laliga/evaluacion_modelo_sp1_sp2.md`). No se ha borrado ni movido: sigue funcionando, se calcula en paralelo en el JSON (`propuesta_archivada`, campos `v1`) y en el registro prospectivo. Para cambiar de oficial basta editar `config_modelo.json`.
+
+## Estado (leer `docs/ESTADO.md` y `README.md` antes de añadir experimentos)
+- **v1 (ARCHIVADO; congelado, no modificar; sigue en paralelo en el registro prospectivo):** Elo + forma/goles, softmax. `src/laliga/modelo_base.py` y sus salidas en `data/laliga/predicciones_sp1_sp2_walk_forward.csv`. NO modificar; cualquier mejora va como versión nueva.
+- Acierto v1 ~48,6 % (log loss 1,0241); el mercado (cuota media sin margen) va por delante (log loss 0,9992). Backtest de 62 tarjetas oficiales: ROI negativo en todas las estrategias.
+- La línea "empates / dobles con X" está retirada (ver ESTADO.md): que la X casi nunca sea el signo modal es normal, también en el mercado.
+- **v2 (informe `docs/informe_mejoras_2026-11-12.md`):** ensamble Elo v2 (margen de goles, K=16, ventaja local por equipo) + XGBoost + Poisson/Dixon-Coles. Mejora de log loss de ~0,007 frente a v1, 17/17 temporadas, IC95% (bootstrap por temporada) lejos de 0; mejora de acierto no demostrable. Código en `src/laliga/v2/` (`elo_v2.py`, `evaluar_v2.py`, `predecir_v2.py`), salidas en `data/laliga/v2/`.
+
+## Comandos (desde la raíz)
+- Tests: `pytest tests/` (30 tests).
+- Evaluar v2: `python src/laliga/v2/evaluar_v2.py` (con `--tuning`, repetir hasta completar la rejilla; reanudable).
+- Predecir con v2: `python src/laliga/v2/predecir_v2.py --temporada 26-27 --extra <CSV...> --partidos partidos.csv --salida out.csv`.
+- Pipeline v1: ver tabla en `README.md`.
+
+## Fase 2 (2026-11-12)
+- **Tarjetas oficiales v1 vs v2** (`python src/quiniela/backtest_tarjetas_v1_v2.py`, informe `docs/quiniela/backtest_tarjetas_v1_v2.md`, salidas en `data/quiniela/v2/`). Mismo protocolo que v1 (corte viernes 00:00, 0,75 €/columna). v2 mejora log loss por partido (1,0179 vs 1,0249 en las 868 posiciones) pero NO el acierto (47,9 % vs 48,3 %); el ROI sigue negativo en todo y las diferencias son ruido. **El archivo de premios es de terceros (ApuestaQuiniela), sin contraste con SELAE.**
+- **v2 vs mercado** (`python src/laliga/v2/comparar_mercado_v2.py`, `docs/laliga/v2_vs_mercado.md`): v2 sigue peor que el mercado (log loss 1,0173 vs 0,9992) y el peso óptimo de v2 en una mezcla con el mercado es 0.
+- **`predecir_jornada`** (abajo) y **registro prospectivo** (`src/quiniela/registro_prospectivo.py`, PENDIENTE de confirmación de David: no escribe nada salvo con `--registrar` / `registrar`).
+
+## predecir_jornada: comando y formato de salida
+Lanzar desde la raíz (Windows, con la .venv del proyecto):
+`.venv\Scripts\python.exe src\quiniela\predecir_jornada.py [--presupuesto 6] [--descargar-resultados]`
+(código de salida 0 = ok, 1 = error; tarda ~20-40 s). Escribe siempre `outputs/jornada_actual.json` y `outputs/jornada_actual.csv` (se sobrescriben). Opciones: `--sin-red --proximos P --fecha F --estadisticas E` (JSON de la API, como `seguimiento_excel.py`; ejemplos en `tests/fixtures/quiniela/`), `--temporada 26-27`, `--registrar`.
+
+Datos necesarios: (1) la jornada abierta, que baja de la API de SELAE como `seguimiento_excel.py` (necesita red; si el antibots da 403, `pip install curl_cffi`); (2) resultados de 2026/27 al día en `data/laliga/SP1_26-27_*.csv` y `SP2_26-27_*.csv`: David debe actualizarlos (con `--descargar-resultados` se bajan de football-data.co.uk a `data/laliga/SP{1,2}_26-27_football-data.csv`; los `*_actualizado.csv` los generó otro proceso, y a 12/11/2026 acaban el 12/10). Si los datos tienen más de 10 días el JSON trae un aviso. Probado solo con los JSON de ejemplo: la descarga real de SELAE/Football-Data no se ha podido probar desde el entorno del agente.
+
+`outputs/jornada_actual.json` (schema_version 2; cambios respecto a la 1: `propuesta` pasa a usar el modelo oficial, `propuesta_v1` -> `propuesta_archivada`, nuevos `modelo_oficial`, `modelo_archivado`, `propuesta_ev`):
+- `estado`: `"ok"` | `"error"` (si es error: `error` con el mensaje y nada más relevante). `generado_utc`, `jornada`, `temporada` (`"26-27"`), `fecha_sorteo`, `cierre` (dd/mm/aaaa hh:mm), `fecha_corte` (viernes 00:00 ISO; historial usado hasta ese instante), `modelo_oficial`, `modelo_archivado`.
+- `modelos`: descripción de `v1` y `v2`. `datos`: `ultimo_resultado_temporada`, `dias_desde_ultimo_resultado`, `partidos_en_modelo`.
+- `partidos[14]`: `n`, `local`, `visitante`, `division` (`SP1`/`SP2`/null), `en_modelo` (bool), `fuente_prob` (`modelo` | `publico_LAE` | `frecuencia_historica`), `publico_pct` ([1,X,2] de LAE o null), `v1` y `v2`: `{"p": [p1,pX,p2], "signo": "1|X|2"}`, `lambda_goles` (solo en modelo), `avisos`. Los partidos fuera de Primera/Segunda masculinas (femenino, selecciones, otras ligas) NO tienen modelo: sus probabilidades son de respaldo (% público LAE o frecuencia) y así se marca.
+- `pleno15`: `local`, `visitante`, `en_modelo`, y si hay modelo `categorias` `["0","1","2","M"]`, `p_goles_local`, `p_goles_visitante`, `propuesta` (p. ej. `"1-0"`), aproximación Poisson; si no, `propuesta: null`.
+- `propuesta` (modelo oficial, máxima P(13+)) y `propuesta_archivada` (el otro modelo): `modelo`, `presupuesto_eur`, `columnas`, `coste_eur`, `p13_estimada`, `signos_por_partido[14]` (p. ej. `"12"` = doble), `columna_base` (signo más probable de cada partido, 14 caracteres), `dobles`/`triples` (números de partido), `pleno15`, `nota`. No usa cuotas ni el % del público; no es una recomendación de apuesta (ROI negativo en todos los backtests).
+- `propuesta_ev` (null si faltan % del público o con `--sin-ev`): sistema columna + dobles que maximiza el EV pari-mutuel con los % de LAE. Campos: `modelo`, `objetivo`, `presupuesto_eur`, `columnas`, `coste_eur`, `ev_total_eur`, `ev_por_euro` (1,00 = equilibrio; < 1 = pérdida esperada), `signos_por_partido[14]`, `dobles`, `columnas_lista` (hasta 200), `p13_estimada`, `pleno15`, `comparacion_max_prob` (`ev_por_euro` de la propuesta de máxima probabilidad con el mismo modelo de EV), `supuestos` (apuestas estimadas, recaudación, bote, factor de concentración) y `aviso` (**el EV está sobreestimado**: ver `docs/quiniela/ev_pari_mutuel.md`; no tratar `ev_por_euro` > 1 como oportunidad).
+- `avisos`: lista de textos (datos antiguos, partidos fuera del modelo, fallos de descarga, captura de público).
+CSV: una fila por partido con `jornada,n,local,visitante,division,en_modelo,fuente_prob,p1_v1,pX_v1,p2_v1,signo_v1,p1_v2,pX_v2,p2_v2,signo_v2,pct1,pctX,pct2,propuesta_oficial,propuesta_ev`.
+Parámetros útiles para el dashboard: `--presupuesto` (€), `--apuestas` (nº de boletos estimado), `--bote` (€ de la Categoría Especial; la API usada no lo da, mirar loteriasyapuestas.es), `--sin-ev` (omite el EV; ahorra ~15 s).
+
+## Valor esperado y público (fase 3)
+Informe y conclusión: `docs/quiniela/ev_pari_mutuel.md` (**no hay evidencia de EV positivo**), `docs/quiniela/backtest_ev.md`, `docs/quiniela/ev_bote.md`. Código: `src/quiniela/reglas_premios.py` (reglas SELAE 2017/18 verificadas: 16/7,5/7,5/7,5/9 % + 7,5 % Especial), `ev_quiniela.py` (motor; usa numba si está, ver requirements), `backtest_ev.py`, `analisis_bote.py`. Los % del público por signo de jornadas pasadas NO existen en el repo: `recolector_publico.py` los captura (automático en cada `predecir_jornada` con jornada abierta, archivo `data/quiniela/publico/porcentajes_publico.csv`, append-only). Hay que ejecutar `predecir_jornada` (o el recolector) cada jornada, idealmente el día de cierre; `recolector_publico.py --historico` (sin probar) intenta traer jornadas pasadas.
+
+## Registro prospectivo 2026/27 (preparado, sin activar)
+`data/prospectivo_2026_27/registro_prospectivo.csv`: append-only, una fila por partido y congelación, con timestamp UTC, versión del código (hash de los archivos del modelo + git), probabilidades v1/v2 y hash encadenado (`registro_prospectivo.py verificar` detecta manipulaciones). Comandos: `registrar <json>`, `verificar`, `evaluar` (log loss/acierto v1 vs v2 con la primera congelación de cada jornada, solo partidos en modelo). Antes de activarlo David debe confirmar: congelar el código y `params_elo_v2.json`, registrar en cada jornada antes del cierre (`--registrar`), y qué hacer con los partidos fuera del modelo (se registran pero `evaluar` los ignora).
+
+## Reglas
+- Constantes Elo y variables de v1 solo en `modelo_base.py`; v2 en `src/laliga/v2/`.
+- Los informes de `docs/laliga` y `docs/quiniela` los generan sus scripts; no se editan a mano.
+- Decidir por log loss/Brier con bootstrap por temporada, no por acierto.
+- No tocar `.env` (secretos). `.venv` es de Windows.
+- Mantener este archivo actualizado al trabajar en el proyecto; `CLAUDE.md` solo contiene `@AGENTS.md`.
+
+## Historial de trabajo
+- 2026-11-12 (fase 3): v2 oficial / v1 archivado, reglas de premios, motor de EV, backtest EV con público estimado, recolector de % del público, `propuesta_ev` en el JSON.
+- 2026-11-12 (fase 2): backtest de tarjetas v1 vs v2, v2 vs mercado, `predecir_jornada`, registro prospectivo preparado.
+- 2026-11-12: auditoría de v1 (sin fugas temporales), construcción y evaluación de v2, informe de mejoras.
+
+## Pendiente
+- Capturar % del público cada jornada (30-40 jornadas) y repetir `backtest_ev.py` con q real; probar `recolector_publico.py --historico` en Windows.
+- Confirmar y activar el registro prospectivo; probar la descarga real (SELAE/Football-Data) desde Windows.
+- Sesgo posible del Poisson/DC en tarjetas: se ajusta por temporada, sin actualización semanal.
+- Congelar v1 y v2 (parámetros en `data/laliga/v2/params_elo_v2.json`) y registrar ambos en paralelo en 2026/27.
+- Herramienta de jornada y análisis de valor esperado de la Quiniela (ver ESTADO.md).
