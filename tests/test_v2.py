@@ -136,7 +136,8 @@ def test_predecir_jornada_con_fixtures_sin_red(tmp_path, monkeypatch):
     monkeypatch.setattr(rp, "F_PLE", tmp_path / "pub/pl.csv")
     fx = ROOT / "tests/fixtures/quiniela"
     code = pj.main(["--sin-red", "--proximos", str(fx / "proximos.json"), "--fecha", str(fx / "fecha.json"),
-                    "--estadisticas", str(fx / "estadisticas.json"), "--ahora", "2026-11-12T10:00:00"])
+                    "--estadisticas", str(fx / "estadisticas.json"), "--ahora", "2026-11-12T10:00:00",
+                    "--apuestas", "4500000", "--bote", "0"])
     d = json.loads((tmp_path / "j.json").read_text(encoding="utf-8"))
     assert code == 0 and d["estado"] == "ok" and d["schema_version"] == 2 and len(d["partidos"]) == 14
     assert d["modelo_oficial"] == "v2" and d["propuesta"]["modelo"] == "v2" and d["propuesta_archivada"]["modelo"] == "v1"

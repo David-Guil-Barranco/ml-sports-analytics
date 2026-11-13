@@ -24,4 +24,7 @@ python-dotenv>=1.0.0
 # Tests
 pytest>=8.0.0
 pypdf>=5.0.0
+pdfplumber>=0.11.0     # notas de prensa y estadísticas de SELAE (parseo por coordenadas)
+curl_cffi>=0.7.0        # descargas de SELAE (el antibots da 403 a urllib)
+xlrd>=2.0.1             # HistoricoQuiniela.xls de SELAE
 tzdata>=2024.1

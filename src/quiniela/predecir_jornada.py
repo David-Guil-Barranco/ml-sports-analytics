@@ -98,43 +98,91 @@ def descargar_resultados(temporada: str) -> list[str]:
     return hechos
 
 
+_IMPORTE = r"([\d.]+,\d{2})"
+
+
+def _eur(s: str) -> float:
+    return float(s.replace(".", "").replace(",", "."))
+
+
 def extraer_datos_nota(texto: str) -> dict:
-    """Extrae importes de una nota oficial de prensa de La Quiniela."""
-    m = re.search(r"La recaudación de esta jornada ascendió a\s*([\d.]+,\d{2})", texto, re.I)
+    """Extrae datos de una nota oficial de prensa de La Quiniela (texto de pdfplumber o pypdf).
+
+    Devuelve recaudación, apuestas estimadas (recaudación / 0,75), acertantes de Pleno al 15 y el bote que pasa a la jornada
+    siguiente. La nota NO publica el importe del bote: solo dice "BOTE" cuando nadie acierta el Pleno al 15. Por eso
+    `bote_eur` vale 0.0 si hubo acertantes (la Categoría Especial se reparte y se reinicia), el importe si la nota lo cita
+    y None si hay BOTE sin importe (desconocido; hay que darlo a mano con --bote).
+    """
+    m = (re.search(r"recaudaci.n de esta jornada ascendi. a[ \t]*" + _IMPORTE, texto, re.I)
+         or re.search(_IMPORTE + r"\s*\.?-?\s*euros\s*La recaudaci.n de esta jornada", texto, re.I))  # pypdf desordena
     if not m:
         raise ValueError("La nota no contiene la línea de recaudación reconocida.")
-    recaudacion = float(m.group(1).replace(".", "").replace(",", "."))
+    recaudacion = _eur(m.group(1))
+    pleno = re.search(r"Pleno al 15\s+(\d[\d.]*)\s+(" + _IMPORTE[1:-1] + r"|BOTE)", texto)
+    acertantes = int(pleno.group(1).replace(".", "")) if pleno else None
+    premio_pleno = _eur(pleno.group(2)) if pleno and pleno.group(2) != "BOTE" else None
     bote = None
-    patrones = [r"BOTE[^\n\r]{0,180}?([\d.]+,\d{2})\s*(?:euros|€)",
-                r"BOTE[^\n\r]{0,180}?ganar\s+([\d.]+,\d{2})\s*(?:euros|€)"]
-    for patron in patrones:
+    for patron in (r"BOTE[^\n\r]{0,180}?" + _IMPORTE + r"\s*(?:euros|€)",
+                   r"BOTE[^\n\r]{0,180}?ganar\s+" + _IMPORTE + r"\s*(?:euros|€)"):
         bm = re.search(patron, texto, re.I)
         if bm:
-            bote = float(bm.group(1).replace(".", "").replace(",", "."))
+            bote = _eur(bm.group(1))
             break
-    return {"recaudacion_eur": recaudacion, "bote_eur": bote,
+    if bote is None and acertantes is not None and acertantes >= 1:
+        bote = 0.0
+    jn = re.search(r"Jornada\s+(\d+)\S*\s+de la temporada\s+(\d{4})-(\d{4})", texto)
+    return {"recaudacion_eur": recaudacion, "bote_eur": bote, "pleno15_acertantes": acertantes,
+            "pleno15_premio_unitario": premio_pleno, "jornada": int(jn.group(1)) if jn else None,
             "apuestas_estimadas": recaudacion / PRECIO, "fuente": "pdf"}
 
 
-def descargar_datos_nota(fecha_referencia: date) -> dict | None:
-    """Busca una nota reciente usando el patrón de URL observado en SELAE."""
-    try:
-        from pypdf import PdfReader
-    except ImportError:
-        return None
+def texto_pdf(contenido: bytes) -> str:
+    """Texto de la nota con pdfplumber (pypdf desordena la tabla de premios, por eso no se usa como respaldo)."""
     from io import BytesIO
+    import pdfplumber
+    with pdfplumber.open(BytesIO(contenido)) as pdf:
+        return "\n".join(pg.extract_text() or "" for pg in pdf.pages)
+
+
+def descargar_pdf(url: str) -> bytes | None:
+    """Descarga con curl_cffi (el antibots de SELAE da 403 a urllib); None si no es un PDF."""
+    try:
+        from curl_cffi import requests as cr
+        r = cr.get(url, impersonate="chrome", timeout=20)
+        contenido = r.content if r.status_code == 200 else b""
+    except ImportError:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                contenido = resp.read()
+        except Exception:  # noqa: BLE001
+            return None
+    except Exception:  # noqa: BLE001
+        return None
+    return contenido if contenido[:4] == b"%PDF" else None
+
+
+def descargar_datos_nota(fecha_referencia: date, cache: Path | None = None) -> dict | None:
+    """Busca la nota de prensa más reciente anterior al sorteo (patrón de URL de SELAE; solo se acepta un PDF válido).
+
+    El PDF válido se guarda en `cache` (data/quiniela/selae_cache/notas_prensa/ por defecto)."""
+    cache = cache if cache is not None else ROOT / "data/quiniela/selae_cache/notas_prensa"
     for delta in range(1, 9):
         f = fecha_referencia - dt.timedelta(days=delta)
         nombre = f"NOTA_DE_PRENSA_LA_QUINIELA_{f.day:02d}_{f.month:02d}_{f:%y}.pdf"
         url = "https://www.loteriasyapuestas.es/f/loterias/documentos/Quiniela/Notas%20de%20prensa/" + nombre
+        f_cache = cache / nombre
+        contenido = f_cache.read_bytes() if f_cache.exists() else descargar_pdf(url)
+        if not contenido:
+            continue
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-            with urllib.request.urlopen(req, timeout=12) as r:
-                contenido = r.read()
-            texto = "\n".join(p.extract_text() or "" for p in PdfReader(BytesIO(contenido)).pages)
-            return {**extraer_datos_nota(texto), "url": url}
+            datos = extraer_datos_nota(texto_pdf(contenido))
         except Exception:  # noqa: BLE001
             continue
+        cache.mkdir(parents=True, exist_ok=True)
+        if not f_cache.exists():
+            f_cache.write_bytes(contenido)
+        return {**datos, "url": url, "fecha_nota": f.isoformat()}
     return None
 
 
@@ -233,11 +281,6 @@ def config_modelo() -> dict:
     return json.loads(CONFIG.read_text(encoding="utf-8"))
 
 
-def apuestas_por_defecto() -> float:
-    p = pd.read_csv(ROOT / "data/quiniela/premios_apuestaquiniela_2024_2026.csv", sep=";")
-    return float(p.bets.tail(20).median())
-
-
 def propuesta_ev(P: np.ndarray, pct: list, pleno_in: dict | None, p15: dict | None, a, modelo: str, columnas_prob: list | None) -> dict:
     """Propuesta que maximiza el EV pari-mutuel con el % del público; ver docs/quiniela/ev_pari_mutuel.md."""
     import ev_quiniela as evq
@@ -249,13 +292,13 @@ def propuesta_ev(P: np.ndarray, pct: list, pleno_in: dict | None, p15: dict | No
         qa, qb = np.array(pleno_in[0], float), np.array(pleno_in[1], float)
         pq = np.outer(qa / qa.sum(), qb / qb.sum()).ravel()
         pp = (np.outer(p15["p_goles_local"], p15["p_goles_visitante"]).ravel() if p15 and p15.get("en_modelo") and p15.get("p_goles_local") else pq)
-    T = a.apuestas or apuestas_por_defecto()
+    T = a.apuestas
     m = evq.ModeloEV(P, q, T, bote=a.bote, pleno_p=pp, pleno_q=pq, lam_escala=escala)
     max_col = max(1, int(a.presupuesto // rg.PRECIO_COLUMNA))
     marcas, cols = evq.sistema_max_ev(m, max_col)
     coste = len(cols) * rg.PRECIO_COLUMNA
     ev_tot = m.ev_exacto(cols)
-    out = {"modelo": modelo, "objetivo": "maximizar EV pari-mutuel", "presupuesto_eur": a.presupuesto, "columnas": len(cols),
+    out = {"estado": "ok", "fiable": True, "modelo": modelo, "objetivo": "maximizar EV pari-mutuel", "presupuesto_eur": a.presupuesto, "columnas": len(cols),
            "coste_eur": round(coste, 2), "ev_total_eur": round(ev_tot, 2), "ev_por_euro": round(ev_tot / coste, 4),
            "signos_por_partido": ["".join(SIGNOS[i] for i in sorted(mk)) for mk in marcas],
            "dobles": [i + 1 for i, mk in enumerate(marcas) if len(mk) == 2],
@@ -299,36 +342,28 @@ def generar(a) -> dict:
     j = obtener_jornada(a)
     fecha_sorteo = dt.date.fromisoformat(j["fecha_sorteo"]) if j.get("fecha_sorteo") else ahora.date()
     datos_pdf = None if a.sin_red else descargar_datos_nota(fecha_sorteo)
+    a.datos_nota_pdf = None
     if datos_pdf:
-        if a.bote_manual is None and datos_pdf["bote_eur"] is not None:
-            a.bote = datos_pdf["bote_eur"]
-            a.fuente_bote = "pdf"
-        elif a.bote_manual is None:
-            a.bote = 0.0
-            a.fuente_bote = "por_defecto"
-        else:
-            a.fuente_bote = "manual"
-        if a.apuestas is None:
-            a.apuestas = datos_pdf["apuestas_estimadas"]
-            a.fuente_apuestas = "pdf"
-        else:
-            a.fuente_apuestas = "manual"
-        a.datos_nota_pdf = {"url": datos_pdf["url"], "recaudacion_eur": datos_pdf["recaudacion_eur"],
-                            "bote_eur": datos_pdf["bote_eur"]}
+        a.datos_nota_pdf = {k: datos_pdf[k] for k in ("url", "fecha_nota", "jornada", "recaudacion_eur", "bote_eur",
+                                                      "pleno15_acertantes", "pleno15_premio_unitario")}
     else:
-        if a.apuestas is None:
-            a.apuestas = apuestas_por_defecto()
-            a.fuente_apuestas = "por_defecto"
-        else:
-            a.fuente_apuestas = "manual"
-        if a.bote_manual is None:
-            a.bote = 0.0
-            a.fuente_bote = "por_defecto"
-        else:
-            a.fuente_bote = "manual"
-        a.datos_nota_pdf = None
-        avisos.append("No se pudo obtener una nota PDF reciente de SELAE; bote/apuestas usan los valores manuales o por defecto.")
-    a.fuente_bote_apuestas = "pdf" if a.fuente_bote == a.fuente_apuestas == "pdf" else ("manual" if "manual" in (a.fuente_bote, a.fuente_apuestas) else "por_defecto")
+        avisos.append("No se pudo obtener una nota PDF reciente de SELAE: sin bote ni apuestas verificables, el EV no es fiable.")
+    if a.bote_manual is not None:
+        a.fuente_bote = "manual"
+    elif datos_pdf and datos_pdf["bote_eur"] is not None:
+        a.bote, a.fuente_bote = datos_pdf["bote_eur"], "pdf"
+    else:
+        a.bote, a.fuente_bote = None, "desconocido"
+        if datos_pdf:
+            avisos.append("La nota de SELAE indica BOTE sin importe: indícalo con --bote para calcular el EV.")
+    if a.apuestas is not None:
+        a.fuente_apuestas = "manual"
+    elif datos_pdf:
+        a.apuestas, a.fuente_apuestas = datos_pdf["apuestas_estimadas"], "pdf_jornada_anterior"
+    else:
+        a.fuente_apuestas = "desconocido"
+    a.fuente_bote_apuestas = ("desconocido" if "desconocido" in (a.fuente_bote, a.fuente_apuestas)
+                              else "manual" if "manual" in (a.fuente_bote, a.fuente_apuestas) else "pdf")
     avisos.append(f"Fuente de bote/apuestas: bote={a.fuente_bote}, apuestas={a.fuente_apuestas}.")
     hist = cargar_historial(a.temporada)
     ultimo = hist[hist.season == a.temporada].kickoff.max() if (hist.season == a.temporada).any() else hist.kickoff.max()
@@ -407,7 +442,14 @@ def generar(a) -> dict:
     PO, PA = (np.array(P2), np.array(P1)) if cfg["modelo_oficial"] == "v2" else (np.array(P1), np.array(P2))
     pev = None
     if not a.sin_ev:
-        if j.get("pct") and len(j["pct"]) == 14:
+        if a.bote is None or a.apuestas is None:
+            faltan = [n for n, v in (("bote", a.bote), ("apuestas", a.apuestas)) if v is None]
+            pev = {"estado": "no_fiable", "fiable": False, "modelo": cfg["modelo_oficial"],
+                   "motivo": f"Falta {' y '.join(faltan)} verificable (nota de SELAE no disponible o sin importe de bote); "
+                             "no se calcula el EV con valores inventados. Usa --apuestas y --bote si los conoces.",
+                   "ev_por_euro": None, "ev_total_eur": None, "signos_por_partido": None, "dobles": None, "pleno15": None,
+                   "fuente_bote_apuestas": a.fuente_bote_apuestas, "nota_pdf": a.datos_nota_pdf}
+        elif j.get("pct") and len(j["pct"]) == 14:
             try:
                 import cartera
                 mx = max(1, int(a.presupuesto // PRECIO))
@@ -467,7 +509,7 @@ def main(argv=None) -> int:
     ap.add_argument("--descargar-resultados", action="store_true", help="baja SP1/SP2 de Football-Data antes de predecir")
     ap.add_argument("--sin-red", action="store_true"); ap.add_argument("--proximos"); ap.add_argument("--fecha")
     ap.add_argument("--estadisticas"); ap.add_argument("--ahora", help="fecha/hora UTC ISO para pruebas")
-    ap.add_argument("--apuestas", type=float, default=None, help="nº de boletos estimado de la jornada (por defecto mediana de las últimas 20 del archivo de premios)")
+    ap.add_argument("--apuestas", type=float, default=None, help="nº de boletos estimado de la jornada; prevalece sobre la nota de SELAE (recaudación de la jornada anterior / 0,75)")
     ap.add_argument("--bote", type=float, default=None, help="bote manual de la Categoría Especial; prevalece sobre el PDF")
     ap.add_argument("--lam-escala", type=float, nargs=5, default=None, help="factores de concentración del público para 10..14 aciertos")
     ap.add_argument("--sin-ev", action="store_true", help="omitir la propuesta por EV (más rápido)")
@@ -499,7 +541,9 @@ def main(argv=None) -> int:
     print(f"Jornada {res['jornada']}: {SALIDA_JSON} y {SALIDA_CSV}")
     print("Propuesta máx. prob.", res["propuesta"]["modelo"], ":", " ".join(res["propuesta"]["signos_por_partido"]), "|",
           res["propuesta"]["columnas"], "columnas | P13+", f"{res['propuesta']['p13_estimada']:.2%}")
-    if res.get("propuesta_ev"):
+    if res.get("propuesta_ev") and res["propuesta_ev"].get("fiable") is False:
+        print("Propuesta máx. EV: NO FIABLE -", res["propuesta_ev"]["motivo"])
+    elif res.get("propuesta_ev"):
         e = res["propuesta_ev"]
         print("Propuesta máx. EV:", " ".join(e["signos_por_partido"]), "| pleno", e["pleno15"], "| EV/€", e["ev_por_euro"])
     for av in res["avisos"]:
