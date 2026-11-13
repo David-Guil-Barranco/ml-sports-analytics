@@ -107,4 +107,8 @@ def recolectar(fuente: str, url: str, *, salida: Path = SALIDA) -> int:
 
 
 if __name__ == "__main__":
+    import sys
+    for _flujo in (sys.stdout, sys.stderr):  # consola de Windows: forzar UTF-8
+        if hasattr(_flujo, "reconfigure"):
+            _flujo.reconfigure(encoding="utf-8", errors="replace")
     raise SystemExit("SIN PROBAR: los adaptadores están desactivados hasta verificar permiso y formato.")

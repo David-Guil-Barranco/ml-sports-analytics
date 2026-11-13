@@ -318,4 +318,8 @@ def main() -> None:
 
 
 if __name__ == "__main__":
+    import sys
+    for _flujo in (sys.stdout, sys.stderr):  # consola de Windows: forzar UTF-8
+        if hasattr(_flujo, "reconfigure"):
+            _flujo.reconfigure(encoding="utf-8", errors="replace")
     main()

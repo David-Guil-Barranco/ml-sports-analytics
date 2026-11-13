@@ -83,6 +83,9 @@ def historico(desde: dt.date, hasta: dt.date) -> int:
 
 
 if __name__ == "__main__":
+    for _flujo in (sys.stdout, sys.stderr):  # consola de Windows: forzar UTF-8
+        if hasattr(_flujo, "reconfigure"):
+            _flujo.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser()
     ap.add_argument("--historico", action="store_true"); ap.add_argument("--desde", default="2024-08-01")
     ap.add_argument("--temporada", default="26-27")

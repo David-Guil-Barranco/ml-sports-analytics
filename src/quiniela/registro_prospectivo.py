@@ -197,6 +197,9 @@ def evaluar() -> str:
 
 
 if __name__ == "__main__":
+    for _flujo in (sys.stdout, sys.stderr):  # consola de Windows: forzar UTF-8
+        if hasattr(_flujo, "reconfigure"):
+            _flujo.reconfigure(encoding="utf-8", errors="replace")
     cmd = sys.argv[1] if len(sys.argv) > 1 else "verificar"
     if cmd == "registrar":
         import json
