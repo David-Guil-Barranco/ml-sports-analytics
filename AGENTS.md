@@ -16,7 +16,7 @@ Predice el signo 1-X-2 de Primera (SP1) y Segunda (SP2) para quinielas con solo 
 - **v2 (informe `docs/informe_mejoras_2026-11-12.md`):** ensamble Elo v2 (margen de goles, K=16, ventaja local por equipo) + XGBoost + Poisson/Dixon-Coles. Mejora de log loss de ~0,007 frente a v1, 17/17 temporadas, IC95% (bootstrap por temporada) lejos de 0; mejora de acierto no demostrable. Código en `src/laliga/v2/` (`elo_v2.py`, `evaluar_v2.py`, `predecir_v2.py`), salidas en `data/laliga/v2/`.
 
 ## Comandos (desde la raíz)
-- Tests: `pytest tests/` (44 tests; ~5 min la suite completa; `tests/test_smoke.py` falla en la .venv actual por faltar streamlit, google-genai y python-dotenv).
+- Tests: `pytest tests/` (48 tests: 45 pasan, 3 fallan, 1 omitido; ~5 min la suite completa, medido 2026-11-13; los 3 fallos son `tests/test_smoke.py` por faltar streamlit, google-genai y python-dotenv en la .venv).
 - Experimentos v3: `python -W ignore src/laliga/v3/evaluar_v3.py --todos` (o `--candidato X`); salidas y veredicto en `data/laliga/v3/resumen_v3.md`.
 - Comparativa con modelos públicos: `python -I -W ignore src/laliga/v2/comparar_modelos_publicos.py` -> `docs/comparativa_modelos_2026-11-12_tablas.md`.
 - `gh` no está en el PATH de Git Bash: `C:\Program Files\GitHub CLI\gh.exe` (sesión iniciada).
@@ -55,8 +55,12 @@ Parámetros útiles para el dashboard: `--presupuesto` (€), `--apuestas` (nº 
 ## Valor esperado y público (fase 3)
 Informe y conclusión: `docs/quiniela/ev_pari_mutuel.md` (**no hay evidencia de EV positivo**), `docs/quiniela/backtest_ev.md`, `docs/quiniela/ev_bote.md`. Código: `src/quiniela/reglas_premios.py` (reglas SELAE 2017/18 verificadas: 16/7,5/7,5/7,5/9 % + 7,5 % Especial), `ev_quiniela.py` (motor; usa numba si está, ver requirements), `backtest_ev.py`, `analisis_bote.py`. Los % del público por signo de jornadas pasadas NO existen en el repo: `recolector_publico.py` los captura (automático en cada `predecir_jornada` con jornada abierta, archivo `data/quiniela/publico/porcentajes_publico.csv`, append-only). Hay que ejecutar `predecir_jornada` (o el recolector) cada jornada, idealmente el día de cierre; `recolector_publico.py --historico` (sin probar) intenta traer jornadas pasadas.
 
-## Registro prospectivo 2026/27
-`data/prospectivo_2026_27/registro_prospectivo.csv`: append-only, una fila por partido y congelación, con timestamp UTC, versión del código (hash de los archivos del modelo + git), probabilidades v1/v2 y hash encadenado (`registro_prospectivo.py verificar` detecta manipulaciones). Comandos: `registrar <json>`, `verificar`, `evaluar` (log loss/acierto v1 vs v2 con la primera congelación de cada jornada, solo partidos en modelo). El registro guarda fuera de la ventana de pruebas; el flujo de jornada lo activa automáticamente antes del cierre salvo con `--no-registrar`.
+## Registro prospectivo 2026/27 (ACTIVO desde 2026-11-13; v1 y v2 CONGELADOS)
+- **Congelación** (`src/quiniela/congelacion.py`, manifiesto versionado `data/prospectivo_2026_27/congelacion_modelos.json`): huella SHA-256 (saltos de línea normalizados) de cada archivo del que dependen las probabilidades de v1 (`modelo_base.py`, `evaluar_historico_sp1_sp2.py`, `v2/evaluar_v2.py`, `v2/predecir_v2.py`) y de v2 (los anteriores + `elo_v2.py`, `evaluar_poisson_walk_forward.py`, `params_elo_v2.json`, `rho_dc_v2.json`), parámetros (Elo v2, rho DC, hiperparámetros XGBoost) y huella de los datos de entrenamiento (SP1/SP2 2008/09-2025/26). Huellas: **v1 `4b96a1f13544d14d`, v2 `90aafa432799ea31`**. Los CSV de 2026/27 no entran en la huella (se actualizan cada semana). El código de la herramienta (`predecir_jornada.py`, etc.) se registra como `flujo` pero no bloquea.
+- `rho_dc_v2.json`: rho de Dixon-Coles congelado (antes `predecir_v2` lo leía de `predicciones_poisson_sp1_sp2_walk_forward.csv`, que no está versionado y cambiaba al regenerar el pipeline). Predicciones idénticas.
+- **Activación:** cada ejecución de `predecir_jornada.py` antes del cierre (hora de Madrid) registra v1 y v2 en paralelo en `data/prospectivo_2026_27/registro_prospectivo.csv` (append-only, hash encadenado, columnas `huella_v1`/`huella_v2` y `version_codigo` = git + huellas). No duplica si ya hay congelación de esa jornada con las mismas huellas. Se niega (aviso en el JSON, el JSON se escribe igual) si v1/v2 no coinciden con la congelación, si el cierre ha pasado (salvo `--registrar`) o si el CSV está dañado. `--no-registrar` lo desactiva para una ejecución.
+- **No tocar** los archivos congelados durante 2026/27. Un cambio deliberado exige `python src/quiniela/congelacion.py crear --forzar --motivo "..."` (queda en `historial`) y se evalúa aparte. `tests/test_congelacion.py::test_congelacion_real_intacta` falla si alguien los cambia.
+- Comandos: `python src/quiniela/congelacion.py comprobar`; `python src/quiniela/registro_prospectivo.py verificar | registrar <json> | evaluar` (`evaluar`: log loss/acierto/Brier de v1, v2 y **mercado** —cuotas de Football-Data de 26-27, solo referencia— con la primera congelación de cada jornada, solo partidos en modelo).
 
 ## Reglas
 - Constantes Elo y variables de v1 solo en `modelo_base.py`; v2 en `src/laliga/v2/`.
@@ -66,16 +70,15 @@ Informe y conclusión: `docs/quiniela/ev_pari_mutuel.md` (**no hay evidencia de 
 - Mantener este archivo actualizado al trabajar en el proyecto; `CLAUDE.md` solo contiene `@AGENTS.md`.
 
 ## Historial de trabajo
+- 2026-11-13 (rama `agente/2026-11-13`): congelación de v1/v2 (huellas, rho DC versionado), registro prospectivo activo y exigiendo la congelación, `evaluar` frente al mercado, `predecir_jornada` escribe el JSON aunque falle el registro. Formato de `jornada_actual.json` sin cambios.
 - 2026-11-12 (fase 3): v2 oficial / v1 archivado, reglas de premios, motor de EV, backtest EV con público estimado, recolector de % del público, `propuesta_ev` en el JSON.
 - 2026-11-12 (fase 2): backtest de tarjetas v1 vs v2, v2 vs mercado, `predecir_jornada`, registro prospectivo preparado.
 - 2026-11-12: auditoría de v1 (sin fugas temporales), construcción y evaluación de v2, informe de mejoras.
 
 ## Pendiente
 - Capturar % del público cada jornada (30-40 jornadas) y repetir `backtest_ev.py` con q real; probar `recolector_publico.py --historico` en Windows.
-- Confirmar y activar el registro prospectivo; probar la descarga real (SELAE/Football-Data) desde Windows.
+- Probar desde Windows una jornada real: descarga SELAE/Football-Data y primera fila real del registro prospectivo (activo).
 - Sesgo posible del Poisson/DC en tarjetas: se ajusta por temporada, sin actualización semanal.
-- Congelar v1 y v2 (parámetros en `data/laliga/v2/params_elo_v2.json`) y registrar ambos en paralelo en 2026/27.
-- Herramienta de jornada y análisis de valor esperado de la Quiniela (ver ESTADO.md).
 
 ## Cambios operativos (2026-11-12)
 - `predecir_jornada` registra v1/v2 automáticamente antes del cierre; `--registrar` permite forzarlo después y `--no-registrar` lo desactiva. Usa Europe/Madrid. Para pruebas, inyectar hora y ruta CSV temporal.

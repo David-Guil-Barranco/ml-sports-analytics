@@ -1,6 +1,13 @@
 # Estado del proyecto
 
-Actualizado: 11 de noviembre de 2026. Sustituye a los antiguos `informe_avances_y_obstaculos.md` e `informe_completo_intentos_modelo_quiniela_2026-10-17.md`, que mezclaban cifras de modelos ya retirados (siguen en el historial de git).
+Actualizado: 13 de noviembre de 2026 (estado operativo abajo; cifras históricas del 11/11). Sustituye a los antiguos `informe_avances_y_obstaculos.md` e `informe_completo_intentos_modelo_quiniela_2026-10-17.md`, que mezclaban cifras de modelos ya retirados (siguen en el historial de git).
+
+## Estado operativo (13/11/2026)
+
+- **Modelo oficial: v2** (ensamble Elo v2 + XGBoost + Dixon-Coles); **v1 archivado**. Detalle en `AGENTS.md` e `informe_mejoras_2026-11-12.md`. El intento de v3 (12/11) fue negativo.
+- **v1 y v2 congelados para 2026/27** (`data/prospectivo_2026_27/congelacion_modelos.json`; huellas v1 `4b96a1f13544d14d`, v2 `90aafa432799ea31`). No se modifican durante la temporada.
+- **Registro prospectivo activo**: cada `predecir_jornada.py` antes del cierre registra v1 y v2 en paralelo; `registro_prospectivo.py evaluar` los compara entre sí y con el mercado. Aún sin filas reales: la primera jornada real debe ejecutarse desde Windows.
+- **Herramienta de jornada**: es `predecir_jornada.py` (JSON/CSV que lee el dashboard). Valor esperado: hecho el 12/11, sin evidencia de EV positivo (`docs/quiniela/ev_pari_mutuel.md`).
 
 ## Conclusión
 
@@ -42,12 +49,12 @@ Todo sigue disponible en el commit `chore: snapshot del código e informes antes
    - Elo con margen de goles y K ajustada en validación.
    - Regresión hacia la media de cada división en verano, en lugar de hacia 1500 común.
    - Ponderación temporal o pi-ratings; comparar con Dixon-Coles.
-   - Reservar 2026/27 como prueba prospectiva con el modelo congelado.
+   - Reservar 2026/27 como prueba prospectiva con el modelo congelado. **Hecho el 13/11/2026** (ver Estado operativo).
 2. **Volver a la Quiniela por valor esperado, no por aciertos**:
    - Guardar cada jornada los porcentajes LAE por signo y partido (son públicos al jugar). El archivo actual de premios solo tiene resúmenes agregados por jornada, no el porcentaje de cada signo.
    - Estimar, para cada columna, P(aciertos) × premio esperado por acertante, usando la distribución del público.
    - Priorizar jornadas con bote.
-3. **Herramienta de jornada** que genere el boleto desde el núcleo y deje constancia de modelo, fuente y fecha de corte.
+3. **Herramienta de jornada** que genere el boleto desde el núcleo y deje constancia de modelo, fuente y fecha de corte. **Hecho**: `predecir_jornada.py` (fecha de corte y modelos en el JSON; versión de código y huellas en el registro prospectivo).
 
 ## Índice de informes vigentes
 
