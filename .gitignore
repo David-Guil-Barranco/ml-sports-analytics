@@ -142,3 +142,6 @@ data/quiniela/football_data/
 # Hojas de trabajo semanales
 outputs/
 /*.xlsx
+
+# Caché de descargas de SELAE (PDF y xls re-descargables)
+data/quiniela/selae_cache/
