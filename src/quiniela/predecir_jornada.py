@@ -491,9 +491,10 @@ def main(argv=None) -> int:
             msg = rp.registrar(res, permitir_despues_cierre=a.registrar)
             res.setdefault("avisos", []).append(msg)
             print(msg)
-        except ValueError as e:
-            res.setdefault("avisos", []).append(str(e))
-            print("AVISO:", e)
+        except Exception as e:  # noqa: BLE001  (un fallo del registro no debe impedir escribir el JSON)
+            msg = str(e) if isinstance(e, ValueError) else f"Registro prospectivo no realizado: {type(e).__name__}: {e}"
+            res.setdefault("avisos", []).append(msg)
+            print("AVISO:", msg)
     escribir(res)
     print(f"Jornada {res['jornada']}: {SALIDA_JSON} y {SALIDA_CSV}")
     print("Propuesta máx. prob.", res["propuesta"]["modelo"], ":", " ".join(res["propuesta"]["signos_por_partido"]), "|",

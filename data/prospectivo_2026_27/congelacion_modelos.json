@@ -1,7 +1,7 @@
 {
  "descripcion": "Congelación de v1 y v2 para la evaluación prospectiva 2026/27 (ver src/quiniela/congelacion.py).",
- "congelado_utc": "2026-11-13T16:45:56Z",
- "git_commit_base": "4c3f23d",
+ "congelado_utc": "2026-11-13T16:54:41Z",
+ "git_commit_base": "e8ea822",
  "motivo": "congelación inicial",
  "temporada_prospectiva": "26-27",
  "modelos": {
@@ -105,13 +105,13 @@
  },
  "flujo": {
   "archivos": {
-   "src/quiniela/predecir_jornada.py": "614485898e57719a8ca3458f3438e06e56cc780136a241f1fda7f6f62fb62865",
+   "src/quiniela/predecir_jornada.py": "3f2fecaeac8414224afa6ceec63fd10a197b6ee7d9373a17ca6ec5675bc1ed29",
    "src/quiniela/backtest_tarjetas_oficiales_premios.py": "6b6aeb004c6dd558054d32cbc9b5ea1767c7683c6dd89bdf5ca8aebbc6238258",
    "src/quiniela/seguimiento_excel.py": "f9fa9379d35705f6883a56d9aa9bb4f09e42f24fe6f8156d84aa062988987265",
    "src/quiniela/cartera.py": "8646250e1a7998e220357f30bf8b1311be05ce2108017700985186127304be81",
    "src/quiniela/config_modelo.json": "1e1933a6aa76c8ecde3223797ff6f06ccb3596c5d5267aca76c59199cc0b0819"
   },
-  "huella": "8c52f19d501ab6fa"
+  "huella": "52f47113f896d76f"
  },
  "historial": []
 }

@@ -147,6 +147,35 @@ def test_predecir_jornada_con_fixtures_sin_red(tmp_path, monkeypatch):
         assert abs(sum(p["v1"]["p"]) - 1) < 1e-3 and abs(sum(p["v2"]["p"]) - 1) < 1e-3
     assert len(d["propuesta"]["signos_por_partido"]) == 14 and d["propuesta"]["columnas"] <= 8
     assert (tmp_path / "j.csv").exists()
+    # registro prospectivo ACTIVO: cada predicción antes del cierre congela v1 y v2 en paralelo
+    import congelacion as cg
+    reg = pd.read_csv(tmp_path / "registro.csv")
+    hu = cg.comprobar()["huellas"]
+    assert len(reg) == 14 and set(reg.huella_v1) == {hu["v1"]} and set(reg.huella_v2) == {hu["v2"]}
+    en = reg[reg.en_modelo]
+    assert len(en) == 9 and (en.p1_v1 != en.p1_v2).any() and registro.verificar(tmp_path / "registro.csv")[0]
+    assert any("Registrada la congelación R0001" in x for x in d["avisos"])
+
+
+def test_predecir_jornada_escribe_json_aunque_falle_el_registro(tmp_path, monkeypatch):
+    sys.path.insert(0, str(ROOT / "src/quiniela"))
+    import json
+    import predecir_jornada as pj
+    import registro_prospectivo as registro
+    import recolector_publico as rp
+    (tmp_path / "registro.csv").write_text("columnas,de,otra,version\n", encoding="utf-8")
+    monkeypatch.setattr(registro, "REGISTRO", tmp_path / "registro.csv")
+    monkeypatch.setattr(pj, "SALIDA_JSON", tmp_path / "j.json")
+    monkeypatch.setattr(pj, "SALIDA_CSV", tmp_path / "j.csv")
+    monkeypatch.setattr(rp, "DIR", tmp_path / "pub")
+    monkeypatch.setattr(rp, "F_PUB", tmp_path / "pub/p.csv")
+    monkeypatch.setattr(rp, "F_PLE", tmp_path / "pub/pl.csv")
+    fx = ROOT / "tests/fixtures/quiniela"
+    code = pj.main(["--sin-red", "--proximos", str(fx / "proximos.json"), "--fecha", str(fx / "fecha.json"),
+                    "--ahora", "2026-11-12T10:00:00", "--sin-ev"])
+    d = json.loads((tmp_path / "j.json").read_text(encoding="utf-8"))
+    assert code == 0 and d["estado"] == "ok"
+    assert any(x.startswith("Registro prospectivo no realizado") for x in d["avisos"])
 
 
 def test_predecir_jornada_escribe_estado_error(tmp_path, monkeypatch):
