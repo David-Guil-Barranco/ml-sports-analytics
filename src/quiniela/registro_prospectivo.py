@@ -1,7 +1,8 @@
 """Registro prospectivo 2026/27 de v1 y v2 (append-only, encadenado por hash).
 
-PENDIENTE DE CONFIRMACIÓN DE DAVID: nada se registra salvo que se ejecute `predecir_jornada.py --registrar` o
-`registro_prospectivo.py registrar <json>`. Los modelos y reglas deben quedar congelados antes de empezar (ver AGENTS.md).
+ACTIVO desde el 2026-11-13: `predecir_jornada.py` registra automáticamente antes del cierre (salvo `--no-registrar`).
+Solo se registra si v1 y v2 coinciden con la congelación de data/prospectivo_2026_27/congelacion_modelos.json
+(ver src/quiniela/congelacion.py); si alguien cambia el código o los parámetros de un modelo, el registro se niega.
 
 Cada ejecución añade al final de data/prospectivo_2026_27/registro_prospectivo.csv una fila por partido con las
 probabilidades de v1 y v2, el instante UTC de congelación, la versión del código y un hash encadenado con la fila
@@ -10,7 +11,7 @@ anterior (si alguien modifica una fila antigua, `verificar` lo detecta). Nunca s
 Uso:
     python src/quiniela/registro_prospectivo.py registrar outputs/jornada_actual.json
     python src/quiniela/registro_prospectivo.py verificar
-    python src/quiniela/registro_prospectivo.py evaluar     # log loss/acierto v1 vs v2 con los resultados ya jugados
+    python src/quiniela/registro_prospectivo.py evaluar     # log loss/acierto/Brier de v1, v2 y mercado con los resultados ya jugados
 """
 from __future__ import annotations
 
@@ -29,21 +30,20 @@ REGISTRO = ROOT / "data/prospectivo_2026_27/registro_prospectivo.csv"
 ZONA_MADRID = ZoneInfo("Europe/Madrid")
 CAMPOS = ["reg_id", "congelado_utc", "temporada", "jornada", "fecha_corte", "cierre", "antes_del_cierre", "n",
           "local", "visitante", "division", "en_modelo", "fuente_prob", "p1_v1", "pX_v1", "p2_v1",
-          "p1_v2", "pX_v2", "p2_v2", "version_codigo", "hash_prev", "hash"]
-ARCHIVOS_VERSION = ["src/laliga/modelo_base.py", "src/laliga/v2/elo_v2.py", "src/laliga/v2/evaluar_v2.py",
-                    "src/laliga/v2/predecir_v2.py", "data/laliga/v2/params_elo_v2.json",
-                    "src/quiniela/predecir_jornada.py"]
+          "p1_v2", "pX_v2", "p2_v2", "huella_v1", "huella_v2", "version_codigo", "hash_prev", "hash"]
+sys.path.insert(0, str(ROOT / "src/quiniela"))
+import congelacion as cg  # noqa: E402
 
 
-def version_codigo() -> str:
-    h = hashlib.sha256()
-    for f in sorted(set(ARCHIVOS_VERSION)):
-        h.update((ROOT / f).read_bytes())
-    try:
-        git = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True, text=True, timeout=10).stdout.strip()
-    except Exception:  # noqa: BLE001
-        git = ""
-    return f"git:{git or 'n/d'};sha256:{h.hexdigest()[:16]}"
+def estado_congelacion() -> dict:
+    return cg.comprobar()
+
+
+def version_codigo(estado: dict | None = None) -> str:
+    """git + huellas de v1, v2 y del código de la herramienta (flujo)."""
+    e = estado or estado_congelacion()
+    h = e["huellas"]
+    return f"git:{cg.git_commit()};v1:{h['v1']};v2:{h['v2']};flujo:{h['flujo']}"
 
 
 def _hash(prev: str, valores: list) -> str:
@@ -74,11 +74,18 @@ def registrar(res: dict, *, permitir_despues_cierre: bool = False, ahora: dt.dat
     if not ok:
         raise RuntimeError(msg)
     df = _leer() if ruta == REGISTRO else (pd.read_csv(ruta, dtype=str, keep_default_na=False) if ruta.exists() else pd.DataFrame(columns=CAMPOS))
-    ver = version_codigo()
+    if len(df.columns) and list(df.columns) != CAMPOS:
+        raise RuntimeError(f"{ruta} tiene columnas de otra versión del registro; no se mezcla. Revisa el archivo.")
+    estado = estado_congelacion()
+    if not estado["intacta"]:
+        raise ValueError("Registro prospectivo NO realizado: v1/v2 no coinciden con la congelación "
+                         f"({'; '.join(estado['cambios'][:5])}). Ver src/quiniela/congelacion.py.")
+    ver = version_codigo(estado)
     jornada = str(res.get("jornada", ""))
     temporada = str(res.get("temporada", ""))
     previos = df[(df.temporada == temporada) & (df.jornada == jornada)] if len(df) else df
-    if len(previos) and previos.version_codigo.iloc[-1] == ver:
+    sin_git = lambda v: v.split(";", 1)[-1]  # noqa: E731  (un commit de documentación no crea otra congelación)
+    if len(previos) and sin_git(previos.version_codigo.iloc[-1]) == sin_git(ver):
         return f"Ya existe una congelación para jornada {jornada} con este código ({ver}); no se duplica."
     if ahora is None:
         generado = res.get("generado_utc")
@@ -105,7 +112,7 @@ def registrar(res: dict, *, permitir_despues_cierre: bool = False, ahora: dt.dat
     for d in res["partidos"]:
         vals = [reg_id, ahora.strftime("%Y-%m-%dT%H:%M:%SZ"), res["temporada"], res["jornada"], res["fecha_corte"],
                 cierre or "", antes, d["n"], d["local"], d["visitante"], d["division"] or "", d["en_modelo"],
-                d["fuente_prob"], *d["v1"]["p"], *d["v2"]["p"], ver]
+                d["fuente_prob"], *d["v1"]["p"], *d["v2"]["p"], estado["huellas"]["v1"], estado["huellas"]["v2"], ver]
         h = _hash(prev, vals)
         filas.append(vals + [prev, h])
         prev = h
@@ -116,6 +123,33 @@ def registrar(res: dict, *, permitir_despues_cierre: bool = False, ahora: dt.dat
             f.write(",".join(CAMPOS) + "\n")
         pd.DataFrame(filas, columns=CAMPOS).to_csv(f, header=False, index=False)
     return f"Registrada la congelación {reg_id} (jornada {res['jornada']}, {len(filas)} partidos) en {ruta}"
+
+
+COLUMNAS_MERCADO = (("AvgCH", "AvgCD", "AvgCA"), ("AvgH", "AvgD", "AvgA"), ("B365CH", "B365CD", "B365CA"), ("B365H", "B365D", "B365A"))
+
+
+def probabilidades_mercado(temporada: str) -> dict:
+    """(fecha, local, visitante) -> probabilidades sin margen de las cuotas de Football-Data (solo referencia de evaluación;
+    nunca entran en el predictor). Prefiere la media de cierre; si no, la media previa o Bet365."""
+    sys.path.insert(0, str(ROOT / "src/laliga"))
+    import modelo_base as common
+    import backtest_tarjetas_oficiales_premios as bt
+    out = {}
+    for p in sorted((ROOT / "data/laliga").glob(f"SP[12]_{temporada}_*.csv")):
+        f = pd.read_csv(p, encoding="utf-8-sig")
+        for d in f.to_dict("records"):
+            for cols in COLUMNAS_MERCADO:
+                try:
+                    o = np.array([float(d[c]) for c in cols])
+                except (KeyError, TypeError, ValueError):
+                    continue
+                if np.isfinite(o).all() and (o > 1).all():
+                    fecha = pd.to_datetime(d["Date"], dayfirst=True, errors="coerce")
+                    if pd.notna(fecha):
+                        k = (fecha.normalize(), bt.card_team_key(common.team_key(d["HomeTeam"])), bt.card_team_key(common.team_key(d["AwayTeam"])))
+                        out[k] = (1 / o) / (1 / o).sum()
+                    break
+    return out
 
 
 def evaluar() -> str:
@@ -133,21 +167,32 @@ def evaluar() -> str:
     hist = hist[hist.season == "26-27"]
     import backtest_tarjetas_oficiales_premios as bt
     hist = hist.assign(h=hist.home_name_key.map(bt.card_team_key), a=hist.away_name_key.map(bt.card_team_key))
+    mercado = probabilidades_mercado("26-27")
     filas = []
     for r in df.itertuples(index=False):
         k1, k2 = bt.card_team_key(r.local.replace("(M)", "").strip()), bt.card_team_key(r.visitante.replace("(M)", "").strip())
         m = hist[(hist.h == k1) & (hist.a == k2) & (hist.kickoff >= pd.Timestamp(r.fecha_corte))]
         if len(m):
-            filas.append((r, int(m.target.iloc[0])))
+            filas.append((r, int(m.target.iloc[0]), mercado.get((m.kickoff.iloc[0].normalize(), m.h.iloc[0], m.a.iloc[0]))))
     if not filas:
         return "Ningún partido registrado tiene aún resultado posterior al corte."
-    y = np.array([t for _, t in filas])
-    out = []
+    y = np.array([t for _, t, _ in filas])
+
+    def linea(nombre, p, yy):
+        p = np.clip(p, 1e-12, 1)
+        return (f"{nombre}: n={len(yy)} acierto={float((p.argmax(1) == yy).mean()):.2%} "
+                f"log loss={float(-np.log(p[np.arange(len(yy)), yy]).mean()):.4f} "
+                f"Brier={float(np.square(p - np.eye(3)[yy]).sum(1).mean()):.4f}")
+    out = ["Todos los partidos con resultado:"]
     for v in ("v1", "v2"):
-        p = np.clip(np.array([[float(getattr(r, f"p{s}_{v}")) for s in ("1", "X", "2")] for r, _ in filas]), 1e-12, 1)
-        out.append(f"{v}: n={len(y)} acierto={float((p.argmax(1) == y).mean()):.2%} "
-                   f"log loss={float(-np.log(p[np.arange(len(y)), y]).mean()):.4f} "
-                   f"Brier={float(np.square(p - np.eye(3)[y]).sum(1).mean()):.4f}")
+        out.append("  " + linea(v, np.array([[float(getattr(r, f"p{s}_{v}")) for s in ("1", "X", "2")] for r, _, _ in filas]), y))
+    con_m = [(r, t, m) for r, t, m in filas if m is not None]
+    out.append(f"Mismos partidos con cuotas de cierre/medias en Football-Data (referencia de mercado, {len(con_m)} de {len(filas)}):")
+    if con_m:
+        ym = np.array([t for _, t, _ in con_m])
+        for v in ("v1", "v2"):
+            out.append("  " + linea(v, np.array([[float(getattr(r, f"p{s}_{v}")) for s in ("1", "X", "2")] for r, _, _ in con_m]), ym))
+        out.append("  " + linea("mercado", np.array([m for _, _, m in con_m]), ym))
     return "\n".join(out)
 
 

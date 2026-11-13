@@ -1,0 +1,117 @@
+{
+ "descripcion": "Congelación de v1 y v2 para la evaluación prospectiva 2026/27 (ver src/quiniela/congelacion.py).",
+ "congelado_utc": "2026-11-13T16:45:56Z",
+ "git_commit_base": "4c3f23d",
+ "motivo": "congelación inicial",
+ "temporada_prospectiva": "26-27",
+ "modelos": {
+  "v1": {
+   "descripcion": "ARCHIVADO. Elo + forma/goles, softmax (V1_FEATURES de evaluar_v2 sobre modelo_base); se reajusta con las temporadas completas anteriores a la de predicción.",
+   "huella": "4b96a1f13544d14d",
+   "archivos": {
+    "src/laliga/modelo_base.py": "18d5fb2ece31934f7f5f8e38633bd3884174c5bca58c58dfc775a904e4a32532",
+    "src/laliga/evaluar_historico_sp1_sp2.py": "0fcd04d9fcfa92380806ee00f25abedafbc8f09d113e643eb50ff0724db74518",
+    "src/laliga/v2/evaluar_v2.py": "ec7b3eaf12a67370a18a107700a2aa70eeeb5b5221c1c86862c40497fa02ba36",
+    "src/laliga/v2/predecir_v2.py": "8804bf7260c9ffdb30ef057519e9a13fe1e19f3cb9f8f92694a0e1e8f0037adc"
+   }
+  },
+  "v2": {
+   "descripcion": "OFICIAL. v2-ensamble-elo2-xgb-dc: media logarítmica de softmax sobre Elo v2 + variables v1, XGBoost (150 árboles, prof. 2, lr 0,03, random_state 0) y Poisson/Dixon-Coles por división.",
+   "huella": "90aafa432799ea31",
+   "archivos": {
+    "src/laliga/modelo_base.py": "18d5fb2ece31934f7f5f8e38633bd3884174c5bca58c58dfc775a904e4a32532",
+    "src/laliga/evaluar_historico_sp1_sp2.py": "0fcd04d9fcfa92380806ee00f25abedafbc8f09d113e643eb50ff0724db74518",
+    "src/laliga/v2/evaluar_v2.py": "ec7b3eaf12a67370a18a107700a2aa70eeeb5b5221c1c86862c40497fa02ba36",
+    "src/laliga/v2/predecir_v2.py": "8804bf7260c9ffdb30ef057519e9a13fe1e19f3cb9f8f92694a0e1e8f0037adc",
+    "src/laliga/v2/elo_v2.py": "b6090010218bacf50bed52a0a4cf11eab901619867d10bbc94d6edcdfe239219",
+    "src/laliga/evaluar_poisson_walk_forward.py": "bde6228f4d19128a28ee35c67aa388385d1fee5382fa556f79ae03fa0bc3f0d3",
+    "data/laliga/v2/params_elo_v2.json": "9b351c71d32b518f23de6dc18ce97f39f63046a20195d367b8114b0fc29a7f40",
+    "data/laliga/v2/rho_dc_v2.json": "75581d9cce638e27af661d094aa64c3c73ed725faf7013c417fbc08f5af29fe6"
+   }
+  }
+ },
+ "parametros": {
+  "v2": {
+   "elo_v2": {
+    "k": 16,
+    "lam": 0.0,
+    "margen": true,
+    "cruce": 0.5,
+    "ofs_nuevo": 60.0,
+    "hfa_prior": 30.0,
+    "hfa_escala": 1.0
+   },
+   "rho_dixon_coles": {
+    "SP1": -0.0267162686542905,
+    "SP2": -0.0431162988525674
+   },
+   "xgboost": {
+    "n_estimators": 150,
+    "max_depth": 2,
+    "learning_rate": 0.03,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 20,
+    "reg_lambda": 5.0,
+    "random_state": 0
+   },
+   "entrenamiento": "temporadas completas anteriores a la de predicción; estado hasta el viernes 00:00"
+  },
+  "v1": {
+   "variables": "V1_FEATURES (src/laliga/v2/evaluar_v2.py)",
+   "entrenamiento": "temporadas completas anteriores a la de predicción; estado hasta el viernes 00:00"
+  }
+ },
+ "datos_entrenamiento": {
+  "archivos": {
+   "data/laliga/SP1_0809.csv": "3728b3ef24bfb0108ca5e732f74bdbc0b3fb02f3ce1663cb4977875e3a6a50bd",
+   "data/laliga/SP1_0910.csv": "ca92febb886b693541ed501ac01b5a35ad07aefdbf13ba924483c75ffdaeb849",
+   "data/laliga/SP1_1011.csv": "447870c073febe4ad7136a33a421af9b432ee6c3162500aedf70f8e1a8bfa5a5",
+   "data/laliga/SP1_1112.csv": "fc44a77e2ae439e426f13ce00244ea978b0d88ff8a20649765563efd7ee383f2",
+   "data/laliga/SP1_1213.csv": "9fba4298e7fe68943d742cbfb2a26e481fa1f47ea03c9cf1479a8dce468b36a4",
+   "data/laliga/SP1_1314.csv": "3511f6cf4cde676246a1b20f59a5d40d48d24b316b546113c8b643bd697429b1",
+   "data/laliga/SP1_1415.csv": "0ca041307776ada15e05e5e8c3fc484fdc53cc501e4cdc5f847051ca0aa214bf",
+   "data/laliga/SP1_1516.csv": "fece2ca76165b166260ac419fed33fbfdc4dab8ad0dd83cd286573fabfba167d",
+   "data/laliga/SP1_1617.csv": "8bff16320119b083209d7b04461982d7a3f821af380e76f25e0124268f88cdc9",
+   "data/laliga/SP1_1718.csv": "dd1c4191142f4463ddc5881016153e99f6114c5e61225507f6110df81df75e03",
+   "data/laliga/SP1_1819.csv": "cc8f57eeb02af6283a7dd520bd04826c73d15b57c35167174ae9be431b708576",
+   "data/laliga/SP1_1920.csv": "43f2546211bab4bcf90d287ba9ec6e037144366c41b042be0e9d5529201af2b2",
+   "data/laliga/SP1_2021.csv": "452586dd68c3fe7ef2bce747ef42e123f1f72659c5bd2b0e3fbe5df23dc25cc1",
+   "data/laliga/SP1_21-22.csv": "34c7dfca71d4811d8dca1a30271006bec7f42892453601b1076cc297b28a1037",
+   "data/laliga/SP1_22-23.csv": "a14f0133951dd721f310e3378efe591a241e647342c18825223e05dc8aadb003",
+   "data/laliga/SP1_23-24.csv": "c124815dae7337325a67623fa05493ef870f67f78828aa86b0f60d5bea20f0fc",
+   "data/laliga/SP1_24-25.csv": "bb544fa35b029896047a4bd7c12f3c8e50ff40451bb582c003549482fdeaa8a8",
+   "data/laliga/SP1_25-26.csv": "95596a8dbb8adb1bd7e9b86701c279569955477ae97c77bc1c146375da81b1c3",
+   "data/laliga/SP2_0809.csv": "61128bbda2e180e9ac1ddb49051544f0d6f8e9ad73483201d314cb60277557e3",
+   "data/laliga/SP2_0910.csv": "863c1e530addaf8cff13be868d30a602ee58f35e13130a43d3efd856e96e1e40",
+   "data/laliga/SP2_1011.csv": "720f71c0e64752316cabab2963acb20fcf1845c1bbdbda7151df8b9a8b6af097",
+   "data/laliga/SP2_1112.csv": "2ebae5fd4967ce19a1bed1e186ddc86e948ec542619b41efc9b8a41995a4859b",
+   "data/laliga/SP2_1213.csv": "54f672ee03ba51d84648e07fac1ba54598cc07c169b2248f7ca076b91a322a3b",
+   "data/laliga/SP2_1314.csv": "240e35f66d434fa2df8331be652401fdf15a60dfb485a197cd394066a806e27f",
+   "data/laliga/SP2_1415.csv": "4d3d8cfea2bd510968c816fb9c5cc3d9de350cd5ef1937c41ef4b4ec638ce379",
+   "data/laliga/SP2_1516.csv": "4efe9a24477b6c1a3b21c523b19edbccd2b2d095d8e86c4534b8485a8d77decd",
+   "data/laliga/SP2_1617.csv": "55678d3d67dfddf80a0314810a58b6a264d338fd289753a65e6067cc77cf5e78",
+   "data/laliga/SP2_1718.csv": "1a5f4ad4bb08e1cc8c92eaf007537d3ece4f035f502b95d24b49043b462d5cc1",
+   "data/laliga/SP2_1819.csv": "734360930585eed5a380534362718d9b9644f05ed3dd929f97f921f756f85ec1",
+   "data/laliga/SP2_1920.csv": "0faafdecc9f29bcba28a015cfbd7db1e588ff6f1f55175ff6411484d7eacdfe4",
+   "data/laliga/SP2_2021.csv": "13b35d35cab19cbcbc1b1fa91f300ee4234169ba84606cf7acebf4f90f225a0b",
+   "data/laliga/SP2_21-22.csv": "0599b7bf901564ccecb4c5536621a440c5ad8577f5a9aaeacae2beed6a551a10",
+   "data/laliga/SP2_22-23.csv": "386cf620d2ede3ef98b9fc31705d126a5ebde884e53630c2f5497eeb63c5dd4c",
+   "data/laliga/SP2_23-24.csv": "590dcbc359583621d18615dea0d7d85ecb55446611484d767b3fe600deed0e71",
+   "data/laliga/SP2_24-25.csv": "b9f07dc4cb1b8824dabff663c2f2171b15ebb132d1b05622ac37a391e93a8351",
+   "data/laliga/SP2_25-26.csv": "ed4d982d3dcbb16176386fe5370c85b9abac38996328eb2a577ca920c21139ba"
+  },
+  "huella": "796fbda2137fde36"
+ },
+ "flujo": {
+  "archivos": {
+   "src/quiniela/predecir_jornada.py": "614485898e57719a8ca3458f3438e06e56cc780136a241f1fda7f6f62fb62865",
+   "src/quiniela/backtest_tarjetas_oficiales_premios.py": "6b6aeb004c6dd558054d32cbc9b5ea1767c7683c6dd89bdf5ca8aebbc6238258",
+   "src/quiniela/seguimiento_excel.py": "f9fa9379d35705f6883a56d9aa9bb4f09e42f24fe6f8156d84aa062988987265",
+   "src/quiniela/cartera.py": "8646250e1a7998e220357f30bf8b1311be05ce2108017700985186127304be81",
+   "src/quiniela/config_modelo.json": "1e1933a6aa76c8ecde3223797ff6f06ccb3596c5d5267aca76c59199cc0b0819"
+  },
+  "huella": "8c52f19d501ab6fa"
+ },
+ "historial": []
+}

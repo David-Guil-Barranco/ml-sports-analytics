@@ -66,10 +66,15 @@ def _sample_json():
             "cierre": "14/11/2026 14:00", "partidos": [p(n) for n in range(1, 15)]}
 
 
+def _congelacion_ok():
+    return {"intacta": True, "cambios": [], "huellas": {"v1": "hv1", "v2": "hv2", "flujo": "hf"}}
+
+
 def test_registro_prospectivo_append_only_y_detecta_manipulacion(tmp_path, monkeypatch):
     sys.path.insert(0, str(ROOT / "src/quiniela"))
     import registro_prospectivo as rp
     monkeypatch.setattr(rp, "REGISTRO", tmp_path / "reg.csv")
+    monkeypatch.setattr(rp, "estado_congelacion", _congelacion_ok)
     assert rp.verificar()[0]
     ahora = __import__("datetime").datetime(2026, 11, 12, 10, tzinfo=__import__("datetime").timezone.utc)
     rp.registrar(_sample_json(), ahora=ahora)
@@ -86,8 +91,9 @@ def test_registro_fecha_cierre_hash_y_forzado(tmp_path, monkeypatch):
     sys.path.insert(0, str(ROOT / "src/quiniela"))
     import registro_prospectivo as rp
     ruta = tmp_path / "prospectivo.csv"
+    monkeypatch.setattr(rp, "estado_congelacion", _congelacion_ok)
     version = ["h1"]
-    monkeypatch.setattr(rp, "version_codigo", lambda: version[0])
+    monkeypatch.setattr(rp, "version_codigo", lambda *_: version[0])
     muestra = _sample_json()
     antes = dt.datetime(2026, 11, 14, 12, 59, tzinfo=dt.timezone.utc)  # 13:59 en Madrid (CET en invierno)
     despues = dt.datetime(2026, 11, 14, 13, 1, tzinfo=dt.timezone.utc)
