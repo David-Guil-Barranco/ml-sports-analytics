@@ -1,0 +1,9 @@
+{
+ "descripcion": "rho de Dixon-Coles por división usado por predecir_v2 (última estimación walk-forward, temporada 25-26). Congelado el 2026-11-13 para la evaluación prospectiva 2026/27: antes se leía en cada ejecución de data/laliga/predicciones_poisson_sp1_sp2_walk_forward.csv, que no está versionado y cambia si se regenera el paso 2 del pipeline.",
+ "origen": "data/laliga/predicciones_poisson_sp1_sp2_walk_forward.csv (groupby division, rho.last())",
+ "temporada_origen": "25-26",
+ "rho": {
+  "SP1": -0.0267162686542905,
+  "SP2": -0.0431162988525674
+ }
+}

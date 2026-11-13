@@ -32,7 +32,16 @@ import elo_v2  # noqa: E402
 from evaluar_v2 import KEYS, V1_FEATURES, design, logmean, v2_features  # noqa: E402
 
 PARAMS_JSON = ROOT / "data/laliga/v2/params_elo_v2.json"
+RHO_JSON = ROOT / "data/laliga/v2/rho_dc_v2.json"  # congelado el 2026-11-13 (evaluación prospectiva 2026/27)
 VERSION_MODELO = "v2-ensamble-elo2-xgb-dc"
+
+
+def rhos_dc() -> dict:
+    """rho de Dixon-Coles por división: el congelado si existe; si no, la última estimación walk-forward (no versionada)."""
+    if RHO_JSON.exists():
+        return {k: float(v) for k, v in json.loads(RHO_JSON.read_text(encoding="utf-8"))["rho"].items()}
+    dc_hist = pd.read_csv(ROOT / "data/laliga/predicciones_poisson_sp1_sp2_walk_forward.csv")
+    return dc_hist.groupby("division").rho.last().to_dict()
 
 
 def season_index(season: str) -> int:
@@ -100,8 +109,7 @@ def predecir(historico: pd.DataFrame, partidos: pd.DataFrame, temporada: str,
     pX = mdl.predict_proba(x[te][:, 1:])
 
     # Poisson / Dixon-Coles por división, rho de la última estimación walk-forward archivada
-    dc_hist = pd.read_csv(ROOT / "data/laliga/predicciones_poisson_sp1_sp2_walk_forward.csv")
-    rhos = dc_hist.groupby("division").rho.last().to_dict()
+    rhos = rhos_dc()
     hist2 = hist.assign(season_index=hist.season.map(season_index))
     pD = np.zeros((te.sum(), 3))
     lam = np.zeros((te.sum(), 2))
