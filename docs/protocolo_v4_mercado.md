@@ -1,6 +1,6 @@
-# Protocolo v4: modelo anclado en el mercado (BORRADOR, pendiente de aprobación de David)
+# Protocolo v4: modelo anclado en el mercado (APROBADO por David el 13/11/2026)
 
-Fecha: 13/11/2026. Estado: **no se ha ejecutado nada**. Este documento fija datos, momento de las cuotas, particiones y criterio de éxito antes de mirar un solo resultado. Una vez aprobado se congela (se anota su huella SHA-256 en el informe que genere el arnés) y cualquier cambio posterior se documenta como desviación.
+Fecha: 13/11/2026. Estado: aprobado; a 14/11/2026 todavía no se ha ejecutado nada. Este documento fija datos, momento de las cuotas, particiones y criterio de éxito antes de mirar un solo resultado. Una vez aprobado se congela (se anota su huella SHA-256 en el informe que genere el arnés) y cualquier cambio posterior se documenta como desviación.
 
 ## 1. Pregunta y regla de decisión
 
@@ -60,13 +60,13 @@ Además, ninguna decisión se toma con las cuotas de cierre ni con el efecto sob
 - Salidas en `data/laliga/v4/` e informe generado `docs/laliga/v4_vs_mercado.md` (ningún número escrito a mano).
 - Fuera del modelo, y por separado: salida del flujo de jornada con la fuente de cada probabilidad marcada (`mercado`, `v4`, `v2_respaldo`, `publico_LAE`) y, solo si se aprueba, registro paralelo en el registro prospectivo sin tocar la congelación de v1/v2 (una congelación nueva con su propia huella).
 
-## 8. Lo que no sé / decisiones que necesito de David
+## 8. Decisiones de David (13/11/2026)
 
-1. **Hora de las cuotas**: no hay forma de saberla en el histórico; ¿aceptas documentar el sesgo y usar la cota `Avg` frente a `AvgC` en lugar de tener un dato exacto?
-2. **Fuente de cuotas en producción (2026/27)**: para los partidos de Primera/Segunda, Football-Data publica un `fixtures.csv` con cuotas de próximos partidos (por verificar que existe, qué casas incluye y cuándo se actualiza). Para fútbol femenino, selecciones y ligas que Football-Data no cubre, no tengo ninguna fuente de cuotas verificada; una API de cuotas con clave gratuita (p. ej. The Odds API) exigiría tu clave y revisar sus condiciones. Sin fuente, esos partidos seguirán con el % del público o la frecuencia histórica, marcados.
-3. **Pinnacle**: desaparece en 2025/26 en los datos de Football-Data. Propongo no depender de él (la entrada principal es la media); ¿de acuerdo?
-4. **Corte de confirmación**: 2021/22-2025/26 (5 temporadas, como v3). ¿Mantienes ese corte aunque implique un IC ancho?
+1. **Hora de las cuotas**: se acepta que Football-Data no registra la hora de captura. Se documenta el sesgo y se usa `Avg` frente a `AvgC` (2019/20-2025/26) como cota.
+2. **Fuente en producción (2026/27)**: verificado que `fixtures.csv` de Football-Data existe, se actualiza a diario, trae B365, Max, Avg y Pinnacle (`PP*`) y las columnas de cierre `*C*` vacías; no trae hora de captura (hay que registrarla al descargar y guardar cada cuota con fecha y hora). El 13/11 solo traía SP2. The Odds API queda para más adelante (si hace falta, David se registra y pasa la clave). Partidos sin cuota: respaldo marcado (`v2_respaldo`).
+3. **Entrada principal**: media de casas (`Avg`), no Pinnacle (no existe en 2025/26).
+4. **Corte**: selección 2012/13-2020/21, confirmación ciega 2021/22-2025/26 (se mantiene aunque el IC sea ancho).
 
 ## 9. Aprobación
 
-Pendiente. No se ejecuta código de v4 hasta que David diga que sí a este protocolo.
+Aprobado por David el 13/11/2026 con las respuestas de la sección 8. La huella SHA-256 de este archivo se guarda en `data/laliga/v4/huella_protocolo.json` antes de ejecutar; cualquier cambio posterior se documenta como desviación.
