@@ -386,6 +386,17 @@ def generar(a) -> dict:
         partidos.append({"n": n, "local": loc, "visitante": vis, "rl": rl, "rv": rv, "en_modelo": ok,
                          "division": rl["division"] if ok else None, "pct": pc})
     dentro = [p for p in partidos if p["en_modelo"] and p["n"] <= 14 or (p["en_modelo"] and p["n"] == 15)]
+    cfg = config_modelo()
+    cuotas = {}
+    if "p_oficial_mercado" in cfg and not a.sin_red:
+        try:
+            import mercado_v4 as mv
+            fix = mv.descargar_fixtures(ahora)
+            cuotas = mv.cuotas_de_partidos(partidos, fix, hist)
+            avisos.append(f"v4: cuotas de Football-Data (fixtures.csv, captura {ahora:%Y-%m-%d %H:%M} UTC) para {len(cuotas)} partidos; "
+                          "el resto usa v2 como respaldo.")
+        except Exception as e:  # noqa: BLE001
+            avisos.append(f"v4: no se pudieron obtener las cuotas ({type(e).__name__}: {e}); se usa v2 como respaldo.")
     res = None
     if dentro:
         fut = pd.DataFrame([{
@@ -395,7 +406,7 @@ def generar(a) -> dict:
         res = pv.predecir(hist, fut, a.temporada).set_index("home_team")
     freq = hist.target.value_counts(normalize=True).reindex([0, 1, 2]).to_numpy()
     modelo_desc = {"v1": "Elo + forma/goles (softmax); congelado", "v2": f"{pv.VERSION_MODELO}; params en data/laliga/v2/params_elo_v2.json"}
-    out_partidos, P1, P2 = [], [], []
+    out_partidos, P1, P2, P4 = [], [], [], []
     for p in partidos:
         d = {"n": p["n"], "local": p["local"], "visitante": p["visitante"], "division": p["division"],
              "en_modelo": p["en_modelo"], "publico_pct": p["pct"], "avisos": []}
@@ -415,8 +426,19 @@ def generar(a) -> dict:
                                f"probabilidades de respaldo ({d['fuente_prob']}), no del predictor.")
         d["v1"] = {"p": [round(float(x), 4) for x in v1], "signo": SIGNOS[int(v1.argmax())]}
         d["v2"] = {"p": [round(float(x), 4) for x in v2], "signo": SIGNOS[int(v2.argmax())]}
+        if p["n"] in cuotas:
+            import mercado_v4 as mv
+            v4 = mv.calibrar(cuotas[p["n"]]["m"])
+            d["fuente_v4"] = "v4_mercado"
+            d["cuota_v4"] = {"avg": cuotas[p["n"]]["avg"], "captura_utc": cuotas[p["n"]]["captura_utc"],
+                             "mercado_sin_margen": [round(float(x), 4) for x in cuotas[p["n"]]["m"]]}
+        else:
+            v4 = v2
+            d["fuente_v4"] = "v2_respaldo" if p["en_modelo"] else d["fuente_prob"]
+        d["claves_v4"] = [p["rl"]["key"], p["rv"]["key"]] if p["en_modelo"] else ["", ""]
+        d["v4"] = {"p": [round(float(x), 4) for x in v4], "signo": SIGNOS[int(v4.argmax())]}
         if p["n"] <= 14:
-            P1.append(v1); P2.append(v2)
+            P1.append(v1); P2.append(v2); P4.append(v4)
         out_partidos.append(d)
     p15 = next((d for d in out_partidos if d["n"] == 15), None)
     pleno = None
@@ -438,13 +460,19 @@ def generar(a) -> dict:
     n_mod = sum(d["en_modelo"] for d in out_partidos)
     if n_mod < 14:
         avisos.append(f"{14 - n_mod} de los 14 partidos están fuera del modelo (probabilidades de respaldo).")
-    cfg = config_modelo()
     PO, PA = (np.array(P2), np.array(P1)) if cfg["modelo_oficial"] == "v2" else (np.array(P1), np.array(P2))
+    oficial = cfg["modelo_oficial"]
+    if cuotas:  # p oficial = v4 (mercado calibrado) donde hay cuota; v2 de respaldo en el resto
+        PO, oficial = np.array(P4), "v4"
+        n_v4 = sum(d["fuente_v4"] == "v4_mercado" for d in out_partidos)
+        avisos.append(f"p oficial: v4 en {n_v4} de 14 partidos; respaldo (v2/público/frecuencia) en {14 - n_v4}.")
+    elif "p_oficial_mercado" in cfg:
+        avisos.append("v4 no disponible (sin cuotas): la p oficial es el respaldo v2.")
     pev = None
     if not a.sin_ev:
         if a.bote is None or a.apuestas is None:
             faltan = [n for n, v in (("bote", a.bote), ("apuestas", a.apuestas)) if v is None]
-            pev = {"estado": "no_fiable", "fiable": False, "modelo": cfg["modelo_oficial"],
+            pev = {"estado": "no_fiable", "fiable": False, "modelo": oficial,
                    "motivo": f"Falta {' y '.join(faltan)} verificable (nota de SELAE no disponible o sin importe de bote); "
                              "no se calcula el EV con valores inventados. Usa --apuestas y --bote si los conoces.",
                    "ev_por_euro": None, "ev_total_eur": None, "signos_por_partido": None, "dobles": None, "pleno15": None,
@@ -455,7 +483,7 @@ def generar(a) -> dict:
                 mx = max(1, int(a.presupuesto // PRECIO))
                 cp = cartera.expand_system(cartera.choose_system_13plus(PO, mx)[0])
                 cp = cp + cartera.best_additional_columns(PO, mx - len(cp), set(cp))
-                pev = propuesta_ev(PO, j["pct"], j.get("pleno"), pleno, a, cfg["modelo_oficial"], cp)
+                pev = propuesta_ev(PO, j["pct"], j.get("pleno"), pleno, a, oficial, cp)
             except Exception as e:  # noqa: BLE001
                 avisos.append(f"No se pudo calcular la propuesta por EV: {type(e).__name__}: {e}")
         else:
@@ -470,12 +498,12 @@ def generar(a) -> dict:
         "schema_version": SCHEMA_VERSION, "estado": "ok", "error": None,
         "generado_utc": ahora.strftime("%Y-%m-%dT%H:%M:%SZ"), "jornada": j["jornada"], "temporada": a.temporada,
         "fecha_sorteo": j.get("fecha_sorteo"), "cierre": j.get("cierre"), "fecha_corte": corte.isoformat(),
-        "modelos": modelo_desc,
+        "modelos": modelo_desc | ({"v4": "mercado (cuota media Avg sin margen) + calibración M2; ver docs/laliga/v4_vs_mercado.md"} if cuotas else {}),
         "datos": {"ultimo_resultado_temporada": str(ultimo)[:10], "dias_desde_ultimo_resultado": dias,
                   "partidos_en_modelo": n_mod},
         "partidos": out_partidos, "pleno15": pleno,
-        "modelo_oficial": cfg["modelo_oficial"], "modelo_archivado": cfg["modelo_archivado"],
-        "propuesta": {"modelo": cfg["modelo_oficial"], **propuesta(PO, a.presupuesto),
+        "modelo_oficial": oficial, "modelo_archivado": cfg["modelo_archivado"],
+        "propuesta": {"modelo": oficial, **propuesta(PO, a.presupuesto),
                       "pleno15": pleno.get("propuesta") if pleno else None,
                       "nota": "Maximiza la P(13+) modelada con el modelo oficial; sin cuotas ni % del público. "
                               "No es una recomendación de apuesta: ninguna estrategia ha sido rentable en el backtest."},
@@ -491,14 +519,14 @@ def escribir(res: dict) -> None:
     SALIDA_JSON.write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
     cols = ["jornada", "n", "local", "visitante", "division", "en_modelo", "fuente_prob",
             "p1_v1", "pX_v1", "p2_v1", "signo_v1", "p1_v2", "pX_v2", "p2_v2", "signo_v2",
-            "pct1", "pctX", "pct2", "propuesta_oficial", "propuesta_ev"]
+            "pct1", "pctX", "pct2", "propuesta_oficial", "propuesta_ev", "p1_v4", "pX_v4", "p2_v4", "fuente_v4"]
     rows = []
     if res.get("estado") == "ok":
         ev_ = (res.get("propuesta_ev") or {}).get("signos_por_partido") or [""] * 14
         for d, s, se in zip(res["partidos"], res["propuesta"]["signos_por_partido"], ev_):
             pc = d["publico_pct"] or [None] * 3
             rows.append([res["jornada"], d["n"], d["local"], d["visitante"], d["division"], d["en_modelo"],
-                         d["fuente_prob"], *d["v1"]["p"], d["v1"]["signo"], *d["v2"]["p"], d["v2"]["signo"], *pc, s, se])
+                         d["fuente_prob"], *d["v1"]["p"], d["v1"]["signo"], *d["v2"]["p"], d["v2"]["signo"], *pc, s, se, *d["v4"]["p"], d["fuente_v4"]])
     pd.DataFrame(rows, columns=cols).to_csv(SALIDA_CSV, index=False, encoding="utf-8")
 
 
@@ -537,6 +565,14 @@ def main(argv=None) -> int:
             msg = str(e) if isinstance(e, ValueError) else f"Registro prospectivo no realizado: {type(e).__name__}: {e}"
             res.setdefault("avisos", []).append(msg)
             print("AVISO:", msg)
+    if not a.no_registrar and res.get("modelo_oficial") == "v4":
+        import mercado_v4 as mv
+        try:
+            msg = mv.registrar(res, permitir_despues_cierre=a.registrar)
+        except Exception as e:  # noqa: BLE001
+            msg = str(e) if isinstance(e, ValueError) else f"Registro v4 no realizado: {type(e).__name__}: {e}"
+        res.setdefault("avisos", []).append(msg)
+        print(msg)
     escribir(res)
     print(f"Jornada {res['jornada']}: {SALIDA_JSON} y {SALIDA_CSV}")
     print("Propuesta máx. prob.", res["propuesta"]["modelo"], ":", " ".join(res["propuesta"]["signos_por_partido"]), "|",

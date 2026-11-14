@@ -1,0 +1,22 @@
+{
+ "descripcion": "Congelación de v4 (mercado Avg + calibración M2) para el registro prospectivo 2026/27.",
+ "congelado_utc": "2026-11-14T09:57:53Z",
+ "motivo": "congelación inicial",
+ "huella": "5a518943bc991e30",
+ "archivos": {
+  "src/laliga/v4/candidatos_v4.py": "0b9051ba1fc7a1b3d1fa2c18d67ae63dcd73e9be981c6d9587bc9cc0264dda28",
+  "src/laliga/v4/evaluar_v4.py": "66b714ac2de246412c0ed93a9091190f384b5f65b7b7518586f338f79228bc27",
+  "src/quiniela/mercado_v4.py": "86bb3e2fbe4cfe186b97fe655825bc6d9289a660dcb8dfbb974c7572127cf05b",
+  "data/laliga/v4/seleccion.json": "9d6f1dc897a4c41b52f66b5c74220b1ce1311aaa1180aea637064c35d11fdea0",
+  "data/laliga/v4/params_m2_produccion.json": "84be5d902ef05edb986fe215d17f95974c14bb24c78887424b1a9fd39879f61a"
+ },
+ "parametros": {
+  "candidato": "M2",
+  "entrenado_hasta": "25-26",
+  "n_partidos": 14293,
+  "a": 1.112476799645564,
+  "b_X": 0.017159872984252006,
+  "b_2": -0.05806545302898546
+ },
+ "historial": []
+}
