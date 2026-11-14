@@ -62,6 +62,51 @@ Informe y conclusión: `docs/quiniela/ev_pari_mutuel.md` (**no hay evidencia de 
 - **No tocar** los archivos congelados durante 2026/27. Un cambio deliberado exige `python src/quiniela/congelacion.py crear --forzar --motivo "..."` (queda en `historial`) y se evalúa aparte. `tests/test_congelacion.py::test_congelacion_real_intacta` falla si alguien los cambia.
 - Comandos: `python src/quiniela/congelacion.py comprobar`; `python src/quiniela/registro_prospectivo.py verificar | registrar <json> | evaluar` (`evaluar`: log loss/acierto/Brier de v1, v2 y **mercado** —cuotas de Football-Data de 26-27, solo referencia— con la primera congelación de cada jornada, solo partidos en modelo).
 
+## Simulador de temporadas: formato de salida (lo manda el dashboard, 2026-11-14)
+
+El simulador (Monte Carlo desde clasificación + calendario) escribe **`outputs/simulacion_temporada.json`** y el dashboard lo lee (solo lectura; la ruta es `[quiniela].simulacion_json` en su `config.toml`).
+Los tipos son estrictos: un número tiene que ser número JSON (no texto, ni `true`, ni `NaN`); si no, el panel muestra "respuesta inesperada" con el motivo. Cobertura: `tests/test_simulador.py` del dashboard.
+
+| Campo | Tipo | ¿Obligatorio? | Notas |
+|---|---|---|---|
+| `schema_version` | entero | **sí** | siempre `1` |
+| `generado` | texto ISO 8601 | no | si tiene más de 7 días, el panel avisa de que está desactualizado |
+| `temporada` | texto | no | `"2026/27"` |
+| `modelo` | texto | no | cómo se estimó cada partido (`"Elo"`, `"v2"`, ...) |
+| `n_simulaciones` | entero ≥ 1 | no | |
+| `jornadas_jugadas`, `jornadas_totales` | entero | no | |
+| `divisiones[]` | lista (1 a 6) | **sí** | normalmente `SP1` y `SP2` |
+| `divisiones[].codigo` | texto | **sí** | único (`"SP1"`) |
+| `divisiones[].nombre` | texto | no | por defecto el código (`"Primera"`) |
+| `divisiones[].zonas[]` | lista (1 a 6) | no | si falta: título (puesto 1) y descenso (los 3 últimos). Cada zona: `id` (texto único), `etiqueta`, `desde`, `hasta` (puestos, 1-based, ambos incluidos, `desde ≤ hasta ≤ nº de equipos`) y `tipo` (`"bueno"`, `"neutro"` o `"malo"`, por defecto `"neutro"`; solo cambia el color) |
+| `divisiones[].equipos[]` | lista (2 a 30) | **sí** | nombres únicos, igual que en el Excel/Elo del proyecto |
+| `equipos[].equipo` | texto | **sí** | |
+| `equipos[].posiciones` | lista de números 0-1 | **sí** | **exactamente un valor por puesto**: `posiciones[0]` = probabilidad de acabar 1º, etc. Debe sumar 1 ± 0,02 |
+| `equipos[].puntos_actuales` | número | no | |
+| `equipos[].puntos_esperados` | número | no | media de puntos al final |
+| `equipos[].puesto_actual` | entero | no | |
+
+Las probabilidades se dan como fracción 0-1 (no porcentaje). **No hace falta calcular `p_titulo`, `p_europa` ni `p_descenso`**: el dashboard las deduce sumando `posiciones` en el rango de cada zona (así hay una sola fuente de verdad). El orden de `equipos` da igual (se ordenan por puesto medio).
+
+Ejemplo (Primera con zonas explícitas; abreviado a 3 equipos solo para ilustrar: en real hay tantos valores en `posiciones` como equipos):
+```json
+{
+  "schema_version": 1, "generado": "2026-11-14T09:00:00+01:00", "temporada": "2026/27", "modelo": "Elo", "n_simulaciones": 10000,
+  "jornadas_jugadas": 12, "jornadas_totales": 38,
+  "divisiones": [{
+    "codigo": "SP1", "nombre": "Primera",
+    "zonas": [{"id": "titulo", "etiqueta": "Título", "desde": 1, "hasta": 1, "tipo": "bueno"},
+              {"id": "europa", "etiqueta": "Europa", "desde": 1, "hasta": 7, "tipo": "bueno"},
+              {"id": "descenso", "etiqueta": "Descenso", "desde": 18, "hasta": 20, "tipo": "malo"}],
+    "equipos": [{"equipo": "Barcelona", "puntos_actuales": 31, "puntos_esperados": 84.2, "puesto_actual": 1,
+                 "posiciones": [0.52, 0.27, 0.12, 0.05, 0.02, 0.01, 0.01, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}]
+  }]
+}
+```
+Estados del panel (Quiniela → «Simulador de temporada»): archivo ausente = "Sin simulación todavía"; JSON ilegible o fuera de contrato = "No disponible" con el motivo.
+
+Este contrato lo definió la sesión del dashboard (`Desktop\dashboard`, sección «Simulador de temporadas» de su AGENTS.md). Si hay que cambiarlo, se acuerda con David y se actualizan los dos archivos.
+
 ## Reglas
 - Constantes Elo y variables de v1 solo en `modelo_base.py`; v2 en `src/laliga/v2/`.
 - Los informes de `docs/laliga` y `docs/quiniela` los generan sus scripts; no se editan a mano.
@@ -78,7 +123,7 @@ Informe y conclusión: `docs/quiniela/ev_pari_mutuel.md` (**no hay evidencia de 
 ## Pendiente (plan acordado con David el 13/11/2026; detalle en `docs/PLAN_2026-11-13.md`)
 Orden: 0 -> 1 (decide qué p se usa en todo lo demás) -> 4 (BD mínima: partidos + equipos) -> 2 -> 3. Cada fase con tests, informe breve y commit. v1/v2 congelados; código delegado a Codex, Claude Code revisa, ejecuta y commitea.
 - **0. En curso.** Hecho: UTF-8 en consola (`50b0652`); lectura real de la nota de prensa de SELAE (curl_cffi + pdfplumber), bote solo si es verificable (0 si hubo acertantes de Pleno al 15; la nota nunca da el importe de un BOTE) y `propuesta_ev` marcada `fiable: false` sin bote/apuestas (`bbf18a4`). Falta: `.venv` propia con uv (propuesta hecha, esperando el sí de David); histórico de % del público (SELAE "Estadísticas de pronósticos": la carpeta no se puede listar y los nombres son irregulares; hace falta el listado) y de premios: HECHO el de premios (`src/quiniela/historico_notas_prensa.py`, 119 notas de SELAE de 2024-2026 en `data/quiniela/premios_selae_notas.csv`, cobertura 66-72 % de las jornadas por temporada, informe `docs/quiniela/cruce_premios_selae_vs_terceros.md`: 24 de 27 sorteos comparables coinciden con el archivo de terceros y los 3 que difieren, mayo de 2026, son datos de terceros con apuestas redondeadas; el de SELAE manda), pendiente el del % del público con informe de cobertura antes de cualquier backtest; cuotas sin margen como p en los partidos fuera del modelo (no hay fuente de cuotas para femenino/selecciones; decisión pendiente de David).
-- **1. Modelo anclado en el mercado (v4, aparte de v1/v2).** Entradas: logits del mercado sin margen (Pinnacle si hay; si no, media) + señales propias (v2, diferencia de Elo v2, descanso); logística multinomial regularizada o "mercado + corrección" (la corrección puede valer 0), walk-forward. Cuotas pre-cierre de la quiniela, no las de cierre del partido. Éxito fijado ANTES de ejecutar: mejorar la log loss del mercado solo en temporadas de confirmación ciega con IC95 % (bootstrap por temporada) que excluya 0; si no, el mercado tal cual es la p oficial (0,9992 vs 1,0180 de v2). Sin cuotas: v2 de respaldo, marcado. **Protocolo escrito en `docs/protocolo_v4_mercado.md`; no ejecutar nada hasta que David lo apruebe.**
+- **1. Modelo anclado en el mercado (v4): HECHO el 14/11/2026.** Protocolo aprobado y congelado (`data/laliga/v4/huella_protocolo.json`), arnés `src/laliga/v4/`. Selección 2012/13-2020/21 eligió M2 (mercado `Avg` sin margen + calibración: pendiente común y sesgo por signo); confirmación ciega 2021/22-2025/26 ejecutada una vez: Δ log loss −0,0022 frente al mercado, IC95 % por temporadas [−0,0029, −0,0016], mejora 5/5 → **cumple el criterio; la p oficial de la quiniela es v4_M2** (no M0 como se esperaba; el acierto no mejora: 50,24 % vs 50,45 %). Informe `docs/laliga/v4_vs_mercado.md`, salidas en `data/laliga/v4/`, decisión en `config_modelo.json` (`p_oficial_mercado`). **Pendiente: integrar en `predecir_jornada`** (cuotas de `fixtures.csv` de Football-Data guardadas con fecha y hora de captura; partidos sin cuota: respaldo v2 marcado `v2_respaldo`) y decidir si se registra v4 en el registro prospectivo con congelación propia. Limitaciones: Football-Data no da la hora de captura de las cuotas (el mercado histórico puede ser optimista); descanso corregido antes de la confirmación (calendario completo del equipo); el informe no incluye aún la sensibilidad Pinnacle/B365/AvgC prometida en el protocolo.
 - **2. Simulador de temporadas (Monte Carlo)**: 10.000 simulaciones con las p del punto 1 (o v2 mientras tanto), Dixon-Coles para goles, desempates de LaLiga probados, Primera y Segunda con playoff (Champions en una segunda fase); salidas: probabilidad por posición, título/Europa/playoff/ascenso/descenso, partidos clave; validar su calibración con temporadas pasadas; `python -m simulador --liga SP1 --sims 10000` -> Excel + gráficos + JSON. Datos: Football-Data + una API de calendario (verificar football-data.org, sus condiciones de uso y si incluye Segunda; sin scraping agresivo).
 - **3. Excels y gráficos**: Excel por jornada (clasificación, probabilidades con formato condicional, mercado/modelo/% público/valor p/q, hoja de datos), PNG compartibles y módulo en `Desktop\dashboard` que lea el JSON.
 - **4. Base de datos local (DuckDB/SQLite)** al estilo Fran Martínez: partidos de Primera y Segunda (ideal desde 1928/29; verificar cobertura y licencia, p. ej. `spain` de engsoccerdata), equipos con nombres unificados, clasificaciones por jornada, cuotas, % del público, premios y predicciones congeladas; consultas guardadas, exportación a Excel; opcional, lenguaje natural a SQL.

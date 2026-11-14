@@ -201,6 +201,13 @@ def informe():
            "Las cuotas de Football-Data no incluyen hora de captura; pueden ser posteriores al cierre de la Quiniela.",""]
     if conf: lines += [f"Confirmación ejecutada: éxito = {conf['exito']}; delta medio = {conf['delta_media']:.6f}; IC95% temporadas = {conf['ic95_temporadas']}; temporadas con mejora = {conf['temporadas_mejora']}/5.",""]
     else: lines += ["No hay artefacto de confirmación. La p oficial continúa siendo M0.",""]
+    if conf:
+        lines += ["## Confirmación por temporada (candidato − M0, log loss)","","| Temporada | Δ log loss |","|---|---:|"]
+        lines += [f"| {x['temporada']} | {x['delta_log_loss']:+.4f} |" for x in conf["por_temporada"]]
+        lines += ["",f"IC95% bootstrap de partidos por bloques (secundario): [{conf['ic95_bloques_partidos'][0]:+.4f}, {conf['ic95_bloques_partidos'][1]:+.4f}].","",
+                  "## Por división","","| División | Partidos | LL M0 | LL candidato | Brier M0 | Brier candidato |","|---|---:|---:|---:|---:|---:|"]
+        lines += [f"| {k} | {v['n']:,} | {v['log_loss_M0']:.4f} | {v['log_loss_candidato']:.4f} | {v['brier_M0']:.4f} | {v['brier_candidato']:.4f} |" for k,v in conf["divisiones"].items()]
+        lines += ["",f"Acierto 1-X-2 (no decide): M0 {conf['accuracy_M0']:.4f}, candidato {conf['accuracy_candidato']:.4f}.",""]
     lines += [f"## p oficial","",f"{winner}",""]
     (ROOT/"docs/laliga/v4_vs_mercado.md").write_text("\n".join(lines),encoding="utf-8")
 

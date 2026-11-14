@@ -3,5 +3,13 @@
  "modelo_archivado": "v1",
  "fecha_decision": "2026-11-12",
  "criterio": "log loss con bootstrap por temporada (v2 mejor en 17/17 temporadas, delta -0,007 [-0,0087, -0,0055]) y sin empeorar log loss en las 868 posiciones de tarjeta (1,0179 frente a 1,0249); ROI de tarjetas sin diferencias significativas",
- "nota": "v1 (src/laliga/modelo_base.py + data/laliga/predicciones_sp1_sp2_walk_forward.csv) queda ARCHIVADO: no se borra, sigue en el registro prospectivo y en el JSON como propuesta_archivada. Sus rutas siguen funcionando."
+ "nota": "v1 (src/laliga/modelo_base.py + data/laliga/predicciones_sp1_sp2_walk_forward.csv) queda ARCHIVADO: no se borra, sigue en el registro prospectivo y en el JSON como propuesta_archivada. Sus rutas siguen funcionando.",
+ "p_oficial_mercado": {
+  "fecha_decision": "2026-11-14",
+  "candidato": "v4_M2",
+  "descripcion": "mercado (Avg sin margen) con calibración M2 (pendiente común y sesgo por signo), reajustada cada temporada con todo lo anterior",
+  "criterio": "confirmación ciega 2021/22-2025/26: delta log loss -0,0022 frente al mercado, IC95% temporadas [-0,0029, -0,0016], 5/5 temporadas (data/laliga/v4/confirmacion.json, docs/laliga/v4_vs_mercado.md)",
+  "respaldo_sin_cuota": "v2 (marcado v2_respaldo)",
+  "integracion_en_predecir_jornada": "PENDIENTE: requiere cuotas de fixtures.csv con fecha y hora de captura"
+ }
 }
