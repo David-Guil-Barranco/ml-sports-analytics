@@ -1,6 +1,6 @@
-# Protocolo del backtest de EV con público real (BORRADOR, pendiente de aprobación de David)
+# Protocolo del backtest de EV con público real (APROBADO por David el 14/11/2026)
 
-Fecha: 14/11/2026. Estado: **no se ha ejecutado nada**. Fija datos, estrategias, particiones y criterio de éxito antes de mirar un solo resultado. Una vez aprobado se congela (huella SHA-256 del archivo en `data/quiniela/ev_real/huella_protocolo.json`) y cualquier cambio posterior se documenta como desviación. Mismo esquema que `docs/protocolo_v4_mercado.md`.
+Fecha: 14/11/2026. Estado: aprobado; a su aprobación todavía no se había ejecutado nada. Fija datos, estrategias, particiones y criterio de éxito antes de mirar un solo resultado. Una vez aprobado se congela (huella SHA-256 del archivo en `data/quiniela/ev_real/huella_protocolo.json`) y cualquier cambio posterior se documenta como desviación. Mismo esquema que `docs/protocolo_v4_mercado.md`.
 
 ## 1. Pregunta y expectativa
 
@@ -29,7 +29,7 @@ Para cada jornada y cartera se cobra con los datos reales, categorías 10-14, co
 
 - Si la cartera tiene `m` columnas con `k` aciertos (el resultado real es conocido), el premio por columna es `S_k / (G_k + m)`, con `S_k = SHARE_k × recaudación_real` (16 / 7,5 / 7,5 / 7,5 / 9 %, `reglas_premios.py`) y `G_k` los acertantes reales de la categoría (los demás jugadores). Si `G_k = 0`, `S_k / m`.
 - Mínimos: las categorías 13, 12 y 11 no se pagan si el premio por columna sale < 1 €; la de 10 aciertos no se paga si sale < 1,50 € (Norma 7ª).
-- **Impuesto:** el 20 % sobre la parte de cada premio individual que exceda de 40.000 € (los premios de 14 aciertos pueden pasarlo). David confirma la interpretación (ver §9).
+- **Sin impuestos:** David decidió (14/11/2026) no modelar el impuesto sobre premios grandes; el resultado es **bruto de impuestos** (se anota como limitación: los premios de 14 aciertos por encima de 40.000 € tributan en la realidad).
 - No se modelan los traspasos de fondos entre categorías vacías ni el efecto de nuestras columnas en ellos (se documenta). **Categoría Especial y Pleno al 15 quedan fuera del resultado principal** (no hay goles esperados fiables para el 15 ni bote verificable); se informa aparte, solo como análisis secundario, el EV estimado de la Especial.
 
 ## 5. Estrategias (lista cerrada) y presupuestos
@@ -61,18 +61,18 @@ Informes siempre, aunque no decidan: ROI por estrategia y presupuesto (mediana y
 
 ## 8. Implementación y salidas
 
-- Código nuevo `src/quiniela/backtest_ev_real.py` (+ `tests/test_backtest_ev_real.py`), escrito por Codex y revisado y ejecutado por Claude Code. Tests con datos sintéticos: el pago reproduce la fórmula de reparto y los mínimos, el impuesto del 20 % sobre el exceso, `G_k` real y nunca premios de la propia jornada en `T`, ningún uso de `q`/resultados posteriores a la jornada, bloqueo de la confirmación.
+- Código nuevo `src/quiniela/backtest_ev_real.py` (+ `tests/test_backtest_ev_real.py`), escrito por Codex y revisado y ejecutado por Claude Code. Tests con datos sintéticos: el pago reproduce la fórmula de reparto y los mínimos, `G_k` real y nunca premios de la propia jornada en `T`, ningún uso de `q`/resultados posteriores a la jornada, bloqueo de la confirmación.
 - Salidas en `data/quiniela/ev_real/` e informe generado `docs/quiniela/backtest_ev_real.md` (ningún número escrito a mano). Reanudable y por jornada (el motor de EV es lento).
 - Fases: cobertura → calibración con selección → congelación (huella) → confirmación única → informe.
 
-## 9. Decisiones que necesito de David
+## 9. Decisiones de David (14/11/2026)
 
-1. **Muestra:** ≥ 10 de 14 posiciones con p de mercado y 14 `q` válidos. ¿De acuerdo (o prefieres 14 de 14, que deja muy pocas jornadas)?
-2. **Presupuestos:** 6 € y 30 €. ¿De acuerdo?
-3. **Impuesto:** 20 % sobre la parte de cada premio por encima de 40.000 € (premio individual). ¿Es la regla que quieres? (La Especial queda fuera.)
-4. **Especial y Pleno al 15** fuera del resultado principal. ¿De acuerdo?
-5. **Criterio de la regla EV > 1:** ≥ 30 jornadas jugadas, ROI > 0 con IC que excluya 0, 4 de 5 temporadas y sin la mejor jornada. ¿Lo mantienes?
+1. Muestra principal: jornadas con 14 `q` válidos y p de mercado en ≥ 10 de 14 posiciones. **Aprobado.**
+2. Presupuestos 6 € y 30 €. **Aprobado.**
+3. Impuesto del 20 % sobre premios > 40.000 €: **se quita** (resultado bruto de impuestos).
+4. Categoría Especial y Pleno al 15 fuera del resultado principal. **Aprobado.**
+5. Criterio de éxito de la regla EV > 1 (≥ 30 jornadas jugadas, ROI > 0 con IC95 % que excluya 0, 4 de 5 temporadas, sin la mejor jornada). **Aprobado.**
 
 ## 10. Aprobación
 
-Pendiente. No se ejecuta código del backtest hasta que David diga que sí a este protocolo.
+Aprobado por David el 14/11/2026 con las respuestas de la sección 9. La huella SHA-256 de este archivo se guarda en `data/quiniela/ev_real/huella_protocolo.json` antes de ejecutar; cualquier cambio posterior se documenta como desviación.
