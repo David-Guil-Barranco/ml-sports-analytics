@@ -1,0 +1,170 @@
+{
+  "protocolo_sha256": "738a99ad70af43b288d05ce54b9f10da60dc80a343115c6e030f416d28a70696",
+  "temporadas": [
+    "13-14",
+    "14-15",
+    "15-16",
+    "16-17",
+    "17-18",
+    "18-19",
+    "19-20",
+    "20-21"
+  ],
+  "n_jornadas": 212,
+  "categorias_10_a_14": [
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "kappa_10_a_14": [
+    1.8214514555315802,
+    1.879046386000594,
+    1.8664716648269233,
+    1.7525386369298304,
+    1.604575795955159
+  ],
+  "observados_G_suma": [
+    31587921.0,
+    8494922.0,
+    1500166.0,
+    151510.0,
+    6746.0
+  ],
+  "predichos_sin_escala": [
+    17342170.116074406,
+    4520868.704088136,
+    803744.3205113481,
+    86451.73168074712,
+    4204.2264485139485
+  ],
+  "calibracion_ev_deciles": {
+    "6": [
+      {
+        "decil": 1,
+        "n": 22,
+        "ev_eur_medio": 0.7521231897114703,
+        "retorno_real_eur": 0.0
+      },
+      {
+        "decil": 2,
+        "n": 21,
+        "ev_eur_medio": 1.0037475403841687,
+        "retorno_real_eur": 0.0
+      },
+      {
+        "decil": 3,
+        "n": 21,
+        "ev_eur_medio": 1.201028860835108,
+        "retorno_real_eur": 0.0
+      },
+      {
+        "decil": 4,
+        "n": 21,
+        "ev_eur_medio": 1.3498923895610284,
+        "retorno_real_eur": 0.209284685308049
+      },
+      {
+        "decil": 5,
+        "n": 21,
+        "ev_eur_medio": 1.4909986729883824,
+        "retorno_real_eur": 0.0
+      },
+      {
+        "decil": 6,
+        "n": 21,
+        "ev_eur_medio": 1.6201782534715594,
+        "retorno_real_eur": 0.023344507398932523
+      },
+      {
+        "decil": 7,
+        "n": 21,
+        "ev_eur_medio": 1.7789343424233757,
+        "retorno_real_eur": 0.14658149218524755
+      },
+      {
+        "decil": 8,
+        "n": 21,
+        "ev_eur_medio": 2.081873134115704,
+        "retorno_real_eur": 0.0
+      },
+      {
+        "decil": 9,
+        "n": 21,
+        "ev_eur_medio": 2.4320678500754775,
+        "retorno_real_eur": 34.645982541568586
+      },
+      {
+        "decil": 10,
+        "n": 22,
+        "ev_eur_medio": 3.5925955332903374,
+        "retorno_real_eur": 0.5428647150445284
+      }
+    ],
+    "30": [
+      {
+        "decil": 1,
+        "n": 22,
+        "ev_eur_medio": 0.6929154602907354,
+        "retorno_real_eur": 0.020289256885012253
+      },
+      {
+        "decil": 2,
+        "n": 21,
+        "ev_eur_medio": 0.9208600284122126,
+        "retorno_real_eur": 2.1356081750449456
+      },
+      {
+        "decil": 3,
+        "n": 21,
+        "ev_eur_medio": 1.0848104107239922,
+        "retorno_real_eur": 0.12477493717045592
+      },
+      {
+        "decil": 4,
+        "n": 21,
+        "ev_eur_medio": 1.2171450643397426,
+        "retorno_real_eur": 0.17022721007630529
+      },
+      {
+        "decil": 5,
+        "n": 21,
+        "ev_eur_medio": 1.3460349415458974,
+        "retorno_real_eur": 0.022717145694721105
+      },
+      {
+        "decil": 6,
+        "n": 21,
+        "ev_eur_medio": 1.4568329687010635,
+        "retorno_real_eur": 0.09874789388137598
+      },
+      {
+        "decil": 7,
+        "n": 21,
+        "ev_eur_medio": 1.600002650059892,
+        "retorno_real_eur": 0.004559309064791553
+      },
+      {
+        "decil": 8,
+        "n": 21,
+        "ev_eur_medio": 1.8506229192542105,
+        "retorno_real_eur": 0.18060225032053262
+      },
+      {
+        "decil": 9,
+        "n": 21,
+        "ev_eur_medio": 2.1336278054843567,
+        "retorno_real_eur": 9.460345181924641
+      },
+      {
+        "decil": 10,
+        "n": 22,
+        "ev_eur_medio": 3.1384858411475234,
+        "retorno_real_eur": 1.1660878447326608
+      }
+    ]
+  },
+  "metodo": "razón de suma de G reales / G predichos condicionados al resultado y T previo",
+  "huella_sha256": "a4f8392dfbf5f879bda73ca6c3d46e3384817e0f2cb695c816ce748533c14a73"
+}

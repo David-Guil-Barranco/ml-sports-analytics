@@ -1,0 +1,82 @@
+{
+  "protocolo_sha256": "738a99ad70af43b288d05ce54b9f10da60dc80a343115c6e030f416d28a70696",
+  "s2_supera_s1_y_s0": {
+    "6_S2_menos_S1": {
+      "media_neta_por_jornada": -0.15652378203973014,
+      "ic95": [
+        -1.5784821349201306,
+        1.4059674178092247
+      ],
+      "media_temporadas": -0.18684563730916243,
+      "ic95_temporadas": [
+        -1.3088695225276745,
+        1.02103381595721
+      ],
+      "cumple_criterio": false
+    },
+    "6_S2_menos_S0": {
+      "media_neta_por_jornada": 0.3892520003178847,
+      "ic95": [
+        -0.6746591005517324,
+        1.757017519280345
+      ],
+      "media_temporadas": 0.36022477169154754,
+      "ic95_temporadas": [
+        -0.7084743435582579,
+        1.5677333736056114
+      ],
+      "cumple_criterio": false
+    },
+    "30_S2_menos_S1": {
+      "media_neta_por_jornada": 2.4027947898473005,
+      "ic95": [
+        -7.958399102580242,
+        14.84343084491508
+      ],
+      "media_temporadas": 2.293067465432601,
+      "ic95_temporadas": [
+        -10.408540491048157,
+        17.8776953590051
+      ],
+      "cumple_criterio": false
+    },
+    "30_S2_menos_S0": {
+      "media_neta_por_jornada": 1.575948449675405,
+      "ic95": [
+        -9.723086460314429,
+        14.030954910541016
+      ],
+      "media_temporadas": 1.1334424980595614,
+      "ic95_temporadas": [
+        -14.746064874592046,
+        19.426061016015773
+      ],
+      "cumple_criterio": false
+    }
+  },
+  "s4": {
+    "6": {
+      "jornadas": 147,
+      "roi_total": -0.7407600271794055,
+      "ic95_roi_jornada": [
+        -0.931434358349269,
+        -0.49139680753941906
+      ],
+      "temporadas_roi_positivo": 0,
+      "roi_sin_mejor_jornada": -0.8105867151408728,
+      "cumple": false
+    },
+    "30": {
+      "jornadas": 133,
+      "roi_total": -0.5336595501162666,
+      "ic95_roi_jornada": [
+        -0.8979547940616962,
+        -0.05784243228229097
+      ],
+      "temporadas_roi_positivo": 1,
+      "roi_sin_mejor_jornada": -0.6792055488008149,
+      "cumple": false
+    }
+  },
+  "hay_evidencia_ev_positivo": false
+}
