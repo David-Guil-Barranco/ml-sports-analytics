@@ -145,3 +145,7 @@ outputs/
 
 # Caché de descargas de SELAE (PDF y xls re-descargables)
 data/quiniela/selae_cache/
+
+# Base de datos local (se recrea con python src/bd/cargar.py)
+data/bd/*.sqlite
+data/bd/*.sqlite-*
