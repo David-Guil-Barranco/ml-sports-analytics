@@ -39,7 +39,7 @@ def generar(ruta_bd: Path = RUTA_BD, salida: Path = SALIDA) -> Path:
     out = ["# Cobertura del calendario 2026/27 (fase 3)", "",
            "Informe generado por `src/bd/calendario/informe_calendario.py` (no editar a mano). Tabla `calendario` de "
            "`data/bd/futbol.sqlite`, cargada con `python src/bd/calendario/cargar_calendario.py` desde la caché de "
-           "`python src/bd/calendario/descargar.py`.", "",
+           "`python src/bd/calendario/descargar_calendario.py`.", "",
            "## Fuentes y licencias", ""]
     fu = pd.read_sql_query("""SELECT competicion_id AS division, fuente, licencia, MIN(capturado_utc) AS captura_desde,
                                      MAX(capturado_utc) AS captura_hasta FROM calendario GROUP BY 1, 2, 3 ORDER BY 1""", con)

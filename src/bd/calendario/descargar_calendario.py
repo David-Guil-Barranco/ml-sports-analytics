@@ -2,7 +2,7 @@
 
 - Segunda: TheSportsDB (clave pública 123), jornadas 1..42, pausa >= 8 s entre llamadas (Cloudflare corta tras ~7).
 - Primera: openfootball/espana (CC0), un único TXT.
-Uso: python src/bd/calendario/descargar.py [--refrescar] [--solo primera|segunda]
+Uso: python src/bd/calendario/descargar_calendario.py [--refrescar] [--solo primera|segunda]
 """
 from __future__ import annotations
 

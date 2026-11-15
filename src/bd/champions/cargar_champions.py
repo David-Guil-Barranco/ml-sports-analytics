@@ -1,6 +1,6 @@
 """Carga la UEFA Champions League (Copa de Europa) 1992/93-2025/26 en data/bd/futbol.sqlite (fase 2).
 
-Fuentes (CC0), en data/externos/champions/ (se bajan con descargar.py):
+Fuentes (CC0), en data/externos/champions/ (se bajan con descargar_champions.py):
   - footballcsv/europe-champions-league: 1992/93-2010/11 (fase principal) y la clasificatoria 1992/93-2015/16.
   - openfootball/champions-league: 2011/12-2025/26 (fase principal; clasificatoria solo 2024/25 y 2025/26).
   - En el solape 2011/12-2015/16 manda openfootball y footballcsv solo se usa para contrastar (tabla champions_contraste).
@@ -23,7 +23,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 
 import parser_footballcsv as pfc  # noqa: E402
-import parser_openfootball as pof  # noqa: E402
+import parser_openfootball_champions as pof  # noqa: E402
 from comun import normalizar, temporada_txt  # noqa: E402
 
 RAIZ = AQUI.parents[2]
@@ -310,7 +310,7 @@ def cargar(ruta_bd: Path = RUTA_BD, cache: Path = CACHE, ruta_alias: Path = ALIA
         equipos_bd = {r[0] for r in con.execute("SELECT id FROM equipos")}
         fu = leer_fuentes(cache)
         if not fu["of"] and not fu["fc"]:
-            raise ErrorCarga(f"caché vacía en {cache}: ejecuta python src/bd/champions/descargar.py")
+            raise ErrorCarga(f"caché vacía en {cache}: ejecuta python src/bd/champions/descargar_champions.py")
         filas, para_contrastar = seleccionar(fu)
         clubes = Clubes(ruta_alias, equipos_bd)
         resolver_clubes(filas, clubes)

@@ -1,4 +1,4 @@
-"""Carga el calendario 2026/27 (caché de descargar.py) en la tabla `calendario` de data/bd/futbol.sqlite.
+"""Carga el calendario 2026/27 (caché de descargar_calendario.py) en la tabla `calendario` de data/bd/futbol.sqlite.
 
 Uso: python src/bd/calendario/cargar_calendario.py [--bd RUTA] [--sin-informe]
 No toca las tablas de la fase 1 (si se recrea la BD con src/bd/cargar.py hay que volver a lanzar esto).
@@ -18,8 +18,8 @@ from zoneinfo import ZoneInfo
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parents[2]
 sys.path.insert(0, str(AQUI))
-import descargar  # noqa: E402
-import parser_openfootball as pof  # noqa: E402
+import descargar_calendario  # noqa: E402
+import parser_openfootball_calendario as pof  # noqa: E402
 
 RUTA_BD = RAIZ / "data" / "bd" / "futbol.sqlite"
 TEMPORADA = "2026-27"
@@ -86,7 +86,7 @@ def _utc_desde_madrid(fecha: str, hora: str | None) -> str | None:
     return local.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-def filas_primera(texto: str, res: Resolutor, capturado: str, url: str = descargar.URL_OF) -> list[dict]:
+def filas_primera(texto: str, res: Resolutor, capturado: str, url: str = descargar_calendario.URL_OF) -> list[dict]:
     filas = []
     for p in pof.parsear(texto):
         jugado = p.goles_local is not None
@@ -136,7 +136,7 @@ def filas_segunda(directorio: Path, res: Resolutor) -> list[dict]:
                 estado=estado, estado_fuente=raw,
                 resultado_fuente=f"{h}-{a}" if h not in (None, "") and a not in (None, "") else None,
                 fuente="TheSportsDB eventsround", licencia=LIC_TSDB,
-                url=descargar.URL_TSDB.format(r=r), capturado_utc=cap))
+                url=descargar_calendario.URL_TSDB.format(r=r), capturado_utc=cap))
     return filas
 
 
@@ -151,7 +151,7 @@ def aplicar(con: sqlite3.Connection, filas: list[dict]) -> int:
     return len(filas)
 
 
-def construir(ruta_bd: Path = RUTA_BD, dir_of: Path = descargar.DIR_OF, dir_tsdb: Path = descargar.DIR_TSDB) -> int:
+def construir(ruta_bd: Path = RUTA_BD, dir_of: Path = descargar_calendario.DIR_OF, dir_tsdb: Path = descargar_calendario.DIR_TSDB) -> int:
     con = sqlite3.connect(ruta_bd, timeout=60)
     try:
         res = Resolutor(con, cargar_alias())

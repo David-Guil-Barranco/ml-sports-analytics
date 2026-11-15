@@ -14,11 +14,11 @@ sys.path.insert(0, str(RAIZ / "src" / "bd" / "champions"))
 import cargar_champions as cc  # noqa: E402
 import informe_champions  # noqa: E402
 import parser_footballcsv as pfc  # noqa: E402
-import parser_openfootball as pof  # noqa: E402
+import parser_openfootball_champions as pof  # noqa: E402
 from comun import normalizar  # noqa: E402
 
 hay_cache = cc.CACHE.exists() and any((cc.CACHE / "openfootball").glob("*_cl.txt")) and any((cc.CACHE / "footballcsv").glob("*.csv"))
-necesita_cache = pytest.mark.skipif(not hay_cache, reason="falta la caché: python src/bd/champions/descargar.py")
+necesita_cache = pytest.mark.skipif(not hay_cache, reason="falta la caché: python src/bd/champions/descargar_champions.py")
 
 EQUIPOS_ES = ["Real Madrid", "Barcelona", "Ath Madrid", "Valencia", "Sevilla", "La Coruna", "Villarreal", "Ath Bilbao", "Sociedad",
               "Malaga", "Celta", "Mallorca", "Betis", "Girona", "Osasuna"]

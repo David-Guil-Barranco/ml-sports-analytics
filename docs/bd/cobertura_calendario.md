@@ -1,6 +1,6 @@
 # Cobertura del calendario 2026/27 (fase 3)
 
-Informe generado por `src/bd/calendario/informe_calendario.py` (no editar a mano). Tabla `calendario` de `data/bd/futbol.sqlite`, cargada con `python src/bd/calendario/cargar_calendario.py` desde la caché de `python src/bd/calendario/descargar.py`.
+Informe generado por `src/bd/calendario/informe_calendario.py` (no editar a mano). Tabla `calendario` de `data/bd/futbol.sqlite`, cargada con `python src/bd/calendario/cargar_calendario.py` desde la caché de `python src/bd/calendario/descargar_calendario.py`.
 
 ## Fuentes y licencias
 

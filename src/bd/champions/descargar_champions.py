@@ -2,7 +2,7 @@
 
 - footballcsv/europe-champions-league (CC0): AAAA-AA/champs.csv, 1992-93 a 2015-16 (hasta 2015-16 para validar el solape).
 - openfootball/champions-league (CC0): AAAA-AA/cl.txt (y clq.txt si existe), 2011-12 a 2025-26.
-Si el archivo ya está en caché no se vuelve a bajar.  Uso: python src/bd/champions/descargar.py
+Si el archivo ya está en caché no se vuelve a bajar.  Uso: python src/bd/champions/descargar_champions.py
 """
 from __future__ import annotations
 

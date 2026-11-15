@@ -12,8 +12,8 @@ RAIZ = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RAIZ / "src" / "bd" / "calendario"))
 
 import cargar_calendario as cc  # noqa: E402
-import descargar  # noqa: E402
-import parser_openfootball as pof  # noqa: E402
+import descargar_calendario  # noqa: E402
+import parser_openfootball_calendario as pof  # noqa: E402
 import validaciones_calendario as val  # noqa: E402
 
 MUESTRA = """\
@@ -136,13 +136,13 @@ def test_aplicar_y_vista_pendientes(bd_minima):
 
 # ---- datos reales (caché + BD de la fase 1) ----
 BD_REAL = RAIZ / "data" / "bd" / "futbol.sqlite"
-HAY_DATOS = (descargar.DIR_OF / "1-liga.txt").exists() and len(list(descargar.DIR_TSDB.glob("ronda_*.json"))) == descargar.JORNADAS_SP2 and BD_REAL.exists()
+HAY_DATOS = (descargar_calendario.DIR_OF / "1-liga.txt").exists() and len(list(descargar_calendario.DIR_TSDB.glob("ronda_*.json"))) == descargar_calendario.JORNADAS_SP2 and BD_REAL.exists()
 
 
 @pytest.fixture(scope="module")
 def real(tmp_path_factory):
     if not HAY_DATOS:
-        pytest.skip("falta la caché del calendario (descargar.py) o la BD de la fase 1")
+        pytest.skip("falta la caché del calendario (descargar_calendario.py) o la BD de la fase 1")
     ruta = tmp_path_factory.mktemp("cal") / "r.sqlite"
     shutil.copy(BD_REAL, ruta)           # nunca se escribe en la BD real
     cc.construir(ruta)
