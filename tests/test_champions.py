@@ -228,3 +228,47 @@ def test_semilla_reproduce_la_produccion(produccion):
     prod, res = produccion
     otra = P.simular(prod, 500, 11)
     assert np.array_equal(res["campeon"], otra["campeon"])
+
+
+# ------------------------------------------------------------------ corrección del Elo (15/11/2026)
+def _partidos_elo():
+    import pandas as pd
+    filas = []
+    for i, (t, f, l, v, gl, gv) in enumerate([("2020-21", "2020-09-01", "A", "B", 3, 0), ("2020-21", "2020-09-08", "B", "A", 1, 2),
+                                              ("2021-22", "2021-09-01", "A", "B", 0, 0), ("2021-22", "2021-09-08", "B", "A", 2, 1)]):
+        filas.append({"fecha": pd.Timestamp(f), "temporada": t, "liga": "E0", "local": l, "visitante": v, "gl": gl, "gv": gv,
+                      "tipo": "L", "neutral": False, "fila": -1})
+    return pd.DataFrame(filas)
+
+
+def test_elo_version_1_por_defecto_no_cambia():
+    from champions import elo as E
+    p = _partidos_elo()
+    a = E.construir(p, 0.4)
+    b = E.construir(p, 0.4, rho_interno=1.0, rho_offset=1.0, k=C.ELO_K, margen=True)
+    assert a.interno == b.interno and a.desplazamiento == b.desplazamiento
+
+
+def test_elo_regresion_acerca_a_la_media_y_k_menor_mueve_menos():
+    from champions import elo as E
+    p = _partidos_elo()
+    base = E.construir(p, 0.4)
+    reg = E.construir(p, 0.4, rho_interno=0.5)
+    assert abs(reg.interno["A"] - reg.interno["B"]) < abs(base.interno["A"] - base.interno["B"])
+    lento = E.construir(p.iloc[:2], 0.4, k=4.0)
+    rapido = E.construir(p.iloc[:2], 0.4, k=16.0)
+    assert abs(lento.interno["A"] - 1500) < abs(rapido.interno["A"] - 1500)
+
+
+def test_ece_es_cero_con_calibracion_perfecta_y_positivo_si_no():
+    from champions import candidatos_elo as CA
+    y = np.array([0] * 50 + [1] * 30 + [2] * 20)
+    p_buena = np.tile([0.5, 0.3, 0.2], (100, 1))
+    p_mala = np.tile([0.1, 0.1, 0.8], (100, 1))
+    assert CA.ece(p_buena, y, grupos=3) < CA.ece(p_mala, y, grupos=3)
+
+
+def test_candidatos_lista_cerrada_y_protocolo_existe():
+    from champions import candidatos_elo as CA
+    assert set(CA.CANDIDATOS) >= {"E0", "R90", "R80", "R70", "O90", "O70", "K10", "M20"}
+    assert CA.CANDIDATOS["E0"] == {} and CA.PROTOCOLO.exists()

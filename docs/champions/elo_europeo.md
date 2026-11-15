@@ -51,3 +51,31 @@ Clubes en la tabla de Elo tratados como «sin liga» (solo se mueven con partido
 | Ath Madrid|ESP | 1882 | ESP | 153 |
 | roma|ITA | 1855 | ITA | 54 |
 | como|ITA | 1855 | ITA | 4 |
+
+## Corrección del Elo europeo (desviación autorizada por David el 15/11/2026)
+
+Protocolo: `docs/protocolo_elo_europeo_v2.md` (fijado antes de ejecutar; huella `c8c2bc43edb76dff`). Auditoría previa: `docs/champions/auditoria_elo.md`. Antes de decidir se vio la auditoría (top-25, desplazamientos, comparación con el rating de mercado, dispersión por temporada, fiabilidad) y la pista pública de probabilidades de campeón, que no se usó como objetivo ni en ningún criterio; no se había visto ningún resultado de los candidatos.
+
+### Selección 2009-10 a 2022-23 (log loss medio de los partidos de Champions, walk-forward)
+
+| candidato | cambio | ancla 0,2 | ancla 0,4 | ancla 0,7 | mejor ancla |
+|---|---|---|---|---|---|
+| E0 | ninguno (Elo vigente) | 0,9359 | 0,9325 | 0,9325 | 0,4 |
+| R90 | rho_interno = 0.9 | 0,9360 | 0,9332 | 0,9337 | 0,4 |
+| R80 | rho_interno = 0.8 | 0,9372 | 0,9349 | 0,9358 | 0,4 |
+| R70 | rho_interno = 0.7 | 0,9387 | 0,9367 | 0,9378 | 0,4 |
+| O90 | rho_offset = 0.9 | 0,9407 | 0,9365 | 0,9354 | 0,7 |
+| O70 | rho_offset = 0.7 | 0,9470 | 0,9434 | 0,9414 | 0,7 |
+| K10 | k = 10.0 | 0,9372 | 0,9316 | 0,9296 | 0,7 |
+| M20 | k = 20.0, margen = False | 0,9400 | 0,9349 | 0,9336 | 0,7 |
+| COMB | k = 10.0 | 0,9372 | 0,9316 | 0,9296 | 0,7 |
+
+Ganadores por familia (los que mejoran a E0 en la selección): K: K10.
+Par elegido por la selección: **K10** con ancla 0,7.
+
+### Confirmación ciega 2023-24 a 2025-26 (una sola ejecución)
+
+Partidos: 503. Log loss del Elo vigente (E0, ancla 0,4): 0,9210; del candidato: 0,9189. Δ medio = -0,0021; IC95 % (bootstrap emparejado de bloques temporada-fecha, 10000 remuestreos) [-0,0064, 0,0020]; mejora en 3/3 temporadas (2023-24: -0,0008, 2024-25: -0,0033, 2025-26: -0,0017). Error de calibración esperado (10 grupos): E0 0,0267, candidato 0,0281. Con solo 3 temporadas un IC95 % por temporada no tiene potencia; se usa el de bloques.
+
+**Resultado según el criterio del protocolo: adopción «ninguna».**
+

@@ -1,0 +1,255 @@
+{
+ "huella_protocolo": "c8c2bc43edb76dff",
+ "periodo": [
+  "2009-10",
+  "2022-23"
+ ],
+ "candidatos": {
+  "E0": {
+   "parametros": {},
+   "anclas": {
+    "0.2": {
+     "logloss": 0.9359446577764174,
+     "delta_vs_frecuencias": -0.11548308967205563,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    },
+    "0.4": {
+     "logloss": 0.932459341808989,
+     "delta_vs_frecuencias": -0.11896840563948409,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    },
+    "0.7": {
+     "logloss": 0.9324823498876392,
+     "delta_vs_frecuencias": -0.11894539756083389,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    }
+   }
+  },
+  "R90": {
+   "parametros": {
+    "rho_interno": 0.9
+   },
+   "anclas": {
+    "0.2": {
+     "logloss": 0.936029934666036,
+     "delta_vs_frecuencias": -0.11539781278243702,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    },
+    "0.4": {
+     "logloss": 0.9331825679821538,
+     "delta_vs_frecuencias": -0.11824517946631932,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    },
+    "0.7": {
+     "logloss": 0.9337415510946674,
+     "delta_vs_frecuencias": -0.1176861963538059,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    }
+   }
+  },
+  "R80": {
+   "parametros": {
+    "rho_interno": 0.8
+   },
+   "anclas": {
+    "0.2": {
+     "logloss": 0.9372283332773773,
+     "delta_vs_frecuencias": -0.11419941417109579,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    },
+    "0.4": {
+     "logloss": 0.9348501227466791,
+     "delta_vs_frecuencias": -0.116577624701794,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    },
+    "0.7": {
+     "logloss": 0.9357533734090351,
+     "delta_vs_frecuencias": -0.11567437403943807,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    }
+   }
+  },
+  "R70": {
+   "parametros": {
+    "rho_interno": 0.7
+   },
+   "anclas": {
+    "0.2": {
+     "logloss": 0.9386604926980225,
+     "delta_vs_frecuencias": -0.11276725475045069,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    },
+    "0.4": {
+     "logloss": 0.9366765844805041,
+     "delta_vs_frecuencias": -0.1147511629679691,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    },
+    "0.7": {
+     "logloss": 0.9378291590212283,
+     "delta_vs_frecuencias": -0.1135985884272448,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    }
+   }
+  },
+  "O90": {
+   "parametros": {
+    "rho_offset": 0.9
+   },
+   "anclas": {
+    "0.2": {
+     "logloss": 0.9407270616152653,
+     "delta_vs_frecuencias": -0.11070068583320788,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    },
+    "0.4": {
+     "logloss": 0.9365456805667074,
+     "delta_vs_frecuencias": -0.11488206688176568,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    },
+    "0.7": {
+     "logloss": 0.935446867182491,
+     "delta_vs_frecuencias": -0.115980880265982,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    }
+   }
+  },
+  "O70": {
+   "parametros": {
+    "rho_offset": 0.7
+   },
+   "anclas": {
+    "0.2": {
+     "logloss": 0.9469580624779721,
+     "delta_vs_frecuencias": -0.10446968497050113,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    },
+    "0.4": {
+     "logloss": 0.9433876990545168,
+     "delta_vs_frecuencias": -0.10804004839395624,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    },
+    "0.7": {
+     "logloss": 0.9414379343682621,
+     "delta_vs_frecuencias": -0.10998981308021119,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    }
+   }
+  },
+  "K10": {
+   "parametros": {
+    "k": 10.0
+   },
+   "anclas": {
+    "0.2": {
+     "logloss": 0.9371599612788443,
+     "delta_vs_frecuencias": -0.11426778616962875,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    },
+    "0.4": {
+     "logloss": 0.9315553596614352,
+     "delta_vs_frecuencias": -0.11987238778703803,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    },
+    "0.7": {
+     "logloss": 0.9295524650611118,
+     "delta_vs_frecuencias": -0.12187528238736137,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    }
+   }
+  },
+  "M20": {
+   "parametros": {
+    "k": 20.0,
+    "margen": false
+   },
+   "anclas": {
+    "0.2": {
+     "logloss": 0.9400402951345123,
+     "delta_vs_frecuencias": -0.11138745231396097,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    },
+    "0.4": {
+     "logloss": 0.9349484524753784,
+     "delta_vs_frecuencias": -0.11647929497309475,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    },
+    "0.7": {
+     "logloss": 0.9336013911596034,
+     "delta_vs_frecuencias": -0.11782635628886977,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    }
+   }
+  },
+  "COMB": {
+   "parametros": {
+    "k": 10.0
+   },
+   "anclas": {
+    "0.2": {
+     "logloss": 0.9371599612788443,
+     "delta_vs_frecuencias": -0.11426778616962875,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    },
+    "0.4": {
+     "logloss": 0.9315553596614352,
+     "delta_vs_frecuencias": -0.11987238778703803,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    },
+    "0.7": {
+     "logloss": 0.9295524650611118,
+     "delta_vs_frecuencias": -0.12187528238736137,
+     "n": 1744,
+     "temporadas_mejor_que_frecuencias": 14
+    }
+   }
+  }
+ },
+ "mejor_ancla": {
+  "E0": "0.4",
+  "R90": "0.4",
+  "R80": "0.4",
+  "R70": "0.4",
+  "O90": "0.7",
+  "O70": "0.7",
+  "K10": "0.7",
+  "M20": "0.7",
+  "COMB": "0.7"
+ },
+ "referencia_e0_mejor_ancla": "0.4",
+ "ganadores_por_familia": {
+  "K": "K10"
+ },
+ "elegido": {
+  "candidato": "K10",
+  "ancla": 0.7,
+  "parametros": {
+   "k": 10.0
+  }
+ }
+}

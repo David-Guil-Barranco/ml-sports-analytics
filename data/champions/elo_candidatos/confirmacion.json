@@ -1,0 +1,35 @@
+{
+ "huella_protocolo": "c8c2bc43edb76dff",
+ "periodo": [
+  "2023-24",
+  "2025-26"
+ ],
+ "elegido": {
+  "candidato": "K10",
+  "ancla": 0.7,
+  "parametros": {
+   "k": 10.0
+  }
+ },
+ "referencia": {
+  "candidato": "E0",
+  "ancla": 0.4
+ },
+ "n": 503,
+ "logloss_referencia": 0.9209988171234758,
+ "logloss_candidato": 0.9189082210629167,
+ "delta_medio": -0.0020905960605590137,
+ "ic95": [
+  -0.006363381528155811,
+  0.0019992141832091306
+ ],
+ "delta_por_temporada": {
+  "2023-24": -0.0007560337540694757,
+  "2024-25": -0.003317170513208516,
+  "2025-26": -0.0017466686360110575
+ },
+ "temporadas_mejor": 3,
+ "ece_referencia": 0.026723229302471018,
+ "ece_candidato": 0.028111855554321507,
+ "adopcion": "ninguna"
+}

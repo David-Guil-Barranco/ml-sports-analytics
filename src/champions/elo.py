@@ -67,11 +67,39 @@ def _alta(est: Estado, club: str, liga: str | None, temporada: str, inicio: int)
     est.liga[club], est.interno[club] = liga, nuevo
 
 
-def construir(partidos: pd.DataFrame, ancla: float, hasta: pd.Timestamp | None = None, liga_de_club: dict | None = None) -> Estado:
+def regresar_temporada(est: Estado, temporada: str, rho_interno: float, rho_offset: float) -> None:
+    """Regresión a la media al empezar una temporada nueva (desviación autorizada 15/11/2026, versión 2 del Elo europeo).
+
+    - Elo interno de cada club con partidos de liga en la temporada anterior: se acerca a la media interna de su liga
+      (interno <- media + rho_interno * (interno - media)); los clubes «sin liga» (OTRA) se acercan al nivel inicial.
+    - Desplazamiento de cada liga: se acerca a la media de los desplazamientos de las ligas con liga propia
+      (OTRA, a su valor inicial). Con rho = 1 no hace nada (versión 1).
+    """
+    y = _temp_num(temporada)
+    if rho_interno != 1.0:
+        medias = {l: _media_liga(est, l, temporada) for l in set(PAIS_DE_LIGA.values())}
+        for c in list(est.interno):
+            l = est.liga[c]
+            if l == OTRA:
+                est.interno[c] = C.ELO_INICIAL + rho_interno * (est.interno[c] - C.ELO_INICIAL)
+            elif est.ultima_temp.get(c, -1) >= y - 1 and medias.get(l) is not None:
+                est.interno[c] = medias[l] + rho_interno * (est.interno[c] - medias[l])
+    if rho_offset != 1.0:
+        propios = [l for l in est.desplazamiento if l != OTRA]
+        m = float(np.mean([est.desplazamiento[l] for l in propios]))
+        for l in propios:
+            est.desplazamiento[l] = m + rho_offset * (est.desplazamiento[l] - m)
+        est.desplazamiento[OTRA] = -C.ELO_OFS_SIN_LIGA + rho_offset * (est.desplazamiento[OTRA] + C.ELO_OFS_SIN_LIGA)
+
+
+def construir(partidos: pd.DataFrame, ancla: float, hasta: pd.Timestamp | None = None, liga_de_club: dict | None = None,
+              k: float | None = None, rho_interno: float = 1.0, rho_offset: float = 1.0, margen: bool = True) -> Estado:
     """Recorre cronológicamente `partidos` (columnas fecha, temporada, tipo 'L'/'C', liga, local, visitante, gl, gv, neutral, fila).
 
     `hasta`: solo se usan los partidos con fecha < hasta (estado «a una fecha de corte»).
     `liga_de_club`: club -> país de su liga (para dar de alta clubes que aparecen antes en la Champions que en su liga).
+    Versión 1 (por defecto): k = C.ELO_K, sin regresión entre temporadas, con multiplicador de margen. Versión 2 y candidatos:
+    `k`, `rho_interno`, `rho_offset` (regresión a la media al empezar cada temporada, `regresar_temporada`) y `margen` (False = sin multiplicador).
     """
     est = Estado(ancla=ancla)
     est.desplazamiento = {p: 0.0 for p in set(PAIS_DE_LIGA.values())}
@@ -80,9 +108,14 @@ def construir(partidos: pd.DataFrame, ancla: float, hasta: pd.Timestamp | None =
     df = partidos if hasta is None else partidos[partidos.fecha < hasta]
     df = df.sort_values(["fecha", "tipo"], kind="stable")
     inicio = _temp_num(df.temporada.iloc[0]) if len(df) else 2008
-    K, HFA = C.ELO_K, C.ELO_HFA
+    K, HFA = (C.ELO_K if k is None else k), C.ELO_HFA
+    temp_vista = None
     for fecha, g in df.groupby("fecha", sort=True):
         cola = []
+        tg = g.temporada.max()
+        if temp_vista is not None and tg > temp_vista and (rho_interno != 1.0 or rho_offset != 1.0):
+            regresar_temporada(est, tg, rho_interno, rho_offset)
+        temp_vista = tg if temp_vista is None or tg > temp_vista else temp_vista
         for r in g.itertuples(index=False):
             if r.tipo == "L":
                 pais = PAIS_DE_LIGA[r.liga]
@@ -103,7 +136,7 @@ def construir(partidos: pd.DataFrame, ancla: float, hasta: pd.Timestamp | None =
         for r, diff in cola:
             exp = 1.0 / (1.0 + 10 ** (-diff / 400.0))
             act = 1.0 if r.gl > r.gv else 0.5 if r.gl == r.gv else 0.0
-            ch = K * (math.log(abs(r.gl - r.gv) + 1) + 1) * (act - exp)
+            ch = K * ((math.log(abs(r.gl - r.gv) + 1) + 1) if margen else 1.0) * (act - exp)
             est.interno[r.local] += ch
             est.interno[r.visitante] -= ch
             if r.tipo == "C":
