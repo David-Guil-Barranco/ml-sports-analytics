@@ -39,6 +39,12 @@ def main(argv=None) -> int:
         print(f"{d}: {meta['jugados']} jugados, {meta['pendientes']} pendientes, fuentes de p {meta['fuentes_p']}, {meta['segundos']} s")
         for av in meta["avisos"]:
             print("  AVISO:", av)
+    if not a.sin_excel:
+        try:
+            excel.comprobar_nombres(res_div)
+        except ValueError as e:
+            print(f"ERROR: {e}", file=sys.stderr)
+            return 1
     doc = salida.escribir_json(res_div, a.sims)
     salida.escribir_meta(metas, a.semilla, a.sims, {"modelo": "v4/v2", "recursivo": a.recursivo, "validacion": excel._estado_validacion()})
     print("Escrito", config.JSON_SALIDA, "y", config.META_SALIDA)

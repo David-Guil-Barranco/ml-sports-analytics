@@ -57,6 +57,7 @@ def construir(con, division: str, con_playoff: bool = True) -> tuple[Liga, dict]
         pp[["p1", "pX", "p2"]] = pv2_all[["p1", "pX", "p2"]].to_numpy()
         pares_p = pp
     liga = Liga(division, equipos, jug[["local_id", "visitante_id", "gl", "gv"]], pend, rho_division(division), pares_p)
+    liga.jug_info = jug   # solo presentación (fecha, jornada) para el Excel; no interviene en la simulación
     if len(jug):
         dias = (pd.Timestamp.now().normalize() - pd.Timestamp(jug.fecha.max())).days
         if dias > 7:

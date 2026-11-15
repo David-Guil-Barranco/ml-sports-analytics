@@ -217,7 +217,7 @@ def test_json_cumple_el_contrato(tmp_path):
 def test_json_conserva_la_otra_division(tmp_path):
     ruta = tmp_path / "s.json"
     l1 = _liga(n=20, jugadas=0.5, seed=1)
-    salida.escribir_json({"SP1": (l1, l1.simular(200, 1))}, 200, ruta=ruta)
+    salida.escribir_json({"SP1": (l1, l1.simular(3000, 1))}, 200, ruta=ruta)
     l2 = _liga(n=22, jugadas=0.5, seed=2, division="SP2")
     doc = salida.escribir_json({"SP2": (l2, l2.simular(200, 2))}, 200, ruta=ruta)
     assert [d["codigo"] for d in doc["divisiones"]] == ["SP1", "SP2"]
@@ -247,3 +247,43 @@ def test_falta_la_bd_da_un_mensaje_claro(tmp_path):
     from simulador import datos
     with pytest.raises(FileNotFoundError, match="No existe la base de datos"):
         datos.conectar(tmp_path / "no_existe.sqlite")
+
+
+# ------------------------------------------------------------------ Excel
+def test_excel_tiene_las_hojas_esperadas_y_nombres_completos(tmp_path):
+    import openpyxl
+    from simulador import excel
+    claves = ["Ath Madrid", "Ath Bilbao", "Espanol", "Sp Gijon", "La Coruna", "Vallecano", "Sociedad", "Celta"]
+
+    def liga_con(division, nombres):
+        l = _liga(n=len(nombres), division=division, con_pares=(division == "SP2"))
+        ren = dict(zip(l.equipos, nombres))
+        pend = l.pend.assign(local_id=l.pend.local_id.map(ren), visitante_id=l.pend.visitante_id.map(ren))
+        jug = l.jug.assign(local_id=l.jug.local_id.map(ren), visitante_id=l.jug.visitante_id.map(ren))
+        pp = None if l.pares_p is None else l.pares_p.assign(local_id=l.pares_p.local_id.map(ren), visitante_id=l.pares_p.visitante_id.map(ren))
+        return Liga(division, nombres, jug, pend, -0.03, pp)
+
+    l1 = liga_con("SP1", claves)
+    divs = {"SP1": (l1, l1.simular(3000, 1))}
+    ruta = excel.construir(divs, {"SP1": {"avisos": []}}, 3000, 1, tmp_path / "t.xlsx")
+    wb = openpyxl.load_workbook(ruta)
+    for h in ("Resumen Primera", "Posiciones", "Partidos clave", "Calendario", "Equipo", "Ayuda"):
+        assert h in wb.sheetnames
+    textos = {c.value for row in wb["Resumen Primera"].iter_rows() for c in row if isinstance(c.value, str)}
+    assert "Atlético de Madrid" in textos and "RCD Espanyol" in textos and "Ath Madrid" not in textos
+
+
+def test_excel_falla_con_aviso_si_falta_un_nombre(tmp_path):
+    from simulador import excel
+    l = _liga(n=4)
+    with pytest.raises(ValueError, match="nombres_equipos.json"):
+        excel.construir({"SP1": (l, l.simular(100, 1))}, {}, 100, 1, tmp_path / "t.xlsx")
+
+
+def test_diccionario_de_nombres_cubre_los_equipos_de_la_bd():
+    from simulador import datos, excel
+    if not RUTA_BD.exists():
+        pytest.skip("falta la BD")
+    con = datos.conectar()
+    claves = {r[0] for r in con.execute("SELECT local_id FROM partidos WHERE temporada='2026-27' AND competicion_id IN ('SP1','SP2')")}
+    assert claves and all(c in excel._diccionario() for c in claves)
