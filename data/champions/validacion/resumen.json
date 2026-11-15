@@ -1,0 +1,44 @@
+{
+ "n_equipos_temporada": 72,
+ "n_sims": 10000,
+ "ancla": 0.4,
+ "eventos": {
+  "top8": {
+   "brier_sim": 0.11674125342592594,
+   "brier_ref_elo": 0.17592592592592593,
+   "brier_ref_unif": 0.17283950617283955,
+   "ic_vs_elo": [
+    -0.09456832774768519,
+    -0.026987980734953704
+   ],
+   "ic_vs_unif": [
+    -0.1081051017650463,
+    -0.005508229690586411
+   ],
+   "n": 216
+  },
+  "octavos": {
+   "brier_sim": 0.15143007425925925,
+   "brier_ref_elo": 0.21296296296296297,
+   "brier_ref_unif": 0.2469135802469136,
+   "ic_vs_elo": [
+    -0.10593226218634258,
+    -0.021091837442129623
+   ],
+   "ic_vs_unif": [
+    -0.14839387751774694,
+    -0.03916677105092592
+   ],
+   "n": 216
+  },
+  "campeon": {
+   "brier_sim": 0.045592142345679015,
+   "brier_ref_elo": 0.08024691358024691,
+   "brier_ref_unif": 0.04282407407407408,
+   "n": 324
+  }
+ },
+ "no_validado": false,
+ "veredicto": "publicable (no es peor que ambas referencias en el Brier de top 8)",
+ "texto_estado": "Validación retrospectiva (2024/25 y 2025/26, 72 equipos-temporada, potencia muy baja): publicable (no es peor que ambas referencias en el Brier de top 8). Brier de top 8 en C1-C3: simulador 0,1167, Elo sin simulación 0,1759, uniforme 0,1728."
+}

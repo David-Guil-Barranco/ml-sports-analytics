@@ -165,6 +165,21 @@ def paso_simulador(raiz: Path, sims: int, hoy: dt.date, run=ejecutar) -> tuple[s
     raise ErrorPaso(f"Paso 3 (simulador) falló (código {codigo}). Revisa el log.")
 
 
+def paso_champions(raiz: Path, sims: int, sin_red: bool, run=ejecutar) -> tuple[str, list[str]]:
+    """Paso opcional: simulador de la Champions. Nunca lanza: si falla devuelve un aviso y el flujo continúa."""
+    cmd = [python_venv(raiz), "-m", "champions", "--sims", str(sims)] + (["--sin-red"] if sin_red else [])
+    try:
+        codigo = run(cmd, raiz, {"PYTHONPATH": str(raiz / "src")})
+    except Exception as e:  # noqa: BLE001 - un fallo de la Champions no debe parar el resto
+        codigo = f"excepción: {e}"
+    if codigo == 0:
+        return "Simulación de la Champions terminada (JSON y Excel)", []
+    aviso = (f"El simulador de la Champions falló (código {codigo}); el resto de la actualización sigue válida. "
+             "Ejecuta `python -m champions` para ver el error.")
+    log.warning(aviso)
+    return "Champions: FALLO (aviso, no detiene la actualización)", [aviso]
+
+
 # ------------------------------------------------------------------ resumen
 def _prob_zona(eq: dict, zonas: list[dict], zid: str, defecto: tuple[int, int]) -> float:
     desde, hasta = defecto
@@ -258,6 +273,7 @@ def main(argv=None, raiz: Path = RAIZ, descargar=None, run=ejecutar, ahora: dt.d
     ap.add_argument("--sin-red", action="store_true", help="no descarga nada; solo recrea la BD y simula")
     ap.add_argument("--sims", type=int, default=SIMS_DEFECTO)
     ap.add_argument("--solo-simulador", action="store_true", help="omite descarga y BD")
+    ap.add_argument("--sin-champions", action="store_true", help="omite el simulador de la Champions (paso opcional)")
     ap.add_argument("--refrescar-calendario", action="store_true", help="vuelve a descargar el calendario (usa red)")
     a = ap.parse_args(argv)
     ahora = ahora or dt.datetime.now()
@@ -304,6 +320,12 @@ def main(argv=None, raiz: Path = RAIZ, descargar=None, run=ejecutar, ahora: dt.d
             raise
         avisos += av
         hecho("3. Simulador", detalle)
+        if a.sin_champions:
+            hecho("4. Champions", "omitido (--sin-champions)")
+        else:
+            detalle, av = paso_champions(raiz, a.sims, a.sin_red, run)
+            avisos += av
+            hecho("4. Champions", detalle, not av)
     except ErrorPaso as e:
         error = str(e)
         log.error("ERROR: %s", error)

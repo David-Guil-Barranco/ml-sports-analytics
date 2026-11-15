@@ -70,7 +70,8 @@ def test_orden_de_pasos_y_resumen(raiz):
     r = Runner(raiz, nuevo=doc(0.5, 0.5))
     assert lanzar(raiz, r) == 0
     assert r.llamadas == ["cargar.py --sin-informe", "cargar_champions.py --sin-informe",
-                          "cargar_calendario.py --sin-informe", "-m simulador --liga todas --sims 10000"]
+                          "cargar_calendario.py --sin-informe", "-m simulador --liga todas --sims 10000",
+                          "-m champions --sims 10000 --sin-red"]
     res = leer(raiz)
     assert res["estado"] == "ok" and res["divisiones"]["SP1"]["partidos_nuevos"] == 2
     assert res["mayores_cambios"]["titulo"][0]["cambio"] == pytest.approx(-0.4)
@@ -108,7 +109,7 @@ def test_fallo_en_bd_restaura_copia_y_no_simula(raiz):
 def test_solo_simulador_omite_descarga_y_bd(raiz):
     r = Runner(raiz, nuevo=doc(0.5, 0.5))
     assert lanzar(raiz, r, ("--solo-simulador", "--sims", "500")) == 0
-    assert r.llamadas == ["-m simulador --liga todas --sims 500"]
+    assert r.llamadas == ["-m simulador --liga todas --sims 500", "-m champions --sims 500"]
 
 
 def test_excel_abierto_guarda_con_fecha(raiz):
@@ -124,3 +125,17 @@ def test_fallo_real_del_simulador_es_error(raiz):
 def test_mayores_cambios_ordena_por_valor_absoluto():
     c = au.mayores_cambios(doc(0.9, 0.1), doc(0.85, 0.4), n=1)
     assert c["titulo"][0]["equipo"] == "B"
+
+
+def test_fallo_de_champions_no_detiene_el_resto(raiz):
+    r = Runner(raiz, falla="champions", nuevo=doc(0.5, 0.5))
+    assert lanzar(raiz, r, ("--solo-simulador",)) == 0
+    res = leer(raiz)
+    assert res["estado"] == "ok" and any("Champions" in a for a in res["avisos"])
+    assert any(not p["ok"] and p["paso"].startswith("4.") for p in res["pasos"])
+
+
+def test_sin_champions_lo_omite(raiz):
+    r = Runner(raiz, nuevo=doc(0.5, 0.5))
+    assert lanzar(raiz, r, ("--solo-simulador", "--sin-champions")) == 0
+    assert not any("champions" in c for c in r.llamadas)

@@ -1,0 +1,171 @@
+{
+ "_descripcion": "Alias de clubes de la Champions 2026/27 (revisable a mano). `wikipedia`: destino del enlace de Wikipedia en inglés -> clave de champions_clubes (nombre normalizado|país). `clubes_nuevos`: clubes sin partidos europeos en la BD (se crean con esa clave, nombre y país). `football_data`: por liga, nombre de Football-Data -> clave de champions_clubes; un club de liga que no está aquí nunca ha jugado la Champions (2008/09-2026/27) y se identifica como «liga:Nombre». Las claves españolas (Real Madrid|ESP...) salen de la BD.",
+ "wikipedia": {
+  "Paris Saint-Germain FC": "paris saint germain|FRA",
+  "FC Bayern Munich": "bayern munchen|GER",
+  "Real Madrid CF": "Real Madrid|ESP",
+  "Liverpool F.C.": "liverpool|ENG",
+  "Inter Milan": "inter|ITA",
+  "Manchester City F.C.": "manchester city|ENG",
+  "Arsenal F.C.": "arsenal|ENG",
+  "FC Barcelona": "Barcelona|ESP",
+  "Atlético Madrid": "Ath Madrid|ESP",
+  "Borussia Dortmund": "borussia dortmund|GER",
+  "AS Roma": "roma|ITA",
+  "Sporting CP": "sporting cp|POR",
+  "Aston Villa F.C.": "aston villa|ENG",
+  "FC Porto": "porto|POR",
+  "Manchester United F.C.": "manchester united|ENG",
+  "Club Brugge KV": "brugge|BEL",
+  "Real Betis": "Betis|ESP",
+  "PSV Eindhoven": "psv|NED",
+  "Feyenoord": "feyenoord|NED",
+  "Lille OSC": "lille osc|FRA",
+  "FK Bodø/Glimt": "bodo glimt|NOR",
+  "SSC Napoli": "napoli|ITA",
+  "RB Leipzig": "rb leipzig|GER",
+  "Villarreal CF": "Villarreal|ESP",
+  "Fenerbahçe S.K. (football)": "fenerbahce|TUR",
+  "FC Shakhtar Donetsk": "shakhtar donetsk|UKR",
+  "Galatasaray S.K. (football)": "galatasaray|TUR",
+  "SK Slavia Prague": "slavia praha|CZE",
+  "ŠK Slovan Bratislava": "slovan bratislava|SVK",
+  "VfB Stuttgart": "vfb stuttgart|GER",
+  "AEK Athens F.C.": "aek athen|GRE",
+  "LASK": "lask|AUT",
+  "Como 1907": "como|ITA",
+  "RC Lens": "lens|FRA",
+  "Viking FK": "viking|NOR",
+  "Sabah FK (Azerbaijan)": "sabah|AZE"
+ },
+ "clubes_nuevos": {
+  "como|ITA": {
+   "nombre": "Como",
+   "pais": "ITA"
+  },
+  "lask|AUT": {
+   "nombre": "LASK",
+   "pais": "AUT"
+  },
+  "sabah|AZE": {
+   "nombre": "Sabah",
+   "pais": "AZE"
+  }
+ },
+ "football_data": {
+  "E0": {
+   "Arsenal": "arsenal|ENG",
+   "Aston Villa": "aston villa|ENG",
+   "Blackburn": "blackburn rovers|ENG",
+   "Chelsea": "chelsea|ENG",
+   "Everton": "everton|ENG",
+   "Leeds": "leeds united|ENG",
+   "Leicester": "leicester city|ENG",
+   "Liverpool": "liverpool|ENG",
+   "Man City": "manchester city|ENG",
+   "Man United": "manchester united|ENG",
+   "Newcastle": "newcastle united|ENG",
+   "Tottenham": "tottenham hotspur|ENG"
+  },
+  "D1": {
+   "Bayern Munich": "bayern munchen|GER",
+   "Dortmund": "borussia dortmund|GER",
+   "Ein Frankfurt": "eintracht frankfurt|GER",
+   "Hoffenheim": "1899 hoffenheim|GER",
+   "RB Leipzig": "rb leipzig|GER",
+   "Schalke 04": "schalke 04|GER",
+   "Stuttgart": "vfb stuttgart|GER",
+   "Union Berlin": "1 fc union berlin|GER",
+   "Werder Bremen": "werder bremen|GER",
+   "Wolfsburg": "vfl wolfsburg|GER",
+   "Leverkusen": "bayer 04 leverkusen|GER",
+   "M'gladbach": "borussia monchengladbach|GER",
+   "Kaiserslautern": "1 fc kaiserslautern|GER",
+   "Hamburg": "hamburger|GER",
+   "Hertha": "hertha bsc|GER"
+  },
+  "I1": {
+   "Atalanta": "atalanta|ITA",
+   "Fiorentina": "acf fiorentina|ITA",
+   "Inter": "inter|ITA",
+   "Juventus": "juventus|ITA",
+   "Lazio": "ss lazio|ITA",
+   "Milan": "milan|ITA",
+   "Napoli": "napoli|ITA",
+   "Roma": "roma|ITA",
+   "Sampdoria": "uc sampdoria|ITA",
+   "Udinese": "udinese|ITA",
+   "Bologna": "bologna fc 1909|ITA",
+   "Chievo": "chievo verona|ITA",
+   "Parma": "parma|ITA",
+   "Como": "como|ITA"
+  },
+  "F1": {
+   "Auxerre": "aj auxerre|FRA",
+   "Lens": "lens|FRA",
+   "Monaco": "monaco|FRA",
+   "Montpellier": "montpellier hsc|FRA",
+   "Bordeaux": "girondins bordeaux|FRA",
+   "Lille": "lille osc|FRA",
+   "Lyon": "olympique lyonnais|FRA",
+   "Marseille": "olympique de marseille|FRA",
+   "Nice": "ogc nice|FRA",
+   "Paris SG": "paris saint germain|FRA",
+   "Brest": "stade brestois 29|FRA",
+   "Rennes": "stade rennais|FRA",
+   "Metz": "metz|FRA",
+   "Nantes": "nantes|FRA",
+   "Toulouse": "toulouse|FRA"
+  },
+  "P1": {
+   "Benfica": "sl benfica|POR",
+   "Pacos Ferreira": "pacos de ferreira|POR",
+   "Porto": "porto|POR",
+   "Boavista": "boavista|POR",
+   "Sp Braga": "sporting braga|POR",
+   "Sp Lisbon": "sporting cp|POR",
+   "Guimaraes": "vitoria guimaraes|POR"
+  },
+  "N1": {
+   "AZ Alkmaar": "az alkmaar|NED",
+   "Ajax": "ajax|NED",
+   "Feyenoord": "feyenoord|NED",
+   "Twente": "twente|NED",
+   "PSV Eindhoven": "psv|NED",
+   "Heerenveen": "heerenveen|NED",
+   "Willem II": "willem ii tilburg|NED"
+  },
+  "B1": {
+   "Anderlecht": "rsc anderlecht|BEL",
+   "Club Brugge": "brugge|BEL",
+   "Genk": "krc genk|BEL",
+   "Gent": "kaa gent|BEL",
+   "Antwerp": "royal antwerp|BEL",
+   "Standard": "standard liege|BEL",
+   "St. Gilloise": "union saint gilloise|BEL",
+   "Waregem": "zulte waregem|BEL",
+   "Lierse": "k lierse|BEL"
+  },
+  "SC0": {
+   "Celtic": "celtic|SCO",
+   "Motherwell": "motherwell|SCO",
+   "Rangers": "rangers|SCO",
+   "Hearts": "heart of midlothian|SCO"
+  },
+  "T1": {
+   "Besiktas": "besiktas|TUR",
+   "Bursaspor": "bursaspor|TUR",
+   "Fenerbahce": "fenerbahce|TUR",
+   "Galatasaray": "galatasaray|TUR",
+   "Sivasspor": "sivasspor|TUR",
+   "Trabzonspor": "trabzonspor|TUR",
+   "Buyuksehyr": "istanbul basaksehir|TUR"
+  },
+  "G1": {
+   "Olympiakos": "olympiacos|GRE",
+   "PAOK": "paok|GRE",
+   "Panathinaikos": "panathinaikos|GRE",
+   "AEK": "aek athen|GRE"
+  }
+ }
+}
