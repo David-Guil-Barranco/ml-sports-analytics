@@ -1,0 +1,96 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' If teams change position, see the [[#Usage]] section for how to update this template. Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question. 
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|update=complete
+|source=[http://www.laliga.es/en/laliga-123 La Liga]
+
+<!--Update team qualifications here (defined below)-->
+|result1=P |result2=P |result3=PO |result4=PO |result5=PO |result6=PO |result19=R |result20=R |result21=TD |result22=R
+
+<!--Update team results here and then (if needed positions above). Don't forget to update the date above (update parameter)-->
+|team1 =RAY|win_RAY=21|draw_RAY=13|loss_RAY=8 |gf_RAY=67|ga_RAY=48
+|team2 =HUE|win_HUE=21|draw_HUE=12|loss_HUE=9 |gf_HUE=61|ga_HUE=40
+|team3 =ZAR|win_ZAR=20|draw_ZAR=11|loss_ZAR=11|gf_ZAR=57|ga_ZAR=44
+|team4 =SPO|win_SPO=21|draw_SPO=8 |loss_SPO=13|gf_SPO=60|ga_SPO=40
+|team5 =VAD|win_VAD=19|draw_VAD=10|loss_VAD=13|gf_VAD=69|ga_VAD=55
+|team6 =NUM|win_NUM=18|draw_NUM=11|loss_NUM=13|gf_NUM=52|ga_NUM=41
+|team7 =OVI|win_OVI=18|draw_OVI=11|loss_OVI=13|gf_OVI=54|ga_OVI=48
+|team8 =OSA|win_OSA=16|draw_OSA=16|loss_OSA=10|gf_OSA=44|ga_OSA=34
+|team9 =CAD|win_CAD=16|draw_CAD=16|loss_CAD=10|gf_CAD=42|ga_CAD=29
+|team10=GRA|win_GRA=17|draw_GRA=10|loss_GRA=15|gf_GRA=55|ga_GRA=50
+|team11=TFE|win_TFE=15|draw_TFE=14|loss_TFE=13|gf_TFE=58|ga_TFE=50
+|team12=LUG|win_LUG=15|draw_LUG=10|loss_LUG=17|gf_LUG=39|ga_LUG=48
+|team13=ALC|win_ALC=12|draw_ALC=16|loss_ALC=14|gf_ALC=37|ga_ALC=42
+|team14=REU|win_REU=12|draw_REU=16|loss_REU=14|gf_REU=31|ga_REU=42
+|team15=GIM|win_GIM=15|draw_GIM=7 |loss_GIM=20|gf_GIM=44|ga_GIM=50
+|team16=COR|win_COR=15|draw_COR=6 |loss_COR=21|gf_COR=57|ga_COR=65
+|team17=ALB|win_ALB=11|draw_ALB=16|loss_ALB=15|gf_ALB=35|ga_ALB=46
+|team18=ALM|win_ALM=12|draw_ALM=12|loss_ALM=18|gf_ALM=38|ga_ALM=45
+|team19=CUL|win_CUL=11|draw_CUL=15|loss_CUL=16|gf_CUL=54|ga_CUL=67
+|team20=BAR|win_BAR=10|draw_BAR=14|loss_BAR=18|gf_BAR=46|ga_BAR=54
+|team21=LOR|win_LOR=8 |draw_LOR=9 |loss_LOR=25|gf_LOR=37|ga_LOR=68
+|team22=SAT|win_SAT=7 |draw_SAT=11|loss_SAT=24|gf_SAT=29|ga_SAT=60
+
+|hth_ZAR=Zaragoza finished ahead of Sporting Gijón on head-to-head points: Sporting Gijón 0–1 Zaragoza, Zaragoza 2–1 Sporting Gijón
+|hth_SPO=ZAR
+|hth_NUM=Numancia finished ahead of Oviedo on head-to-head goal difference: Oviedo 3–1 Numancia, Numancia 3–0 Oviedo
+|hth_OVI=NUM
+|hth_OSA=Osasuna finished ahead of Cádiz on head-to-head points: Cádiz 0–2 Osasuna, Osasuna 1–0 Cádiz
+|hth_CAD=OSA
+|hth_ALC=Alcorcón finished ahead of Reus and Gimnàstic on head-to-head points: Alcorcón 10 pts, Reus 5 pts, Gimnàstic 1 pt
+|hth_REU=ALC
+|hth_GIM=ALC
+|hth_ALM=Almería finished ahead of Cultural Leonesa on head-to head points: Cultural Leonesa 0–0 Almería, Almería 2–1 Cultural Leonesa
+|hth_CUL=ALM
+|note_LOR=Lorca were administratively relegated to the Tercera División due to financial difficulties.
+
+|status_RAY=CP
+|status_HUE=P
+|status_VAD=OP
+|status_CUL=R
+|status_BAR=R
+|status_LOR=R
+|status_SAT=R
+
+<!--Team definitions (wikilinks in table)-->
+|name_ALB = [[Albacete Balompié|Albacete]]
+|name_ALC = [[AD Alcorcón|Alcorcón]]
+|name_ALM = [[UD Almería|Almería]]
+|name_BAR = [[FC Barcelona B|Barcelona B]]
+|name_CAD = [[Cádiz CF|Cádiz]]
+|name_COR = [[Córdoba CF|Córdoba]]
+|name_CUL = [[Cultural y Deportiva Leonesa|Cultural Leonesa]]
+|name_GIM = [[Gimnàstic de Tarragona|Gimnàstic]]
+|name_GRA = [[Granada CF|Granada]]
+|name_HUE = [[SD Huesca|Huesca]]
+|name_LOR = [[Lorca FC]]
+|name_LUG = [[CD Lugo|Lugo]]
+|name_NUM = [[CD Numancia|Numancia]]
+|name_OSA = [[CA Osasuna|Osasuna]]
+|name_OVI = [[Real Oviedo|Oviedo]]
+|name_RAY = [[Rayo Vallecano|Rayo Vallecano]]
+|name_REU = [[CF Reus Deportiu|Reus]]
+|name_SAT = [[Sevilla Atlético]]
+|name_SPO = [[Sporting de Gijón|Sporting Gijón]]
+|name_TFE = [[CD Tenerife|Tenerife]]
+|name_VAD = [[Real Valladolid|Valladolid]]
+|name_ZAR = [[Real Zaragoza|Zaragoza]]
+
+<!--Status-->
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) points; 2) head-to-head points; 3) head-to-head goal difference; 4) goal difference; 5) number of goals scored<ref>{{cite news |title=Reglamento General RFEF - Artículo 201. Sistema de puntos. (page 104) |url=http://cdn1.sefutbol.com/sites/default/files/pdf/REGLAMENTO-GENERAL-2015-2016.pdf |publisher=[[Royal Spanish Football Federation|RFEF]] |date=1 May 2015 |access-date=8 April 2015}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=PQR
+|col_I=transparent |text_I={{nowrap|Ineligible for promotion and [[Copa del Rey]]}}
+|col_P=green1 |text_P=Promotion to [[2018–19 La Liga|La Liga]]
+|col_PO=yellow1 |text_PO=Qualification for [[2018 Segunda División play-offs|promotion play-offs]]
+|col_TD=plum |text_TD=Demotion to [[2018–19 Tercera División|Tercera División]]
+|col_R=red1 |text_R=Relegation to [[2018–19 Segunda División B|Segunda División B]]
+
+}}<noinclude>
+{{template reflist}}
+[[Category:Spain football league templates]]
+[[Category:Spain football standings templates]]
+</noinclude>

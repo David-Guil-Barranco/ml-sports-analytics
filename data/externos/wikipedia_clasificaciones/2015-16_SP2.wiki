@@ -1,0 +1,1460 @@
+{{Short description|85th season of the second-tier football league in Spain}}
+{{Infobox football league season
+| competition        = [[Segunda División]]
+| season             = 2015–16
+| winners            = [[Deportivo Alavés|Alavés]]
+| promoted           = [[Deportivo Alavés|Alavés]]<br>[[CD Leganés|Leganés]]<br/>[[CA Osasuna|Osasuna]]
+| relegated          = [[SD Ponferradina|Ponferradina]]<br>[[UE Llagostera|Llagostera]]<br>[[Albacete Balompié|Albacete]]<br>[[Athletic Bilbao B|Bilbao Athletic]]
+| league topscorer   = [[Sergio León]] (22 goals)
+| best goalkeeper    = [[Isaac Becerra]]<ref>{{cite web|url=http://www.laliga.es/noticias/isaac-becerra-mejor-portero-de-laliga-1l2l3-2015-16|title=Isaac Becerra, 'Mejor Portero de LaLiga 1l2l3 2015/16'|publisher=LaLiga.es|date=24 October 2016|access-date=26 October 2016|language=es}}</ref>
+| biggest home win   = [[AD Alcorcón|Alcorcón]] 6–1 [[UE Llagostera|Llagostera]]<br/>(24 October 2015)
+| biggest away win   = [[Real Oviedo|Oviedo]] 0–5 [[CA Osasuna|Osasuna]]<br/>(4 June 2016)
+| highest scoring    = [[CD Numancia|Numancia]] 6–3 [[CD Tenerife|Tenerife]]<br/>(23 August 2015)
+| matches            = 429
+| total goals        = 960
+| longest wins       = 
+| longest unbeaten   = 
+| longest winless    = 
+| longest losses     = 
+| highest attendance = 23,765<br/>[[Real Zaragoza|Zaragoza]] 0–1 [[Gimnàstic de Tarragona|Gimnàstic]]<br/>(22 May 2016)
+| lowest attendance  = 705<br/>[[UE Llagostera|Llagostera]] 0–0 [[CD Mirandés|Mirandés]]<br/>(20 December 2015)
+| average attendance = 7,528
+| prevseason         = [[2014–15 Segunda División|2014–15]]
+| nextseason         = [[2016–17 Segunda División|2016–17]]
+}}
+
+The '''2015–16 [[Segunda División]]''' season, also known as '''Liga Adelante''' for sponsorship reasons,<ref>{{cite news |title=BBVA seguirá patrocinando la Liga por 23,5 millones al año |trans-title=BBVA will continue sponsoring La Liga for €23,5M per year |url=http://cincodias.com/cincodias/2013/06/11/empresas/1370968618_930668.html |publisher=[[:es:Cinco Días|Cinco Días]] |date=11 June 2013 |access-date=1 July 2013}}</ref> was the 85th since its establishment.
+
+==Teams==
+
+===Promotion and relegation (pre-season)===
+A total of 22 teams contested the league, including 15 sides from the [[2014–15 Segunda División|2014–15 season]], four promoted from the [[2014–15 Segunda División B]] and three relegated from the [[2014–15 La Liga]].
+
+;Relegated from [[2014–15 La Liga]]:
+
+*[[Elche CF|Elche]] (administrative relegation)
+*[[UD Almería|Almería]]
+*[[Córdoba CF|Córdoba]]
+
+;Promoted from [[2014–15 Segunda División B]]:
+
+*[[Real Oviedo|Oviedo]]
+*[[Gimnàstic de Tarragona|Gimnàstic]]
+*[[Athletic Bilbao B|Bilbao Athletic]]
+*[[SD Huesca|Huesca]]
+
+===Stadia and locations===
+{{unreferenced section|date=March 2015}}
+{{Location map+ |Spain |width=450 |float=right |caption=Location of teams in '''2015–16 Segunda División''' |places=
+{{Location map~ |Spain |lat=42.857999 |long=-2.671001 |label=<small>[[Deportivo Alavés|Alavés]]</small> |position=top}}
+{{Location map~ |Spain |lat=38.981136 |long=-1.852131 |label=<small>[[Albacete Balompié|Albacete]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=40.338847 |long=-3.840475 |label=<small>[[AD Alcorcón|Alcorcón]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=36.840028 |long=-2.435436 |label=<small>[[UD Almería|Almería]]</small> |position=top}}
+{{Location map~ |Spain |lat=43.256944 |long=-2.923611 |label=<small>[[Athletic Bilbao B|Bilbao Athletic]]</small> |position=top}}
+{{Location map~ |Spain |lat=37.872219 |long=-4.764550 |label=<small>[[Córdoba CF|Córdoba]]</small> |position=top}}
+{{Location map~ |Spain |lat=38.267111 |long=-0.663272 |label=<small>[[Elche CF|Elche]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=41.127039 |long= 1.2728472|label=<small>[[Gimnàstic de Tarragona|Gimnàstic]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=41.961197 |long=2.8284917 |label=<small>[[Girona FC|Girona]]</small> |position=left}}
+{{Location map~ |Spain |lat=42.131845 |long=-0.4078058 |label=<small>[[SD Huesca|Huesca]]</small> |position=right}}
+{{Location map~ |Spain |lat=40.328056 |long=-3.764444 |label=<small>[[CD Leganés|Leganés]]</small> |position=right}}
+{{Location map~ |Spain |lat=41.820514 |long= 2.8969139|label=<small>[[UE Llagostera|Llagostera]]</small> |position=right}}
+{{Location map~ |Spain |lat=43.016667 |long=-7.55000  |label=<small>[[CD Lugo|Lugo]]</small> |position=left}}
+{{Location map~ |Spain |lat=39.589936 |long=2.6300778 |label=<small>[[RCD Mallorca|Mallorca]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=42.680817 |long=-2.935411 |label=<small>[[CD Mirandés|Mirandés]]</small> |position=left}}
+{{Location map~ |Spain |lat=41.754619 |long=-2.467950 |label=<small>[[CD Numancia|Numancia]]</small> |position=left}}
+{{Location map~ |Spain |lat=43.360783 |long=-5.870222 |label=<small>[[Real Oviedo|Oviedo]]</small> |position=top}}
+{{Location map~ |Spain |lat=42.796675 |long=-1.637128 |label=<small>[[CA Osasuna|Osasuna]]</small> |position=bottom }}
+{{Location map~ |Spain |lat=42.557428 |long=-6.599989 |label=<small>[[SD Ponferradina|Ponferradina]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=41.644583 |long=-4.761256 |label=<small>[[Real Valladolid|Valladolid]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=41.636472 |long=-0.901828 |label=<small>[[Real Zaragoza|Zaragoza]]</small> |position=bottom }}
+}}
+{{Location map |Spain Canary Islands |width=350 |float=right |caption=Location of teams in '''2015–16 Segunda División''' (Canary Islands) |lat=28.463289 |long=-16.260528 |label=<small>[[CD Tenerife|Tenerife]]</small> |position=right
+}}
+
+{| class="wikitable sortable" style="text-align: left;"
+|-
+! Team
+! Location
+! Stadium
+! Capacity<br>{{citation needed|date=March 2015}}
+|-
+| [[Deportivo Alavés|Alavés]]
+| [[Vitoria-Gasteiz]]
+| [[Mendizorrotza Stadium|Mendizorrotza]]
+| style="text-align:center;"| 19,840
+|-
+| [[Albacete Balompié|Albacete]]
+| [[Albacete]]
+| [[Estadio Carlos Belmonte|Carlos Belmonte]]
+| style="text-align:center;"| 17,300
+|-
+| [[AD Alcorcón|Alcorcón]]
+| [[Alcorcón]]
+| [[Estadio Municipal de Santo Domingo (Alcorcón)|Santo Domingo]]
+| style="text-align:center;"| 6,000
+|-
+| [[UD Almería|Almería]]
+| [[Almería]]
+| [[Estadio de los Juegos Mediterráneos|Juegos Mediterráneos]]
+| style="text-align:center;"| 21,350
+|-
+| [[Athletic Bilbao B|Bilbao Athletic]]
+| [[Bilbao]]
+| [[San Mamés Stadium (2013)|San Mamés]]
+| style="text-align:center;"| 53,289
+|-
+| [[Córdoba CF|Córdoba]]
+| [[Córdoba, Spain|Córdoba]]
+| [[Estadio Nuevo Arcángel|El Arcángel]]
+| style="text-align:center;"| 21,822
+|-
+|[[Elche CF|Elche]]
+| [[Elche]]
+| [[Estadio Manuel Martínez Valero|Martínez Valero]]
+| style="text-align:center;"| 36,017
+|-
+| [[Gimnàstic de Tarragona|Gimnàstic]]
+| [[Tarragona]]
+| [[Nou Estadi de Tarragona|Nou Estadi]]
+| style="text-align:center;"| 14,591
+|-
+| [[Girona FC|Girona]]
+| [[Girona]]
+| [[Estadi Montilivi|Montilivi]]
+| style="text-align:center;"| 9,286
+|-
+| [[SD Huesca|Huesca]]
+| [[Huesca]]
+| [[Estadio El Alcoraz|El Alcoraz]]
+| style="text-align:center;"| 5,500
+|-
+| [[CD Leganés|Leganés]]
+| [[Leganés]]
+| [[Estadio Municipal de Butarque|Butarque]]
+| style="text-align:center;"| 8,138
+|-
+| [[UE Llagostera|Llagostera]]
+| [[Llagostera]]
+| [[Estadi Palamós Costa Brava|Palamós Costa Brava]]
+| style="text-align:center;"| 5,824
+|-
+| [[CD Lugo|Lugo]]
+| [[Lugo]]
+| [[Estadio Anxo Carro|Anxo Carro]]
+| style="text-align:center;"| 7,840
+|-
+| [[RCD Mallorca|Mallorca]]
+| [[Palma, Majorca|Palma]]
+| [[Iberostar Stadium|Iberostar]]
+| style="text-align:center;"| 23,142
+|-
+| [[CD Mirandés|Mirandés]]
+| [[Miranda de Ebro]]
+| [[Estadio Municipal de Anduva|Anduva]]
+| style="text-align:center;"| 6,900
+|-
+| [[CD Numancia|Numancia]]
+| [[Soria]]
+| [[Nuevo Estadio Los Pajaritos|Los Pajaritos]]
+| style="text-align:center;"| 9,025
+|-
+|[[CA Osasuna|Osasuna]]
+| [[Pamplona]]
+| [[El Sadar Stadium|El Sadar]]
+| style="text-align:center;"| 18,761
+|-
+| [[Real Oviedo|Oviedo]]
+| [[Oviedo]]
+| [[Estadio Carlos Tartiere|Carlos Tartiere]]
+| style="text-align:center;"| 30,500
+|-
+| [[SD Ponferradina|Ponferradina]]
+| [[Ponferrada]]
+| [[Estadio El Toralín|El Toralín]]
+| style="text-align:center;"|  8,800
+|-
+| [[CD Tenerife|Tenerife]]
+| [[Santa Cruz de Tenerife]]
+| [[Estadio Heliodoro Rodríguez López|Heliodoro Rodríguez López]]
+| style="text-align:center;"| 23,000
+|-
+| [[Real Valladolid|Valladolid]]
+| [[Valladolid]]
+| [[Estadio José Zorrilla|José Zorrilla]]
+| style="text-align:center;"| 26,512
+|-
+|[[Real Zaragoza|Zaragoza]]
+| [[Zaragoza]]
+| [[La Romareda]]
+| style="text-align:center;"| 34,596
+|}
+
+{{clear}}
+
+===Personnel and sponsorship===
+{| class="wikitable sortable" style="text-align: left;"
+|-
+! Team
+! Chairman
+! Head coach
+! Captain<ref>{{cite web|url=http://www.laliga.es/noticias/los-22-capitanes-de-la-liga-adelante|publisher=LFP.es|title=Los 22 capitanes de la Liga Adelante|date=3 September 2015|language=es}}</ref>
+! Kit manufacturer
+! Main shirt sponsor
+|-
+|[[Deportivo Alavés|Alavés]]
+|{{flagicon|ESP}} Alfonso Fernández de Trocóniz
+|{{flagicon|ESP}} [[José Bordalás]]
+|{{flagicon|ESP}} [[Manuel Alejandro García Sánchez|Manu García]]
+|[[Hummel International|Hummel]]
+|[[Euskaltel]]
+|-
+|[[Albacete Balompié|Albacete]]
+|{{flagicon|ESP}} José Miguel Garrido
+|{{flagicon|ESP}} [[César Ferrando]]
+|{{flagicon|ESP}} [[Miguel Núñez (footballer)|Miguel Núñez]]
+|Hummel
+|
+|-
+|[[AD Alcorcón|Alcorcón]]
+|{{flagicon|ESP}} Ignacio Legido <ref>{{Cite web |url=http://www.adalcorcon.com/club/presidentes |title=AD Alcorcón - Presidentes |access-date=2016-05-18 |archive-date=2017-09-05 |archive-url=https://web.archive.org/web/20170905062028/http://www.adalcorcon.com/club/presidentes |url-status=dead }}</ref>
+|{{flagicon|ESP}} [[Juan Ramón López Muñiz|Juan Ramón Muñiz]]
+|{{flagicon|ESP}} [[Rubén Sanz]]
+|[[Erreà]]
+|Ecotisa
+|-
+|[[UD Almería|Almería]]
+|{{flagicon|ESP}} Alfonso García Gabarrón
+|{{flagicon|ESP}} [[Fernando Soriano]]
+|{{flagicon|ARG}} [[Sebastián Dubarbier]]
+|[[Nike, Inc.|Nike]]
+|Urcisol
+|-
+|[[Bilbao Athletic]]
+|{{flagicon|ESP}} [[Josu Urrutia]]
+|{{flagicon|ESP}} [[José Ángel Ziganda]]
+|{{flagicon|ESP}} [[Óscar Gil Osés|Óscar Gil]]
+|Nike
+|
+|-
+|[[Córdoba CF|Córdoba]]
+|{{flagicon|ESP}} Carlos González
+|{{flagicon|ESP}} [[José Luis Oltra]]
+|{{flagicon|ESP}} [[Xisco (footballer, born 1986)|Xisco]]
+|Acerbis
+|RD Impagos
+|-
+|[[Elche CF|Elche]]
+|{{flagicon|ESP}} ''Junta Gestora''
+|{{flagicon|ESP}} [[Rubén Baraja]]
+|{{flagicon|ESP}} [[Lolo (footballer, born 1984)|Lolo]]
+|[[Kelme (company)|Kelme]]
+|Gioseppo
+|-
+|[[Gimnàstic de Tarragona|Gimnàstic]]
+|{{flagicon|ESP}} Josep María Andreu
+|{{flagicon|ESP}} [[Vicente Moreno]]
+|{{flagicon|ESP}} [[Xisco Campos]]
+|Hummel
+|Sorigué
+|-
+|[[Girona FC|Girona]]
+|{{flagicon|ESP}} [[Delfí Geli]]
+|{{flagicon|ESP}} [[Pablo Machín]]
+|{{flagicon|ESP}} [[Ricardo Álvarez Puig|Richy]]
+|Kappa
+|City Lift
+|-
+|[[SD Huesca|Huesca]]
+|{{flagicon|ESP}} Fernando Losfablos
+|{{flagicon|ESP}} [[Juan Antonio Anquela]]
+|{{flagicon|ESP}} [[Juanjo Camacho]]
+|Bemiser
+|[[Sabeco|Supermercados Simply]]
+|-
+|[[CD Leganés|Leganés]]
+|{{flagicon|ESP}} María Victoria Pavón
+|{{flagicon|ESP}} [[Asier Garitano]]
+|{{flagicon|ARG}} [[Martín Mantovani]]
+|[[Joma]]
+|Mercedes-Benz Citycar Sur
+|-
+|[[UE Llagostera|Llagostera]]
+|{{flagicon|ESP}} Isabel Tarragó
+|{{flagicon|ESP}} [[Oriol Alsina]]
+|{{flagicon|ESP}} [[René Hinojo|René]]
+|Hummel
+|
+|-
+|[[CD Lugo|Lugo]]
+|{{flagicon|ESP}} Tino Saqués
+|{{flagicon|ESP}} [[José Antonio Durán Rivas|José Antonio Durán]]
+|{{flagicon|ESP}} [[José Manuel Rodríguez Morgade|Manu]]
+|Hummel
+|[[Estrella Galicia]]
+|-
+|[[RCD Mallorca|Mallorca]]
+|{{flagicon|USA}} [[Robert Sarver]]
+|{{flagicon|ESP}} [[Fernando Vázquez]]
+|{{flagicon|ESP}} [[Javier Ros|Javi Ros]]
+|[[Macron (sportswear)|Macron]]
+|Syntelia
+|-
+|[[CD Mirandés|Mirandés]]
+|{{flagicon|ESP}} Alfredo de Miguel
+|{{flagicon|ESP}} [[Carlos Terrazas]]
+|{{flagicon|ESP}} [[Álvaro Corral]]
+|[[Adidas]]
+|[[Miranda de Ebro|Vivir Miranda]]
+|-
+|[[CD Numancia|Numancia]]
+|{{flagicon|ESP}} Francisco Rubio
+|{{flagicon|ESP}} [[Jagoba Arrasate]]
+|{{flagicon|ESP}} [[Javier del Pino González|Javier del Pino]]
+|Erreà
+|Soria Natural
+|-
+|[[CA Osasuna|Osasuna]]
+|{{flagicon|ESP}} Luis Sabalza
+|{{flagicon|ESP}} [[Enrique Martín Monreal|Enrique Martín]]
+|{{flagicon|ESP}} [[Miguel Flaño]]
+|[[Adidas]]
+|Lacturale
+|-
+|[[Real Oviedo|Oviedo]]
+|{{flagicon|ESP}} Jorge Menéndez
+|{{flagicon|ESP}} [[David Generelo]]
+|{{flagicon|ESP}} [[Diego Cervero Otero|Diego Cervero]]
+|Hummel
+|GAM
+|-
+|[[SD Ponferradina|Ponferradina]]
+|{{flagicon|ESP}} José Fernández Nieto
+|{{flagicon|ESP}} [[Rubén Vega]]
+|{{flagicon|ESP}} [[Alan Baró]]
+|Adidas
+|Bio3
+|-
+|[[CD Tenerife|Tenerife]]
+|{{flagicon|ESP}} Miguel Concepción
+|{{flagicon|ESP}} [[José Luis Martí]]
+|{{flagicon|ESP}} [[Suso Santana|Suso]]
+|Hummel
+|[[Tenerife]]
+|-
+|[[Real Valladolid|Valladolid]]
+|{{flagicon|ESP}} [[:es:Carlos Suárez Sureda|Carlos Suárez]]
+|{{flagicon|ESP}} [[Alberto López Fernández|Alberto López]]
+|{{flagicon|ESP}} [[Álvaro Rubio]]
+|Hummel
+|Cuatro Rayas
+|-
+|[[Real Zaragoza|Zaragoza]]
+|{{flagicon|ESP}} Christian Lapetra
+|{{flagicon|ESP}} [[Lluís Carreras]]
+|{{flagicon|ESP}} [[Jesús Vallejo]]
+|Mercury
+|Caravan Fragancias
+|}
+
+===Managerial changes===
+{| class="wikitable sortable"
+|-
+! Team
+! Outgoing manager
+! Manner of departure
+! Date of vacancy
+! Position in table
+! Replaced by
+! Date of appointment
+|-
+| [[AD Alcorcón|Alcorcón]]
+| {{flagicon|Spain}} [[José Bordalás]]
+| End of contract
+| 30 June 2015<ref>Announced his resign on 20 May 2015.</ref><ref>{{cite web|url=http://futbol.as.com/futbol/2015/05/20/segunda/1432154440_745218.html|title=Bordalás anuncia su marcha: "Se ha cumplido una etapa"|language=es|publisher=As.com|date=20 May 2015}}</ref>
+| rowspan=7|Pre-season
+| {{flagicon|Spain}} [[Juan Ramón López Muñiz|Juan Muñiz]]
+|  9 June 2015<ref>{{cite web|url=http://adalcorcon.com/comunicado-oficial-juan-ramon-lopez-muniz-nuevo-entrenador-de-la-a-d-alcorcon/ |title=Comunicado oficial |language=es |publisher=AD Alcorcón |date=9 June 2015 |url-status=dead |archive-url=https://web.archive.org/web/20150610130922/http://adalcorcon.com/comunicado-oficial-juan-ramon-lopez-muniz-nuevo-entrenador-de-la-a-d-alcorcon/ |archive-date=2015-06-10 }}</ref>
+|-
+| [[CD Lugo|Lugo]]
+| {{flagicon|Spain}} [[Quique Setién]]
+| End of contract
+| 30 June 2015
+| {{flagicon|ESP}} [[Luis Milla (footballer, born 1966)|Luis Milla]]
+| 18 June 2015<ref>{{cite web|url=http://www.laliga.es/noticias/luis-milla-nuevo-entrenador-del-cd-lugo|title=Luis Milla, nuevo entrenador del Lugo|language=es|publisher=LFP.es|date=18 June 2015}}</ref>
+|-
+| [[Córdoba CF|Córdoba]]
+| {{flagicon|Spain}} [[José Antonio Romero Morilla|José Antonio Romero]]
+| End of contract
+| 10 June 2015
+| {{flagicon|Spain}} [[José Luis Oltra]]
+| 10 June 2015<ref>{{cite news|newspaper=Marca|language=es|date=10 June 2015|url=http://www.marca.com/2015/06/10/futbol/equipos/cordoba/1433950775.html|title=Jose Luis Oltra, nuevo entrenador del Córdoba}}</ref>
+|-
+| [[Deportivo Alavés|Alavés]]
+| {{flagicon|Spain}} [[Alberto López Fernández|Alberto López]]
+| End of contract
+| 11 June 2015<ref>{{cite web|url=http://www.deportivoalaves.com/el-consejo-de-administracion-del-deportivo-alaves-comunica-a-alberto-que-no-seguira-en-el-equipo/|publisher=Deportivo Alavés|language=es|date=11 June 2015|title=El Consejo de Administración del Deportivo Alavés comunica a Alberto que no seguirá en el equipo|access-date=2015-06-11|archive-url=https://web.archive.org/web/20150612013858/http://www.deportivoalaves.com/el-consejo-de-administracion-del-deportivo-alaves-comunica-a-alberto-que-no-seguira-en-el-equipo/|archive-date=2015-06-12|url-status=dead}}</ref>
+| {{flagicon|Spain}} [[José Bordalás]]
+| 11 June 2015<ref>{{cite web|url=http://www.deportivoalaves.com/el-deportivo-alaves-cierra-el-fichaje-de-jose-bordalas/|date=11 June 2015|publisher=Deportivo Alavés|language=es|title=El Deportivo Alavés cierra el fichaje de José Bordalás|access-date=2015-06-11|archive-url=https://web.archive.org/web/20150612021830/http://www.deportivoalaves.com/el-deportivo-alaves-cierra-el-fichaje-de-jose-bordalas/|archive-date=2015-06-12|url-status=dead}}</ref>
+|-
+| [[CD Numancia|Numancia]]
+| {{flagicon|Spain}} [[Juan Antonio Anquela]]
+| End of contract
+| 12 June 2015
+| {{flagicon|Spain}} [[Jagoba Arrasate]]
+| 12 June 2015<ref>{{cite web|url=http://www.cdnumancia.com/-/jagoba-arrasate-nuevo-entrenador-del-c-d-numancia |date=12 June 2015 |publisher=CD Numancia |language=es |title=Jagoba Arrasate, nuevo entrenador del C. D. Numancia |url-status=dead |archive-url=https://web.archive.org/web/20150614022031/http://www.cdnumancia.com/-/jagoba-arrasate-nuevo-entrenador-del-c-d-numancia |archive-date=14 June 2015 }}</ref>
+|-
+| [[Elche CF|Elche]]
+| {{flagicon|Spain}} [[Fran Escribá]]
+| Resigned
+| 26 June 2015
+| {{flagicon|Spain}} [[Rubén Baraja]]
+| 12 July 2015<ref>{{cite web|url=http://www.elchecf.es/-/ruben-baraja-nuevo-entrenador-del-elche-cf |title=Rubén Baraja, nuevo entrenador del Elche C.F. |publisher=Elche CF |language=es |date=12 July 2015 |access-date=13 July 2015 |url-status=dead |archive-url=https://web.archive.org/web/20150714083256/http://www.elchecf.es/-/ruben-baraja-nuevo-entrenador-del-elche-cf |archive-date=14 July 2015 }}</ref>
+|-
+| [[Real Valladolid|Valladolid]]
+| {{flagicon|Spain}} [[Joan Francesc Ferrer Sicilia|Rubi]]
+| Sacked
+| 6 July 2015
+| {{flagicon|Spain}} [[Gaizka Garitano]]
+| 6 July 2015<ref>{{cite web|url=http://www.realvalladolid.es/noticias/actualidad/06072015/Gaizka-Garitano-llevara-el-timon/|title=Gaizka Garitano llevará el timón|publisher=Valladolid's official website|language=es|date=6 July 2015|access-date=6 July 2015}}</ref>
+|-
+| [[UD Almería|Almería]]
+| {{flagicon|Spain}} [[Sergi Barjuan]]
+| Sacked
+| 3 October 2015<ref>{{cite news|url=http://www.marca.com/2015/10/03/futbol/equipos/almeria/1443899950.html|title=Sergi Barjuan, destituido|trans-title=Sergi Barjuan, sacked|language=es|newspaper=Marca|date=3 October 2015}}</ref>
+| 16th
+| {{flagicon|Spain}} [[Joan Carrillo]]
+| 19 October 2015<ref>{{cite web|url=http://www.udalmeriasad.com/-/joan-carrillo-se-convierte-en-el-nuevo-entrenador-del-almeria-hasta-final-de-temporada |title=Joan Carrillo se convierte en el nuevo entrenador del Almería hasta final de temporada |trans-title=Joan Carrillo becomes the new manager of Almería until the end of the season |publisher=Almería's official website |language=es |date=19 October 2015 |access-date=19 October 2015 |url-status=dead |archive-url=https://web.archive.org/web/20151023031533/http://www.udalmeriasad.com/-/joan-carrillo-se-convierte-en-el-nuevo-entrenador-del-almeria-hasta-final-de-temporada |archive-date=23 October 2015 }}</ref>
+|-
+| [[Real Valladolid|Valladolid]]
+| {{flagicon|Spain}} [[Gaizka Garitano]]
+| Sacked
+| 21 October 2015<ref>{{cite web|url=http://www.realvalladolid.es/noticias/actualidad/21102015/Gaizka-Garitano-deja-de-ser-el-entrenador-del-Real-Valladolid/|title=Gaizka Garitano deja de ser el entrenador del Real Valladolid|trans-title=Gaizka Garitano ceases to be the manager of Real Valladolid|language=es|publisher=Valladolid's official website|date=21 October 2015}}</ref>
+| 20th
+| {{flagicon|Spain}} [[Miguel Ángel Portugal]]
+| 21 October 2015<ref>{{cite news|url=http://www.marca.com/2015/10/21/futbol/equipos/valladolid/1445422760.html|title=Miguel Ángel Portugal ya es el nuevo entrenador del Valladolid|trans-title=Miguel Ángel Portugal is now the new manager of Valladolid|language=es|newspaper=Marca|date=21 October 2015}}</ref>
+|-
+| [[CD Tenerife|Tenerife]]
+| {{flagicon|Spain}} [[Raül Agné]]
+| Sacked
+| 3 November 2015<ref>{{cite news|url=http://www.marca.com/2015/11/03/futbol/equipos/tenerife/1446544645.html|title=Raúl Agné, destituido como entrenador del Tenerife|trans-title=Raúl Agné, sacked as manager of Tenerife|language=es|newspaper=Marca|date=3 November 2015}}</ref>
+| 19th
+| {{flagicon|Spain}} [[José Luis Martí]]
+| 4 November 2015<ref>{{cite news|url=http://www.marca.com/2015/11/04/futbol/equipos/tenerife/1446660901.html|title=Pep Lluis Martí se convierte en el nuevo entrenador del Tenerife|trans-title=Pep Lluis Martí becomes Tenerife's new manager|language=es|newspaper=Marca|date=4 November 2015}}</ref>
+|-
+| [[SD Huesca|Huesca]]
+| {{flagicon|Spain}} [[Luis Tevenet]]
+| Sacked
+| 29 November 2015<ref>{{cite news |url=http://www.marca.com/2015/11/30/futbol/equipos/huesca/1448845871.html |title=El Huesca destituye a Tevenet pese a no estar en descenso |trans-title=Huesca sacks Tevenet despite not being in the relegation zone |language=es |newspaper=Marca |date=30 November 2015}}</ref>
+| 18th
+| {{flagicon|Spain}} [[Juan Antonio Anquela]]
+| 30 November 2015<ref>{{cite web|url=http://futbol.as.com/futbol/2015/11/30/segunda/1448884656_963417.html |title=Juan Antonio Anquela, nuevo entrenador del Huesca |trans-title=Juan Antonio Anquela, new Huesca manager |language=es |publisher=AS |date=30 November 2015}}</ref>
+|-
+| [[RCD Mallorca|Mallorca]]
+| {{flagicon|Spain}} [[Albert Ferrer]]
+| Sacked
+| 30 November 2015<ref>{{cite web |url=http://www.laliga.es/noticias/albert-ferrer-destituido-como-entrenador-del-rcd-mallorca |title=Albert Ferrer, destituido como entrenador del RCD Mallorca |trans-title=Albert Ferrer, sacked as manager of RCD Mallorca |language=es |publisher=laliga.es |date=30 November 2015}}</ref>
+| 20th
+| {{flagicon|Spain}} [[José Gálvez Estévez|Pepe Gálvez]]
+| 2 December 2015
+|-
+| [[Real Zaragoza|Zaragoza]]
+| {{flagicon|Serbia}} [[Ranko Popović]]
+| Sacked
+| 20 December 2015<ref>{{cite web|url=http://as.com/diarioas/2015/12/20/english/1450617657_748900.html|title=Zaragoza sack Ranko Popovic after Nástic defeat|publisher=As|date=20 December 2015|access-date=21 December 2015|archive-date=22 December 2015|archive-url=https://web.archive.org/web/20151222104905/http://as.com/diarioas/2015/12/20/english/1450617657_748900.html|url-status=dead}}</ref>
+| 8th
+| {{flagicon|Spain}} [[Lluís Carreras]]
+| 27 December 2015
+|-
+| [[UD Almería|Almería]]
+| {{flagicon|Spain}} [[Joan Carrillo]]
+| Sacked
+| 20 December 2015
+| 22nd
+| {{flagicon|Argentina}} [[Néstor Gorosito]]
+| 23 December 2015
+|-
+| [[RCD Mallorca|Mallorca]]
+| {{flagicon|Spain}} [[José Gálvez Estévez|Pepe Gálvez]]
+| Sacked
+| 18 January 2016<ref>{{cite web|url=http://www.laliga.es/noticias/fernando-vazquez-sustituye-a-pepe-galvez-al-frente-del-mallorca|title=Fernando Vázquez sustituye a Pepe Gálvez al frente del Mallorca|publisher=LaLiga.es|date=18 January 2016|access-date=18 January 2016|language=es}}</ref>
+| 19th
+| {{flagicon|Spain}} [[Fernando Vázquez]]
+| 18 January 2016
+|-
+| [[SD Ponferradina|Ponferradina]]
+| {{flagicon|Spain}} [[José Manuel Díaz]]
+| Sacked
+| 31 January 2016
+| 17th
+| {{flagicon|ESP}} [[Fabriciano González|Fabri]]
+| 17 February 2016<ref>{{cite news|url=http://www.mundodeportivo.com/futbol/20160217/302233234476/fabri-gonzalez-nuevo-entrenador-de-la-ponferradina-hasta-final-de-temporada.html|title=Fabri González, nuevo entrenador de la Ponferradina hasta final de temporada|newspaper=Mundo Deportivo|date=17 February 2016|access-date=25 February 2016|language=es}}</ref>
+|-
+| [[CD Lugo|Lugo]]
+| {{flagicon|Spain}} [[Luis Milla (footballer, born 1966)|Luis Milla]]
+| Resigned
+| 24 February 2016<ref>{{cite web|url=http://www.laliga.es/noticias/luis-milla-deja-el-cd-lugo|title=Luis Milla deja el CD Lugo|publisher=LaLiga.es|date=24 February 2016|access-date=25 February 2016|language=es}}</ref>
+| 12th
+| {{flagicon|Spain}} [[José Antonio Durán Rivas|José Antonio Durán]]
+| 25 February 2016<ref>{{cite web|url=http://www.cdlugo.com/-/jose-antonio-duran-nuevo-entrenador-del-cd-lugo |title=José Antonio Durán, nuevo entrenador del CD Lugo |trans-title=José Antonio Durán, new manager of CD Lugo |publisher=CD Lugo's official website |language=es |date=25 February 2016 |access-date=28 February 2016 |url-status=dead |archive-url=https://web.archive.org/web/20160228100353/http://www.cdlugo.com/-/jose-antonio-duran-nuevo-entrenador-del-cd-lugo |archive-date=28 February 2016 }}</ref>
+|-
+| [[Albacete Balompié|Albacete]]
+| {{flagicon|Spain}} [[Luis César Sampedro]]
+| Sacked
+| 12 March 2016<ref>{{cite web|url=http://www.laliga.es/noticias/luis-cesar-sampedro-destituido-como-tecnico-del-albacete|title=Luis César Sampedro, destituido como técnico del Albacete|publisher=La Liga|language=es|date=12 March 2016|access-date=13 March 2016}}</ref>
+| 20th
+| {{flagicon|Spain}} [[César Ferrando]]
+| 13 March 2016<ref>{{cite web|url=http://www.laliga.es/noticias/cesar-ferrando-nuevo-entrenador-del-albacete-b|title=César Ferrando, nuevo entrenador del Albacete|language=es|publisher=La Liga|date=13 March 2016|access-date=13 March 2016}}</ref>
+|-
+| [[Real Oviedo|Oviedo]]
+| {{flagicon|Argentina}} [[Sergio Egea]]
+| Resigned
+| 14 March 2016<ref>{{cite news|url=http://www.marca.com/futbol/segunda-division/2016/03/14/56e70a34268e3e033a8b45d5.html|title=Sergio Egea dimite por motivos personales|newspaper=[[Marca (newspaper)|Marca]]|language=es|date=14 March 2016|access-date=14 March 2016}}</ref>
+| 3rd
+| {{flagicon|Spain}} [[David Generelo]]
+| 14 March 2016
+|-
+| [[Real Valladolid|Valladolid]]
+| {{flagicon|Spain}} [[Miguel Ángel Portugal]]
+| Sacked
+| 24 April 2016
+| 15th
+| {{flagicon|Spain}} [[Alberto López Fernández|Alberto López]]
+| 26 April 2016
+|-
+| [[SD Ponferradina|Ponferradina]]
+| {{flagicon|Spain}} [[Fabriciano González|Fabri]]
+| Sacked
+| 26 April 2016<ref>{{cite news|url=http://www.marca.com/futbol/ponferradina/2016/04/26/571f8a8be2704ef7338b45f9.html|title=Fabri ya no es entrenador de la Deportiva|newspaper=Marca|language=es|date=26 April 2016|access-date=26 April 2016}}</ref>
+| 19th
+| {{flagicon|Spain}} [[Rubén Vega]]
+| 27 April 2016<ref>{{cite news|url=http://www.mundodeportivo.com/futbol/20160427/401404585436/ruben-vega-inicia-su-segunda-etapa-como-entrenador-de-la-ponferradina.html|newspaper=Mundo Deportivo|language=es|date=27 April 2016|access-date=15 May 2016|title=Rubén Vega inicia su segunda etapa como entrenador de la Ponferradina}}</ref>
+|-
+| [[UD Almería|Almería]]
+| {{flagicon|Argentina}} [[Néstor Gorosito]]
+| Sacked
+| 16 May 2016<ref>{{cite web|url=http://www.udalmeriasad.com/noticia/nestor-gorosito-es-cesado-de-su-cargo-como-entrenador-del-almeria|title=Néstor Gorosito es cesado de su cargo como entrenador del Almería|publisher=UD Almería|language=es|date=16 May 2016|access-date=16 May 2016}}</ref>
+| 19th
+| {{flagicon|Spain}} [[Fernando Soriano]]
+| 17 May 2016<ref>{{cite web|url=http://www.udalmeriasad.com/noticia/fernando-soriano-dirigira-al-almeria-hasta-el-final-de-la-presente-temporada|title=Fernando Soriano dirigirá al Almería hasta el final de la presente temporada|trans-title=Fernando Soriano will manage Almería until the end of the current season|publisher=Almería's official website|language=es|date=17 May 2016}}</ref>
+|}
+
+==League table==
+<onlyinclude>{{#invoke:Sports table|main|style=football
+|update=complete
+
+|team1 =ALA|win_ALA=21 |draw_ALA=12|loss_ALA=9 |gf_ALA=49|ga_ALA=35
+|team2 =LEG|win_LEG=20 |draw_LEG=14|loss_LEG=8 |gf_LEG=59|ga_LEG=34
+|team3 =GIM|win_GIM=18 |draw_GIM=17 |loss_GIM=7 |gf_GIM=57|ga_GIM=41
+|team4 =GIR|win_GIR=17 |draw_GIR=15 |loss_GIR=10 |gf_GIR=46|ga_GIR=28
+|team5 =COR|win_COR=19 |draw_COR=8 |loss_COR=15 |gf_COR=59|ga_COR=52
+|team6 =OSA|win_OSA=17 |draw_OSA=13 |loss_OSA=12 |gf_OSA=47|ga_OSA=40
+|team7 =ALC|win_ALC=18 |draw_ALC=10 |loss_ALC=14 |gf_ALC=48|ga_ALC=44
+|team8 =ZAR|win_ZAR=17 |draw_ZAR=13 |loss_ZAR=12 |gf_ZAR=50|ga_ZAR=44
+|team9 =OVI|win_OVI=16 |draw_OVI=11 |loss_OVI=15 |gf_OVI=52|ga_OVI=51
+|team10 =NUM|win_NUM=13 |draw_NUM=18 |loss_NUM=11|gf_NUM=57|ga_NUM=51
+|team11 =ELC|win_ELC=13 |draw_ELC=18 |loss_ELC=11|gf_ELC=40|ga_ELC=46
+|team12 =HUE|win_HUE=14 |draw_HUE=13 |loss_HUE=15 |gf_HUE=48|ga_HUE=49
+|team13 =TFE|win_TFE=13 |draw_TFE=16 |loss_TFE=13 |gf_TFE=45|ga_TFE=46
+|team14 =LUG|win_LUG=13 |draw_LUG=15 |loss_LUG=14 |gf_LUG=44|ga_LUG=50
+|team15 =MIR|win_MIR=13 |draw_MIR=13 |loss_MIR=16 |gf_MIR=55|ga_MIR=56
+|team16 =VAD|win_VAD=12 |draw_VAD=15 |loss_VAD=15 |gf_VAD=47|ga_VAD=52
+|team17 =MLL|win_MLL=12 |draw_MLL=13 |loss_MLL=17 |gf_MLL=39|ga_MLL=45
+|team18 =ALM|win_ALM=10|draw_ALM=18 |loss_ALM=14 | gf_ALM=44|ga_ALM=51
+|team19 =PON|win_PON=12 |draw_PON=11 |loss_PON=19 |gf_PON=39|ga_PON=54
+|team20 =LLA|win_LLA=12 |draw_LLA=8 |loss_LLA=22 |gf_LLA=44|ga_LLA=54
+|team21 =ALB|win_ALB=10|draw_ALB=9 |loss_ALB=23 |gf_ALB=39|ga_ALB=61
+|team22 =ATH|win_ATH=8 |draw_ATH=8 |loss_ATH=26 |gf_ATH=35|ga_ATH=59
+
+|hth_OSA=Osasuna ahead of Alcorcón and Zaragoza on head-to-head record; Osasuna 7 points, Alcorcón 6 points, Zaragoza 4 points
+|hth_ALC=OSA
+|hth_ZAR=OSA
+|hth_NUM=Numancia ahead of Elche on overall goal difference; Numancia +6, Elche -6
+|hth_ELC=NUM
+|hth_HUE=Huesca ahead of Tenerife on goals scored; Huesca 48, Tenerife 45
+|hth_TFE=HUE
+
+|status_ATH=R
+|status_ALB=R
+|status_LLA=R
+|status_PON=R
+|status_ALA=C, P
+|status_LEG=P
+|status_OSA=O, P
+|status_text_X=Assured of at least promotion play-offs, but may still promote directly to La Liga
+
+|source=[http://www.lfp.es/liga-adelante LFP]
+
+<!--Update team qualifications here (defined below)-->
+|result1=P |result2=P |result3=PO |result4=PO |result5=PO |result6=PO |result19=R |result20=R |result21=R |result22=R
+<!--Team definitions (wikilinks in table)-->
+|name_COR=[[Córdoba CF|Córdoba]]
+|name_MLL=[[RCD Mallorca|Mallorca]]
+|name_ALM=[[UD Almería|Almería]]
+|name_ELC=[[Elche CF|Elche]]
+|name_NUM=[[CD Numancia|Numancia]]
+|name_LUG=[[CD Lugo|Lugo]]
+|name_ALB=[[Albacete Balompié|Albacete]]
+|name_ALA=[[Deportivo Alavés|Alavés]]
+|name_ALC=[[AD Alcorcón|Alcorcón]]
+|name_MIR=[[CD Mirandés|Mirandés]]
+|name_LEG=[[CD Leganés|Leganés]]
+|name_LLA=[[UE Llagostera|Llagostera]]
+|name_GIM=[[Gimnàstic de Tarragona|Gimnàstic]]
+|name_OVI=[[Real Oviedo|Oviedo]]
+|name_TFE=[[CD Tenerife|Tenerife]]
+|name_OSA=[[CA Osasuna|Osasuna]]
+|name_PON=[[SD Ponferradina|Ponferradina]]
+|name_VAD=[[Real Valladolid|Valladolid]]
+|name_GIR=[[Girona FC|Girona]]
+|name_ZAR=[[Real Zaragoza|Zaragoza]]
+|name_ATH=[[Athletic Bilbao B|Bilbao Athletic]]
+|name_HUE=[[SD Huesca|Huesca]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) points; 2) head-to-head points; 3) head-to-head goal difference; 4) goal difference; 5) number of goals scored<ref>{{cite news |title=Reglamento General RFEF - Artículo 201. Sistema de puntos. (page 104) |url=http://cdn1.sefutbol.com/sites/default/files/pdf/REGLAMENTO-GENERAL-2015-2016.pdf |publisher=[[Royal Spanish Football Federation|RFEF]] |date=1 May 2015 |access-date=8 April 2015 |archive-date=13 October 2017 |archive-url=https://web.archive.org/web/20171013133830/http://cdn1.sefutbol.com/sites/default/files/pdf/REGLAMENTO-GENERAL-2015-2016.pdf |url-status=dead }}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=PQR
+|col_P=green1 |text_P=Promotion to [[2016–17 La Liga|La Liga]]
+|col_PO=yellow1 |text_PO=Qualification to [[2016 Segunda División play-offs|promotion play-offs]]
+|col_R=red1 |text_R=Relegation to [[2016–17 Segunda División B|Segunda División B]]
+
+}}</onlyinclude>
+
+===Positions by round===
+{{#invoke:sports rbr table|table|sortable=y|legendpos=br
+|notes=The table lists the positions of teams after each week of matches. In order to preserve chronological evolvements, any postponed matches are not included to the round at which they were originally scheduled, but added to the full round they were played immediately afterwards. For example, if a match is scheduled for matchday 13, but then postponed and played between days 16 and 17, it will be added to the standings for day 17.
+
+|team1=[[Deportivo Alavés|Alavés]]
+|pos1=5/2/7/10/7/7/7/4/8/5/5/11/5/3/3/2/2/1/1/1/1/1/1/1/1/1/2/2/2/2/2/1/2/2/2/2/2/2/1/1/1/1
+|team2=[[CD Leganés|Leganés]]
+|pos2=16/7/10/16/17/15/11/12/13/13/15/15/12/13/11/10/6/7/8/6/5/4/2/2/2/2/1/1/1/1/1/2/1/1/1/1/1/1/2/2/2/2
+|team3=[[Gimnàstic de Tarragona|Gimnàstic]]
+|pos3=10/4/2/6/3/3/5/9/5/6/9/4/9/6/4/5/7/5/6/7/7/6/6/7/4/5/4/5/7/3/3/3/4/4/4/3/3/3/3/3/3/3
+|team4=[[Girona FC|Girona]]
+|pos4=8/11/15/17/10/12/17/17/16/18/14/16/18/14/15/16/18/17/15/17/16/14/13/13/14/14/12/9/12/12/11/11/12/10/8/7/7/8/6/8/6/4
+|team5=[[Córdoba CF|Córdoba]]
+|pos5=7/13/17/12/8/8/4/2/2/2/1/1/2/2/1/1/1/2/2/2/2/2/3/3/5/4/6/4/5/4/6/5/9/8/9/10/8/10/9/7/5/5
+|team6=[[CA Osasuna|Osasuna]]
+|pos6=3/3/5/2/1/1/1/1/1/1/2/3/1/1/2/4/5/4/5/5/4/3/5/5/7/8/5/6/4/7/5/7/7/9/6/6/5/6/4/4/7/6
+|team7=[[AD Alcorcón|Alcorcón]]
+|pos7=2/12/4/1/5/5/3/5/9/3/6/9/13/10/6/9/10/6/4/4/6/7/9/9/10/7/8/8/9/8/9/6/6/6/10/9/9/9/8/5/8/7
+|team8=[[Real Zaragoza|Zaragoza]]
+|pos8=14/5/8/14/18/17/13/7/3/4/3/2/4/9/5/3/4/8/9/10/8/12/12/10/9/10/7/7/6/5/7/9/5/5/3/5/4/4/5/6/4/8
+|team9=[[Real Oviedo|Oviedo]]
+|pos9=12/18/11/5/9/11/12/6/4/8/8/13/8/5/8/7/3/3/3/3/3/5/4/4/3/3/3/3/3/6/4/4/3/3/5/4/6/5/7/9/9/9
+|team10=[[CD Numancia|Numancia]]
+|pos10=1/1/1/3/4/4/2/3/6/7/11/7/11/11/12/12/14/15/13/15/14/15/14/14/13/13/15/15/15/15/15/15/15/15/14/13/14/11/14/11/12/10
+|team11=[[Elche CF|Elche]]
+|pos11=19/14/12/7/2/2/6/10/7/9/13/8/10/12/14/13/12/10/11/11/10/8/7/8/8/9/10/11/8/10/10/8/8/7/7/8/10/7/10/10/10/11
+|team12=[[SD Huesca|Huesca]]
+|pos12=15/17/19/20/21/18/19/13/14/15/12/14/16/18/18/19/17/16/17/18/18/19/18/17/17/17/17/17/16/18/18/18/18/19/17/16/16/16/16/16/15/12
+|team13=[[CD Tenerife|Tenerife]]
+|pos13=22/22/22/22/19/14/16/16/18/19/19/19/17/15/16/14/13/14/16/14/13/13/15/15/15/15/13/14/14/14/14/13/13/11/12/12/11/13/12/12/11/13
+|team14=[[CD Lugo|Lugo]]
+|pos14=11/6/9/4/6/6/8/14/11/12/10/5/6/8/9/11/8/9/10/8/9/10/10/12/12/12/14/12/10/11/8/10/11/13/11/11/13/14/11/13/13/14
+|team15=[[CD Mirandés|Mirandés]]
+|pos15=13/19/20/13/13/19/15/8/10/11/7/10/3/7/10/8/11/11/7/9/11/9/8/6/6/6/9/10/13/13/12/14/10/12/13/14/12/12/13/14/14/15
+|team16=[[Real Valladolid|Valladolid]]
+|pos16=18/9/16/11/11/13/14/18/19/16/17/17/14/16/17/17/15/13/14/13/12/11/11/11/11/11/11/13/11/9/13/12/14/14/15/15/15/15/15/15/16/16
+|team17=[[RCD Mallorca|Mallorca]]
+|pos17=21/15/18/18/20/22/22/19/20/17/18/18/19/19/20/18/19/19/19/19/19/18/16/18/18/18/18/18/19/17/16/16/16/16/18/17/17/17/17/17/19/17
+|team18=[[UD Almería|Almería]]
+|pos18=6/10/6/9/16/20/20/20/21/22/22/21/22/22/22/21/22/22/20/20/20/20/20/20/20/20/20/19/18/19/19/19/19/18/16/18/18/19/18/19/17/18
+|team19=[[SD Ponferradina|Ponferradina]]
+|pos19=4/8/3/8/12/9/9/11/12/10/4/6/7/4/7/6/9/12/12/12/15/16/17/16/16/16/16/16/17/16/17/17/17/17/19/19/19/18/19/18/18/19
+|team20=[[UE Llagostera|Llagostera]]
+|pos20=20/21/14/21/22/21/18/21/15/20/20/22/20/21/19/20/20/20/21/21/21/21/21/22/21/21/22/21/21/21/21/21/21/20/20/20/20/20/20/20/20/20
+|team21=[[Albacete Balompié|Albacete]]
+|pos21=9/16/21/15/15/10/10/15/17/14/16/12/15/17/13/15/16/18/18/16/17/17/19/19/19/19/19/20/20/20/20/20/20/21/21/21/21/21/21/21/21/21
+|team22=[[Athletic Bilbao B|Bilbao Ath]]
+|pos22=17/20/13/19/14/16/21/22/22/21/21/20/21/20/21/22/21/21/22/22/22/22/22/21/22/22/21/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22
+| color_1 = gold| text_1 =
+| color_2 = #BBF3BB| text_2 =
+| color_3-6 = #ffb| text_3-6 =
+| color_19-22 = #fbb| text_19-22 =
+}}
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR
+|team1=ALV|team2=ALB|team3=ADA|team4=ALM|team5=BAT
+|team6=CÓR|team7=ELC|team8=GTA|team9=GIR|team10=HUE
+|team11=LEG|team12=LAG|team13=LUG|team14=MLL|team15=MIR
+|team16=NUM|team17=OSA|team18=ROV|team19=PNF|team20=TEN
+|team21=VLD|team22=ZAR
+
+|name_ALV=[[Deportivo Alavés|Alavés]]
+|match_ALV_ALB=1–1
+|match_ALV_ADA=1–1
+|match_ALV_ALM=1–1
+|match_ALV_BAT=3–0
+|match_ALV_CÓR=3–2
+|match_ALV_ELC=0–0
+|match_ALV_GTA=1–3
+|match_ALV_GIR=1–0
+|match_ALV_HUE=1–0
+|match_ALV_LEG=0–0
+|match_ALV_LAG=1–0
+|match_ALV_LUG=0–0
+|match_ALV_MLL=1–0
+|match_ALV_MIR=2–3
+|match_ALV_NUM=2–0
+|match_ALV_OSA=3–0
+|match_ALV_ROV=2–0
+|match_ALV_PNF=2–0
+|match_ALV_TEN=2–2
+|match_ALV_VLD=2–1
+|match_ALV_ZAR=0–0
+
+|name_ALB=[[Albacete Balompié|Albacete]]
+|match_ALB_ALV=0–1
+|match_ALB_ADA=0–2
+|match_ALB_ALM=3–0
+|match_ALB_BAT=2–1
+|match_ALB_CÓR=2–0
+|match_ALB_ELC=1–0
+|match_ALB_GTA=1–1
+|match_ALB_GIR=0–3
+|match_ALB_HUE=1–1
+|match_ALB_LEG=0–3
+|match_ALB_LAG=1–0
+|match_ALB_LUG=2–0
+|match_ALB_MLL=1–0
+|match_ALB_MIR=1–1
+|match_ALB_NUM=0–2
+|match_ALB_OSA=3–1
+|match_ALB_ROV=2–2
+|match_ALB_PNF=2–2
+|match_ALB_TEN=1–2
+|match_ALB_VLD=0–1
+|match_ALB_ZAR=1–3
+
+|name_ADA=[[AD Alcorcón|Alcorcón]]
+|match_ADA_ALV=0–1
+|match_ADA_ALB=1–0
+|match_ADA_ALM=0–0
+|match_ADA_BAT=1–0
+|match_ADA_CÓR=3–3
+|match_ADA_ELC=4–1
+|match_ADA_GTA=1–1
+|match_ADA_GIR=1–0
+|match_ADA_HUE=0–1
+|match_ADA_LEG=2–0
+|match_ADA_LAG=6–1
+|match_ADA_LUG=1–1
+|match_ADA_MLL=2–0
+|match_ADA_MIR=1–0
+|match_ADA_NUM=1–1
+|match_ADA_OSA=0–1
+|match_ADA_ROV=1–0
+|match_ADA_PNF=1–0
+|match_ADA_TEN=2–1
+|match_ADA_VLD=0–0
+|match_ADA_ZAR=1–0
+
+|name_ALM=[[UD Almería|Almería]]
+|match_ALM_ALV=0–2
+|match_ALM_ALB=1–0
+|match_ALM_ADA=1–1
+|match_ALM_BAT=3–2
+|match_ALM_CÓR=0–1
+|match_ALM_ELC=2–3
+|match_ALM_GTA=1–2
+|match_ALM_GIR=1–0
+|match_ALM_HUE=1–2
+|match_ALM_LEG=3–2
+|match_ALM_LAG=2–1
+|match_ALM_LUG=0–2
+|match_ALM_MLL=1–1
+|match_ALM_MIR=2–1
+|match_ALM_NUM=1–1
+|match_ALM_OSA=2–1
+|match_ALM_ROV=3–1
+|match_ALM_PNF=1–1
+|match_ALM_TEN=2–2
+|match_ALM_VLD=1–1
+|match_ALM_ZAR=2–1
+
+|name_BAT=[[Bilbao Athletic]]
+|match_BAT_ALV=2–3
+|match_BAT_ALB=0–1
+|match_BAT_ADA=1–0
+|match_BAT_ALM=0–0
+|match_BAT_CÓR=1–2
+|match_BAT_ELC=0–1
+|match_BAT_GTA=0–4
+|match_BAT_GIR=0–1
+|match_BAT_HUE=0–0
+|match_BAT_LEG=1–2
+|match_BAT_LAG=2–0
+|match_BAT_LUG=1–1
+|match_BAT_MLL=3–1
+|match_BAT_MIR=1–1
+|match_BAT_NUM=0–0
+|match_BAT_OSA=0–0
+|match_BAT_ROV=2–1
+|match_BAT_PNF=4–2
+|match_BAT_TEN=2–0
+|match_BAT_VLD=0–1
+|match_BAT_ZAR=0–1
+
+|name_CÓR=[[Córdoba CF|Córdoba]]
+|match_CÓR_ALV=1–2
+|match_CÓR_ALB=2–3
+|match_CÓR_ADA=1–3
+|match_CÓR_ALM=1–1
+|match_CÓR_BAT=1–0
+|match_CÓR_ELC=3–1
+|match_CÓR_GTA=2–0
+|match_CÓR_GIR=1–0
+|match_CÓR_HUE=1–1
+|match_CÓR_LEG=2–3
+|match_CÓR_LAG=2–0
+|match_CÓR_LUG=1–2
+|match_CÓR_MLL=3–1
+|match_CÓR_MIR=1–2
+|match_CÓR_NUM=3–2
+|match_CÓR_OSA=0–1
+|match_CÓR_ROV=2–1
+|match_CÓR_PNF=1–0
+|match_CÓR_TEN=0–0
+|match_CÓR_VLD=1–0
+|match_CÓR_ZAR=0–2
+
+|name_ELC=[[Elche CF|Elche]]
+|match_ELC_ALV=0–1
+|match_ELC_ALB=1–1
+|match_ELC_ADA=2–0
+|match_ELC_ALM=0–0
+|match_ELC_BAT=2–1
+|match_ELC_CÓR=2–1
+|match_ELC_GTA=1–0
+|match_ELC_GIR=1–1
+|match_ELC_HUE=1–1
+|match_ELC_LEG=0–0
+|match_ELC_LAG=1–1
+|match_ELC_LUG=2–0
+|match_ELC_MLL=1–1
+|match_ELC_MIR=1–4
+|match_ELC_NUM=0–0
+|match_ELC_OSA=2–1
+|match_ELC_ROV=1–1
+|match_ELC_PNF=1–0
+|match_ELC_TEN=0–0
+|match_ELC_VLD=2–2
+|match_ELC_ZAR=2–1
+
+|name_GTA=[[Gimnàstic de Tarragona|Gimnàstic]]
+|match_GTA_ALV=1–1
+|match_GTA_ALB=2–2
+|match_GTA_ADA=0–2
+|match_GTA_ALM=2–2
+|match_GTA_BAT=2–1
+|match_GTA_CÓR=4–4
+|match_GTA_ELC=1–0
+|match_GTA_GIR=1–0
+|match_GTA_HUE=2–0
+|match_GTA_LEG=0–0
+|match_GTA_LAG=2–0
+|match_GTA_LUG=1–2
+|match_GTA_MLL=1–0
+|match_GTA_MIR=3–2
+|match_GTA_NUM=1–0
+|match_GTA_OSA=1–0
+|match_GTA_ROV=0–0
+|match_GTA_PNF=1–1
+|match_GTA_TEN=2–1
+|match_GTA_VLD=1–1
+|match_GTA_ZAR=3–1
+
+|name_GIR=[[Girona FC|Girona]]
+|match_GIR_ALV=1–0
+|match_GIR_ALB=3–0
+|match_GIR_ADA=2–0
+|match_GIR_ALM=1–1
+|match_GIR_BAT=2–1
+|match_GIR_CÓR=1–2
+|match_GIR_ELC=0–1
+|match_GIR_GTA=1–1
+|match_GIR_HUE=0–0
+|match_GIR_LEG=1–1
+|match_GIR_LAG=2–2
+|match_GIR_LUG=0–1
+|match_GIR_MLL=1–0
+|match_GIR_MIR=2–0
+|match_GIR_NUM=2–3
+|match_GIR_OSA=0–0
+|match_GIR_ROV=1–1
+|match_GIR_PNF=4–0
+|match_GIR_TEN=1–0
+|match_GIR_VLD=1–0
+|match_GIR_ZAR=0–0
+
+|name_HUE=[[SD Huesca|Huesca]]
+|match_HUE_ALV=2–3
+|match_HUE_ALB=3–1
+|match_HUE_ADA=1–0
+|match_HUE_ALM=2–1
+|match_HUE_BAT=1–2
+|match_HUE_CÓR=0–2
+|match_HUE_ELC=1–3
+|match_HUE_GTA=2–0
+|match_HUE_GIR=0–1
+|match_HUE_LEG=1–1
+|match_HUE_LAG=3–1
+|match_HUE_LUG=1–0
+|match_HUE_MLL=1–2
+|match_HUE_MIR=1–2
+|match_HUE_NUM=2–0
+|match_HUE_OSA=0–1
+|match_HUE_ROV=0–1
+|match_HUE_PNF=1–1
+|match_HUE_TEN=1–1
+|match_HUE_VLD=1–1
+|match_HUE_ZAR=[[Aragonese derby|1–1]]
+
+|name_LEG=[[CD Leganés|Leganés]]
+|match_LEG_ALV=2–0
+|match_LEG_ALB=3–2
+|match_LEG_ADA=3–0
+|match_LEG_ALM=2–1
+|match_LEG_BAT=1–0
+|match_LEG_CÓR=3–1
+|match_LEG_ELC=0–0
+|match_LEG_GTA=1–0
+|match_LEG_GIR=2–2
+|match_LEG_HUE=2–3
+|match_LEG_LAG=2–0
+|match_LEG_LUG=0–0
+|match_LEG_MLL=0–0
+|match_LEG_MIR=4–0
+|match_LEG_NUM=2–2
+|match_LEG_OSA=2–0
+|match_LEG_ROV=1–1
+|match_LEG_PNF=3–0
+|match_LEG_TEN=0–1
+|match_LEG_VLD=4–0
+|match_LEG_ZAR=1–1
+
+|name_LAG=[[UE Llagostera|Llagostera]]
+|match_LAG_ALV=3–0
+|match_LAG_ALB=2–0
+|match_LAG_ADA=4–0
+|match_LAG_ALM=0–0
+|match_LAG_BAT=2–1
+|match_LAG_CÓR=1–0
+|match_LAG_ELC=4–1
+|match_LAG_GTA=1–1
+|match_LAG_GIR=0–1
+|match_LAG_HUE=2–0
+|match_LAG_LEG=0–1
+|match_LAG_LUG=0–0
+|match_LAG_MLL=3–0
+|match_LAG_MIR=0–0
+|match_LAG_NUM=2–1
+|match_LAG_OSA=0–2
+|match_LAG_ROV=2–0
+|match_LAG_PNF=0–1
+|match_LAG_TEN=0–2
+|match_LAG_VLD=3–1
+|match_LAG_ZAR=6–2
+
+|name_LUG=[[CD Lugo|Lugo]]
+|match_LUG_ALV=1–0
+|match_LUG_ALB=2–1
+|match_LUG_ADA=1–2
+|match_LUG_ALM=1–0
+|match_LUG_BAT=2–0
+|match_LUG_CÓR=1–2
+|match_LUG_ELC=1–1
+|match_LUG_GTA=0–3
+|match_LUG_GIR=1–1
+|match_LUG_HUE=1–1
+|match_LUG_LEG=1–2
+|match_LUG_LAG=1–0
+|match_LUG_MLL=2–1
+|match_LUG_MIR=1–4
+|match_LUG_NUM=2–3
+|match_LUG_OSA=2–0
+|match_LUG_ROV=2–2
+|match_LUG_PNF=3–1
+|match_LUG_TEN=2–0
+|match_LUG_VLD=1–1
+|match_LUG_ZAR=0–0
+
+|name_MLL=[[RCD Mallorca|Mallorca]]
+|match_MLL_ALV=0–0
+|match_MLL_ALB=2–0
+|match_MLL_ADA=1–0
+|match_MLL_ALM=1–0
+|match_MLL_BAT=2–3
+|match_MLL_CÓR=0–1
+|match_MLL_ELC=2–1
+|match_MLL_GTA=2–2
+|match_MLL_GIR=1–1
+|match_MLL_HUE=0–1
+|match_MLL_LEG=3–0
+|match_MLL_LAG=1–0
+|match_MLL_LUG=1–1
+|match_MLL_MIR=1–1
+|match_MLL_NUM=0–0
+|match_MLL_OSA=1–1
+|match_MLL_ROV=1–0
+|match_MLL_PNF=1–0
+|match_MLL_TEN=1–0
+|match_MLL_VLD=0–1
+|match_MLL_ZAR=0–0
+
+|name_MIR=[[CD Mirandés|Mirandés]]
+|match_MIR_ALV=0–0
+|match_MIR_ALB=1–1
+|match_MIR_ADA=3–0
+|match_MIR_ALM=1–1
+|match_MIR_BAT=3–0
+|match_MIR_CÓR=0–3
+|match_MIR_ELC=1–2
+|match_MIR_GTA=0–1
+|match_MIR_GIR=1–0
+|match_MIR_HUE=1–0
+|match_MIR_LEG=0–1
+|match_MIR_LAG=0–0
+|match_MIR_LUG=1–1
+|match_MIR_MLL=2–2
+|match_MIR_NUM=0–2
+|match_MIR_OSA=4–0
+|match_MIR_ROV=1–2
+|match_MIR_PNF=1–0
+|match_MIR_TEN=1–2
+|match_MIR_VLD=4–1
+|match_MIR_ZAR=1–1
+
+|name_NUM=[[CD Numancia|Numancia]]
+|match_NUM_ALV=0–1
+|match_NUM_ALB=2–0
+|match_NUM_ADA=1–1
+|match_NUM_ALM=2–0
+|match_NUM_BAT=3–2
+|match_NUM_CÓR=1–1
+|match_NUM_ELC=0–0
+|match_NUM_GTA=1–1
+|match_NUM_GIR=1–1
+|match_NUM_HUE=3–2
+|match_NUM_LEG=1–2
+|match_NUM_LAG=1–1
+|match_NUM_LUG=1–0
+|match_NUM_MLL=2–0
+|match_NUM_MIR=2–2
+|match_NUM_OSA=1–3
+|match_NUM_ROV=1–0
+|match_NUM_PNF=1–0
+|match_NUM_TEN=6–3
+|match_NUM_VLD=2–2
+|match_NUM_ZAR=2–2
+
+|name_OSA=[[CA Osasuna|Osasuna]]
+|match_OSA_ALV=3–1
+|match_OSA_ALB=1–0
+|match_OSA_ADA=1–2
+|match_OSA_ALM=0–0
+|match_OSA_BAT=1–1
+|match_OSA_CÓR=0–0
+|match_OSA_ELC=0–0
+|match_OSA_GTA=1–1
+|match_OSA_GIR=0–1
+|match_OSA_HUE=2–3
+|match_OSA_LEG=2–1
+|match_OSA_LAG=3–0
+|match_OSA_LUG=4–0
+|match_OSA_MLL=2–1
+|match_OSA_MIR=1–0
+|match_OSA_NUM=3–2
+|match_OSA_ROV=0–0
+|match_OSA_PNF=0–0
+|match_OSA_TEN=0–0
+|match_OSA_VLD=1–0
+|match_OSA_ZAR=1–1
+
+|name_ROV=[[Real Oviedo|Oviedo]]
+|match_ROV_ALV=1–1
+|match_ROV_ALB=3–1
+|match_ROV_ADA=3–2
+|match_ROV_ALM=1–0
+|match_ROV_BAT=0–0
+|match_ROV_CÓR=1–0
+|match_ROV_ELC=3–0
+|match_ROV_GTA=2–0
+|match_ROV_GIR=1–2
+|match_ROV_HUE=0–1
+|match_ROV_LEG=0–1
+|match_ROV_LAG=2–1
+|match_ROV_LUG=2–2
+|match_ROV_MLL=1–1
+|match_ROV_MIR=4–1
+|match_ROV_NUM=1–0
+|match_ROV_OSA=0–5
+|match_ROV_PNF=3–0
+|match_ROV_TEN=1–0
+|match_ROV_VLD=2–4
+|match_ROV_ZAR=1–0
+
+|name_PNF=[[SD Ponferradina|Ponferradina]]
+|match_PNF_ALV=0–1
+|match_PNF_ALB=2–1
+|match_PNF_ADA=0–0
+|match_PNF_ALM=1–3
+|match_PNF_BAT=1–0
+|match_PNF_CÓR=1–3
+|match_PNF_ELC=2–0
+|match_PNF_GTA=2–2
+|match_PNF_GIR=0–1
+|match_PNF_HUE=2–1
+|match_PNF_LEG=1–0
+|match_PNF_LAG=1–0
+|match_PNF_LUG=2–1
+|match_PNF_MLL=0–2
+|match_PNF_MIR=2–2
+|match_PNF_NUM=1–0
+|match_PNF_OSA=3–0
+|match_PNF_ROV=4–2
+|match_PNF_TEN=0–1
+|match_PNF_VLD=3–0
+|match_PNF_ZAR=1–1
+
+|name_TEN=[[CD Tenerife|Tenerife]]
+|match_TEN_ALV=2–0
+|match_TEN_ALB=1–0
+|match_TEN_ADA=1–2
+|match_TEN_ALM=0–0
+|match_TEN_BAT=2–0
+|match_TEN_CÓR=1–1
+|match_TEN_ELC=1–1
+|match_TEN_GTA=1–2
+|match_TEN_GIR=1–1
+|match_TEN_HUE=1–1
+|match_TEN_LEG=0–0
+|match_TEN_LAG=3–1
+|match_TEN_LUG=1–0
+|match_TEN_MLL=2–1
+|match_TEN_MIR=3–0
+|match_TEN_NUM=0–0
+|match_TEN_OSA=2–2
+|match_TEN_ROV=0–2
+|match_TEN_PNF=1–1
+|match_TEN_VLD=3–1
+|match_TEN_ZAR=0–0
+
+|name_VLD=[[Real Valladolid|Valladolid]]
+|match_VLD_ALV=1–2
+|match_VLD_ALB=1–0
+|match_VLD_ADA=2–0
+|match_VLD_ALM=1–1
+|match_VLD_BAT=1–0
+|match_VLD_CÓR=2–0
+|match_VLD_ELC=1–1
+|match_VLD_GTA=0–0
+|match_VLD_GIR=0–0
+|match_VLD_HUE=0–1
+|match_VLD_LEG=1–1
+|match_VLD_LAG=3–0
+|match_VLD_LUG=1–1
+|match_VLD_MLL=1–3
+|match_VLD_MIR=2–1
+|match_VLD_NUM=2–2
+|match_VLD_OSA=0–1
+|match_VLD_ROV=2–3
+|match_VLD_PNF=0–0
+|match_VLD_TEN=4–1
+|match_VLD_ZAR=1–2
+
+|name_ZAR=[[Real Zaragoza|Zaragoza]]
+|match_ZAR_ALV=1–0
+|match_ZAR_ALB=1–0
+|match_ZAR_ADA=3–1
+|match_ZAR_ALM=3–2
+|match_ZAR_BAT=2–0
+|match_ZAR_CÓR=0–1
+|match_ZAR_ELC=2–0
+|match_ZAR_GTA=0–1
+|match_ZAR_GIR=0–3
+|match_ZAR_HUE=[[Aragonese derby|3–3]]
+|match_ZAR_LEG=1–0
+|match_ZAR_LAG=1–0
+|match_ZAR_LUG=3–1
+|match_ZAR_MLL=2–1
+|match_ZAR_MIR=1–2
+|match_ZAR_NUM=2–2
+|match_ZAR_OSA=0–1
+|match_ZAR_ROV=1–0
+|match_ZAR_PNF=2–0
+|match_ZAR_TEN=2–0
+|match_ZAR_VLD=0–2
+
+|update=complete|source=[https://www.bdfutbol.com/t/t2015-162a.html BDFutbol]
+}}
+
+==Promotion play-offs==
+{{Main|2016 Segunda División play-offs}}
+
+Teams placed between 3rd and 6th position (excluding reserve teams) will take part in the promotion play-offs. The first leg of the semi-finals will be played on 8 June and the second leg on 12 June at home of the best positioned team. The final will also be two-legged, with the first leg on 15 June and the second leg on 19 June, with the best positioned team also playing the second leg at home.
+{{4TeamBracket-2legs
+| RD1=Semifinals
+| RD2=Final
+
+| RD1-seed1=5
+| RD1-team1=[[Córdoba CF|Córdoba]]
+| RD1-score1-1=2
+| RD1-score1-2=1
+| RD1-score1-A='''3'''
+| RD1-seed2=4
+| RD1-team2='''[[Girona FC|Girona]]'''
+| RD1-score2-1=1
+| RD1-score2-2=3
+| RD1-score2-A='''4'''
+
+| RD1-seed3=6
+| RD1-team3='''[[CA Osasuna|Osasuna]]'''
+| RD1-score3-1=3
+| RD1-score3-2=3
+| RD1-score3-A='''6'''
+| RD1-seed4=3
+| RD1-team4=[[Gimnàstic de Tarragona|Gimnàstic]]
+| RD1-score4-1=1
+| RD1-score4-2=2
+| RD1-score4-A='''3'''
+
+| RD2-seed1=4
+| RD2-team1=[[Girona FC|Girona]]
+| RD2-score1-1=1
+| RD2-score1-2=0
+| RD2-score1-A=1
+| RD2-seed2=6
+| RD2-team2='''[[CA Osasuna|Osasuna]]'''
+| RD2-score2-1=2
+| RD2-score2-2=1
+| RD2-score2-A=3
+}}
+<!--
+{| class="wikitable" style="text-align: center; margin: 0 auto;"
+|-
+!colspan="9"|Promoted to  [[2016–17 La Liga|La Liga]]
+|-
+|'''[[]]'''<br><small>(? years later)</small>
+|}-->
+
+==Season statistics==
+===Top goalscorers===
+{{col-begin}}
+{{col-2}}
+{| class="wikitable" style="text-align:center"
+|-
+! Rank
+! Player
+! Club
+! Goals
+|-
+| 1 || style="text-align:left;"| {{flagicon|ESP}} [[Sergio León]] ||align="left"| [[Elche CF|Elche]] || 22
+|-
+| 2 || style="text-align:left;"| {{flagicon|ROU}} [[Florin Andone]] ||align="left"| [[Córdoba CF|Córdoba]] || 21
+|-
+| 3 || style="text-align:left;"| {{flagicon|ESP}} [[David Rodríguez Sánchez|David Rodríguez]] ||align="left"| [[AD Alcorcón|Alcorcón]] || 19
+|-
+| 4 || style="text-align:left;"| {{flagicon|ESP}} [[Toché (footballer)|Toché]] ||align="left"| [[Real Oviedo|Oviedo]] || 17
+|-
+| rowspan=3|5 || style="text-align:left;"| {{flagicon|ESP}} [[José Manuel García Naranjo|José Naranjo]] ||align="left"| [[Gimnàstic de Tarragona|Gimnàstic]] || 15
+|-
+| style="text-align:left;"| {{flagicon|ESP}} [[Enrique González Casín|Quique]] ||align="left"| [[UD Almería|Almería]] || 15
+|-
+| style="text-align:left;"| {{flagicon|ESP}} [[Juan Villar Vázquez|Juan Villar]] ||align="left"| [[Real Valladolid|Valladolid]] || 15
+|-
+| 8 || style="text-align:left;"| {{flagicon|ESP}} [[Nano (Spanish footballer, born 1995)|Nano]] ||align="left"| [[CD Tenerife|Tenerife]] || 14
+|-
+| rowspan=4|9 ||style="text-align:left;"| {{flagicon|ESP}} [[Álex Alegría]] ||align="left"| [[CD Numancia|Numancia]] || 12
+|-
+| style="text-align:left;"| {{flagicon|ARG}} [[Pablo Nicolás Caballero|Pablo Caballero]] ||align="left"| [[CD Lugo|Lugo]] || 12
+|-
+| style="text-align:left;"| {{flagicon|ARG}} [[Alexander Szymanowski]] ||align="left"| [[CD Leganés|Leganés]] || 12
+|-
+| style="text-align:left;"| {{flagicon|ESP}} [[Roberto Torres Morales|Roberto Torres]] ||align="left"| [[CA Osasuna|Osasuna]] || 12
+|}
+{{col-2}}
+
+===Zamora Trophy===
+The [[Ricardo Zamora Trophy|Zamora Trophy]] is awarded by newspaper ''[[Marca (newspaper)|Marca]]'' to the goalkeeper with least goals-to-games ratio. Keepers must play at least 28 games of 60 or more minutes to be eligible for the trophy.
+
+{{updated|29 May 2016.}} <ref>{{cite web|url=http://www.marca.com/deporte/futbol/trofeos/2014-2015/pichichi-zamora/zamora-segunda.html|title=Trofeo Zamora Liga Adelante - MARCA.com|work=MARCA.com}}</ref>
+
+{|class="wikitable" style="text-align:center"
+|-
+!Rank
+!Name
+!Club
+!Goals Against
+!Matches
+!Average
+|-
+|1
+|align="left"|{{flagicon|ESP}} [[Isaac Becerra]]
+|align="left"| [[Girona FC|Girona]]
+|29
+|41
+|0.71
+|-
+|2
+|align="left"|{{flagicon|ESP}} [[Jon Ander Serantes]]
+|align="left"| [[CD Leganés|Leganés]]
+|34
+|41
+|0.83
+|-
+|3
+|align="left"|{{flagicon|ESP}} [[Fernando Pacheco Flores|Fernando Pacheco]]
+|align="left"| [[Deportivo Alavés|Alavés]]
+|34
+|40
+|0.85
+|-
+|4
+|align="left"|{{flagicon|ESP}} [[Javier Jiménez Camarero|Javi Jiménez]]
+|align="left"| [[Elche CF|Elche]]
+|36
+|39
+|0.92
+|-
+|5
+|align="left"|{{flagicon|SRB}} [[Marko Dmitrović]]
+|align="left"| [[AD Alcorcón|Alcorcón]]
+|34
+|36
+|0.94
+|}
+{{col-end}}
+
+==Attendances==
+[[File:Elche vs Mallorca 7.JPG|thumb|[[Elche CF|Elche]]–[[RCD Mallorca|Mallorca]] at [[Estadio Manuel Martínez Valero|Martínez Valero]]]]
+[[File:Alaves 2-0 Ponferradina.jpg|thumb|[[Deportivo Alavés|Alavés]]–[[SD Ponferradina|Ponferradina]] at [[Mendizorrotza Stadium|Mendizorrotza]]]]
+[[File:Nastic-Lega2016.jpg|thumb|[[Gimnàstic de Tarragona|Gimnàstic]]–[[CD Leganés|Leganés]] at [[Nou Estadi de Tarragona|Nou Estadi]]]]
+{{fb a header}}
+{{fb a2 team|p=1 |t=[[Real Zaragoza|Zaragoza]]|s=350943|h=23765|l=13996|a=16712|pr=15694}}
+{{fb a2 team|p=2 |t=[[Córdoba CF|Córdoba]]|s=312852|h=18567|l=9221 |a=14221|pr=15617|nt=1}}
+{{fb a2 team|p=3 |t=[[Real Oviedo|Oviedo]]|s=291670|h=22634|l=8137 |a=13889|pr=13772|nt=2}}
+{{fb a2 team|p=4 |t=[[CA Osasuna|Osasuna]]|s=317947|h=17830|l=11121|a=13824|pr=13162}}
+{{fb a2 team|p=5 |t=[[Deportivo Alavés|Alavés]]|s=235227|h=17509|l=9156 |a=11201|pr=9399}}
+{{fb a2 team|p=6 |t=[[Elche CF|Elche]]|s=191350|h=12597|l=5153 |a=9112 |pr=21668|nt=1}}
+{{fb a2 team|p=7 |t=[[CD Tenerife|Tenerife]]|s=191197|h=11770|l=7286 |a=9105 |pr=9370}}
+{{fb a2 team|p=8 |t=[[RCD Mallorca|Mallorca]]|s=179358|h=14497|l=5012 |a=8541 |pr=6117}}
+{{fb a2 team|p=9 |t=[[Real Valladolid|Valladolid]]|s=177914|h=11831|l=5931 |a=8472 |pr=10025}}
+{{fb a2 team|p=10|t=[[UD Almería|Almería]]|s=163297|h=9299 |l=6362 |a=7776 |pr=10434|nt=1}}
+{{fb a2 team|p=11|t=[[Bilbao Athletic]]|s=155386|h=13191|l=727  |a=7399 |pr=1256|nt=2}}
+{{fb a2 team|p=12|t=[[Albacete Balompié|Albacete]]|s=139124|h=10092|l=2221 |a=6625 |pr=7482}}
+{{fb a2 team|p=13|t=[[Gimnàstic de Tarragona|Gimnàstic]]|s=142194|h=13251|l=3602 |a=6463 |pr=5214|nt=2}}
+{{fb a2 team|p=14|t=[[CD Leganés|Leganés]]|s=107759|h=8138 |l=3119 |a=5131 |pr=4736}}
+{{fb a2 team|p=15|t=[[SD Ponferradina|Ponferradina]]|s=105589|h=7192 |l=3762 |a=5028 |pr=4821}}
+{{fb a2 team|p=16|t=[[Girona FC|Girona]]|s=104459|h=8733 |l=2654 |a=4542 |pr=5686}}
+{{fb a2 team|p=17|t=[[CD Lugo|Lugo]]|s=76786 |h=5182 |l=2651 |a=3656 |pr=3276}}
+{{fb a2 team|p=18|t=[[CD Mirandés|Mirandés]]|s=72599 |h=5348 |l=2743 |a=3457 |pr=3381}}
+{{fb a2 team|p=19|t=[[CD Numancia|Numancia]]|s=61750 |h=7606 |l=2146 |a=2940 |pr=2921}}
+{{fb a2 team|p=20|t=[[SD Huesca|Huesca]]|s=60578 |h=4752 |l=2404 |a=2885 |pr=2400|nt=2}}
+{{fb a2 team|p=21|t=[[AD Alcorcón|Alcorcón]]|s=53138 |h=4391 |l=1479 |a=2530 |pr=2647}}
+{{fb a2 team|p=22|t=[[UE Llagostera|Llagostera]]|s=32108 |h=2713 |l=705  |a=1529 |pr=2312}}
+{{fb a footer                      |s=3523215|h=23765|l=705|a=7528|pr=8674|u=18 June 2016|source=Official club websites and [http://www.laliga.es LaLiga.es]|notes=1: Team played last season in La Liga.<br>2: Team played last season in Segunda División B.|date=August 2013}}
+
+==Awards==
+{| class="wikitable"
+|-
+!rowspan="2"|Month
+!colspan="2"|[[Segunda División Manager of the Month|Manager of the Month]]
+!colspan="2"|[[Segunda División Player of the Month|Player of the Month]]
+!rowspan="2"|Reference
+|-
+!Manager
+!Club
+!Player
+!Club
+|-
+|September
+|{{flagicon|ESP}} [[Enrique Martín Monreal|Enrique Martín]]
+|Osasuna
+|{{flagicon|ESP}} [[Sergio León]]
+|Elche
+|align=center|<ref>[http://www.laliga.es/noticias/enrique-martin-mejor-tecnico-de-la-liga-adelante-en-septiembre Enrique Martín, mejor técnico de la Liga Adelante en septiembre]; LFP.es, 6 October 2015 {{in lang|es}}</ref><ref>[http://www.laliga.es/noticias/sergio-leon-mejor-jugador-de-la-liga-adelante-en-septiembre Sergio León, mejor jugador de la Liga Adelante en septiembre]; LFP.es, 1 October 2015 {{in lang|es}}</ref>
+|-
+|October
+|{{flagicon|SRB}} [[Ranko Popović]]
+|Zaragoza
+|{{flagicon|ROU}} [[Florin Andone]]
+|Córdoba
+|align=center|<ref>{{cite web|url=http://www.laliga.es/en/news/florin-andone-named-liga-adelante-player-of-the-month-for-october|title=Florin Andone named Liga Adelante Player of the Month for October|publisher=LFP.es|date=5 November 2015|access-date=6 November 2015|archive-url=https://web.archive.org/web/20151211003231/http://www.laliga.es/en/news/florin-andone-named-liga-adelante-player-of-the-month-for-october|archive-date=11 December 2015|url-status=dead}}</ref><ref>[http://www.laliga.es/noticias/ranko-popovic-mejor-tecnico-de-la-liga-adelante-en-octubre Ranko Popović, mejor técnico de la Liga Adelante en octubre]</ref>
+|-
+|November
+|{{flagicon|ESP}} [[Vicente Moreno]]
+|Gimnàstic
+|{{flagicon|ESP}} [[Óscar Plano]]
+|Alcorcón
+|align=center|<ref>[http://www.laliga.es/noticias/vicente-moreno-mejor-tecnico-de-la-liga-adelante-en-noviembre Vicente Moreno, mejor técnico de la Liga Adelante en noviembre]</ref><ref>{{Cite web|url=http://www.laliga.es/noticias/oscar-plano-mejor-jugador-de-la-liga-adelante-en-noviembre|title=Óscar Plano, mejor jugador de la Liga Adelante en noviembre}}</ref>
+|-
+|December
+|{{flagicon|ARG}} [[Sergio Egea]]
+|Oviedo
+|{{flagicon|ESP}} [[Juan Villar Vázquez|Juan Villar]]
+|Valladolid
+|align=center|<ref>[http://www.laliga.es/noticias/sergio-egea-mejor-tecnico-de-la-liga-adelante-en-diciembre Sergio Egea, mejor técnico de la Liga Adelante en diciembre]</ref><ref>[http://www.laliga.es/noticias/juan-villar-mejor-jugador-de-la-liga-adelante-en-diciembre Juan Villar, mejor jugador de la Liga Adelante en diciembre]</ref>
+|-
+|January
+|{{flagicon|ESP}} [[Asier Garitano]]
+|Leganés
+|{{flagicon|ARG}} [[Alexander Szymanowski]]
+|Leganés
+|align=center|<ref>[http://www.laliga.es/en/news/alex-szymanowski-named-liga-adelante-player-of-the-month-for-january Alex Szymanowski named Liga Adelante Player of the Month for January]</ref><ref>[http://www.laliga.es/noticias/asier-garitano-mejor-entrenador-de-la-liga-adelante-en-enero Asier Garitano, mejor entrenador de la Liga Adelante en enero]</ref>
+|-
+|February
+|{{flagicon|ESP}} [[Lluís Carreras]]
+|Zaragoza
+|{{flagicon|ESP}} [[José Manuel García Naranjo|José Naranjo]]
+|Gimnàstic
+|align=center|<ref>[http://www.laliga.es/noticias/lluis-carreras-mejor-tecnico-de-la-liga-adelante-en-febrero Lluís Carreras, mejor técnico de la Liga Adelante en febrero]; LFP.es, 3 January 2016</ref><ref>[http://www.laliga.es/noticias/jose-naranjo-mejor-jugador-de-la-liga-adelante-en-febrero José Naranjo, mejor jugador de la Liga Adelante en febrero]; LFP.es, 3 March 2016</ref>
+|-
+|March
+|{{flagicon|ESP}} [[José Antonio Durán Rivas|José Antonio Durán]]
+|Lugo
+|{{flagicon|CMR}} [[Achille Emaná]]
+|Gimnàstic
+|align=center|<ref>{{cite web|url=http://www.laliga.es/en/news/jose-antonio-duran-named-liga-adelante-manager-of-the-month-for-march|title=Jose Antonio Duran named Liga Adelante Manager of the Month for March|date=1 April 2016|publisher=LaLiga.es}}</ref><ref>{{cite web|url=http://www.laliga.es/en/news/achille-emana-named-liga-adelante-player-of-the-month-for-march|title=Achille Emana named Liga Adelante Player of the Month for March|publisher=LaLiga.es|date=1 April 2016}}</ref>
+|-
+|April
+|{{flagicon|ESP}} [[Pablo Machín]]
+|Girona
+|{{flagicon|ESP}} [[Isaac Becerra]]
+|Girona
+|align=center|<ref>{{cite web|url=http://www.laliga.es/en/news/pablo-machin-named-liga-adelante-manager-of-the-month-for-april|title=Pablo Machin named Liga Adelante Manager of the Month for April|date=6 May 2016|publisher=LaLiga.es}}</ref><ref>{{cite web|url=http://www.laliga.es/en/news/isaac-becerra-named-liga-adelante-player-of-the-month-for-april|title=Isaac Becerra named Liga Adelante Player of the Month for April|publisher=LaLiga.es|date=6 May 2016|access-date=6 May 2016|archive-url=https://web.archive.org/web/20180612143706/http://www.laliga.es/en/news/isaac-becerra-named-liga-adelante-player-of-the-month-for-april|archive-date=12 June 2018|url-status=dead}}</ref>
+|-
+|May
+|{{flagicon|ESP}} [[José Bordalás]]
+|Alavés
+|{{flagicon|ESP}} [[Manu García (footballer, born 1986)|Manu García]]
+|Alavés
+|align=center|<ref>{{cite web|url=http://www.laliga.es/en/news/jose-bordalas-named-liga-adelante-manager-of-the-month-for-may|title=Jose Bordalas named Liga Adelante Manager of the Month for May|publisher=LaLiga.es|date=3 June 2016|access-date=4 June 2016}}</ref><ref>{{cite web|url=http://www.laliga.es/en/news/manu-garcia-named-liga-adelante-player-of-the-month-for-may|title=Manu Garcia named Liga Adelante Player of the Month for May|publisher=LaLiga.es|date=3 June 2016|access-date=4 June 2016}}</ref>
+|-
+|June
+|{{flagicon|ESP}} [[Enrique Martín Monreal|Enrique Martín]]
+|Osasuna
+|{{flagicon|ESP}} [[Mikel Merino]]
+|Osasuna
+|align=center|<ref>{{cite web|url=http://www.laliga.es/en/news/enrique-martin-named-liga-adelante-manager-of-the-month-for-june|title=Enrique Martin named Liga Adelante Manager of the Month for June|publisher=LaLiga.es|date=28 June 2016|access-date=29 June 2016}}</ref><ref>{{cite web|url=http://www.laliga.es/en/news/mikel-merino-named-liga-adelante-player-of-the-month-for-june|title=Mikel Merino named Liga Adelante Player of the Month for June|publisher=LaLiga.es|date=28 June 2016|access-date=29 June 2016}}</ref>
+|}
+
+==References==
+{{reflist|colwidth=30em}}
+
+==External links==
+*[http://www.lfp.es/ LFP website]
+
+{{Segunda División seasons}}
+{{2015–16 in Spanish football}}
+
+{{DEFAULTSORT:Segunda División}}
+[[Category:2015–16 Segunda División| ]]
+[[Category:Segunda División seasons|2015–16]]
+[[Category:2015–16 in Spanish men's football leagues|2]]
+[[Category:2015–16 in European men's second-tier association football leagues|Spain]]

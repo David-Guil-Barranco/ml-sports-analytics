@@ -1,0 +1,1399 @@
+{{Short description|91st season of the second-tier football league in Spain}}
+{{Infobox football league season
+| competition               = Segunda División
+| logo                      =
+| image                     =
+| pixels                    = <!-- width of image in pixels (px) -->
+| alt                       =
+| caption                   =
+| season                    = 2021–22
+| dates                     = 13 August 2021 – 19 June 2022
+| winners                   = [[UD Almería|Almería]]<br><small>1st title</small>
+| promoted                  = [[UD Almería|Almería]]<br>[[Real Valladolid|Valladolid]]<br>[[Girona FC|Girona]]
+| relegated                 = [[SD Amorebieta|Amorebieta]]<br>[[Real Sociedad B]]<br> [[CF Fuenlabrada|Fuenlabrada]]<br>[[AD Alcorcón|Alcorcón]]
+| matches                   = <!-- no commas -->462
+| matches footnote          =
+| total goals               = 1122
+| average goals             =
+| best player               =
+| league topscorer          = [[Borja Bastón]]<br>[[Cristhian Stuani]]<br>(22 goals each)
+| best goalkeeper           =
+| biggest home win          = {{nowrap|[[FC Cartagena|Cartagena]] 5–0 Amorebieta}}<br>{{small|(21 May 2022)}}
+| biggest away win          = {{nowrap|[[Málaga CF|Málaga]] 0–5 [[UD Ibiza|Ibiza]]}}<br>{{small|(23 January 2022)}}
+| highest scoring           = {{nowrap|Ibiza 6–2 Alcorcón}}<br>{{small|(8 January 2022)}}
+| longest wins              = Almería<br>{{small|7 matches}}
+| longest unbeaten          = [[Real Zaragoza|Zaragoza]]<br>{{small|13 matches}}
+| longest winless           = Alcorcón<br>{{small|21 matches}}
+| longest losses            = Fuenlabrada<br>{{small|7 losses}}
+| highest attendance        = 30063<br>{{nowrap|[[UD Las Palmas|Las Palmas]] 2–1 [[Real Oviedo|Oviedo]]}}<br>{{small|(21 May 2022)}}
+| lowest attendance         = 592<br>{{nowrap|Amorebieta 2–1 Almería}}<br>{{small|(29 August 2021)}}
+| attendance                = 
+| average attendance        = 
+| prevseason                = [[2020–21 Segunda División|2020–21]]
+| nextseason                = [[2022–23 Segunda División|2022–23]]
+}}
+The '''2021–22 [[Segunda División]]''' (known as '''LaLiga SmartBank''' for sponsorship reasons) football season,<ref>{{cite web |url=https://www.laliga.es/en/news/laliga-and-santander-strike-title-sponsorship-deal |title=LaLiga and Santander strike title sponsorship deal |date=21 July 2016 |publisher=La Liga |access-date=21 July 2016 |archive-url=https://web.archive.org/web/20160725161336/http://www.laliga.es/en/news/laliga-and-santander-strike-title-sponsorship-deal |archive-date=25 July 2016 |url-status=dead }}</ref> was the 91st since its establishment in Spain.
+
+==Teams==
+
+===Team changes===
+{|class="wikitable" style="text-align:center;"
+|-
+! Promoted from [[2020–21 Segunda División B]] !! Relegated from [[2020–21 La Liga]] !! Promoted to [[2021–22 La Liga]] !! Relegated to [[2021–22 Primera División RFEF]]
+|-
+| [[Burgos CF|Burgos]]<br>[[Real Sociedad B]]<br>[[SD Amorebieta|Amorebieta]]<br>[[UD Ibiza|Ibiza]] || [[SD Huesca|Huesca]]<br>[[Real Valladolid|Valladolid]]<br>[[SD Eibar|Eibar]] || [[RCD Espanyol|Espanyol]]<br>[[RCD Mallorca|Mallorca]]<br>[[Rayo Vallecano]] || [[Albacete Balompié|Albacete]]<br>[[CD Castellón|Castellón]]<br>[[UD Logroñés]]<br>[[CE Sabadell FC|Sabadell]]
+|}
+
+===Promotion and relegation (pre-season)===
+A total of 22 teams will contest the league, including 15 sides from the [[2020–21 Segunda División|2020–21 season]], three relegated from the [[2020–21 La Liga]], and four promoted from the [[2020–21 Segunda División B]]. This will include the winners of the [[2021 Segunda División B play-offs|play-offs]].
+
+;Teams promoted to La Liga
+
+On 8 May 2021, [[RCD Espanyol|Espanyol]] became the first side to mathematically be promoted, assured of a return to the top flight following a 0–0 draw against [[Real Zaragoza|Zaragoza]].<ref>{{cite web|title=RCD Espanyol are on their way back up to LaLiga Santander|url=https://www.laliga.com/en-ES/news/rcd-espanyol-are-on-their-way-back-up-to-laliga-santander|publisher=La Liga|date=8 May 2021|access-date=25 December 2021|archive-date=20 June 2021|archive-url=https://web.archive.org/web/20210620114007/https://www.laliga.com/en-ES/news/rcd-espanyol-are-on-their-way-back-up-to-laliga-santander|url-status=dead}}</ref> The second team to earn promotion was [[RCD Mallorca|Mallorca]], following [[UD Almería|Almería's]] 2–3 loss to [[FC Cartagena|Cartagena]] on 18 May 2021. Both teams made an immediate return to the first division after a season away. The final team promoted to [[La Liga]] was [[Rayo Vallecano]] by beating [[CD Leganés]] 5-1 and [[Girona FC]] 3–2 on aggration in promotion play-off.
+
+;Teams relegated from La Liga
+
+The first team to be relegated from La Liga were [[SD Eibar|Eibar]], after a 1–4 loss to [[Valencia CF|Valencia]] on 16 May 2021, ending their seven-year stay in the top tier. The second team to be relegated were [[Real Valladolid|Valladolid]], following a 1–2 home defeat against [[Atlético Madrid]] on 22 May 2021, in their final game of the season, ending their three-year stay in the top tier. The third and final team to be relegated were [[SD Huesca|Huesca]], after drawing 0–0 against Valencia on 22 May 2021 in their final game of the season, suffering an immediate return to the second division.
+
+;Teams relegated to Primera División RFEF
+
+The first team to be relegated from [[Segunda División]] were [[Albacete Balompié|Albacete]],  following a 1–1 against [[CD Lugo|Lugo]] on 18 May 2021, effectively ending their four-years stay in the second tier. Albacete was followed by [[CD Castellón|Castellón]], [[UD Logroñés|Logroñés]] and [[CE Sabadell FC|Sabadell]]. The three of those clubs were relegated on 30 May 2021, making an immediate return to the third tier after a single season in Segunda División.
+
+;Teams promoted from Segunda División B
+
+Following the [[2021 Segunda División B play-offs|play-offs]], the first team to achieve promotion were [[Real Sociedad B]] after defeated [[Algeciras CF|Algeciras]] on 22 May 2021. They are promoted to second division for the first time in 59 years. The second team to earn promotion were [[SD Amorebieta|Amorebieta]] on 22 May 2021 after beating [[CD Badajoz|Badajoz]]. The third team to earn promotion were [[UD Ibiza|Ibiza]] on 23 May 2021, after defeated [[UCAM Murcia CF|UCAM Murcia]]. For both victorious teams this was their first time ever promotion to the second division. The fourth and last team to get the promotion was [[Burgos CF|Burgos]] after defeating [[Athletic Bilbao B]] on 23 May 2021. This was their 2nd promotion to the Segunda División, the last one being in [[2001–02 Segunda División|2001–02]], where they ended being relegated.
+
+===Stadiums and locations===
+{{Location map+ |Spain |width=500 |float=right |caption=Location of teams in '''2021–22 Segunda División''' |places=
+{{location map~ |Spain |lat=40.4168|long= -3.7038|label= <small>[[Football in Madrid|Community of Madrid]]</small>|mark=Blue pog.svg|position=bottom}}
+{{Location map~ |Spain |lat=36.840028 |long=-2.435436 |label=<small>[[UD Almería|Almería]]</small> |position=right}}
+{{Location map~ |Spain |lat=43.2214 |long=-2.7248 |label=<small>[[SD Amorebieta|Amorebieta]]</small>|position=top}}
+{{Location map~ |Spain |lat=42.3442 |long=-3.6806 |label=<small>[[Burgos CF|Burgos]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=37.6097 |long=-0.9960 |label=<small>[[FC Cartagena|Cartagena]]</small> |position=left}}
+{{Location map~ |Spain |lat=43.181733 |long=-2.476253 |label=<small>[[SD Eibar|Eibar]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=41.961197 |long=2.8284917 |label=<small>[[Girona FC|Girona]]</small> |position=left}}
+{{Location map~ |Spain |lat=42.131845 |long=-0.4078058 |label=<small>[[SD Huesca|Huesca]]</small> |position=top}}
+{{Location map~ |Spain |lat=38.9138 |long=1.4150  |label=<small>[[UD Ibiza|Ibiza]]</small>|position=left}}
+{{Location map~ |Spain |lat=43.016667 |long=-7.55000  |label=<small>[[CD Lugo|Lugo]]</small> |position=left}}
+{{Location map~ |Spain |lat=36.734217 |long=-4.426603 |label=<small>[[Málaga CF|Málaga]]</small> |position=left}}
+{{Location map~ |Spain |lat=42.6808 |long=-2.9354 |label=<small>[[CD Mirandés|Mirandés]]</small>|position=left}}
+{{Location map~ |Spain |lat=43.360783 |long=-5.870222 |label=<small>[[Real Oviedo|Oviedo]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=42.557428 |long=-6.599989 |label=<small>{{nowrap|[[SD Ponferradina|Ponferradina]]}}</small> |position=bottom}}
+{{Location map~ |Spain |lat=43.2583 |long=-2.0253 ||label=<small>{{nowrap|[[Real Sociedad B]]}}</small> |position=right}}
+{{Location map~ |Spain |lat=43.536256 |long=-5.637419 |label=<small>[[Sporting de Gijón|Sporting Gijón]]</small> |position=top}}
+{{Location map~ |Spain |lat=41.644583 |long=-4.761256 |label=<small>[[Real Valladolid|Valladolid]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=41.636472 |long=-0.901828 |label=<small>[[Real Zaragoza|Zaragoza]]</small>|position=bottom}}
+{{Location map~ |Spain |lat=35.0 |long=-9.75 |mark=Arrows 12x12 sw.svg |marksize=18|label=<small>''{{Nowrap|[[Canary Islands]] (see below)}}''</small>}}
+{{Location map~ |Spain |mark=TransparentPlaceholder.png |marksize=1 |lat=36.2 |long=2.3 |label=<div style="font-size:85%;">'''[[Football in Madrid|Community of Madrid]]&nbsp;teams:'''<br />
+[[AD Alcorcón|Alcorcón]]<br />
+[[CF Fuenlabrada|Fuenlabrada]]<br />
+[[CD Leganés|Leganés]]
+</div>|position=right}}
+}}
+{{Location map+ |Spain Community of Madrid|width=250|float=right| caption=Location of Community of Madrid teams in '''2021–22 Segunda División''' |places=
+{{Location map~ |Spain Community of Madrid |lat=40.338847 |long=-3.840475 |label=<small>[[AD Alcorcón|Alcorcón]]</small> |position=left}}
+{{Location map~ |Spain Community of Madrid |lat=40.2912 |long=-3.8267 |label=<small>[[CF Fuenlabrada|Fuenlabrada]]</small> |position=bottom}}
+{{Location map~ |Spain Community of Madrid |lat=40.330000 |long=-3.764444 |label=<small>[[CD Leganés|Leganés]]</small> |position=right}}
+}}
+{{Location map+ |Spain Canary Islands |width=350 |float=right |caption=Location of teams in '''2021–22 Segunda División''' (Canary Islands) |places=
+{{Location map~ |Spain Canary Islands |lat=28.100367 |long=-15.456714 |label=<small>[[UD Las Palmas|Las Palmas]]</small> |position=right}}
+{{Location map~ |Spain Canary Islands |lat=28.463289 |long=-16.260528 |label=<small>[[CD Tenerife|Tenerife]]</small> |position=right}}
+}}
+
+{| class="wikitable sortable" style="text-align: left;"
+! Team
+! Location
+! Stadium
+! Capacity
+|-
+| [[AD Alcorcón|Alcorcón]] || [[Alcorcón]] || [[Estadio Municipal de Santo Domingo (Alcorcón)|Santo Domingo]] || align="center"| {{Nts|5100}}<ref>{{cite web|url=http://www.adalcorcon.com/club/informacion|title=Información|language=es|publisher=AD Alcorcón|access-date=4 June 2016|archive-date=24 March 2019|archive-url=https://web.archive.org/web/20190324143736/https://www.adalcorcon.com/club/informacion|url-status=dead}}</ref>
+|-
+| [[UD Almería|Almería]] || [[Almería]] || [[Estadio de los Juegos Mediterráneos|Juegos Mediterráneos]] || align="center"| {{Nts|15000}}<ref>{{cite web|url=http://www.udalmeriasad.com/club/datosdelclub/estadio-juegos-del-mediterraneo|title=Estadio de los Juegos del Mediterráneo|publisher=UD Almería|language=es|access-date=1 July 2019|archive-date=24 October 2020|archive-url=https://web.archive.org/web/20201024002903/http://www.udalmeriasad.com/club/datosdelclub/estadio-juegos-del-mediterraneo|url-status=dead}}</ref>
+|-
+| [[SD Amorebieta|Amorebieta]] || [[Amorebieta-Etxano]] || [[Lezama Facilities|Lezama]] (field 2){{efn|On 17 June 2021, Amorebieta reached an agreement with [[Athletic Bilbao]] to play at Lezama, since their home ground, [[Urritxe]], was deemed "impractical" to play in the category.<ref>{{cite web|url=http://sdamorebieta.eus/?p=11249&lang=es|title=La Sociedad Deportiva Amorebieta disputará en Lezama sus partidos como local de LaLiga SmartBank|trans-title=Sociedad Deportiva Amorebieta will play at Lezama their home matches in the ''LaLiga SmartBank''|publisher=SD Amorebieta|language=es|date=17 June 2021|accessdate=24 June 2021|archive-date=22 October 2021|archive-url=https://web.archive.org/web/20211022154337/http://sdamorebieta.eus/?p=11249&lang=es|url-status=dead}}</ref>}} || align="center"| {{Nts|3250}}
+|-
+| [[Burgos CF|Burgos]] || [[Burgos]] || [[Estadio El Plantío|El Plantío]] || align="center"| {{Nts|12194}}<ref>{{cite web|url=http://burgoscf.es/el-club/estadio-municipal-el-plantio/|publisher=Burgos CF|title=Estadio Municipal El Plantío|access-date=20 June 2016|language=es|url-status=dead|archive-url=https://web.archive.org/web/20160708190227/http://www.burgoscf.es/el-club/estadio-municipal-el-plantio/|archive-date=8 July 2016}}</ref>
+|-
+| [[FC Cartagena|Cartagena]] || [[Cartagena, Spain|Cartagena]] || [[Estadio Cartagonova|Cartagonova]] || align="center"| {{Nts|15105}}<ref>{{cite web|url=http://futbolclubcartagena.com/estadio/|title=Estadio Cartagonova|language=es|publisher=FC Cartagena|access-date=23 July 2020|archive-date=24 September 2022|archive-url=https://web.archive.org/web/20220924185021/http://futbolclubcartagena.com/estadio/|url-status=dead}}</ref>
+|-
+| [[SD Eibar|Eibar]]||[[Eibar]]||[[Ipurua Municipal Stadium|Ipurua]]|| align="center" |{{Nts|8164}}<ref>{{cite web|url=http://www.sdeibar.com/noticia/el-eibar-inicia-la-proxima-semana-la-reubicacion-de-los-abonados-para-la-proxima-temporada|publisher=SD Eibar|title=El Eibar inicia la próxima semana la reubicación de los abonados para la próxima temporada|language=es|date=21 May 2019}}</ref>
+|-
+| [[CF Fuenlabrada|Fuenlabrada]] || [[Fuenlabrada]] || [[Estadio Fernando Torres|Fernando Torres]] || align=center | {{Nts|5400}}<ref>{{Cite web|url=https://alcabodelacalle.es/cf-fuenlabrada-el-estadio-fernando-torres-acaba-de-ser-ampliado-y-ya-empieza-a-quedarse-pequeno|title=(CF FUENLABRADA) El estadio Fernando Torres acaba de ser ampliado y ya empieza a quedarse pequeño|last=Simón|first=Paco|date=2019-09-10|website=alcabodelacalle|language=es|access-date=2020-05-08|archive-date=2020-08-12|archive-url=https://web.archive.org/web/20200812173832/https://alcabodelacalle.es/cf-fuenlabrada-el-estadio-fernando-torres-acaba-de-ser-ampliado-y-ya-empieza-a-quedarse-pequeno|url-status=dead}}</ref>
+|-
+| [[Girona FC|Girona]] || [[Girona]] || [[Estadi Montilivi|Montilivi]] || align="center" |{{Nts|11,200}}<ref>{{cite web|url=https://www.gironafc.cat/es/club/entidad|title=Montilivi|publisher=Girona FC|language=ca|access-date=19 October 2019}}</ref>
+|-
+| [[SD Huesca|Huesca]] || [[Huesca]] || [[Estadio El Alcoraz|El Alcoraz]] || align="center" |{{Nts|7638}}<ref>{{cite web |url=https://www.sdhuesca.es/el-club/el-alcoraz-1|title=El Alcoraz|access-date=1 July 2019|publisher=SD Huesca|language=es}}</ref>
+|-
+| [[UD Ibiza|Ibiza]] || [[Ibiza (town)|Ibiza]] || [[Estadi Municipal de Can Misses|Can Misses]] || align="center" |{{Nts|4500}}<ref>{{Cite web|url=https://www.lapreferente.com/index.php?IDestadio=489|title=Can Misses :: Estadios y Pabellones ::|website=www.lapreferente.com|access-date=2020-01-16}}</ref>
+|-
+| [[UD Las Palmas|Las Palmas]] || [[Las Palmas]] || [[Estadio Gran Canaria|Gran Canaria]] || align="center" | {{Nts|31250}}<ref>{{cite web |title=Gran Canaria Stadium |url=https://www.udlaspalmas.es/en/club/gran-canaria-stadium |publisher=UD Las Palmas |access-date=1 July 2019 |archive-date=14 October 2020 |archive-url=https://web.archive.org/web/20201014003359/https://www.udlaspalmas.es/en/club/gran-canaria-stadium |url-status=dead }}</ref>
+|-
+|[[CD Leganés|Leganés]]||[[Leganés]]||[[Estadio Municipal de Butarque|Butarque]]|| align="center" |{{Nts|12450}}<ref>{{cite web|url=https://www.cdleganes.com/en/club/facilities|title=Facilities - Butarque|publisher=CD Leganés|access-date=1 July 2019}}</ref>
+|-
+| [[CD Lugo|Lugo]] || [[Lugo]] || [[Estadio Anxo Carro|Anxo Carro]] || align="center" | {{Nts|7070}}<ref>{{cite web|url=http://www.cdlugo.com/club/instalaciones/estadio-anxo-carro|title=Estadio Anxo Carro|publisher=CD Lugo|access-date=1 July 2019|language=es|archive-url=https://web.archive.org/web/20190130162601/http://www.cdlugo.com/club/instalaciones/estadio-anxo-carro|archive-date=30 January 2019|url-status=dead}}</ref>
+|-
+| [[Málaga CF|Málaga]] || [[Málaga]] || [[La Rosaleda Stadium|La Rosaleda]] || align="center" | {{Nts|30044}}<ref>{{cite web|title=LA ROSALEDA STADIUM|url=https://www.malagacf.com/en/club/stadium|publisher=Málaga CF|access-date=1 July 2019}}</ref>
+|-
+| [[CD Mirandés|Mirandés]] || [[Miranda de Ebro]] || [[Estadio Municipal de Anduva|Anduva]] || align="center" | {{Nts|5759}}<ref>{{cite web|title=El Estadio Municipal de Anduva|url=https://www.cdmirandes.com/club/instalaciones|publisher=CD Mirandés|access-date=1 July 2019|archive-date=22 October 2020|archive-url=https://web.archive.org/web/20201022062835/https://www.cdmirandes.com/club/instalaciones|url-status=dead}}</ref>
+|-
+| [[Real Oviedo|Oviedo]] || [[Oviedo]] || [[Estadio Carlos Tartiere|Carlos Tartiere]] || align="center"| {{Nts|30500}}<ref>{{cite web|url=http://www.realoviedo.es/en/club/stadiums|title=Stadiums|publisher=Real Oviedo|access-date=30 May 2016|archive-date=3 May 2016|archive-url=https://web.archive.org/web/20160503115440/http://www.realoviedo.es/en/club/stadiums|url-status=dead}}</ref>
+|-
+| [[SD Ponferradina|Ponferradina]] || [[Ponferrada]] || [[Estadio El Toralín|El Toralín]] || align="center" |{{Nts|8400}}<ref>{{cite web|url=http://www.sdponferradina.com/club/estadio-el-toralin|title=Estadio El Toralín|publisher=SD Ponferradina|access-date=1 July 2019|archive-date=15 April 2016|archive-url=https://web.archive.org/web/20160415062152/http://www.sdponferradina.com/club/estadio-el-toralin|url-status=dead}}</ref>
+|-
+| [[Real Sociedad B]] || [[San Sebastián]] || [[Anoeta Stadium|Anoeta]] || align="center"| {{Nts|40000}}<ref>{{cite web|url=https://www.marca.com/futbol/real-sociedad-b/2021/07/31/61041714e2704efb6d8b45c6.html |title=La Real B se estrena en Anoeta con Martón en racha goleadora |date=31 July 2021 |publisher=Marca|language=es|access-date=31 July 2021}}</ref>
+|-
+| [[Sporting de Gijón|Sporting Gijón]] || [[Gijón]] || [[El Molinón]] || align="center" | {{Nts|30000}}<ref>{{cite web|url=https://www.realsporting.com/sporting/el-club/elmolinon|title=El Molinón|publisher=Sporting de Gijón|language=es|access-date=1 July 2019|archive-date=3 October 2020|archive-url=https://web.archive.org/web/20201003215934/https://www.realsporting.com/sporting/el-club/elmolinon|url-status=dead}}</ref>
+|-
+| [[CD Tenerife|Tenerife]] || [[Santa Cruz de Tenerife]] || [[Estadio Heliodoro Rodríguez López|Heliodoro Rodríguez López]] || align="center"| {{Nts|22824}}<ref>{{cite web|url=http://www.clubdeportivotenerife.es/el-club/instalaciones/instalaciones-estadio-heliodoro-rodriguez-lopez|publisher=CD Tenerife|title=Instalaciones|language=es|access-date=26 May 2016|archive-date=20 June 2016|archive-url=https://web.archive.org/web/20160620143903/http://www.clubdeportivotenerife.es/el-club/instalaciones/instalaciones-estadio-heliodoro-rodriguez-lopez|url-status=dead}}</ref>
+|-
+| [[Real Valladolid|Valladolid]]||[[Valladolid]]||[[Estadio José Zorrilla|José Zorrilla]]|| align="center" |{{Nts|28012}}<ref>{{cite web|url=http://www.realvalladolid.es/elclub/estadiojosezorrilla/|title=Estadio José Zorrilla|publisher=Real Valladolid|language=es|access-date=30 May 2016|archive-url=https://web.archive.org/web/20181004064128/http://www.realvalladolid.es/elclub/estadiojosezorrilla/|archive-date=4 October 2018|url-status=dead}}</ref>
+|-
+| [[Real Zaragoza|Zaragoza]] || [[Zaragoza]] || [[La Romareda]] || align="center"| {{Nts|33,608}}<ref>{{cite web|url=https://www.realzaragoza.com/club/la-romareda|title=Estadio La Romareda|publisher=Real Zaragoza|language=es|access-date=19 October 2019|archive-date=28 November 2020|archive-url=https://web.archive.org/web/20201128000431/https://www.realzaragoza.com/club/la-romareda|url-status=dead}}</ref>
+|-
+|}
+
+;Notes
+{{notelist}}
+
+===Personnel and sponsorship===
+{| class="wikitable sortable" style="text-align: left;"
+! Team
+! Manager
+! Captain
+! Kit manufacturer
+! Shirt main sponsor
+|-
+|{{nowrap|Alcorcón}}
+|{{nowrap|{{flagicon|Spain}} [[Fran Fernández]]}}
+|{{nowrap|{{flagicon|Spain}} [[Laureano Sanabria Ruiz|Laure]]}}
+|{{nowrap|[[Kappa (brand)|Kappa]]}}
+|{{nowrap|Eneryeti Energy Drink}}
+|-
+|{{nowrap|Almería}}
+|{{nowrap|{{flagicon|Spain}} [[Rubi (footballer)|Rubi]]}}
+|{{nowrap|{{flagicon|Spain}} [[Fernando Martínez (Spanish footballer)|Fernando]]}}
+|{{nowrap|[[Puma (brand)|Puma]]}}
+|{{nowrap|Arabian Centres}}
+|-
+|{{nowrap|Amorebieta}}
+|{{nowrap|{{flagicon|Spain}} [[Haritz Mújika]]}}
+|{{nowrap|{{flagicon|Spain}} [[Iker Seguín]]}}
+|{{nowrap|Kappa}}
+|{{nowrap|Sidenor}}
+|-
+|{{nowrap|Burgos}}
+|{{nowrap|{{flagicon|Spain}} [[Julián Calero]]}}
+|{{nowrap|{{flagicon|Spain}} [[Eneko Undabarrena]]}}
+|{{nowrap|[[Adidas]]}}
+|{{nowrap|Reale Seguros}}
+|-
+|{{nowrap|Cartagena}}
+|{{nowrap|{{flagicon|Spain}} [[Luis Carrión]]}}
+|{{nowrap|{{flagicon|Spain}} [[Alberto de la Bella]]}}
+|{{nowrap|Adidas}}
+|{{nowrap|Talasur Group}}
+|-
+|{{nowrap|Eibar}}
+|{{nobreak|{{flagicon|Spain}} [[Gaizka Garitano]]}}
+|{{nowrap|{{flagicon|Spain}} [[Anaitz Arbilla]]}}
+|{{nowrap|[[Joma]]}}
+|{{nowrap|}}
+|-
+|{{nowrap|Fuenlabrada}}
+|{{nowrap|{{flagicon|Spain}} [[José Ramón Sandoval]]}}
+|{{nowrap|{{flagicon|Spain}} [[Juanma (footballer, born 1982)|Juanma Marrero]]}}
+|{{nowrap|Joma}}
+|{{nowrap|Grupo Avimosa}}
+|-
+|{{nowrap|Girona}}
+|{{nobreak|{{flagicon|Spain}} [[Míchel (footballer, born 1975)|Míchel]]}}
+|{{nowrap|{{flagicon|Spain}} [[Aday Benítez|Aday]]}}
+|{{nowrap|Puma}}
+|{{nowrap|Gosbi}}
+|-
+|{{nowrap|Huesca}}
+|{{nowrap|{{flagicon|Spain}} [[Xisco (footballer, born 1980)|Xisco Muñoz]]}}
+|{{nowrap|{{flagicon|Spain}} [[Jorge Pulido]]}}
+|{{nowrap|[[Nike, Inc.|Nike]]}}
+|{{nowrap|Huesca La Magia}}
+|-
+|{{nowrap|Ibiza}}
+|{{nowrap|{{flagicon|Spain}} [[Paco Jémez]]}}
+|{{nowrap|{{flagicon|Spain}} [[Fran Grima]]}}
+|{{nowrap|Nike}}
+|{{nowrap|Power Electronics}}
+|-
+|{{nowrap|Las Palmas}}
+|{{nowrap|{{flagicon|Spain}} [[Francisco Javier García Pimienta|García Pimienta]]}}
+|{{nowrap|{{flagicon|Spain}} [[Maikel Mesa]]}}
+|{{nowrap|[[Hummel International|Hummel]]}}
+|{{nowrap|[[Gran Canaria]]}}
+|-
+|{{nowrap|Leganés}}
+|{{nowrap|{{flagicon|Tunisia}} [[Mehdi Nafti]]}}
+|{{nowrap|{{flagicon|Spain}} [[Unai Bustinza]]}}
+|{{nowrap|Joma}}
+|{{nowrap|Urbas Grupo Financiero}}
+|-
+|{{nowrap|Lugo}}
+|{{nowrap|{{flagicon|Spain}} [[Rubén Albés]]}}
+|{{nowrap|{{flagicon|Spain}} [[Carlos Pita (footballer)|Carlos Pita]]}}
+|{{nowrap|Kappa}}
+|{{nowrap|[[Estrella Galicia]]}}
+|-
+|{{nowrap|Málaga}}
+|{{nowrap|{{flagicon|Argentina}} [[Pablo Guede]]}}
+|{{nowrap|{{flagicon|Spain}} [[Ismael Casas]]}}
+|{{nowrap|Nike}}
+|{{nowrap|Sabor a Málaga}}
+|-
+|{{nowrap|Mirandés}}
+|{{nowrap|{{flagicon|Spain}} [[Joseba Etxeberria]]}}
+|{{nowrap|{{flagicon|Spain}} [[Raúl Lizoain]]}}
+|{{nowrap|Adidas}}
+|{{nowrap|Miranda Empresas}}
+|-
+|{{nowrap|Oviedo}}
+|{{nowrap|{{flagicon|Spain}} [[José Ángel Ziganda]]}}
+|{{nowrap|{{flagicon|Spain}} [[Christian Fernández|Bolaño]]}}
+|{{nowrap|Adidas}}
+|{{nowrap|Digi Communications}}
+|-
+|{{nowrap|Ponferradina}}
+|{{nowrap|{{flagicon|Spain}} [[Bolo (footballer)|Bolo]]}}
+|{{nowrap|{{flagicon|Brazil}} [[Yuri de Souza|Yuri]]}}
+|{{nowrap|Adidas}}
+|{{nowrap|Herrero Brigantina}}
+|-
+|{{nowrap|Real Sociedad B}}
+|{{nowrap|{{flagicon|Spain}} [[Xabi Alonso]]}}
+|{{nowrap|{{flagicon|Spain}} [[Roberto López (footballer, born 2000)|Roberto López]]}}
+|{{nowrap|[[Macron (sportswear)|Macron]]}}
+|{{nowrap|[[Kutxabank]]}}
+|-
+|{{nowrap|Sporting Gijón}}
+|{{nowrap|{{flagicon|Spain}} [[Abelardo Fernández|Abelardo]]}}
+|{{nowrap|{{flagicon|Spain}} [[Pablo Pérez (footballer, born 1993)|Pablo Pérez]]}}
+|{{nowrap|Nike}}
+|{{nowrap|Integra Energía}}, {{nowrap|[[William Hill (bookmaker)|William Hill]]}}, {{nowrap|Alimerka}}, {{nowrap|[[Nissan]]}}
+|-
+|{{nowrap|Tenerife}}
+|{{nowrap|{{flagicon|Spain}} [[Luis Miguel Ramis]]}}
+|{{nowrap|{{flagicon|Spain}} [[Aitor Sanz]]}}
+|{{nowrap|Hummel}}
+|{{nowrap|Turismo Tenerife}}
+|-
+|{{nowrap|Valladolid}}
+|{{nobreak|{{flagicon|Spain}} [[Pacheta]]}}
+|{{nowrap|{{flagicon|Spain}} [[Jordi Masip]]}}
+|{{nowrap|Adidas}}
+|{{nowrap|Estrella Galicia}}
+|-
+|{{nowrap|Zaragoza}}
+|{{nowrap|{{flagicon|Spain}} [[Juan Ignacio Martínez]]}}
+|{{nowrap|{{flagicon|Spain}} [[Alberto Zapater]]}}
+|{{nowrap|Adidas}}
+|{{nowrap|Green Botanic Pharmacie}}
+|-
+|}
+
+===Managerial changes===
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing manager
+!Manner of<br />departure
+!Date of vacancy
+!Position in table
+!Incoming manager
+!Date of<br />appointment
+|-
+|Valladolid
+|{{flagicon|Spain}} [[Sergio (footballer, born 1976)|Sergio González]]<ref>{{cite web|url=https://www.realvalladolid.es/noticia/comunicado-oficial-32|title=COMUNICADO OFICIAL|publisher=Real Valladolid|language=es|date=23 May 2021|access-date=24 May 2021}}</ref>
+|align=center|Sacked
+|align=center|23 May 2021
+|align=center rowspan=6|''Pre-season''
+|{{flagicon|Spain}} [[Pacheta]]<ref>{{Cite web|title=Comunicado oficial: Pacheta {{!}} Real Valladolid - Web Oficial|url=https://www.realvalladolid.es/noticia/comunicado-oficial-pacheta|access-date=16 June 2021|website=Comunicado oficial: Pacheta {{!}} Real Valladolid - Web Oficial|language=es}}</ref>
+| align="center" |16 June 2021
+|-
+|Eibar
+|{{flagicon|Spain}} [[José Luis Mendilibar]]<ref>{{cite web|url=https://www.deia.eus/deportes/futbol/2021/05/25/jose-luis-mendilibar-seguira-eibar/1123244.html |title=José Luis Mendilibar no seguirá en el Eibar |publisher=Deia|language=es|date=25 May 2021|access-date=25 May 2021}}</ref>
+|rowspan=2 align=center|Mutual consent
+|align=center|25 May 2021
+|{{Flagicon|Spain}} [[Gaizka Garitano]]<ref>{{cite web|url=https://www.sdeibar.com/noticia/gaizka-garitano-nuevo-entrenador-del-eibar|title=Gaizka Garitano, nuevo entrenador del Eibar|publisher=SD Eibar|language=es|date=7 June 2021|access-date=7 June 2021}}</ref>
+| align="center" |7 June 2021
+|-
+|Huesca
+|{{flagicon|Spain}} [[Pacheta]]<ref>{{cite web|url=https://www.sdhuesca.es/noticia/pacheta-no-continuara-como-entrenador-de-la-sd-huesca|title=PACHETA NO CONTINUARÁ COMO ENTRENADOR DE LA SD HUESCA|publisher=SD Huesca|language=es|date=25 May 2021|access-date=26 May 2021}}</ref>
+|align=center|25 May 2021
+|{{flagicon|Mexico}} [[Ignacio Ambriz]]<ref>{{cite web|url=https://www.sdhuesca.es/noticia/nacho-ambriz-nuevo-entrenador-de-la-sd-huesca|title=NACHO AMBRIZ, NUEVO ENTRENADOR DE LA SD HUESCA|publisher=SD Huesca|language=es|date=28 June 2021|access-date=28 June 2021}}</ref>
+|align=center|28 June 2021
+|-
+|Málaga
+|{{flagicon|Spain}} [[Sergio Pellicer]]<ref>{{cite web|url=https://www.malagacf.com/en/news/pellicer-im-not-100-per-cent-and-need-to-step-aside|title=Pellicer: "I'm not 100 per cent and need to step aside"|publisher=Málaga CF|date=18 May 2021|access-date=26 May 2021}}</ref>
+|align=center|Resigned
+|align=center|31 May 2021
+|{{Flagicon|ESP}}  [[José Alberto López Menéndez|José Alberto]]<ref>{{cite web|url=https://www.malagacf.com/en/news/jose-alberto-is-our-new-coach|title=José Alberto is our new coach|publisher=Málaga CF|date=1 June 2021|access-date=1 June 2021}}</ref>
+| align="center" |1 June 2021
+|-
+|Mirandés
+|{{Flagicon|ESP}}  [[José Alberto López Menéndez|José Alberto]]<ref>{{cite web|url=https://es.besoccer.com/noticia/oficial-jose-alberto-es-el-nuevo-entrenador-del-malaga-999847|title=OFICIAL: José Alberto es el nuevo entrenador del Málaga|publisher=Besoccer|language=es|date=1 June 2021|access-date=1 June 2021}}</ref>
+|align=center|Signed for [[Málaga CF|Málaga]]
+| align="center" |1 June 2021
+|{{Flagicon|ESP}} [[Lolo Escobar]]<ref>{{cite web|url=https://www.cdmirandes.com/noticia/lolo-escobar-nuevo-entrenador-del-club-deportivo-mirandes|title=Lolo Escobar, nuevo entrenador del Club Deportivo Mirandés|publisher=CD Mirandés|language=es|date=4 June 2021|access-date=7 June 2021}}</ref>
+| align="center" |4 June 2021
+|-
+|Girona
+|{{Flagicon|ESP}} [[Francisco (footballer, born 1978)|Francisco]]<ref>{{cite web|url=https://www.gironafc.cat/es/noticia/ahora-ha-llegado-la-hora-de-separar-nuestros-caminos-y-no-es-nada-sencillo-porque-cerramos-una-gran-historia-que-nos-ha-unido-para-siempre|title="Ahora ha llegado la hora de separar nuestros caminos. Y no es nada sencillo porque cerramos una gran historia que nos ha unido para siempre"|publisher=Girona FC|language=es|date=30 June 2021|access-date=1 July 2021}}</ref>
+|align=center|Mutual consent
+| align="center" |30 June 2021
+|{{flagicon|ESP}} [[Míchel (footballer, born 1975)|Míchel]]<ref>{{cite web|url=https://www.gironafc.cat/es/noticia/miguel-angel-sanchez-michel-nuevo-entrenador-del-girona-fc|title=Miguel Ángel Sánchez "Míchel", nuevo entrenador del Girona FC|publisher=Girona FC|language=es|date=9 July 2021|access-date=10 July 2021}}</ref>
+| align="center" |9 July 2021
+|-
+|Alcorcón
+|{{Flagicon|ESP}} [[Juan Antonio Anquela]]<ref>{{cite web|url=https://www.adalcorcon.com/noticia/comunicado-oficial-15|title=Comunicado oficial|publisher=AD Alcorcón |language=es|date=18 September 2021|access-date=21 September 2021}}</ref>
+|rowspan=14 align=center|Sacked
+| align="center" |18 September 2021
+| align="center" |22nd
+| {{flagicon|ESP}} [[Jorge Romero (football manager)|Jorge Romero]]<ref>{{cite web|url=https://www.adalcorcon.com/noticia/jorge-romero-coge-las-riendas-del-primer-equipo|title=Jorge Romero coge las riendas del primer equipo|publisher=AD Alcorcón |language=es|date=18 September 2021|access-date=21 September 2021}}</ref>
+| align="center" |18 September 2021
+|-
+|Huesca
+|{{flagicon|Mexico}} [[Ignacio Ambriz]]<ref>{{cite web|url=https://www.sdhuesca.es/noticia/nacho-ambriz-deja-de-ser-tecnico-de-la-sd-huesca|title=Nacho Ambriz deja de ser tecnico de la SD Huesca|publisher=SD Huesca |language=es|date=25 October 2021|access-date=26 October 2021}}</ref>
+| align="center" |25 October 2021
+| align="center" |12th
+|{{flagicon|ESP}} [[Xisco (footballer, born 1980)|Xisco Muñoz]]<ref>{{cite web|url=https://www.sdhuesca.es/noticia/xisco-munoz-nuevo-entrenador-de-la-sd-huesca|title=Xisco Muñoz, nuevo entrenador de la SD Huesca|publisher=SD Huesca |language=es|date=27 October 2021|access-date=27 October 2021}}</ref>
+|align="center" |27 October 2021
+|-
+|Leganés
+|{{flagicon|ESP}} [[Asier Garitano]]<ref>{{cite web|url=https://www.cdleganes.com/noticia/el-c-d-leganes-y-asier-garitano-separan-sus-caminos|title=El C.D. Leganés y Asier Garitano separan sus caminos|trans-title=The CD. Leganés and Asier Garitano separate their paths|publisher=CD Leganés|language=es|date=30 October 2021|accessdate=30 October 2021}}</ref>
+| align="center" |30 October 2021
+| align="center" |20th
+|{{flagicon|Tunisia}} [[Mehdi Nafti]]<ref>{{cite web|url=https://www.cdleganes.com/noticia/mehdi-nafti-nuevo-entrenador-del-c-d-leganes|title=Mehdi Nafti, nuevo entrenador del C.D. Leganés|trans-title=Mehdi Nafti, new coach of C.D. Leganes|publisher=CD Leganés|language=es|date=31 October 2021|accessdate=31 October 2021|archive-date=31 October 2021|archive-url=https://web.archive.org/web/20211031095205/https://www.cdleganes.com/noticia/mehdi-nafti-nuevo-entrenador-del-c-d-leganes|url-status=dead}}</ref>
+|align="center" |31 October 2021
+|-
+|Alcorcón
+|{{Flagicon|ESP}} [[Jorge Romero (football manager)|Jorge Romero]]<ref>{{cite web|url=https://www.adalcorcon.com/noticia/comunicado-oficial-16|title=Comunicado oficial|publisher=AD Alcorcón |language=es|date=2 November 2021|access-date=2 November 2021}}</ref>
+| align="center" |2 November 2021
+| align="center" |22nd
+|{{flagicon|Spain}} [[Fran Fernández]]<ref>{{cite web|url=https://www.adalcorcon.com/noticia/fran-fernandez-nuevo-entrenador-de-la-ad-alcorcon|title=Fran Fernández, nuevo entrenador de la AD Alcorcón|trans-title=Fran Fernández, new coach of AD Alcorcón|publisher=AD Alcorcón|language=es|date=2 November 2021|accessdate=2 November 2021|archive-date=2 November 2021|archive-url=https://web.archive.org/web/20211102183306/https://www.adalcorcon.com/noticia/fran-fernandez-nuevo-entrenador-de-la-ad-alcorcon|url-status=dead}}</ref>
+| align="center" |2 November 2021
+|-
+|Fuenlabrada
+|{{Flagicon|ESP}} [[José Luis Oltra]]<ref>{{cite web|url=https://www.cffuenlabrada.es/noticia/comunicado-oficial-el-fuenlabrada-destituye-a-jose-luis-oltra|title=Comunicado oficial: El Fuenlabrada destituye a José Luis Oltra|trans-title=Official announcement: Fuenlabrada sack José Luis Oltra|publisher=CF Fuenlabrada|language=es|date=14 December 2021|accessdate=15 December 2021}}</ref>
+| align="center" |14 December 2021
+| align="center" |19th
+|{{flagicon|Spain}} [[Sergio Pellicer]]<ref>{{cite web|url=https://www.cffuenlabrada.es/noticia/sergio-pellicer-nuevo-entrenador-del-cf-fuenlabrada|title=Sergio Pellicer nuevo entrenador del CF Fuenlabrada|trans-title=Sergio Pellicer new manager of CF Fuenlabrada|publisher=CF Fuenlabrada|language=es|date=15 December 2021|accessdate=15 December 2021}}</ref>
+| align="center" |15 December 2021
+|-
+| Ibiza
+|{{Flagicon|ESP}} [[Juan Carlos Carcedo]]<ref>{{cite web|url=https://www.ibizaud.com/comunicado-oficial-13/|title=Comunicado oficial|trans-title=Official announcement|publisher=UD Ibiza|language=es|date=18 December 2021|accessdate=18 December 2021|archive-date=18 December 2021|archive-url=https://web.archive.org/web/20211218233105/https://www.ibizaud.com/comunicado-oficial-13/|url-status=dead}}</ref>
+| align="center" |18 December 2021
+| align="center" |16th
+|{{Flagicon|ESP}} [[Paco Jémez]]<ref>{{cite web|url=https://www.ibizaud.com/paco-jemez-nuevo-entrenador-del-ibiza/|title=Paco Jémez, nuevo entrenador del Ibiza|trans-title=Paco Jémez, new Ibiza coach|publisher=UD Ibiza|language=es|date=26 December 2021|accessdate=26 December 2021|archive-date=26 December 2021|archive-url=https://web.archive.org/web/20211226164920/https://www.ibizaud.com/paco-jemez-nuevo-entrenador-del-ibiza/|url-status=dead}}</ref>
+|align="center" |26 December 2021
+|-
+| Las Palmas
+|{{Flagicon|ESP}} [[Pepe Mel]]<ref>{{cite web|url=https://www.udlaspalmas.es/noticias/noticia/pepe-mel-no-continuara-en-el-banquillo-de-la-ud-las-palmas|title=Pepe Mel no continuará en el banquillo de la UD Las Palmas|trans-title=Pepe Mel will not continue in the bench of UD Las Palmas|publisher=UD Las Palmas|language=es|date=23 January 2022|accessdate=23 January 2022}}</ref>
+| align="center" |23 January 2022
+| align="center" |7th
+|{{Flagicon|ESP}} [[Francisco Javier García Pimienta|García Pimienta]]<ref>{{cite web|url=https://www.udlaspalmas.es/noticias/noticia/garcia-pimienta-nuevo-entrenador-de-la-ud-las-palmas-1|title=García Pimienta, nuevo entrenador de la UD Las Palmas|trans-title=García Pimienta, new manager of UD Las Palmas|publisher=UD Las Palmas|language=es|date=24 January 2022|accessdate=24 January 2022}}</ref>
+|align="center" |24 January 2022
+|-
+| Málaga
+|{{Flagicon|ESP}} [[José Alberto (footballer)|José Alberto]]<ref>{{cite web|url=https://www.malagacf.com/en/news/jose-alberto-lopez-will-not-continue-at-the-helm-of-the-team|title=José Alberto López will not continue at the helm of the team|publisher=Málaga CF|date=24 January 2022|accessdate=25 January 2022}}</ref>
+| align="center" |25 January 2022
+| align="center" |14th
+|{{Flagicon|ESP}} [[Natxo González]]<ref>{{cite web|url=https://www.malagacf.com/en/news/natxo-gonzalez-to-head-up-malaga-cf|title=Natxo González to head up Málaga CF|publisher=Málaga CF|date=27 January 2022|accessdate=27 January 2022}}</ref>
+|align="center" |27 January 2022
+|-
+| Mirandés
+|{{Flagicon|ESP}} [[Lolo Escobar]]<ref>{{cite web|url=https://www.cdmirandes.com/noticia/comunicado-oficial-club-deportivo-mirandes-s-a-d-11|title=COMUNICADO OFICIAL {{!}} CLUB DEPORTIVO MIRANDÉS S.A.D.|trans-title=OFFICIAL ANNOUNCEMENT {{!}} CLUB DEPORTIVO MIRANDÉS S.A.D.|publisher=CD Mirandés|language=es|date=13 February 2022|accessdate=13 February 2022}}</ref>
+| align="center" |13 February 2022
+| align="center" |17th
+|{{flagicon|ESP}} [[Joseba Etxeberria]]<ref>{{cite web|url=https://www.cdmirandes.com/noticia/joseba-etxeberria-nuevo-entrenador-del-c-d-mirandes|title=Joseba Etxeberria, nuevo entrenador del C.D.Mirandés|trans-title=Joseba Etxeberria, new manager of C.D. Mirandés|publisher=CD Mirandés|language=es|date=14 February 2022|accessdate=14 February 2022}}</ref>
+|align="center" |14 February 2022
+|-
+|Sporting Gijón
+|{{Flagicon|ESP}} [[David Gallego]]<ref>{{cite web|url=https://www.realsporting.com/noticia/david-gallego-no-continua-como-entrenador-del-sporting|title=David Gallego no continua como entrenador del Sporting|trans-title=David Gallego will not continue as the coach of the Sporting|publisher=Real Sporting de Gijón, S.A.D.|language=es|date=22 February 2022|accessdate=22 February 2022|archive-date=22 February 2022|archive-url=https://web.archive.org/web/20220222090112/https://www.realsporting.com/noticia/david-gallego-no-continua-como-entrenador-del-sporting|url-status=dead}}</ref>
+|align="center"|22 February 2022
+|align="center"|15th
+|{{Flagicon|ESP}} [[José Luis Martí]]<ref>{{cite web|url=https://www.realsporting.com/noticia/jose-luis-marti-nuevo-entrenador-del-real-sporting|title=José Luis Martí, nuevo entrenador del Real Sporting|trans-title=José Luis Martí, new manager of Real Sporting|publisher=Sporting Gijón|language=es|date=23 February 2022|accessdate=23 February 2022|archive-date=23 February 2022|archive-url=https://web.archive.org/web/20220223115816/https://www.realsporting.com/noticia/jose-luis-marti-nuevo-entrenador-del-real-sporting|url-status=dead}}</ref>
+|align="center"|23 February 2022
+|-
+|Fuenlabrada
+|{{Flagicon|ESP}} [[Sergio Pellicer]]<ref>{{cite web|url=https://www.cffuenlabrada.es/noticia/comunicado-oficial-el-fuenla-destituye-a-sergio-pellicer|title=Comunicado oficial: El Fuenla destituye a Sergio Pellicer|trans-title=Official announcement: ''Fuenla'' sack Sergio Pellicer|publisher=CF Fuenlabrada|language=es|date=6 March 2022|accessdate=7 March 2022}}</ref>
+|align="center"|6 March 2022
+|align="center"|20th
+|{{Flagicon|ESP}} [[José Ramón Sandoval]]<ref>{{cite web|url=https://www.cffuenlabrada.es/noticia/sandoval-vuelve-al-fuenla|title=Sandoval vuelve al Fuenla|trans-title=Sandoval returns to ''Fuenla''|publisher=CF Fuenlabrada|language=es|date=7 March 2022|accessdate=7 March 2022|archive-date=7 March 2022|archive-url=https://web.archive.org/web/20220307144855/https://www.cffuenlabrada.es/noticia/sandoval-vuelve-al-fuenla|url-status=dead}}</ref>
+|align="center"|7 March 2022
+|-
+|Amorebieta
+|{{Flagicon|ESP}} [[Iñigo Vélez]]<ref name=IV_SDA>{{cite web|url=https://sdamorebieta.eus/es/haritz-mujika-sustituye-a-inigo-velez-de-mendizabal-al-frente-del-primer-equipo-de-la-sda/|title=Haritz Mujika sustituye a Iñigo Vélez de Mendizabal al frente del primer equipo de la SDA|trans-title=Haritz Mújika replaces Iñigo Vélez de Mendizabal at the helm of SDA's first team|publisher=SD Amorebieta|language=es|date=8 March 2022|accessdate=8 March 2022}}</ref>
+|align="center"|8 March 2022
+|align="center"|20th
+|{{Flagicon|ESP}} [[Haritz Mújika]]<ref name=IV_SDA/>
+|align="center"|8 March 2022
+|-
+|Málaga
+|{{Flagicon|ESP}} [[Natxo González]]<ref>{{cite web|url=https://www.malagacf.com/en/news/natxo-gonzalez-will-not-continue-at-the-helm-of-the-team|title=Natxo González will not continue at the helm of the team|publisher=Málaga CF|date=2 April 2022|accessdate=5 April 2022}}</ref>
+|align="center"|2 April 2022
+|align="center"|18th
+|{{Flagicon|ARG}} [[Pablo Guede]]<ref>{{cite web|url=https://www.malagacf.com/en/news/pablo-guede-assumes-command-of-the-first-team|title=Pablo Guede assumes command of the first team|publisher=Málaga CF|date=2 April 2022|accessdate=5 April 2022}}</ref>
+|align="center"|2 April 2022
+|-
+|Sporting Gijón
+|{{Flagicon|ESP}} [[José Luis Martí]]<ref>{{cite web|url=https://www.realsporting.com/noticia/marti-no-continua-como-entrenador-del-sporting|title=Martí no continúa como entrenador del Sporting|trans-title=Martí does not continue as coach of Sporting|publisher=Sporting Gijón|language=es|date=3 May 2022|accessdate=9 May 2022|archive-date=4 May 2022|archive-url=https://web.archive.org/web/20220504173654/https://www.realsporting.com/noticia/marti-no-continua-como-entrenador-del-sporting|url-status=dead}}</ref>
+|align="center"|3 May 2022
+|align="center"|17th
+|{{Flagicon|ESP}} [[Abelardo Fernández|Abelardo]]<ref>{{cite web|url=https://www.realsporting.com/noticia/abelardo-nuevo-entrenador-del-real-sporting|title=Abelardo, nuevo entrenador del Real Sporting|trans-title=Abelardo, new coach of Real Sporting|publisher=Sporting Gijón|language=es|date=3 May 2022|accessdate=9 May 2022|archive-date=3 May 2022|archive-url=https://web.archive.org/web/20220503172626/https://www.realsporting.com/noticia/abelardo-nuevo-entrenador-del-real-sporting|url-status=dead}}</ref>
+|align="center"|3 May 2022
+|}
+
+==League table==
+===Standings===
+{{2021–22 Segunda División table}}
+
+=== Results ===
+{{#invoke:sports results|main
+| source = [https://www.laliga.com/laliga-smartbank/resultados LaLiga]
+<!--UPDATE standings below (including date)-->
+|update=complete
+| matches_style = FBR
+| team1=ALC | team2=ALM | team3=AMO | team4=BUR | team5=CAR | team6=EIB | team7=FUE | team8=GIR | team9=HUE | team10=IBI | team11=LPA | team12=LEG | team13=LUG | team14=MGA | team15=MIR | team16=OVI | team17=PON | team18=RSO | team19=SPO | team20=TFE | team21=VLD  | team22=ZAR
+
+| name_ALC = [[AD Alcorcón|Alcorcón]]
+| name_ALM = [[UD Almería|Almería]] 
+| name_AMO = [[SD Amorebieta|Amorebieta]]
+| name_BUR = [[Burgos CF|Burgos]]
+| name_CAR = [[FC Cartagena|Cartagena]]
+| name_EIB = [[SD Eibar|Eibar]]
+| name_FUE = [[CF Fuenlabrada|Fuenlabrada]]
+| name_GIR = [[Girona FC|Girona]]
+| name_HUE = [[SD Huesca|Huesca]]
+| name_IBI = [[UD Ibiza|Ibiza]]
+| name_LPA = [[UD Las Palmas|Las Palmas]]
+| name_LEG = [[CD Leganés|Leganés]]
+| name_LUG = [[CD Lugo|Lugo]]
+| name_MGA = [[Málaga CF|Málaga]]
+| name_MIR = [[CD Mirandés|Mirandés]]
+| name_OVI = [[Real Oviedo|Oviedo]]
+| name_PON = [[SD Ponferradina|Ponferradina]]
+| name_RSO = [[Real Sociedad B]]
+| name_SPO = [[Sporting de Gijón|Sporting Gijón]]
+| name_TFE = [[CD Tenerife|Tenerife]]
+| name_VLD = [[Real Valladolid|Valladolid]]
+| name_ZAR = [[Real Zaragoza|Zaragoza]]
+
+<!--UPDATE results below-->
+| match_ALC_ALM = 0–4
+| match_ALC_AMO = 2–2
+| match_ALC_BUR = 1–0
+| match_ALC_CAR = 1–1
+| match_ALC_EIB = 1–0
+| match_ALC_FUE = 0–2
+| match_ALC_GIR = 0–1
+| match_ALC_HUE = 1–0
+| match_ALC_IBI = 0–2
+| match_ALC_LPA = 0–2
+| match_ALC_LEG = 3–3
+| match_ALC_LUG = 1–1
+| match_ALC_MGA = 0–1
+| match_ALC_MIR = 0–0
+| match_ALC_OVI = 1–2
+| match_ALC_PON = 2–2
+| match_ALC_RSO = 1–4
+| match_ALC_SPO = 1–1
+| match_ALC_TFE = 0–2
+| match_ALC_VLD = 1–2
+| match_ALC_ZAR = 1–2
+
+| match_ALM_ALC = 1–1
+| match_ALM_AMO = 3–0
+| match_ALM_BUR = 2–0
+| match_ALM_CAR = 0–1
+| match_ALM_EIB = 0–2
+| match_ALM_FUE = 3–1
+| match_ALM_GIR = 0–1
+| match_ALM_HUE = 0–0
+| match_ALM_IBI = 2–0
+| match_ALM_LPA = 1–1
+| match_ALM_LEG = 1–0
+| match_ALM_LUG = 3–3
+| match_ALM_MGA = 2–0
+| match_ALM_MIR = 2–1
+| match_ALM_OVI = 2–1
+| match_ALM_PON = 3–0
+| match_ALM_RSO = 3–1
+| match_ALM_SPO = 1–0
+| match_ALM_TFE = 3–1
+| match_ALM_VLD = 3–1
+| match_ALM_ZAR = 3–0
+
+| match_AMO_ALC = 0–0
+| match_AMO_ALM = 2–1
+| match_AMO_BUR = 2–2
+| match_AMO_CAR = 2–3
+| match_AMO_EIB = 1–1
+| match_AMO_FUE = 2–1
+| match_AMO_GIR = 1–0
+| match_AMO_HUE = 1–0
+| match_AMO_IBI = 3–1
+| match_AMO_LPA = 1–1
+| match_AMO_LEG = 1–3
+| match_AMO_LUG = 1–3
+| match_AMO_MGA = 1–2
+| match_AMO_MIR = 1–0
+| match_AMO_OVI = 1–1
+| match_AMO_PON = 1–0
+| match_AMO_RSO = 1–2
+| match_AMO_SPO = 1–1
+| match_AMO_TFE = 1–1
+| match_AMO_VLD = 4–1
+| match_AMO_ZAR = 1–1
+
+| match_BUR_ALC = 3–1
+| match_BUR_ALM = 0–2
+| match_BUR_AMO = 2–2
+| match_BUR_CAR = 1–1
+| match_BUR_EIB = 0–1
+| match_BUR_FUE = 2–0
+| match_BUR_GIR = 0–0
+| match_BUR_HUE = 3–1
+| match_BUR_IBI = 2–1
+| match_BUR_LPA = 0–0
+| match_BUR_LEG = 4–0
+| match_BUR_LUG = 1–1
+| match_BUR_MGA = 3–0
+| match_BUR_MIR = 1–0
+| match_BUR_OVI = 0–1
+| match_BUR_PON = 1–0
+| match_BUR_RSO = 0–0
+| match_BUR_SPO = 0–0
+| match_BUR_TFE = 1–0
+| match_BUR_VLD = 3–0
+| match_BUR_ZAR = 0–1
+
+| match_CAR_ALC = 3–1
+| match_CAR_ALM = 1–3 
+| match_CAR_AMO = 5–0
+| match_CAR_BUR = 1–0
+| match_CAR_EIB = 4–1
+| match_CAR_FUE = 3–0
+| match_CAR_GIR = 3–0
+| match_CAR_HUE = 0–3
+| match_CAR_IBI = 5–1
+| match_CAR_LPA = 0–2
+| match_CAR_LEG = 0–0
+| match_CAR_LUG = 2–1
+| match_CAR_MGA = 3–1
+| match_CAR_MIR = 3–0
+| match_CAR_OVI = 1–2 
+| match_CAR_PON = 0–1
+| match_CAR_RSO = 1–0
+| match_CAR_SPO = 1–0
+| match_CAR_TFE = 1–1
+| match_CAR_VLD = 2–3
+| match_CAR_ZAR = 3–0
+
+| match_EIB_ALC = 2–1
+| match_EIB_ALM = 1–0
+| match_EIB_AMO = 1–0
+| match_EIB_BUR = 2–0
+| match_EIB_CAR = 2–1
+| match_EIB_FUE = 0–0
+| match_EIB_GIR = 4–2
+| match_EIB_HUE = 2–1
+| match_EIB_IBI = 3–1
+| match_EIB_LPA = 2–2
+| match_EIB_LEG = 1–1
+| match_EIB_LUG = 1–0
+| match_EIB_MGA = 2–2
+| match_EIB_MIR = 1–1
+| match_EIB_OVI = 1–0
+| match_EIB_PON = 0–1
+| match_EIB_RSO = 3–2
+| match_EIB_SPO = 3–2
+| match_EIB_TFE = 2–0
+| match_EIB_VLD = 0–2
+| match_EIB_ZAR = 2–0
+
+| match_FUE_ALC = 2–2
+| match_FUE_ALM = 1–1
+| match_FUE_AMO = 0–0
+| match_FUE_BUR = 1–2
+| match_FUE_CAR = 2–1
+| match_FUE_EIB = 0–0
+| match_FUE_GIR = 1–2
+| match_FUE_HUE = 2–3
+| match_FUE_IBI = 1–2
+| match_FUE_LPA = 3–2
+| match_FUE_LEG = 2–1
+| match_FUE_LUG = 1–1
+| match_FUE_MGA = 1–0
+| match_FUE_MIR = 1–1
+| match_FUE_OVI = 0–0
+| match_FUE_PON = 2–3
+| match_FUE_RSO = 1–2
+| match_FUE_SPO = 0–0
+| match_FUE_TFE = 1–2 
+| match_FUE_VLD = 0–0
+| match_FUE_ZAR = 1–1
+
+| match_GIR_ALC = 3–1
+| match_GIR_ALM = 1–2
+| match_GIR_AMO = 2–0
+| match_GIR_BUR = 3–1
+| match_GIR_CAR = 2–0
+| match_GIR_EIB = 0–1
+| match_GIR_FUE = 2–1
+| match_GIR_HUE = 1–3
+| match_GIR_IBI = 5–1
+| match_GIR_LPA = 0–0
+| match_GIR_LEG = 3–0
+| match_GIR_LUG = 1–1
+| match_GIR_MGA = 1–0
+| match_GIR_MIR = 2–0
+| match_GIR_OVI = 2–1
+| match_GIR_PON = 3–0
+| match_GIR_RSO = 2–0
+| match_GIR_SPO = 1–2
+| match_GIR_TFE = 0–1
+| match_GIR_VLD = 1–0
+| match_GIR_ZAR = 1–1
+
+| match_HUE_ALC = 0–0
+| match_HUE_ALM = 1–1
+| match_HUE_AMO = 1–1
+| match_HUE_BUR = 1–0
+| match_HUE_CAR = 2–0
+| match_HUE_EIB = 2–0
+| match_HUE_FUE = 0–0
+| match_HUE_GIR = 0–1
+| match_HUE_IBI = 0–0
+| match_HUE_LPA = 0–0
+| match_HUE_LEG = 0–2
+| match_HUE_LUG = 1–0
+| match_HUE_MGA = 0–0
+| match_HUE_MIR = 4–0
+| match_HUE_OVI = 1–2
+| match_HUE_PON = 1–2
+| match_HUE_RSO = 3–2
+| match_HUE_SPO = 1–1
+| match_HUE_TFE = 1–2
+| match_HUE_VLD = 3–2
+| match_HUE_ZAR = [[Aragonese derby|1–1]]
+
+| match_IBI_ALC = 6–2
+| match_IBI_ALM = 0–1
+| match_IBI_AMO = 1–1
+| match_IBI_BUR = 2–0
+| match_IBI_CAR = 2–1
+| match_IBI_EIB = 2–0
+| match_IBI_FUE = 3–1
+| match_IBI_GIR = 1–1
+| match_IBI_HUE = 2–1
+| match_IBI_LPA = 1–1
+| match_IBI_LEG = 1–1
+| match_IBI_LUG = 1–1
+| match_IBI_MGA = 2–2
+| match_IBI_MIR = 0–2
+| match_IBI_OVI = 1–1
+| match_IBI_PON = 0–1
+| match_IBI_RSO = 2–2
+| match_IBI_SPO = 0–2
+| match_IBI_TFE = 0–0
+| match_IBI_VLD = 1–2
+| match_IBI_ZAR = 2–2
+
+| match_LPA_ALC = 3–0
+| match_LPA_ALM = 1–1
+| match_LPA_AMO = 1–0
+| match_LPA_BUR = 0–2
+| match_LPA_CAR = 4–1
+| match_LPA_EIB = 0–1
+| match_LPA_FUE = 2–1
+| match_LPA_GIR = 1–3
+| match_LPA_HUE = 2–1
+| match_LPA_IBI = 1–1
+| match_LPA_LEG = 4–2
+| match_LPA_LUG = 2–2
+| match_LPA_MGA = 2–1
+| match_LPA_MIR = 1–0
+| match_LPA_OVI = 2–1
+| match_LPA_PON = 2–1
+| match_LPA_RSO = 0–0
+| match_LPA_SPO = 1–0
+| match_LPA_TFE = [[Canary Islands derby|2–1]]
+| match_LPA_VLD = 1–1
+| match_LPA_ZAR = 2–3
+
+| match_LEG_ALC = 1–0 
+| match_LEG_ALM = 2–2
+| match_LEG_AMO = 1–0 
+| match_LEG_BUR = 0–0 
+| match_LEG_CAR = 1–1 
+| match_LEG_EIB = 2–3
+| match_LEG_FUE = 3–2
+| match_LEG_GIR = 1–1
+| match_LEG_HUE = 2–1
+| match_LEG_IBI = 1–2 
+| match_LEG_LPA = 4–1
+| match_LEG_LUG = 1–1
+| match_LEG_MGA = 0–3
+| match_LEG_MIR = 2–0
+| match_LEG_OVI = 0–0
+| match_LEG_PON = 1–1 
+| match_LEG_RSO = 1–1
+| match_LEG_SPO = 1–1
+| match_LEG_TFE = 1–2
+| match_LEG_VLD = 0–2
+| match_LEG_ZAR = 2–1
+
+| match_LUG_ALC = 1–0
+| match_LUG_ALM = 2–1
+| match_LUG_AMO = 1–1
+| match_LUG_BUR = 1–0
+| match_LUG_CAR = 1–0
+| match_LUG_EIB = 2–2
+| match_LUG_FUE = 1–3
+| match_LUG_GIR = 1–0
+| match_LUG_HUE = 3–2
+| match_LUG_IBI = 0–0
+| match_LUG_LPA = 2–0
+| match_LUG_LEG = 0–0
+| match_LUG_MGA = 1–0
+| match_LUG_MIR = 2–1
+| match_LUG_OVI = 1–1
+| match_LUG_PON = 1–2
+| match_LUG_RSO = 0–0 
+| match_LUG_SPO = 1–1
+| match_LUG_TFE = 0–2
+| match_LUG_VLD = 0–2 
+| match_LUG_ZAR = 1–1
+
+| match_MGA_ALC = 1–0
+| match_MGA_ALM = 0–1
+| match_MGA_AMO = 1–2
+| match_MGA_BUR = 0–1
+| match_MGA_CAR = 1–1
+| match_MGA_EIB = 1–3
+| match_MGA_FUE = 1–0
+| match_MGA_GIR = 2–0
+| match_MGA_HUE = 0–2
+| match_MGA_IBI = 0–5
+| match_MGA_LPA = 2–1
+| match_MGA_LEG = 0–2
+| match_MGA_LUG = 1–0
+| match_MGA_MIR = 0–0 
+| match_MGA_OVI = 0–0
+| match_MGA_PON = 0–0
+| match_MGA_RSO = 2–1
+| match_MGA_SPO = 2–2
+| match_MGA_TFE = 1–0
+| match_MGA_VLD = 2–2
+| match_MGA_ZAR = 1–1
+
+| match_MIR_ALC = 1–3
+| match_MIR_ALM = 1–4
+| match_MIR_AMO = 2–0
+| match_MIR_BUR = 3–1
+| match_MIR_CAR = 2–1
+| match_MIR_EIB = 3–3
+| match_MIR_FUE = 5–1
+| match_MIR_GIR = 1–2 
+| match_MIR_HUE = 0–1
+| match_MIR_IBI = 4–0
+| match_MIR_LPA = 4–2
+| match_MIR_LEG = 1–2
+| match_MIR_LUG = 3–2
+| match_MIR_MGA = 3–0
+| match_MIR_OVI = 1–1
+| match_MIR_PON = 3–1
+| match_MIR_RSO = 2–0
+| match_MIR_SPO = 0–3
+| match_MIR_TFE = 2–1
+| match_MIR_VLD = 0–1
+| match_MIR_ZAR = 2–0
+
+| match_OVI_ALC = 3–1
+| match_OVI_ALM = 2–0
+| match_OVI_AMO = 2–0
+| match_OVI_BUR = 1–3
+| match_OVI_CAR = 2–0
+| match_OVI_EIB = 1–1
+| match_OVI_FUE = 3–0
+| match_OVI_GIR = 0–0
+| match_OVI_HUE = 3–3
+| match_OVI_IBI = 3–2
+| match_OVI_LPA = 1–1
+| match_OVI_LEG = 1–0
+| match_OVI_LUG = 2–2 
+| match_OVI_MGA = 2–1
+| match_OVI_MIR = 3–0
+| match_OVI_PON = 2–0
+| match_OVI_RSO = 0–1
+| match_OVI_SPO = [[Asturian derby|1–1]]
+| match_OVI_TFE = 0–0
+| match_OVI_VLD = 3–0
+| match_OVI_ZAR = 3–3
+
+| match_PON_ALC = 1–0
+| match_PON_ALM = 1–0
+| match_PON_AMO = 1–1
+| match_PON_BUR = 3–1
+| match_PON_CAR = 4–2
+| match_PON_EIB = 2–2
+| match_PON_FUE = 0–0
+| match_PON_GIR = 2–1
+| match_PON_HUE = 1–1
+| match_PON_IBI = 1–1
+| match_PON_LPA = 1–2
+| match_PON_LEG = 0–3
+| match_PON_LUG = 3–1
+| match_PON_MGA = 4–0
+| match_PON_MIR = 2–1
+| match_PON_OVI = 1–2
+| match_PON_RSO = 3–2
+| match_PON_SPO = 4–1
+| match_PON_TFE = 1–2
+| match_PON_VLD = 2–2
+| match_PON_ZAR = 0–0
+
+| match_RSO_ALC = 2–4
+| match_RSO_ALM = 0–2
+| match_RSO_AMO = 2–1
+| match_RSO_BUR = 0–1
+| match_RSO_CAR = 1–2
+| match_RSO_EIB = 2–3
+| match_RSO_FUE = 0–0
+| match_RSO_GIR = 1–2
+| match_RSO_HUE = 0–2
+| match_RSO_IBI = 0–1
+| match_RSO_LPA = 0–1
+| match_RSO_LEG = 1–0
+| match_RSO_LUG = 1–1
+| match_RSO_MGA = 2–0
+| match_RSO_MIR = 1–3
+| match_RSO_OVI = 1–1
+| match_RSO_PON = 1–1
+| match_RSO_SPO = 2–1
+| match_RSO_TFE = 1–2
+| match_RSO_VLD = 0–2
+| match_RSO_ZAR = 1–2
+
+| match_SPO_ALC = 1–0
+| match_SPO_ALM = 0–1
+| match_SPO_AMO = 2–1
+| match_SPO_BUR = 1–0
+| match_SPO_CAR = 4–1
+| match_SPO_EIB = 0–1
+| match_SPO_FUE = 1–1
+| match_SPO_GIR = 2–1
+| match_SPO_HUE = 1–1
+| match_SPO_IBI = 0–1
+| match_SPO_LPA = 0–1
+| match_SPO_LEG = 2–1
+| match_SPO_LUG = 1–1
+| match_SPO_MGA = 2–1
+| match_SPO_MIR = 2–1
+| match_SPO_OVI = [[Asturian derby|0–1]]
+| match_SPO_PON = 2–3
+| match_SPO_RSO = 0–1
+| match_SPO_TFE = 1–2
+| match_SPO_VLD = 1–2
+| match_SPO_ZAR = 1–2
+
+| match_TFE_ALC = 1–0
+| match_TFE_ALM = 0–1
+| match_TFE_AMO = 2–1
+| match_TFE_BUR = 4–0
+| match_TFE_CAR = 1–2
+| match_TFE_EIB = 0–1
+| match_TFE_FUE = 3–1
+| match_TFE_GIR = 2–1
+| match_TFE_HUE = 0–0
+| match_TFE_IBI = 2–0
+| match_TFE_LPA = [[Canary Islands derby|0–1]]
+| match_TFE_LEG = 0–0
+| match_TFE_LUG = 1–1
+| match_TFE_MGA = 0–2
+| match_TFE_MIR = 1–2
+| match_TFE_OVI = 4–0
+| match_TFE_PON = 2–0
+| match_TFE_RSO = 2–0
+| match_TFE_SPO = 0–0
+| match_TFE_VLD = 1–4
+| match_TFE_ZAR = 1–1
+
+| match_VLD_ALC = 2–0
+| match_VLD_ALM = 2–2
+| match_VLD_AMO = 5–1
+| match_VLD_BUR = 1–0
+| match_VLD_CAR = 2–0
+| match_VLD_EIB = 2–0
+| match_VLD_FUE = 3–0
+| match_VLD_GIR = 2–2
+| match_VLD_HUE = 3–0
+| match_VLD_IBI = 1–1
+| match_VLD_LPA = 0–1
+| match_VLD_LEG = 1–0
+| match_VLD_LUG = 4–1
+| match_VLD_MGA = 1–1
+| match_VLD_MIR = 3–1
+| match_VLD_OVI = 2–1
+| match_VLD_PON = 2–0
+| match_VLD_RSO = 1–2
+| match_VLD_SPO = 1–0
+| match_VLD_TFE = 0–2
+| match_VLD_ZAR = 2–0
+
+| match_ZAR_ALC = 0–3
+| match_ZAR_ALM = 2–0
+| match_ZAR_AMO = 1–1
+| match_ZAR_BUR = 0–0
+| match_ZAR_CAR = 0–1
+| match_ZAR_EIB = 1–0
+| match_ZAR_FUE = 2–1
+| match_ZAR_GIR = 1–0
+| match_ZAR_HUE = [[Aragonese derby|0–0]]
+| match_ZAR_IBI = 0–0
+| match_ZAR_LPA = 2–1
+| match_ZAR_LEG = 0–2
+| match_ZAR_LUG = 1–0
+| match_ZAR_MGA = 1–1
+| match_ZAR_MIR = 1–1
+| match_ZAR_OVI = 0–0
+| match_ZAR_PON = 1–1
+| match_ZAR_RSO = 1–1
+| match_ZAR_SPO = 2–0
+| match_ZAR_TFE = 0–2
+| match_ZAR_VLD = 0–0
+}}
+
+===Positions by round===
+
+The table lists the positions of teams after each week of matches. In order to preserve chronological evolvements, any postponed matches are not included to the round at which they were originally scheduled, but added to the full round they were played immediately afterwards.
+
+<!--Leave teams in alphabetical order, there is a tool to sort teams in numerical order-->
+{{#invoke:sports rbr table|table|sortable=y|legendpos=br
+<!--Update team positions here-->
+|team1=ALM |team2=VLD |team3=EIB |team4=LPA |team5=TFE |team6=GIR |team7=OVI |team8=PON |team9=CAR |team10=ZAR |team11=BUR |team12=LEG |team13=HUE |team14=MIR |team15=IBI |team16=LUG |team17=SPO |team18=MGA |team19=RSO |team20=AMO |team21=FUE |team22=ALC
+
+<!-- Round by round positions -->
+|name_ALC = [[AD Alcorcón|Alcorcón]]
+| pos_ALC = 17/19/22/22/21/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22
+|name_ALM = [[UD Almería|Almería]]
+| pos_ALM = 1 /2 /5 /2 /4 /3 /2 /1 /1 /2 /1 /1 /1 /1 /1 /1 /1 /1 /1 /1 /1 /1 /1 /2 /3 /2 /2 /2 /2 /2 /2 /2 /2 /3 /2 /2 /2 /2 /1 /1 /2 /1
+|name_AMO = [[SD Amorebieta|Amorebieta]]
+| pos_AMO = 22/22/16/19/19/21/21/21/21/21/21/21/21/20/21/21/21/21/20/20/20/19/19/20/19/19/19/19/20/20/20/21/21/19/19/19/20/20/20/20/20/20
+|name_BUR = [[Burgos CF|Burgos]]
+| pos_BUR = 18/16/20/15/16/16/19/15/17/17/14/10/14/17/18/16/17/15/13/9 /10/11/14/11/12/11/9 /10/11/9 /10/12/10/9 /12/10/10/11/12/11/10/11
+|name_CAR = [[FC Cartagena|Cartagena]]
+| pos_CAR = 20/21/15/9 /15/8 /13/17/10/8 /5 /8 /10/11/9 /11/8 /9 /10/10/8 /8 /9 /7 /6 /8 /8 /9 /10/7 /9 /7 /9 /10/13/11/9 /9 /9 /9 /9 /9
+|name_EIB = [[SD Eibar|Eibar]]
+| pos_EIB = 21/20/14/18/10/6 /6 /5 /5 /4 /2 /2 /2 /2 /2 /2 /2 /2 /3 /3 /2 /2 /3 /1 /1 /1 /1 /1 /1 /1 /1 /1 /1 /1 /1 /1 /1 /1 /2 /2 /1 /3
+|name_FUE = [[CF Fuenlabrada|Fuenlabrada]]
+| pos_FUE = 16/10/11/10/12/12/9 /12/7 /11/10/14/15/18/17/19/20/19/19/19/19/20/20/19/20/20/20/20/21/21/21/20/20/21/21/21/21/21/21/21/21/21
+|name_GIR = [[Girona FC|Girona]]
+| pos_GIR = 2 /5 /12/16/20/14/15/19/20/20/19/19/17/13/13/13/10/10/8 /8 /6 /6 /6 /6 /7 /5 /6 /6 /6 /6 /6 /5 /4 /4 /5 /5 /5 /5 /5 /6 /5 /6
+|name_HUE = [[SD Huesca|Huesca]]
+| pos_HUE = 3 /1 /4 /7 /11/11/7 /11/12/9 /9 /12/12/14/15/14/14/14/12/12/11/14/12/15/15/13/14/12/12/15/15/15/11/11/9 /9 /11/12/11/12/11/13
+|name_IBI = [[UD Ibiza|Ibiza]]
+| pos_IBI = 15/13/6 /8 /8 /9 /4 /8 /15/16/16/15/9 /10/7 /9 /11/12/14/14/16/13/10/9 /10/10/10/11/7 /8 /8 /10/12/13/10/13/13/10/10/10/14/15
+|name_LPA = [[UD Las Palmas|Las Palmas]]
+| pos_LPA = 10/14/8 /13/13/13/11/6 /6 /5 /6 /4 /4 /3 /4 /5 /6 /6 /6 /6 /7 /7 /7 /8 /9 /7 /7 /8 /9 /11/14/9 /8 /8 /7 /7 /8 /8 /8 /7 /6 /4
+|name_LEG = [[CD Leganés|Leganés]]
+| pos_LEG = 19/17/19/21/22/20/14/16/18/19/20/20/20/21/19/20/18/16/17/18/15/17/17/18/17/16/15/14/14/13/13/13/15/12/16/16/15/13/13/13/12/12
+|name_LUG = [[CD Lugo|Lugo]]
+| pos_LUG = 8 /12/18/20/14/18/17/18/14/14/11/13/13/15/16/15/15/17/16/16/17/18/13/13/11/12/12/13/13/12/12/11/14/16/15/15/14/15/15/16/16/16
+|name_MGA = [[Málaga CF|Málaga]]
+| pos_MGA = 13/11/7 /14/6 /10/16/10/11/13/13/9 /11/8 /11/7 /7 /7 /11/11/13/10/11/14/14/15/16/17/18/16/16/17/18/18/18/18/18/18/18/18/18/18
+|name_MIR = [[CD Mirandés|Mirandés]]
+| pos_MIR = 14/6 /13/5 /7 /5 /10/13/13/10/12/17/16/12/14/17/16/18/18/17/18/15/18/17/16/17/17/18/17/18/17/16/16/15/14/14/16/16/16/15/15/14
+|name_OVI = [[Real Oviedo|Oviedo]]
+| pos_OVI = 9 /15/17/11/5 /7 /8 /7 /8 /12/15/11/8 /9 /10/12/9 /8 /7 /7 /9 /9 /8 /10/8 /9 /11/7 /8 /10/7 /8 /7 /6 /6 /6 /6 /6 /6 /5 /7 /7
+|name_PON = [[SD Ponferradina|Ponferradina]]
+| pos_PON = 6 /3 /1 /3 /2 /1 /3 /3 /3 /3 /4 /6 /6 /5 /5 /6 /4 /4 /2 /2 /4 /5 /5 /5 /5 /6 /5 /5 /5 /5 /5 /6 /6 /7 /8 /8 /7 /7 /7 /8 /8 /8
+|name_RSO = [[Real Sociedad B]]
+| pos_RSO = 5 /8 /10/12/17/17/20/14/16/15/17/16/18/19/20/18/19/20/21/21/21/21/21/21/21/21/21/21/19/19/19/19/19/20/20/20/19/19/19/19/19/19
+|name_SPO = [[Sporting de Gijón|Sporting Gijón]]
+| pos_SPO = 7 /9 /3 /1 /1 /2 /1 /2 /2 /1 /3 /3 /7 /7 /8 /10/13/13/15/15/12/12/15/12/13/14/13/15/16/17/18/18/17/17/17/17/17/17/17/17/17/17
+|name_TFE = [[CD Tenerife|Tenerife]]
+| pos_TFE = 4 /7 /9 /4 /3 /4 /5 /4 /4 /6 /7 /5 /3 /4 /3 /4 /3 /3 /4 /4 /3 /4 /4 /4 /4 /4 /4 /4 /4 /4 /4 /4 /5 /5 /4 /4 /4 /4 /4 /4 /4 /5
+|name_VLD = [[Real Valladolid|Valladolid]]
+| pos_VLD = 11/4 /2 /6 /9 /15/12/9 /9 /7 /8 /7 /5 /6 /6 /3 /5 /5 /5 /5 /5 /3 /2 /3 /2 /3 /3 /3 /3 /3 /3 /3 /3 /2 /3 /3 /3 /3 /3 /3 /3 /2
+|name_ZAR = [[Real Zaragoza|Zaragoza]]
+| pos_ZAR = 12/18/21/17/18/19/18/20/19/18/18/18/19/16/12/8 /12/11/9 /13/14/16/16/16/18/18/18/16/15/14/11/14/13/14/11/12/12/14/14/14/13/10
+
+|color_-2=green1 |text_-2=Promotion to [[2021–22 La Liga|La Liga]]
+|color_-6=yellow1|text_-6=Qualification to [[2021 Segunda División play-offs|promotion play-offs]]
+|color_19-=red1|text_19-=Relegation to [[2021–22 Primera División RFEF|Primera División RFEF]]
+|source=[http://www.bdfutbol.com/en/t/t2021-222a.html BDFútbol] 
+|update = complete
+}}
+
+==Promotion play-offs==
+
+{{Main|2022 Segunda División play-offs}}
+
+{{4TeamBracket-2legs
+| RD1=Semi–finals
+| RD2=Final
+
+| RD1-seed1=3
+| RD1-team1=[[SD Eibar|Eibar]]
+| RD1-score1-1=1
+| RD1-score1-2=0
+| RD1-score1-A=1
+| RD1-seed2=6
+| RD1-team2='''[[Girona FC|Girona]]''' {{aet}}
+| RD1-score2-1=0
+| RD1-score2-2=2
+| RD1-score2-A=2
+
+| RD1-seed3=4
+| RD1-team3=[[UD Las Palmas|Las Palmas]]
+| RD1-score3-1=0
+| RD1-score3-2=1
+| RD1-score3-A=1
+| RD1-seed4=5
+| RD1-team4='''[[CD Tenerife|Tenerife]]'''
+| RD1-score4-1=1
+| RD1-score4-2=2
+| RD1-score4-A=3
+
+| RD2-seed1=6
+| RD2-team1='''[[Girona FC|Girona]]'''
+| RD2-score1-1=0
+| RD2-score1-2=3
+| RD2-score1-A=3
+| RD2-seed2=5
+| RD2-team2=[[CD Tenerife|Tenerife]]
+| RD2-score2-1=0
+| RD2-score2-2=1
+| RD2-score2-A=1
+}}
+
+==Season statistics==
+===Top goalscorers===
+{| class="wikitable" style="text-align:center"
+! Rank
+! Player
+! Club  
+! Goals<ref>{{cite web |url= https://www.worldfootball.net/competition/co110/se39074/statistics-goals/ |title= Segunda División 2021/2022 >> Top Scorer |website=WorldFootball.net|date= 27 May 2023 }}</ref>
+|-
+|rowspan="2"|1
+|align=left|{{flagicon|ESP}} [[Borja Bastón]]
+|align=left|Oviedo
+|rowspan="2"|22
+|-
+|align=left|{{flagicon|URU}} [[Cristhian Stuani]]
+|align=left|Girona
+|-
+|3
+|align=left|{{flagicon|ESP}} [[Stoichkov (Spanish footballer)|Stoichkov]]
+|align=left|Eibar
+|21
+|-
+|rowspan="2"|4
+|align=left|{{flagicon|ESP}} [[Rubén Castro]]
+|align=left|Cartagena
+|rowspan="2"|20
+|-
+|align=left|{{flagicon|ISR}} [[Shon Weissman]]
+|align=left|Valladolid
+|-
+|6
+|align=left|{{flagicon|NGA}} [[Umar Sadiq]]
+|align=left|Almería
+|18
+|-
+|7
+|align=left|{{flagicon|ESP}} [[Sergio Camello]]
+|align=left|Mirandés
+|15
+|-
+|rowspan="4"|8
+|align=left|{{flagicon|MNE}} [[Uroš Đurđević]]
+|align=left|Sporting Gijón
+|rowspan="4"|14
+|-
+|align=left|{{flagicon|ESP}} [[Jaime Seoane]]
+|align=left|Huesca
+|-
+|align=left|{{flagicon|ESP}} [[Jonathan Viera]]
+|align=left|Las Palmas
+|-
+|align=left|{{flagicon|BRA}} [[Yuri de Souza|Yuri]]
+|align=left|Ponferradina
+|}
+
+===Top assists===
+{| class="wikitable" style="text-align:center"
+! Rank
+! Player
+! Club  
+! Assists<ref>{{cite web |url= https://www.worldfootball.net/competition/co110/se39074/statistics-assists/ |title= Segunda División 2021/2022 >> Top Assists |website=WorldFootball.net|date= 27 May 2023 }}</ref>
+|-
+|1
+|align=left|{{flagicon|ESP}} [[Rodrigo Riquelme (footballer, born 2000)|Rodrigo Riquelme]]
+|align=left|Mirandés
+|12
+|-
+|2
+|align=left|{{flagicon|ESP}} [[Borja Sánchez (footballer, born 1996)|Borja Sánchez]]
+|align=left|Oviedo
+|10
+|-
+|3
+|align=left|{{flagicon|NGA}} [[Umar Sadiq]]
+|align=left|Almería
+|9
+|-
+|rowspan="3"|4
+|align=left|{{flagicon|ARG}} [[Pablo de Blasis]]
+|align=left|Cartagena
+|rowspan="3"|8
+|-
+|align=left|{{flagicon|ESP}} [[Rubén Pardo (footballer)|Rubén Pardo]]
+|align=left|Leganés
+|-
+|align=left|{{flagicon|ESP}} [[Francisco Portillo (footballer, born 1990)|Francisco Portillo]]
+|align=left|Almería
+|-
+|rowspan="4"|7
+|align=left|{{flagicon|POL}} [[Mateusz Bogusz]]
+|align=left|Ibiza
+|rowspan="4"|7
+|-
+|align=left|{{flagicon|ESP}} [[Fran Gámez]]
+|align=left|Zaragoza
+|-
+|align=left|{{flagicon|ESP}} [[Gaizka Larrazabal]]
+|align=left|Amorebieta
+|-
+|align=left|{{flagicon|ESP}} [[José Antonio Ríos]]
+|align=left|Ponferradina
+|}
+
+===Zamora Trophy===
+The [[Ricardo Zamora Trophy|Zamora Trophy]] was awarded by newspaper ''[[Marca (newspaper)|Marca]]'' to the goalkeeper with the lowest goals-to-games ratio. A goalkeeper had to have played at least 28 games of 60 or more minutes to be eligible for the trophy.<ref>{{cite web|url=https://www.marca.com/futbol/segunda-division/zamora.html|title=Trofeo Zamora La Liga SmartBank|work=Marca|date=5 September 2023 }}</ref>
+{|class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Goals<br>against
+!Matches
+!Average
+|-
+|1
+|align=left|{{flagicon|ESP}} [[Fernando Martínez (Spanish footballer)|Fernando]]
+|align=left|Almería
+|33
+|41
+|0.80
+|-
+|2
+|align=left|{{flagicon|ESP}} [[Juan Soriano (footballer)|Juan Soriano]]
+|align=left|Tenerife
+|35
+|41
+|0.85
+|-
+|3
+|align=left|{{flagicon|ESP}} [[Joan Femenías]]
+|align=left|Oviedo
+|41
+|42
+|0.98
+|-
+|4
+|align=left|{{flagicon|ESP}} [[Juan Carlos (footballer, born 1988)|Juan Carlos]]
+|align=left|Girona
+|39
+|38
+|1.03
+|-
+|5
+|align=left|{{flagicon|ESP}} [[Alfonso Herrero]]
+|align=left|Burgos
+|29
+|28
+|1.04
+|-
+|}
+
+===Hat-tricks===
+<!--WIN TALLYS ARE LISTED FIRST-->
+{| class="wikitable sortable"
+|-
+! Player!! For !! Against !! Result !! Date !! Round !! Ref.
+|-
+| {{flagicon|Portugal}} [[Dyego Sousa]] || Almería || Mirandés || 4–1 (A) || 24 October 2021 || 12 ||
+|-
+| {{flagicon|Uruguay}} [[Cristhian Stuani]] || Girona || Alcorcón || 3–1 (H) || 4 November 2021 || 14 ||
+|-
+| {{flagicon|Spain}} [[Juanma (footballer, born 1993)|Juanma]] || Burgos || Leganés || 4–0 (H) || 23 January 2022 || 24 ||
+|-
+| {{flagicon|Spain}} [[Sergio León]] || Valladolid || Amorebieta || 5–1 (H) || 27 February 2022 || 29 ||
+|-
+| {{flagicon|Spain}} [[Rubén Castro]] || Cartagena || Amorebieta || 5–0 (H) || 21 May 2022 || 41 ||
+|}
+;Note
+<small>(H) – Home; (A) – Away</small>
+
+===Discipline===
+Source:<ref>{{Cite web |title=Statistics LaLiga Santander J-34  teams total   {{!}} Liga de Fútbol Profesional |url=https://www.laliga.es/en/statistics/teams/totales=total&jornada=J-34&competicion=laliga-santander&tipo=discipline |archive-url=https://web.archive.org/web/20190426210825/https://www.laliga.es/en/statistics/teams/totales=total&jornada=J-34&competicion=laliga-santander&tipo=discipline |archive-date=2019-04-26 |access-date=2025-08-09 |website=Liga de Fútbol Profesional |language=en}}</ref>
+====Player====
+* Most yellow cards: '''15'''
+** {{flagicon|ESP}} [[Roque Mesa]] (Valladolid)
+* Most red cards: '''3'''
+** {{flagicon|ESP}} [[Alberto Escassi]] (Málaga)
+
+====Team====
+* Most yellow cards: '''124'''
+** Fuenlabrada
+* Most red cards: '''11'''
+** Fuenlabrada
+* Fewest yellow cards: '''77'''
+** Real Sociedad B
+* Fewest red cards: '''2'''
+** Burgos
+** Zaragoza
+
+==Awards==
+===Monthly===
+{| class="wikitable"
+|-
+!rowspan="2"|Month
+!colspan="2"|[[Segunda División Player of the Month|Player of the Month]]
+!rowspan="2"|Reference
+|-
+!Player
+!Club
+|-
+|October
+|{{flagicon|ESP}} [[Stoichkov (Spanish footballer)|Stoichkov]]
+|Eibar
+|align=center|<ref>{{cite news|url=https://www.laliga.com/en-GB/news/juan-diego-molina-stoichkov-named-laliga-smartbank-player-of-the-month-for-october|date=5 November 2021|title=Juan Diego Molina 'Stoichkov' named LaLiga SmartBank Player of the Month for October}}</ref>
+|-
+|November
+|{{flagicon|ESP}} [[Fernando Martínez (Spanish footballer)|Fernando]]
+|Almería
+|align=center|<ref>{{cite news|url=https://www.laliga.com/en-GB/news/fernando-martinez-named-laliga-smartbank-player-of-the-month-for-november|publisher=La Liga|date=10 December 2021|title=Fernando Martinez named LaLiga SmartBank Player of the Month for November}}</ref>
+|-
+|December
+|{{flagicon|URU}} [[Cristhian Stuani]]
+|Girona
+|align=center|<ref>{{cite news|url=https://www.laliga.com/en-GB/news/cristhian-stuani-named-laliga-smartbank-player-of-the-month-for-december|publisher=La Liga|date=31 December 2021|title=Cristhian Stuani named LaLiga SmartBank Player of the Month for December|archive-date=19 May 2022|access-date=19 May 2022|archive-url=https://web.archive.org/web/20220519155133/https://www.laliga.com/en-GB/news/cristhian-stuani-named-laliga-smartbank-player-of-the-month-for-december|url-status=dead}}</ref>
+|-
+|January
+|{{flagicon|ESP}} [[Sergio Castel]]
+|Ibiza
+|align=center|<ref>{{cite news|url=https://www.laliga.com/en-GB/news/sergio-castel-named-laliga-smartbank-player-of-the-month-for-january|publisher=La Liga|date=4 February 2022|title=Sergio Castel named LaLiga SmartBank Player of the Month for January}}</ref>
+|-
+|February
+|{{flagicon|NGA}} [[Umar Sadiq]]
+|Almería
+|align=center|<ref>{{cite news|url=https://www.laliga.com/en-GB/news/sadiq-umar-named-laliga-smartbank-player-of-the-month-for-february|publisher=La Liga|date=11 March 2022|title=Sadiq Umar named LaLiga SmartBank Player of the Month for February}}</ref>
+|-
+|March
+|{{flagicon|ARG}} [[Nahuel Bustos]]
+|Girona
+|align=center|<ref>{{cite news|url=https://www.laliga.com/en-GB/news/nahuel-bustos-named-laliga-smartbank-player-of-the-month-for-march|publisher=La Liga|date=8 April 2022|title=Nahuel Bustos named LaLiga SmartBank Player of the Month for March}}</ref>
+|-
+|April
+|{{flagicon|ESP}} [[Borja Bastón]]
+|Oviedo
+|align=center|<ref>{{cite news|url=https://www.laliga.com/en-GB/news/borja-baston-named-laliga-smartbank-player-of-the-month-for-april|publisher=La Liga|date=6 May 2022|title=Borja Baston named LaLiga SmartBank Player of the Month for April}}</ref>
+|-
+|May
+|{{flagicon|ESP}} [[Jonathan Viera]]
+|Las Palmas
+|align=center|<ref>{{cite news|url=https://www.laliga.com/en-GB/news/jonathan-viera-named-laliga-smartbank-player-of-the-month-for-may|publisher=La Liga|date=10 June 2022|title=Jonathan Viera named LaLiga SmartBank Player of the Month for May|archive-date=4 December 2024|access-date=20 June 2022|archive-url=https://web.archive.org/web/20241204121631/https://www.laliga.com/en-GB/news/jonathan-viera-named-laliga-smartbank-player-of-the-month-for-may|url-status=dead}}</ref>
+|}
+
+== Attendance to stadiums==
+===Restrictions===
+Due to the COVID-19 pandemic, clubs were not allowed to use the total capacity of their stadiums. According to the progress of the pandemic, the capacity allowed each month was decided by the Government of Spain, in agreement with the Autonomous Communities.
+
+*August (rounds 1 to 3): 40% of capacity allowed.<ref>{{cite web|url=https://www.elconfidencial.com/espana/2021-08-04/sanidad-vuelta-estadios-abonados-aforo_3216783/|publisher=El Confidencial|language=es|date=4 August 2021|title=Luz verde a la vuelta a los estadios: un 40% de aforo, pero las CCAA podrán reducirlo}}</ref> Additionally, the Basque Country reduced it to 20%,<ref>{{cite web|url=https://www.ondacero.es/emisoras/pais-vasco/noticias/gobierno-vasco-marca-20-aforo-estadios-que-situacion-epidemiologica-mejore_20210806610d0fe75e57db0001e0812d.html|publisher=Onda Cero|language=es|date=6 August 2021|title=El Gobierno Vasco marca un 20% de aforo en los estadios hasta que la situación epidemiológica mejore}}</ref> Catalonia to 30%<ref>{{cite web|url=https://www.europapress.es/catalunya/noticia-catalunya-fija-aforo-30-grandes-eventos-deportivos-exteriores-20210809162644.html|publisher=Europa Press|language=es|date=9 August 2021|title=Catalunya fija un aforo del 30% para los grandes eventos deportivos exteriores}}</ref> and the Valencian Community limited the attendance to a maximum of 15,000 spectators, always respecting the agreement.<ref>{{cite web|url=https://www.abc.es/espana/comunidad-valenciana/abci-generalitat-valenciana-modifica-restricciones-para-permitir-15000-espectadores-estadios-202108061216_noticia.html|publisher=ABC|date=7 August 2021|title=La Generalitat Valenciana modifica las restricciones para permitir 15.000 espectadores en los estadios}}</ref>
+*September (rounds 4 to 7): 60% of capacity allowed.<ref>{{cite web|url=https://as.com/diarioas/2021/09/01/actualidad/1630495398_228041.html|publisher=Diario As|language=es|date=1 September 2021|title=Sanidad y las comunidades elevan los aforos en los estadios: porcentajes en LaLiga y ACB}}</ref> The Basque Country raised its own limit to 30%,<ref>{{cite web|url=https://as.com/futbol/2021/08/30/primera/1630323463_048919.html|language=es|title=El Gobierno Vasco amplía el aforo de los estadios al 30%|date=30 August 2021}}</ref> while Catalonia did to 40%.<ref>{{cite web|url=https://www.elconfidencial.com/espana/cataluna/2021-09-07/cataluna-reuniones-restricciones-covid_3276454/|publisher=El Confidencial|language=es|date=7 September 2021|title=El Govern aumenta a un 40% el aforo en estadios al aire libre y mantiene el cierre del ocio nocturno}}</ref>
+*October (rounds 8 to 13): full capacity allowed, except for Catalonia and Basque Country, whose Governments limited the attendance to 60%.<ref>{{cite web|url=https://www.marca.com/futbol/2021/09/29/61540694e2704e2a0c8b4581.html|publisher=[[Marca (newspaper)|Marca]]|date=29 September 2021|language=es|title=Vuelve el público al 100% a los estadios de LaLiga y al 80% en la ACB}}</ref>
+
+===Average attendances===
+{{fb a header}}
+{{fb a2 team|p=1 |s=122068|h=25307|l=6745 |a=15259|t=[[Real Zaragoza|Zaragoza]]}}
+{{fb a2 team|p=2 |s=91162 |h=14408|l=10080|a=13023|t=[[Real Valladolid|Valladolid]]}}
+{{fb a2 team|p=3 |s=94286 |h=30064|l=7100 |a=11786|t=[[UD Las Palmas|Las Palmas]]}}
+{{fb a2 team|p=4 |s=80153 |h=15901|l=6519 |a=11450|t=[[Málaga CF|Málaga]]}}
+{{fb a2 team|p=5 |s=128287 |h=21056|l=5969 |a=10690 |t=[[Real Oviedo|Oviedo]]}}
+{{fb a2 team|p=6 |s=106350 |h=16541|l=8989 |a=10635|t=[[Sporting de Gijón|Sporting Gijón]]}}
+{{fb a2 team|p=7 |s=66024 |h=12572|l=4999 |a=9432 |t=[[CD Tenerife|Tenerife]]}}
+{{fb a2 team|p=8 |s=51645 |h=9513 |l=3398 |a=7378 |t=[[UD Almería|Almería]]}}
+{{fb a2 team|p=9 |s=46058 |h=9584 |l=4373 |a=6580 |t=[[Burgos CF|Burgos]]}}
+{{fb a2 team|p=10|s=42176 |h=7591 |l=4770 |a=6025 |t=[[FC Cartagena|Cartagena]]}}
+{{fb a2 team|p=11|s=39708 |h=7436 |l=4124 |a=5673 |t=[[CD Leganés|Leganés]]}}
+{{fb a2 team|p=12|s=41490 |h=6826 |l=2944 |a=5186 |t=[[SD Huesca|Huesca]]}}
+{{fb a2 team|p=13|s=34090 |h=5600 |l=2743 |a=4261 |t=[[SD Ponferradina|Ponferradina]]}}
+{{fb a2 team|p=14|s=30295 |h=6101 |l=1871 |a=3787 |t=[[Girona FC|Girona]]}}
+{{fb a2 team|p=15|s=22604 |h=3742 |l=2487 |a=3229 |t=[[UD Ibiza|Ibiza]]}}
+{{fb a2 team|p=16|s=23649 |h=6266 |l=845  |a=2956 |nt=1|t=[[Real Sociedad B]]}}
+{{fb a2 team|p=17|s=19470 |h=4097 |l=1146 |a=2781 |t=[[SD Eibar|Eibar]]}}
+{{fb a2 team|p=18|s=20249 |h=5069 |l=1657 |a=2531 |t=[[CD Lugo|Lugo]]}}
+{{fb a2 team|p=19|s=19120 |h=2953 |l=2054 |a=2390 |t=[[CD Mirandés|Mirandés]]}}
+{{fb a2 team|p=20|s=16195 |h=3244 |l=1184 |a=2024 |t=[[CF Fuenlabrada|Fuenlabrada]]}}
+{{fb a2 team|p=21|s=12089 |h=1953 |l=1044 |a=1511 |t=[[AD Alcorcón|Alcorcón]]}}
+{{fb a2 team|p=22|s=6625  |h=1236 |l=592  |a=946  |t=[[SD Amorebieta|Amorebieta]]}}
+{{fb a footer   |s=1041238|h=25887|l=592  |a=6311 |u=8 November 2021|source=[http://www.laliga.es/laliga-123 La Liga]|notes=1: One match played at Ipurua stadium.|date=October 2023}}
+
+==Number of teams by region==
+{| class="wikitable"
+!Position
+![[Nationalities and regions of Spain|Region]]
+!Number
+!Teams
+|-
+|align=center|1||{{flag|Castile and León}}||align=center|4||align=center|[[Burgos CF|Burgos]], [[CD Mirandés|Mirandés]], [[SD Ponferradina|Ponferradina]], [[Real Valladolid|Valladolid]]
+|-
+|align=center rowspan=2|2||{{flag|Basque Country}}||align=center rowspan=2|3||align=center|[[SD Amorebieta|Amorebieta]], [[SD Eibar|Eibar]], [[Real Sociedad B]]
+|-
+|{{flag|Community of Madrid}}||align=center|[[AD Alcorcón|Alcorcón]], [[CF Fuenlabrada|Fuenlabrada]], [[CD Leganés|Leganés]]
+|-
+|align=center rowspan=4|4||{{flag|Andalusia}}||align=center rowspan=4|2||align=center|[[UD Almería|Almería]], [[Málaga CF|Málaga]]
+|-
+|{{flag|Aragón}}||align=center|[[SD Huesca|Huesca]], [[Real Zaragoza|Zaragoza]]
+|-
+|{{flag|Asturias}}||align=center|[[Real Oviedo|Oviedo]], [[Sporting de Gijón|Sporting Gijón]]
+|-
+|{{flag|Canary Islands}}||align=center|[[UD Las Palmas|Las Palmas]], [[CD Tenerife|Tenerife]]
+|-
+|align=center rowspan=4|8||{{flag|Balearic Islands}}||align=center rowspan=4|1||align=center|[[UD Ibiza|Ibiza]]
+|-
+|{{flag|Catalonia}}||align=center|[[Girona FC|Girona]]
+|-
+|{{flag|Galicia}}||align=center|[[CD Lugo|Lugo]]
+|-
+|{{flag|Region of Murcia}}||align=center|[[FC Cartagena|Cartagena]]
+|-
+|}
+
+==See also==
+*[[2021–22 La Liga]]
+*[[2021–22 Primera División RFEF]] (third tier)
+*[[2021–22 Segunda División RFEF]] (fourth tier)
+*[[2021–22 Tercera División RFEF]] (fifth tier)
+
+==References==
+{{Reflist|30em}}
+
+{{Segunda División seasons}}
+{{2021–22 in Spanish football}}
+
+{{DEFAULTSORT:Segunda División}}
+[[Category:2021–22 Segunda División| ]]
+[[Category:Segunda División seasons|2021–22]]
+[[Category:2021–22 in Spanish men's football leagues|2]]
+[[Category:2021–22 in European men's second-tier association football leagues|Spain]]

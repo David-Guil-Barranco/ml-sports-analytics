@@ -1,0 +1,1482 @@
+{{Short description|87th season of the second-tier football league in Spain}}
+{{Infobox football league season
+| competition = [[Segunda División]]
+| logo = 
+| image = 
+| pixels = 
+| alt = 
+| caption = 
+| season = [[2017–18 in Spanish football|2017–18]]
+| dates = 18 August 2017 – 2 June 2018 (regular season)
+| winners = [[Rayo Vallecano]]
+| promoted = [[Rayo Vallecano]]<br>[[SD Huesca|Huesca]]<br/>[[Real Valladolid|Valladolid]]
+| relegated = [[Cultural y Deportiva Leonesa|Cultural Leonesa]]<br>[[FC Barcelona B|Barcelona B]]<br>[[Lorca FC]]<br>[[Sevilla Atlético]]
+| matches = 468 <!--including playoffs-->
+| total goals = 1083
+| best player = 
+| league topscorer = [[Jaime Mata]]<br/>(33 goals)
+| best goalkeeper = 
+| biggest home win = {{Nowrap|[[Córdoba CF|Córdoba]] 5–0 [[CF Reus Deportiu|Reus]]}}<br/>(20 December 2017)
+| biggest away win = [[Gimnàstic de Tarragona|Gimnàstic]] 0–4 [[Sporting de Gijón|Sporting Gijón]]<br/>(2 September 2017)<br>{{Nowrap|[[Córdoba CF|Córdoba]] 1–5 [[Gimnàstic de Tarragona|Gimnàstic]]}}<br/>(15 October 2017)<br />[[Lorca FC]] 1–5 [[Real Valladolid|Valladolid]]<br/>(19 May 2018)
+| highest scoring = {{Nowrap|[[Cultural y Deportiva Leonesa|Cultural Leonesa]] 4–4 [[Real Valladolid|Valladolid]]<br/>(10 September 2017)<br/>[[Gimnàstic de Tarragona|Gimnàstic]] 5–3 [[Cultural y Deportiva Leonesa|Cultural Leonesa]]<br/>(19 May 2018)}}
+| longest wins = [[Sporting de Gijón|Sporting Gijón]]<br/>(8 matches)
+| longest unbeaten = [[CA Osasuna|Osasuna]]<br/>[[Sporting de Gijón|Sporting Gijón]]<br/>(12 matches)
+| longest winless = [[Lorca FC]]<br/>(16 matches)
+| longest losses = [[Lorca FC]]<br>(10 matches)
+| highest attendance = 29,741<br/>{{Nowrap|[[Real Zaragoza|Zaragoza]] 1–2 [[CD Numancia|Numancia]]}}<br/>(9 June 2018)
+| lowest attendance = 409<br/>{{Nowrap|[[Sevilla Atlético]] 1–2 [[Albacete Balompié|Albacete]]}}<br/>(16 March 2018)
+| attendancecalc = 4104401
+| prevseason = [[2016–17 Segunda División|2016–17]]
+| nextseason = [[2018–19 Segunda División|2018–19]]
+| updated = 
+| extra information = 
+}}
+
+The '''2017–18 [[Segunda División]]''' season, also known as '''LaLiga 1|2|3''' for sponsorship reasons,<ref name="sponsorship">{{cite web|url=http://www.laliga.es/en/news/laliga-and-santander-strike-title-sponsorship-deal|publisher=La Liga|date=21 July 2016|access-date=21 July 2016|title=LaLiga and Santander strike title sponsorship deal|archive-url=https://web.archive.org/web/20160725161336/http://www.laliga.es/en/news/laliga-and-santander-strike-title-sponsorship-deal|archive-date=25 July 2016|url-status=dead}}</ref> was the 87th season of the Spanish football second division since its establishment.
+
+==Name==
+Previously named '''Liga Adelante''', the competition was renamed '''LaLiga 1|2|3''' ahead of the 2016–17 season, as a result of a three-year sponsorship agreement between the [[Liga de Fútbol Profesional]] and the banking group [[Banco Santander]].<ref name="sponsorship"/>
+
+== Team changes ==
+{|
+|valign=top width=30%|
+
+===To Segunda División===
+;Promoted from [[2016–17 Segunda División B]]
+*[[Albacete Balompié|Albacete]]
+*[[FC Barcelona B|Barcelona B]]
+*[[Cultural y Deportiva Leonesa|Cultural Leonesa]]
+*[[Lorca FC]]
+
+;Relegated from [[2016–17 La Liga]]
+*[[Granada CF|Granada]]
+*[[CA Osasuna|Osasuna]]
+*[[Sporting de Gijón|Sporting Gijón]]
+|valign=top width=30%|
+
+===From Segunda División===
+;Relegated to [[2017–18 Segunda División B]]
+*[[Elche CF|Elche]]
+*[[RCD Mallorca|Mallorca]]
+*[[CD Mirandés|Mirandés]]
+*[[UCAM Murcia CF|UCAM Murcia]]
+
+;Promoted to [[2017–18 La Liga]]
+*[[Getafe CF|Getafe]]
+*[[Girona FC|Girona]]
+*[[Levante UD|Levante]]
+|}
+
+==Stadiums and locations==
+{{Location map+ |Spain |width=500 |float=right |caption=Location of teams in '''2017–18 Segunda División''' |places=
+{{Location map~ |Spain |lat=38.981136 |long=-1.852131 |label=<small>[[Albacete Balompié|Albacete]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=40.338847 |long=-3.840475 |label=<small>[[AD Alcorcón|Alcorcón]]</small> |position=left}}
+{{Location map~ |Spain |lat=36.840028 |long=-2.435436 |label=<small>[[UD Almería|Almería]]</small> |position=right}}
+{{Location map~ |Spain |lat=41.426794 |long= 2.2128250|label=<small>[[FC Barcelona B|Barcelona B]]</small> |position=top}}
+{{Location map~ |Spain |lat=36.502778 |long=-6.273056 |label=<small>[[Cádiz CF|Cádiz]]</small> |position=right}}
+{{Location map~ |Spain |lat=37.872219 |long=-4.764550 |label=<small>[[Córdoba CF|Córdoba]]</small> |position=top}}
+{{Location map~ |Spain |lat=42.587    |long=-5.576    |label=<small>[[Cultural y Deportiva Leonesa|Cultural]]</small> |position=right}}
+{{Location map~ |Spain |lat=41.127039 |long= 1.2728472|label=<small>[[Gimnàstic de Tarragona|Gimnàstic]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=37.152925 |long=-3.595744 |label=<small>[[Granada CF|Granada]]</small> |position=left}}
+{{Location map~ |Spain |lat=42.131845 |long=-0.4078058 |label=<small>[[SD Huesca|Huesca]]</small> |position=right}}
+{{Location map~ |Spain |lat=37.638817 |long=-1.735122  |label=<small>[[Lorca FC]]</small> |position=right}}
+{{Location map~ |Spain |lat=43.016667 |long=-7.55000  |label=<small>[[CD Lugo|Lugo]]</small> |position=left}}
+{{Location map~ |Spain |lat=41.754619 |long=-2.467950 |label=<small>[[CD Numancia|Numancia]]</small> |position=top}}
+{{Location map~ |Spain |lat=43.360783 |long=-5.870222 |label=<small>[[Real Oviedo|Oviedo]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=40.391828 |long=-3.658586 |label=<small>[[Rayo Vallecano|Rayo]]</small> |position=right}}
+{{Location map~ |Spain |lat=42.796675 |long=-1.637128 |label=<small>[[CA Osasuna|Osasuna]]</small> |position=left}}
+{{Location map~ |Spain |lat=41.15556 |long=1.108333 |label=<small>[[CF Reus Deportiu|Reus]]</small> |position=left}}
+{{Location map~ |Spain |lat=37.352275 |long=-5.946197 |label=<small>[[Sevilla&nbsp;Atlético]]</small> |position=left}}
+{{Location map~ |Spain |lat=43.536256 |long=-5.637419 |label=<small>[[Sporting de Gijón|Sporting&nbsp;Gijón]]</small> |position=right}}
+{{Location map~ |Spain |lat=41.644583 |long=-4.761256 |label=<small>[[Real Valladolid|Valladolid]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=41.636472 |long=-0.901828 |label=<small>[[Real Zaragoza|Zaragoza]]</small>|position=bottom}}
+{{Location map~ |Spain |lat=35.0 |long=-9.75 |mark=Arrows 12x12 sw.svg |marksize=18|label={{Nowrap|<small>''[[Canary Islands]] (see below)''</small>}}}}
+}}
+{{Location map+ |Spain Canary Islands |width=250 |float=right |caption=Location of teams in '''2017–18 Segunda División''' (Canary Islands) |places=
+{{Location map~ |Spain Canary Islands |lat=28.463289 |long=-16.260528 |label=<small>[[CD Tenerife|Tenerife]]</small> |position=right}}
+}}
+{| class="wikitable sortable" style="text-align: left;"
+! Team
+! Location
+! Stadium
+! Capacity
+|-
+| [[Albacete Balompié|Albacete]]
+| [[Albacete]]
+| [[Estadio Carlos Belmonte|Carlos Belmonte]]
+| style="text-align:center;"| {{Nts|17300}}
+|-
+| [[AD Alcorcón|Alcorcón]]
+| [[Alcorcón]]
+| [[Estadio Municipal de Santo Domingo (Alcorcón)|Santo Domingo]]
+| style="text-align:center;"| {{Nts|5100}}<ref>{{cite web|url=http://www.adalcorcon.com/club/informacion|title=Información|language=es|publisher=AD Alcorcón|access-date=4 June 2016|archive-date=24 March 2019|archive-url=https://web.archive.org/web/20190324143736/https://www.adalcorcon.com/club/informacion|url-status=dead}}</ref>
+|-
+| [[UD Almería|Almería]]
+| [[Almería]]
+| [[Estadio de los Juegos Mediterráneos|Juegos Mediterráneos]]
+| style="text-align:center;"| {{Nts|15000}}<ref>{{cite web|url=http://www.udalmeriasad.com/club/estadio-juegos-del-mediterraneo|title=Estadio de los Juegos del Mediterráneo|publisher=UD Almería|language=es|access-date=4 June 2016|archive-url=https://web.archive.org/web/20160530234923/http://www.udalmeriasad.com/club/estadio-juegos-del-mediterraneo|archive-date=2016-05-30|url-status=dead}}</ref>
+|-
+| [[FC Barcelona B|Barcelona B]]
+| [[Barcelona]]
+| [[Mini Estadi]]
+| style="text-align:center;"| {{Nts|15276}}<ref>{{cite web|url=https://www.fcbarcelona.com/club/facilities/card/miniestadi|publisher=FC Barcelona|access-date=3 July 2017|title=Miniestadi}}</ref>
+|-
+| [[Cádiz CF|Cádiz]]
+| [[Cádiz]]
+| [[Estadio Ramón de Carranza|Ramón de Carranza]]
+| style="text-align:center;"| {{Nts|25033}}<ref>{{cite web|url=http://www.nuevoestadiocarranza.es/|title=El Nuevo Estadio Carranza|publisher=NuevoEstadioCarranza.es|language=es|access-date=27 June 2016}}</ref>
+|-
+| [[Córdoba CF|Córdoba]]
+| [[Córdoba, Andalusia|Córdoba]]
+| [[Estadio Nuevo Arcángel|El Arcángel]]
+| style="text-align:center;"| {{Nts|20989}}<ref>{{cite web|language=es|access-date=24 June 2016|publisher=Córdoba CF|url=http://www.cordobacf.com/club/datos-del-club|title=Datos del club}}</ref>
+|-
+| [[Cultural y Deportiva Leonesa|Cultural Leonesa]]
+| [[León, Spain|León]]
+| [[Estadio Reino de León|Reino de León]]
+| style="text-align:center;"| {{Nts|13346}}<ref>{{cite web|url=http://www.cydleonesa.com/club/cydl-estadio|publisher=Cultural Leonesa|language=es|access-date=9 June 2017|title="Reino de León" Estadio Municipal|archive-url=https://web.archive.org/web/20170606033423/http://www.cydleonesa.com/club/cydl-estadio|archive-date=2017-06-06|url-status=dead}}</ref>
+|-
+| [[Gimnàstic de Tarragona|Gimnàstic]]
+| [[Tarragona]]
+| [[Nou Estadi de Tarragona|Nou Estadi]]
+| style="text-align:center;"| {{Nts|14591}}<ref>{{cite web|url=http://www.gimnasticdetarragona.cat/es/s-a-e/nou-estadi/|title=Nou Estadi|publisher=Gimnàstic Tarragona|language=ca, es|access-date=11 June 2016|archive-url=https://web.archive.org/web/20160601235730/http://www.gimnasticdetarragona.cat/es/s-a-e/nou-estadi/|archive-date=1 June 2016|url-status=dead|df=dmy-all}}</ref>
+|-
+| [[Granada CF|Granada]]
+| [[Granada]]
+| [[Estadio Nuevo Los Cármenes|Nuevo Los Cármenes]]
+| align="center" | {{Nts|22094}}<ref>{{cite web|url=http://www.granadacf.es/club/datos-del-club|title=DATOS DEL CLUB|publisher=Granada CF|access-date=9 May 2016}}</ref>
+|-
+| [[SD Huesca|Huesca]]
+| [[Huesca]]
+| [[Estadio El Alcoraz|El Alcoraz]]
+| style="text-align:center;"| {{Nts|5500}}<ref>{{cite web|url=http://www.sdhuesca.es/el-club/el-alcoraz|title=El Alcoraz|publisher=SD Huesca|access-date=24 June 2016|language=es|archive-url=https://web.archive.org/web/20160629063138/http://www.sdhuesca.es/el-club/el-alcoraz|archive-date=29 June 2016|url-status=dead|df=dmy-all}}</ref>
+|-
+| [[Lorca FC]]
+| [[Lorca, Spain|Lorca]]
+| [[Estadio Francisco Artés Carrasco|Francisco Artés Carrasco]]
+| style="text-align:center;"| {{Nts|8120}}<ref>{{cite web|url=http://www.lorcadeportiva.es/estadio-francisco-artes-carrasco/|publisher=CF Lorca Deportiva|access-date=15 June 2017|title=Estadio Francisco Artés Carrasco|language=es|archive-date=1 July 2017|archive-url=https://web.archive.org/web/20170701031334/http://www.lorcadeportiva.es/estadio-francisco-artes-carrasco/|url-status=dead}}</ref>
+|-
+| [[CD Lugo|Lugo]]
+| [[Lugo]]
+| [[Estadio Anxo Carro|Anxo Carro]]
+| style="text-align:center;"| {{Nts|7840}}<ref>{{cite web|url=http://www.cdlugo.com/datos-del-club |publisher=CD Lugo |access-date=26 May 2016 |language=gl |title=Datos del club |url-status=dead |archive-url=https://web.archive.org/web/20160330233020/http://www.cdlugo.com/datos-del-club |archive-date=30 March 2016 }}</ref>
+|-
+| [[CD Numancia|Numancia]]
+| [[Soria]]
+| [[Nuevo Estadio Los Pajaritos|Los Pajaritos]]
+| style="text-align:center;"| {{Nts|8727}}<ref>{{cite web |title=INSTALACIONES|url=http://www.cdnumancia.com/club/instalaciones|publisher=CD Numancia|access-date=30 June 2017}}</ref>
+|-
+|[[CA Osasuna|Osasuna]]
+| [[Pamplona]]
+| [[El Sadar Stadium|El Sadar]]
+| align="center" | {{Nts|18761}}<ref>{{cite web|url=http://www.osasuna.es/el-club.html|title=El Club. Datos Generales.|publisher=CA Osasuna|language=es|access-date=23 June 2016|archive-url=https://web.archive.org/web/20160702233938/http://www.osasuna.es/el-club.html|archive-date=2 July 2016|url-status=dead}}</ref>
+|-
+| [[Real Oviedo|Oviedo]]
+| [[Oviedo]]
+| [[Estadio Carlos Tartiere|Carlos Tartiere]]
+| style="text-align:center;"| {{Nts|30500}}<ref>{{cite web|url=http://www.realoviedo.es/en/club/stadiums|title=Stadiums|publisher=Real Oviedo|access-date=30 May 2016|archive-date=3 May 2016|archive-url=https://web.archive.org/web/20160503115440/http://www.realoviedo.es/en/club/stadiums|url-status=dead}}</ref>
+|-
+| [[Rayo Vallecano]]
+| [[Madrid]]
+| [[Campo de Fútbol de Vallecas|Vallecas]]
+| align="center" | {{Nts|14505}}<ref>{{cite web|url=http://www.rayovallecano.es/club/estadio|title=Estadio de Vallecas|publisher=Rayo Vallecano|access-date=30 June 2017}}</ref>
+|-
+| [[CF Reus Deportiu|Reus]]
+| [[Reus]]
+| [[Estadi Municipal de Reus|Municipal]]
+| style="text-align:center;"| {{Nts|4300}}<ref>{{cite web |url=http://www.cfreusdeportiu.com/club/installacions |title=Instal·lacions |language=ca |publisher=Reus Deportiu |access-date=30 June 2017 |archive-url=https://web.archive.org/web/20171012122242/http://www.cfreusdeportiu.com/club/installacions |archive-date=12 October 2017 |url-status=dead }}</ref>
+|-
+| [[Sevilla Atlético]]
+| [[Seville]]
+| [[Ciudad Deportiva José Ramón Cisneros Palacios|Viejo Nervión]]
+| align="center" | {{Nts|8000}}
+|-
+| [[Sporting de Gijón|Sporting Gijón]]
+| [[Gijón]]
+| [[El Molinón]]
+| align="center" | {{Nts|29029}}<ref>[http://www.ivoox.com/gijon-ser-deportivos-09-03-2015-audios-mp3_rf_4187952_1.html Podcast Gijón Ser Deportivos]; 9 March 2015</ref>
+|-
+| [[CD Tenerife|Tenerife]]
+| [[Santa Cruz de Tenerife]]
+| [[Estadio Heliodoro Rodríguez López|Heliodoro Rodríguez López]]
+| style="text-align:center;"| {{Nts|22824}}<ref>{{cite web|url=http://www.clubdeportivotenerife.es/el-club/instalaciones/instalaciones-estadio-heliodoro-rodriguez-lopez|publisher=CD Tenerife|title=Instalaciones|language=es|access-date=26 May 2016|archive-date=20 June 2016|archive-url=https://web.archive.org/web/20160620143903/http://www.clubdeportivotenerife.es/el-club/instalaciones/instalaciones-estadio-heliodoro-rodriguez-lopez|url-status=dead}}</ref>
+|-
+| [[Real Valladolid|Valladolid]]
+| [[Valladolid]]
+| [[Estadio José Zorrilla|José Zorrilla]]
+| style="text-align:center;"| {{Nts|26512}}<ref>{{cite web|url=http://www.realvalladolid.es/elclub/estadiojosezorrilla/|title=Estadio José Zorrilla|publisher=Real Valladolid|language=es|access-date=30 May 2016|archive-url=https://web.archive.org/web/20181004064128/http://www.realvalladolid.es/elclub/estadiojosezorrilla/|archive-date=4 October 2018|url-status=dead}}</ref>
+|-
+| [[Real Zaragoza|Zaragoza]]
+| [[Zaragoza]]
+| [[La Romareda]]
+| style="text-align:center;"| {{Nts|34596}}<ref>{{cite web|url=http://www.realzaragoza.com/club/laromareda|title=Estadio La Romareda|publisher=Real Zaragoza|language=es|access-date=4 May 2016|archive-date=10 May 2016|archive-url=https://web.archive.org/web/20160510063353/http://www.realzaragoza.com/club/laromareda|url-status=dead}}</ref>
+|}
+
+===Personnel and sponsorship===
+{| class="wikitable sortable" style="text-align: left;"
+|-
+! Team
+! Head coach
+! Captain
+! Kit manufacturer
+! Main shirt sponsor
+|-
+|Albacete
+|{{flagicon|ESP}} [[Enrique Martín Monreal|Enrique Martín]]
+|{{flagicon|ESP}} [[Carlos Javier Delgado Rodríguez|Carlos Delgado]]
+|[[Hummel International|Hummel]]
+|Soliss Seguros
+|-
+|Alcorcón
+|{{flagicon|ESP}} [[Julio Velázquez]]
+|{{flagicon|ESP}} [[Carlos Bellvís]]
+|[[Kelme (company)|Kelme]]
+|Wanabet
+|-
+|Almería
+|{{flagicon|ESP}} [[Francisco Javier Fernández Díaz|Fran Fernández]]
+|{{flagicon|ESP}} [[Jorge Morcillo]]
+|[[Nike, Inc.|Nike]]
+|Urcisol
+|-
+|Barcelona B
+|{{flagicon|ESP}} [[Francisco Javier García Pimienta|Xavi García Pimienta]]
+|{{flagicon|ESP}} [[Sergi Palencia]]
+|Nike
+|[[Rakuten]]
+|-
+|Cádiz
+|{{flagicon|ESP}} [[Álvaro Cervera]]
+|{{flagicon|ESP}} [[Servando Sánchez]]
+|[[Adidas]]
+|Torrot
+|-
+|Córdoba
+| {{flagicon|ESP}} [[José Ramón Sandoval]]
+| {{flagicon|ESP}} [[Alejandro Alfaro]]
+|[[Kappa (company)|Kappa]]
+|Tango Fruit
+|-
+|Cultural Leonesa
+| {{flagicon|ESP}} [[Rubén de la Barrera]]
+| {{flagicon|ESP}} [[Antonio Martínez Felipe|Antonio Martínez]]
+| Hummel
+|[[Aspire Academy]]
+|-
+|Gimnàstic
+|{{flagicon|ESP}} [[José Antonio Gordillo]]
+|{{flagicon|ESP}} [[Xavi Molina]]
+|Hummel
+|Sorigué
+|-
+|Granada
+| {{flagicon|ESP}} [[Miguel Ángel Portugal]]
+| {{flagicon|ESP}} [[Raúl Baena]]
+| [[Joma]]
+| Energy King
+|-
+|Huesca
+|{{flagicon|ESP}} [[Rubi (footballer)|Rubi]]
+|{{flagicon|ESP}} [[Juanjo Camacho]]
+|[[Bemiser]]
+|Simply Supermercados
+|-
+|Lorca FC
+|{{flagicon|ESP}} [[Fabriciano González|Fabri]]
+|{{flagicon|ESP}} [[Juan Pedro Pina]]
+| Hummel
+|
+|-
+|Lugo
+|{{flagicon|ESP}} [[Francisco (footballer, born 1978)|Francisco]]
+|{{flagicon|ESP}} [[Carlos Pita (footballer)|Carlos Pita]]
+|Hummel
+|[[Estrella Galicia]]
+|-
+|Numancia
+|{{flagicon|ESP}} [[Jagoba Arrasate]]
+|{{flagicon|VEN}} [[Julio Álvarez]]
+|Erreà
+|Jawwy
+|-
+|Osasuna
+|{{flagicon|ESP}} [[Diego Martínez Penas|Diego Martínez]]
+|{{flagicon|ESP}} [[Miguel Flaño]]
+|[[Adidas]]
+|
+|-
+|Oviedo
+|{{flagicon|ESP}} [[Juan Antonio Anquela]]
+|{{flagicon|ESP}} [[Toché (footballer)|Toché]]
+|[[Adidas]]
+|[[Huawei]]
+|-
+|Rayo Vallecano
+|{{flagicon|ESP}} [[Miguel Ángel Sánchez Muñoz|Míchel]]
+|{{flagicon|ESP}} [[Adri Embarba]]
+|[[Kelme (company)|Kelme]]
+|Bufete Rosales
+|-
+|Reus
+|{{flagicon|ESP}} [[Aritz López Garai]]
+|{{flagicon|ESP}} [[Jesús Olmo]]
+|Kappa
+|
+|-
+|Sevilla Atlético
+|{{flagicon|ESP}} [[Luis García Tevenet]]
+|{{flagicon|ESP}} [[Francisco José Sánchez Rodríguez|Curro]]
+|[[New Balance]]
+|Playtika
+|-
+|Sporting Gijón
+| {{flagicon|ESP}} [[Rubén Baraja]]
+| {{flagicon|ESP}} [[Roberto Canella]]
+| Nike
+| Teslacard, [[Gijón]], [[Telecable]], [[Nissan]]
+|-
+|Tenerife
+|{{flagicon|ESP}} [[Joseba Etxeberria]]
+|{{flagicon|ESP}} [[Suso Santana]]
+|Hummel
+|[[Santa Cruz de Tenerife|Santa Cruz]]
+|-
+|Valladolid
+|{{flagicon|ESP}} [[Sergio (footballer, born 1976)|Sergio González]]
+|{{flagicon|ESP}} [[Javi Moyano]]
+|Hummel
+|Cuatro Rayas
+|-
+|Zaragoza
+|{{flagicon|ESP}} [[Natxo González]]
+|{{flagicon|ESP}} [[Alberto Zapater]]
+|Adidas
+|Caravan Fragancias
+|-
+|}
+
+===Managerial changes===
+{| class="wikitable sortable"
+|-
+! Team
+! Outgoing manager
+! Manner of departure
+! Date of vacancy
+! Position in table
+! Replaced by
+! Date of appointment
+|-
+| [[Granada CF|Granada]]
+| {{flagicon|ENG}} [[Tony Adams]]
+| End of interim spell
+| 19 May 2017
+| rowspan=12|''Pre-season''
+| {{flagicon|ESP}} [[José Luis Oltra]]
+| 3 June 2017<ref>{{cite web|url=http://granadacf.ideal.es/noticias/201706/04/jose-luis-oltra-toma-20170604015459-v.html|title=José Luis Oltra toma el timón de la nave para intentar llevarla a la élite de nuevo|language=es|publisher=Ideal|date=4 June 2017|access-date=4 June 2017}}</ref>
+|-
+| [[Lorca FC]]
+| {{flagicon|ESP}} [[David Vidal]]
+| End of contract
+| 30 June 2017<ref>{{cite web|url=http://lorcafc.com/david-vidal-no-seguira-al-frente-del-lorca-fc/|publisher=Lorca FC|date=5 June 2017|access-date=5 June 2017|title=David Vidal no seguirá al frente del Lorca FC|language=es|archive-date=11 July 2017|archive-url=https://web.archive.org/web/20170711103230/http://lorcafc.com/david-vidal-no-seguira-al-frente-del-lorca-fc/|url-status=dead}}</ref>
+| {{flagicon|ESP}} [[Curro Torres]]
+| 2 July 2017<ref>[http://lorcafc.com/news/curro-torres-nuevo-entrenador-del-lorca-futbol-club/ Curro Torres, nuevo técnico del Lorca FC (Curro Torres, new manager of Lorca FC)] {{Webarchive|url=https://web.archive.org/web/20170709160239/http://lorcafc.com/news/curro-torres-nuevo-entrenador-del-lorca-futbol-club/ |date=2017-07-09 }}; Lorca FC, 2 July 2017 (in Spanish)</ref>
+
+|-
+| [[Sevilla Atlético]]
+| {{flagicon|ESP}} [[Diego Martínez Penas|Diego Martínez]]
+| Signed for [[CA Osasuna|Osasuna]]
+| 7 June 2017
+| {{flagicon|ESP}} [[Luis García Tevenet]]
+| 8 June 2017<ref>{{cite web|language=es|date=22 June 2017|access-date=22 June 2017|publisher=La Liga|title=Tevenet dirigirá al Sevilla Atlético|url=http://www.laliga.es/noticias/tevenet-dirigira-al-sevilla-atletico}}</ref>
+|-
+| [[CA Osasuna|Osasuna]]
+| {{flagicon|SRB}} [[Petar Vasiljević]]
+| Sacked
+| 7 June 2017
+| {{flagicon|ESP}} [[Diego Martínez Penas|Diego Martínez]]
+| 7 June 2017<ref>{{cite web|language=es|date=7 June 2017|access-date=13 June 2017|publisher=As.com|title=Diego Martínez entrenará a Osasuna la próxima temporada|url=http://futbol.as.com/futbol/2017/06/07/segunda/1496843224_328297.html}}</ref>
+|-
+| [[Sporting de Gijón|Sporting Gijón]]
+| {{flagicon|ESP}} [[Rubi (footballer)|Rubi]]
+| End of contract
+| 10 June 2017<ref>{{cite web|url=http://www.realsporting.com/noticia/el-club-quiere-agradecer-a-rubi-y-su-equipo-el-trabajo-realizado|publisher=Sporting de Gijón|date=10 June 2017|access-date=11 June 2017|title=El Club quiere agradecer a Rubi y su equipo el trabajo realizado|language=es|archive-date=25 September 2017|archive-url=https://web.archive.org/web/20170925132052/https://www.realsporting.com/noticia/el-club-quiere-agradecer-a-rubi-y-su-equipo-el-trabajo-realizado|url-status=dead}}</ref>
+| {{flagicon|ESP}} [[Paco Herrera]]
+| 15 June 2017<ref>{{cite web|url=http://en.as.com/en/2017/06/15/football/1497523883_501124.html|publisher=[[Diario As]]|date=15 June 2017|access-date=15 June 2017|title=Paco Herrera returns to Sporting de Gijón 40 years later|archive-date=10 December 2017|archive-url=https://web.archive.org/web/20171210072727/https://en.as.com/en/2017/06/15/football/1497523883_501124.html|url-status=dead}}</ref>
+|-
+| [[Real Zaragoza|Zaragoza]]
+| {{flagicon|ESP}} [[César Láinez]]
+| End of interim spell
+| 11 June 2017
+| {{flagicon|ESP}} [[Natxo González]]
+| 11 June 2017<ref name="Natxo">{{cite web|url=http://www.laliga.es/noticias/natxo-gonzalez-dirigira-al-r-zaragoza-la-proxima-temporada|title=Natxo González dirigirá al R. Zaragoza la próxima temporada|publisher=La Liga|date=11 June 2017|access-date=11 June 2017|language=es}}</ref>
+|-
+| [[CF Reus Deportiu|Reus]]
+| {{flagicon|ESP}} [[Natxo González]]
+| Signed for [[Real Zaragoza|Zaragoza]]
+| 11 June 2017<ref name="Natxo" />
+| {{flagicon|ESP}} [[Aritz López Garai]]
+| 15 June 2017<ref>{{cite web|url=http://www.ccma.cat/esport3/aritz-lopez-garai-sera-el-nou-entrenador-del-cf-reus/noticia/2794447/|language=ca|publisher=Esport3|date=15 June 2017|access-date=15 June 2017|title=Aritz López Garai serà el nou entrenador del CF Reus}}</ref>
+|-
+| [[Real Valladolid|Valladolid]]
+| {{flagicon|ESP}} [[Paco Herrera]]
+| End of contract
+| 12 June 2017
+| {{flagicon|ESP}} [[Luis César Sampedro]]
+| 23 June 2017<ref>{{cite web|language=es|date=23 June 2017|access-date=23 June 2017|publisher=La Liga|title=Luis César Sampedro ocupará el banquillo del Valladolid|url=http://www.laliga.es/noticias/luis-cesar-sampedro-ocupara-el-banquillo-del-valladolid}}</ref>
+|-
+| [[Real Oviedo|Oviedo]]
+| {{flagicon|ESP}} [[Fernando Hierro]]
+| Mutual consent
+| 13 June 2017<ref>{{cite web|url=http://www.realoviedo.es/noticia/comunicado-oficial-4|publisher=Real Oviedo|language=es|date=13 June 2017|access-date=13 June 2017|title=Comunicado oficial}}</ref>
+| {{flagicon|ESP}} [[Juan Antonio Anquela]]
+| 23 June 2017<ref>{{cite web|url=http://www.laliga.es/noticias/juan-antonio-anquela-dirigira-al-r-oviedo-la-proxima-temporada|publisher=La Liga|language=es|date=23 June 2017|access-date=23 June 2017|title=Juan Antonio Anquela dirigirá al R. Oviedo la próxima temporada}}</ref>
+|-
+| [[CD Lugo|Lugo]]
+| {{flagicon|ESP}} [[Luis César Sampedro]]
+| Resigned
+| 15 June 2017<ref>{{cite web|url=http://www.cdlugo.com/noticia/comunicado-oficial-2|publisher=CD Lugo|language=es|date=15 June 2017|access-date=15 June 2017|title=Comunicado Oficial|archive-date=25 September 2017|archive-url=https://web.archive.org/web/20170925132058/http://www.cdlugo.com/noticia/comunicado-oficial-2|url-status=dead}}</ref>
+| {{flagicon|ESP}} [[Francisco (footballer, born 1978)|Francisco]]
+| 21 June 2017<ref>{{cite web|url=http://www.cdlugo.com/noticia/francisco-nuevo-entrenador-del-cd-lugo|language=es|date=21 June 2017|access-date=24 June 2017|title=Francisco, nuevo entrenador del CD Lugo|archive-date=21 September 2017|archive-url=https://web.archive.org/web/20170921095319/http://www.cdlugo.com/noticia/francisco-nuevo-entrenador-del-cd-lugo|url-status=dead}}</ref>
+|-
+| [[SD Huesca|Huesca]]
+| {{flagicon|ESP}} [[Juan Antonio Anquela]]
+| End of contract
+| 20 June 2017<ref>{{cite web|url=http://www.sdhuesca.es/noticia/comunicado-oficial-1|publisher=SD Huesca|language=es|date=20 June 2017|access-date=21 June 2017|title=Comunicado Oficial}}</ref>
+| {{flagicon|ESP}} [[Rubi (footballer)|Rubi]]
+| 23 June 2017<ref>{{cite web|url=http://www.laliga.es/noticias/rubi-nuevo-entrenador-de-la-sd-huesca|publisher=La Liga|language=es|date=24 June 2017|access-date=24 June 2017|title=Rubi, nuevo entrenador de la SD Huesca}}</ref>
+|-
+| [[Gimnàstic de Tarragona|Gimnàstic]]
+| {{flagicon|ESP}} [[Nano (Spanish footballer, born 1980)|Nano Rivas]]
+| End of interim spell
+| 22 June 2017
+| {{flagicon|ESP}} [[Lluís Carreras]]
+| 22 June 2017<ref>{{cite web|url=http://www.laliga.es/noticias/lluis-carreras-nuevo-entrenador-del-nastic|title=Lluís Carreras, nuevo entrenador del Nàstic|language=es|publisher=La Liga|date=22 June 2017|access-date=22 June 2017}}</ref>
+|-
+| [[Gimnàstic de Tarragona|Gimnàstic]]
+| {{flagicon|ESP}} [[Lluís Carreras]]
+| rowspan=12|Sacked
+| 9 September 2017
+| 22nd
+| {{flagicon|ESP}} [[Rodri (footballer, born 1971)|Rodri]]
+| 9 September 2017
+|-
+| [[Albacete Balompié|Albacete]]
+| {{flagicon|ESP}} [[José Manuel Aira]]
+| 1 October 2017<ref>{{cite web|url=http://www.laliga.es/noticias/jose-manuel-aira-deja-de-ser-entrenador-del-albacete|language=es|date=1 October 2017|access-date=2 October 2017|title=José Manuel Aira deja de ser entrenador del Albacete}}</ref>
+| 21st
+| {{flagicon|ESP}} [[Enrique Martín Monreal|Enrique Martín]]
+| 5 October 2017<ref>{{cite web|publisher=La Liga|date=5 October 2017|access-date=5 October 2017|title=Enrique Martín, nuevo entrenador del Albacete|url=http://www.laliga.es/noticias/enrique-martin-nuevo-entrenador-del-albacete|language=es}}</ref>
+|-
+| [[Córdoba CF|Córdoba]]
+| {{flagicon|ESP}} [[Luis Carrión]]
+| 16 October 2017<ref>{{cite web|publisher=El Día de Córdoba|date=16 October 2017|access-date=16 October 2017|title=El Córdoba destituye a Luis Carrión|url=http://www.eldiadecordoba.es/cordobacf/Cordoba-destituye-Luis-Carrion_0_1182182330.html|language=es}}</ref>
+| 19th
+| {{flagicon|ESP}} [[Juan Merino]]
+| 18 October 2017
+|-
+| [[UD Almería|Almería]]
+| {{flagicon|ESP}} [[Luis Miguel Ramis]]
+| 13 November 2017<ref>{{cite web|publisher=sportcentral.es|date=13 November 2017|access-date=13 November 2017|title=UD Almeria sack Luis Miguel Ramis after no win in eight|url=http://sportcentral.es/ud-almeria-sack-luis-miguel-ramis-no-win-eight|language=en|archive-url=https://web.archive.org/web/20171113222127/http://sportcentral.es/ud-almeria-sack-luis-miguel-ramis-no-win-eight|archive-date=13 November 2017|url-status=dead}}</ref>
+| 20th
+| {{flagicon|ESP}} [[Lucas Alcaraz]]
+| 16 November 2017<ref>{{cite web|publisher=as.com|date=16 November 2017|access-date=16 November 2017|title=Lucas Alcaraz firma como nuevo entrenador del Almería|url=https://as.com/futbol/2017/11/16/segunda/1510849092_015417.html|language=es|archive-date=28 July 2023|archive-url=https://web.archive.org/web/20230728075521/https://as.com/futbol/2017/11/16/segunda/1510849092_015417.html|url-status=dead}}</ref>
+|-
+| [[Córdoba CF|Córdoba]]
+| {{flagicon|ESP}} [[Juan Merino]]
+| 4 December 2017<ref>{{cite web|publisher=SER Córdoba|date=4 December 2017|access-date=10 December 2017|title=Juan Merino cesado. Jorge Romero se hace cargo del equipo|url=http://cadenaser.com/emisora/2017/12/04/radio_cordoba/1512411291_075790.html|language=es|archive-date=12 December 2017|archive-url=https://web.archive.org/web/20171212034447/http://cadenaser.com/emisora/2017/12/04/radio_cordoba/1512411291_075790.html|url-status=dead}}</ref>
+| 22nd
+| {{flagicon|ESP}} [[Jorge Romero Sáez|Jorge Romero]]
+| 4 December 2017
+|-
+| [[Sporting de Gijón|Sporting Gijón]]
+| {{flagicon|ESP}} [[Paco Herrera]]
+| 12 December 2017<ref>{{cite web|publisher=Marca.es|date=12 December 2017|access-date=12 December 2017|title=El Sporting ultima el acuerdo con Baraja tras destituir a Paco Herrera|url=http://www.marca.com/futbol/sporting/2017/12/11/5a2ece7f46163f3e318b45cd.html|language=es}}</ref>
+| 10th
+| {{flagicon|ESP}} [[Rubén Baraja]]
+| 12 December 2017<ref>{{cite web|url=https://www.realsporting.com/noticia/ruben-baraja-nuevo-entrenador-del-sporting|publisher=Real Sporting|language=es|title=Rubén Baraja, nuevo entrenador del Sporting|trans-title=Rubén Baraja, new Sporting head coach|date=12 December 2017|access-date=12 December 2017|archive-date=19 June 2018|archive-url=https://web.archive.org/web/20180619190018/https://www.realsporting.com/noticia/ruben-baraja-nuevo-entrenador-del-sporting|url-status=dead}}</ref>
+|-
+| [[Lorca FC]]
+| {{flagicon|ESP}} [[Curro Torres]]
+| 17 December 2017<ref>{{cite web|publisher=La Liga|date=17 December 2017|access-date=18 December 2017|url=http://www.laliga.es/noticias/curro-torres-deja-de-ser-entrenador-del-lorca-fc|title=Curro Torres deja de ser entrenador del Lorca FC|language=es|trans-title=Curro Torres stops being coach of Lorca FC}}</ref>
+| 20th
+| {{flagicon|ESP}} [[Fabriciano González|Fabri]] 
+| 22 December 2017
+|-
+| [[Gimnàstic de Tarragona|Gimnàstic]]
+| {{flagicon|ESP}} [[Rodri (footballer, born 1971)|Rodri]]
+| 29 January 2018
+| 17th
+| {{flagicon|ESP}} [[Nano (Spanish footballer, born 1980)|Nano Rivas]] 
+| 29 January 2018<ref>{{cite web|publisher=La Liga|date=29 January 2018|access-date=29 January 2018|url=http://www.laliga.es/noticias/nano-rivas-nuevo-entrenador-del-nastic-de-tarragona|title=Nano Rivas, nuevo entrenador del Nàstic de Tarragona|language=es|trans-title=Nano Rivas, Nàstic de Tarragona's new manager}}</ref>
+|-
+| [[CD Tenerife|Tenerife]]
+| {{flagicon|ESP}} [[José Luis Martí]]
+| 4 February 2018<ref>{{cite web|publisher=besoccer|date=4 February 2018|access-date=4 February 2018|url=https://es.besoccer.com/noticia/oficial-el-tenerife-rescinde-a-jose-luis-marti-372826|title=El Tenerife rescinde a José Luis Martí|language=es|trans-title=Tenerife terminates José Luis Martí|archive-date=5 February 2018|archive-url=https://web.archive.org/web/20180205001944/https://es.besoccer.com/noticia/oficial-el-tenerife-rescinde-a-jose-luis-marti-372826|url-status=dead}}</ref>
+| 13th
+|{{Flagicon|ESP}} [[Joseba Etxeberria]]
+| 5 February 2018<ref>{{cite web|url=https://www.clubdeportivotenerife.es/noticia/joseba-etxeberria-nuevo-entrenador-del-cd-tenerife|title=Joseba Etxeberria, nuevo entrenador del CD Tenerife|trans-title=Joseba Etxeberria, new manager of CD Tenerife|publisher=CD Tenerife|language=es|date=5 February 2018|access-date=6 February 2018}}</ref>
+|-
+| [[Córdoba CF|Córdoba]]
+| {{flagicon|ESP}} [[Jorge Romero Sáez|Jorge Romero]]
+| 12 February 2018<ref>{{cite web|publisher=La Liga|date=12 February 2018|access-date=12 February 2018|title=Jorge Romera deja de ser entrenador del Córdoba CF|url=http://www.laliga.es/noticias/jorge-romero-deja-de-ser-entrenador-del-cordoba-cf|language=es}}</ref>
+| 20th
+| {{flagicon|ESP}} [[José Ramón Sandoval]]
+| 13 February 2018
+|-
+| [[Granada CF|Granada]]
+| {{flagicon|ESP}} [[José Luis Oltra]]
+| 19 March 2018<ref>{{cite web|url=http://www.laliga.es/noticias/jose-luis-oltra-deja-de-ser-entrenador-del-granada-cf|language=es|date=19 March 2018|access-date=19 March 2018|title=José Luis Oltra deja de ser entrenador del Granada CF}}</ref>
+| 5th
+| {{flagicon|ESP}} [[Pedro Morilla Pineda|Pedro Morilla]]
+| 19 March 2018<ref>{{cite web|url=https://www.granadacf.es/noticia/comunicado-pedro-morilla-nuevo-entrenador-del-granada-cf|title=Comunicado {{!}} Pedro Morilla, nuevo entrenador del Granada CF|trans-title=Announcement {{!}} Pedro Morilla, new manager of Granada CF|publisher=Granada CF|language=es|date=19 March 2018|access-date=20 March 2018}}</ref>
+|-
+| [[Real Valladolid|Valladolid]]
+| {{flagicon|ESP}} [[Luis César Sampedro]]
+| 10 April 2018<ref>{{cite web|url=http://www.laliga.es/noticias/luis-cesar-sampedro-deja-de-ser-entrenador-del-r-valladolid-cf|language=es|date=19 April 2018|access-date=10 April 2018|title=Luis César Sampedro deja de ser entrenador del R. Valladolid CF}}</ref>
+| 11th
+| {{flagicon|ESP}} [[Sergio (footballer, born 1976)|Sergio González]]
+| 10 April 2018
+|-
+| [[UD Almería|Almería]]
+| {{flagicon|ESP}} [[Lucas Alcaraz]]
+| Mutual agreement
+| 24 April 2018<ref>{{cite web|url=http://www.laliga.es/noticias/lucas-alcaraz-deja-el-banquillo-del-almeria|language=es|date=24 April 2018|access-date=24 April 2018|title=Lucas Alcaraz deja el banquillo del Almería}}</ref>
+| 18th
+| {{flagicon|ESP}} [[Francisco Javier Fernández Díaz|Fran Fernández]]
+| 24 April 2018
+|-
+| [[FC Barcelona B|Barcelona B]]
+| {{flagicon|ESP}} [[Gerard López]]
+| rowspan=3|Sacked
+| 25 April 2018<ref>{{cite web|url=http://www.laliga.es/noticias/el-fc-barcelona-b-destituye-a-gerard-lopez|language=es|date=25 April 2018|access-date=25 April 2018|title=El FC Barcelona B destituye a Gerard López}}</ref>
+| 20th
+| {{flagicon|ESP}} [[Francisco Javier García Pimienta|Xavi García Pimienta]]
+| 25 April 2018
+|-
+| [[Granada CF|Granada]]
+| {{flagicon|ESP}} [[Pedro Morilla Pineda|Pedro Morilla]]
+| 30 April 2018<ref>{{cite web|url=http://www.laliga.es/noticias/pedro-morilla-deja-el-banquillo-del-granada-cf|language=es|date=30 April 2018|access-date=30 April 2018|title=Pedro Morilla deja el banquillo del Granada CF}}</ref>
+| 8th
+| {{flagicon|ESP}} [[Miguel Ángel Portugal]]
+| 1 May 2018
+|-
+| [[Gimnàstic de Tarragona|Gimnàstic]]
+| {{flagicon|ESP}} [[Nano (Spanish footballer, born 1980)|Nano Rivas]]
+| 13 May 2018<ref>[https://www.gimnasticdetarragona.cat/nano-rivas-deixa-de-ser-lentrenador-del-nastic/ Nano Rivas deixa de ser l'entrenador del Nàstic (Nano Rivas leaves ''Nàstic'' post)] {{Webarchive|url=https://web.archive.org/web/20180517083657/https://www.gimnasticdetarragona.cat/nano-rivas-deixa-de-ser-lentrenador-del-nastic/ |date=2018-05-17 }}; Gimnàstic Tarragona, 13 May 2018 (in Catalan)</ref>
+| 18th
+| {{flagicon|ESP}} [[José Antonio Gordillo]]
+| 14 May 2018<ref>{{cite web|url=http://www.gimnasticdetarragona.cat/es/jose-antonio-gordillo-nou-entrenador-del-gimnastic-de-tarragona/|title=Jose Antonio Gordillo, nuevo entrenador del Gimnàstic de Tarragona|trans-title=Jose Antonio Gordillo, new manager of Gimnàstic de Tarragona|publisher=Gimnàstic Tarragona|language=es|date=14 May 2018|access-date=17 May 2018|archive-url=https://web.archive.org/web/20180520002453/http://www.gimnasticdetarragona.cat/es/jose-antonio-gordillo-nou-entrenador-del-gimnastic-de-tarragona/|archive-date=20 May 2018|url-status=dead}}</ref>
+|-
+|}
+
+==League table==
+
+===Standings===
+{{2017–18 Segunda División table}}
+
+===Positions by round===
+The table lists the positions of teams after each week of matches. In order to preserve chronological evolvements, any postponed matches are not included to the round at which they were originally scheduled, but added to the full round they were played immediately afterwards. For example, if a match is scheduled for matchday 13, but then postponed and played between days 16 and 17, it will be added to the standings for day 16.
+<div style="overflow:auto">
+{| class="wikitable sortable" style="font-size: 74%; text-align:center;"
+|-
+! rowspan="2" style="width:76px;"|Team \ Round
+! class="unsortable" align=center|1 !! class="unsortable" align=center|2 !! class="unsortable" align=center|3 !! class="unsortable" align=center|4 !! class="unsortable" align=center|5 !! class="unsortable" align=center|6 !! class="unsortable" align=center|7 !! class="unsortable" align=center|8 !! class="unsortable" align=center|9 !! class="unsortable" align=center|10 !! class="unsortable" align=center|11 !! class="unsortable" align=center|12 !! class="unsortable" align=center|13 !! class="unsortable" align=center|14 !! class="unsortable" align=center|15 !! class="unsortable" align=center|16 !! class="unsortable" align=center|17 !! class="unsortable" align=center|18 !! class="unsortable" align=center|19 !! class="unsortable" align=center|20 !! class="unsortable" align=center|21 !! class="unsortable" align=center|22 !! class="unsortable" align=center|23 !! class="unsortable" align=center|24 !! class="unsortable" align=center|25 !! class="unsortable" align=center|26 !! class="unsortable" align=center|27 !! class="unsortable" align=center|28 !! class="unsortable" align=center|29 !! class="unsortable" align=center|30 !! class="unsortable" align=center|31 !! class="unsortable" align=center|32 !! class="unsortable" align=center|33 !! class="unsortable" align=center|34 !! class="unsortable" align=center|35 !! class="unsortable" align=center|36 !! class="unsortable" align=center|37 !! class="unsortable" align=center|38 !! class="unsortable" align=center|39 !! class="unsortable" align=center|40 !! class="unsortable" align=center|41 !! class="unsortable" align=center|42
+|-
+!  style="text-align:center; height:20px;"| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center| !! align=center|
+|-
+|align=left|[[Rayo Vallecano|Rayo]] || style="background:#BBF3BB"|2 || style="background:#ffb;"|3 || 7 || 13 || 14 || 10 || 14 || 9 || 7 || style="background:#ffb;"|5 || style="background:#ffb;"|6 || style="background:#ffb;"|6 || 7 || 8 || style="background:#ffb;"|6 || style="background:#ffb;"|6 || style="background:#ffb;"|4 || style="background:#ffb;"|6 || style="background:#ffb;"|4 || style="background:#ffb;"|4 || style="background:#ffb;"|5 || style="background:#ffb;"|4 || 7 || style="background:#ffb;"|4 || style="background:#ffb;"|4 || style="background:#ffb;"|3 || style="background:#BBF3BB"|2 || style="background:#BBF3BB"|2 || style="background:#BBF3BB"|2 || style="background:#BBF3BB"|2 || style="background:gold"|1 || style="background:#BBF3BB"|2 || style="background:#BBF3BB"|2 || style="background:#BBF3BB"|2 || style="background:#BBF3BB"|2 || style="background:gold"|1 || style="background:gold"|1 || style="background:gold"|1 || style="background:gold"|1 || style="background:#BBF3BB"|2 || style="background:gold"|1 || style="background:gold"|1
+|-
+|align=left|[[SD Huesca|Huesca]] || style="background:#fbb;"|19 || 8 || 10 || 12 || 16 || 14 || style="background:#ffb;"|6 || style="background:#ffb;"|3 || style="background:#ffb;"|6 || 7 || style="background:#ffb;"|5 || style="background:#ffb;"|5 || style="background:#BBF3BB"|2 || style="background:gold"|1 || style="background:gold"|1 || style="background:gold"|1 || style="background:gold"|1 || style="background:gold"|1 || style="background:gold"|1 || style="background:gold"|1 || style="background:gold"|1 || style="background:gold"|1 || style="background:gold"|1 || style="background:gold"|1 || style="background:gold"|1 || style="background:gold"|1 || style="background:gold"|1 || style="background:gold"|1 || style="background:gold"|1 || style="background:gold"|1 || style="background:#BBF3BB"|2 || style="background:gold"|1 || style="background:#ffb;"|3 || style="background:#ffb;"|3 || style="background:#ffb;"|3 || style="background:#ffb;"|3 || style="background:#ffb;"|3 || style="background:#BBF3BB"|2 || style="background:#BBF3BB"|2 || style="background:gold"|1 || style="background:#BBF3BB"|2 || style="background:#BBF3BB"|2
+|-
+|align=left|[[Real Zaragoza|Zaragoza]] || style="background:#fbb;"|21 || style="background:#fbb;"|20 || 11 || 17 || style="background:#fbb;"|19 || 18 || 18 || 16 || 10 || 10 || 11 || 11 || 15 || 13 || 14 || 14 || 13 || 13 || 13 || 15 || 16 || 14 || 16 || 13 || 12 || 11 || 11 || 11 || 11 || 7 || style="background:#ffb;"|6 || 8 || style="background:#ffb;"|6 || style="background:#ffb;"|5 || 7 || style="background:#ffb;"|6 || style="background:#ffb;"|6 || style="background:#ffb;"|4 || style="background:#ffb;"|5 || style="background:#ffb;"|4 || style="background:#ffb;"|4 || style="background:#ffb;"|3
+|-
+|align=left|[[Sporting de Gijón|Sporting]] || 15 || style="background:#BBF3BB"|2 || style="background:gold"|1 || style="background:#BBF3BB"|2 || 8 || style="background:gold"|1 || 7 || style="background:#ffb;"|4 || style="background:#BBF3BB"|2 || style="background:#ffb;"|3 || style="background:#ffb;"|3 || style="background:#ffb;"|3 || style="background:#ffb;"|4 || style="background:#ffb;"|5 || 8 || 8 || 9 || 10 || 8 || 10 || 9 || 9 || 10 || 9 || 10 || 9 || 10 || 7 || style="background:#ffb;"|5 || style="background:#ffb;"|4 || style="background:#ffb;"|4 || style="background:#ffb;"|3 || style="background:gold"|1 || style="background:gold"|1 || style="background:gold"|1 || style="background:#BBF3BB"|2 || style="background:#BBF3BB"|2 || style="background:#ffb;"|3 || style="background:#ffb;"|3 || style="background:#ffb;"|3 || style="background:#ffb;"|3 || style="background:#ffb;"|4
+|-
+|align=left|[[Real Valladolid|Valladolid]] || 18 || 9 || style="background:#ffb;"|4 || style="background:#ffb;"|4 || style="background:#BBF3BB"|2 || style="background:#ffb;"|6 || style="background:#BBF3BB"|2 || 7 || style="background:#ffb;"|4 || style="background:#ffb;"|6 || 7 || 7 || 8 || 9 || 7 || 9 || 11 || 12 || 10 || 9 || 10 || 10 || 9 || 10 || 9 || 10 || 8 || 9 || 10 || 10 || 10 || 9 || 7 || 11 || 11 || 9 || 9 || 8 || 7 || style="background:#ffb;"|5 || style="background:#ffb;"|6 || style="background:#ffb;"|5
+|-
+|align=left|[[CD Numancia|Numancia]] || style="background:#ffb;"|6 || style="background:#ffb;"|4 || style="background:#BBF3BB"|2 || 8 || style="background:gold"|1 || style="background:#BBF3BB"|2 || style="background:gold"|1 || style="background:#BBF3BB"|2 || style="background:#ffb;"|3 || style="background:#ffb;"|4 || 8 || 8 || style="background:#ffb;"|6 || style="background:#ffb;"|3 || style="background:#ffb;"|4 || 7 || style="background:#ffb;"|5 || style="background:#ffb;"|4 || style="background:#ffb;"|6 || style="background:#ffb;"|5 || style="background:#ffb;"|4 || style="background:#ffb;"|5 || 8 || 7 || style="background:#ffb;"|5 || 7 || style="background:#ffb;"|6 || style="background:#ffb;"|6 || 8 || 9 || 8 || 10 || 8 || style="background:#ffb;"|6 || style="background:#ffb;"|4 || style="background:#ffb;"|5 || style="background:#ffb;"|4 || style="background:#ffb;"|5 || style="background:#ffb;"|6 || 7 || 8 || style="background:#ffb;"|6
+|-
+|align=left|[[Real Oviedo|Oviedo]] || 16 || 16 || 9 || 10 || 7 || 12 || 13 || 14 || 14 || 16 || 12 || 15 || 11 || 10 || 11 || 10 || 7 || 7 || style="background:#ffb;"|5 || style="background:#ffb;"|3 || style="background:#ffb;"|3 || style="background:#ffb;"|3 || style="background:#ffb;"|3 || style="background:#ffb;"|3 || style="background:#ffb;"|3 || style="background:#ffb;"|4 || style="background:#ffb;"|5 || style="background:#ffb;"|5 || style="background:#ffb;"|6 || 8 || 7 || 7 || 10 || 8 || style="background:#ffb;"|6 || 7 || 7 || 7 || 9 || 8 || 9 || 7
+|-
+|align=left|[[CA Osasuna|Osasuna]] || 8 || 17 || 17 || 11 || style="background:#ffb;"|6 || 9 || style="background:#ffb;"|4 || style="background:gold"|1 || style="background:gold"|1 || style="background:gold"|1 || style="background:gold"|1 || style="background:#ffb;"|4 || style="background:#ffb;"|5 || style="background:#BBF3BB"|2 || style="background:#ffb;"|3 || style="background:#ffb;"|5 || 8 || 9 || 9 || 8 || 8 || 7 || style="background:#ffb;"|5 || style="background:#ffb;"|6 || 8 || style="background:#ffb;"|6 || 7 || 8 || 7 || style="background:#ffb;"|6 || 9 || style="background:#ffb;"|6 || 9 || 10 || 10 || 10 || 10 || 9 || 8 || 9 || 7 || 8
+|-
+|align=left|[[Cádiz CF|Cádiz]] || style="background:#ffb;"|3 || style="background:#ffb;"|6 || style="background:#ffb;"|3 || style="background:gold"|1 || style="background:#ffb;"|3 || style="background:#ffb;"|3 || 8 || 13 || 12 || 11 || 15 || 16 || 12 || 11 || 9 || style="background:#ffb;"|4 || style="background:#ffb;"|3 || style="background:#ffb;"|3 || style="background:#BBF3BB"|2 || style="background:#BBF3BB"|2 || style="background:#BBF3BB"|2 || style="background:#BBF3BB"|2 || style="background:#BBF3BB"|2 || style="background:#BBF3BB"|2 || style="background:#BBF3BB"|2 || style="background:#BBF3BB"|2 || style="background:#ffb;"|3 || style="background:#ffb;"|4 || style="background:#ffb;"|4 || style="background:#ffb;"|3 || style="background:#ffb;"|3 || style="background:#ffb;"|4 || style="background:#ffb;"|4 || style="background:#ffb;"|4 || style="background:#ffb;"|5 || style="background:#ffb;"|4 || style="background:#ffb;"|5 || style="background:#ffb;"|6 || style="background:#ffb;"|4 || style="background:#ffb;"|6 || style="background:#ffb;"|5 || 9
+|-
+|align=left|[[Granada CF|Granada]] || 12 || 13 || 16 || 15 || 18 || 15 || 11 || style="background:#ffb;"|6 || 9 || 8 || style="background:#ffb;"|4 || style="background:#BBF3BB"|2 || style="background:gold"|1 || style="background:#ffb;"|4 || style="background:#ffb;"|5 || style="background:#ffb;"|3 || style="background:#ffb;"|6 || style="background:#ffb;"|5 || 7 || style="background:#ffb;"|6 || style="background:#ffb;"|6 || 8 || style="background:#ffb;"|6 || 8 || 7 || style="background:#ffb;"|5 || style="background:#ffb;"|4 || style="background:#ffb;"|3 || style="background:#ffb;"|3 || style="background:#ffb;"|5 || style="background:#ffb;"|5 || style="background:#ffb;"|5 || style="background:#ffb;"|5 || 7 || 8 || 8 || 8 || 10 || 10 || 10 || 10 || 10
+|-
+|align=left|[[CD Tenerife|Tenerife]] || style="background:#ffb;"|7 || style="background:gold"|1 || style="background:#ffb;"|5 || style="background:#ffb;"|6 || 10 || style="background:#ffb;"|4 || 10 || style="background:#ffb;"|5 || 8 || 9 || 9 || 9 || 10 || 7 || 10 || 11 || 12 || 8 || 11 || 11 || 11 || 11 || 11 || 12 || 13 || 12 || 12 || 12 || 12 || 12 || 12 || 12 || 11 || 9 || 9 || 11 || 11 || 11 || 11 || 11 || 11 || 11
+|-
+|align=left|[[CD Lugo|Lugo]] || 13 || style="background:#fbb;"|21 || style="background:#fbb;"|20 || 18 || 12 || 7 || style="background:#ffb;"|3 || 8 || style="background:#ffb;"|5 || style="background:#BBF3BB"|2 || style="background:#BBF3BB"|2 || style="background:gold"|1 || style="background:#ffb;"|3 || style="background:#ffb;"|6 || style="background:#BBF3BB"|2 || style="background:#BBF3BB"|2 || style="background:#BBF3BB"|2 || style="background:#BBF3BB"|2 || style="background:#ffb;"|3 || 7 || 7 || style="background:#ffb;"|6 || style="background:#ffb;"|4 || style="background:#ffb;"|5 || style="background:#ffb;"|6 || 8 || 9 || 10 || 9 || 11 || 11 || 11 || 12 || 12 || 12 || 12 || 12 || 12 || 12 || 12 || 12 || 12
+|-
+|align=left|[[AD Alcorcón|Alcorcón]] || 11 || 15 || 8 || style="background:#ffb;"|3 || style="background:#ffb;"|5 || 11 || 15 || 18 || 18 || style="background:#fbb;"|20 || 17 || 13 || 17 || 17 || 13 || 13 || 14 || 14 || 16 || 12 || 12 || 17 || 12 || 16 || 16 || 14 || 14 || 16 || 17 || 18 || 18 || 15 || 15 || 16 || 15 || 15 || 17 || 16 || 17 || 14 || 14 || 13
+|-
+|align=left|[[CF Reus Deportiu|Reus]] || 14 || 14 || 18 || 14 || 15 || 16 || 12 || 12 || 11 || 15 || 10 || 10 || 9 || 12 || 12 || 12 || 10 || 11 || 12 || 14 || 13 || 18 || 13 || 14 || 17 || 13 || 13 || 13 || 15 || 14 || 14 || 14 || 14 || 15 || 14 || 13 || 13 || 13 || 13 || 13 || 13 || 14
+|-
+|align=left|[[Gimnàstic de Tarragona|Gimnàstic]] || style="background:#fbb;"|20 || style="background:#fbb;"|19 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|20 || style="background:#fbb;"|20 || style="background:#fbb;"|20 || style="background:#fbb;"|21 || style="background:#fbb;"|20 || 17 || 18 || style="background:#fbb;"|19 || 16 || 18 || 15 || 15 || 17 || 15 || 18 || 18 || 17 || 12 || 14 || 17 || 18 || 15 || 18 || 18 || 18 || 17 || 17 || 18 || 16 || 14 || 16 || 16 || 15 || 18 || 18 || 17 || 15 || 15
+|-
+|align=left|[[Córdoba CF|Córdoba]] || 17 || 7 || 15 || style="background:#fbb;"|19 || 13 || 17 || style="background:#fbb;"|19 || 17 || 17 || style="background:#fbb;"|19 || style="background:#fbb;"|21 || style="background:#fbb;"|20 || style="background:#fbb;"|21 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|20 || style="background:#fbb;"|20 || style="background:#fbb;"|21 || style="background:#fbb;"|20 || style="background:#fbb;"|20 || style="background:#fbb;"|20 || style="background:#fbb;"|20 || style="background:#fbb;"|20 || style="background:#fbb;"|20 || style="background:#fbb;"|20 || style="background:#fbb;"|20 || style="background:#fbb;"|20 || style="background:#fbb;"|20 || style="background:#fbb;"|20 || style="background:#fbb;"|20 || style="background:#fbb;"|20 || style="background:#fbb;"|19 || style="background:#fbb;"|19 || style="background:#fbb;"|19 || style="background:#fbb;"|19 || style="background:#fbb;"|19 || 16 || 16
+|-
+|align=left|[[Albacete Balompié|Albacete]] || 10 || style="background:#fbb;"|22 || style="background:#fbb;"|21 || style="background:#fbb;"|21 || style="background:#fbb;"|22 || style="background:#fbb;"|21 || style="background:#fbb;"|21 || style="background:#fbb;"|20 || style="background:#fbb;"|21 || 18 || style="background:#fbb;"|19 || 18 || 18 || 16 || 17 || 17 || 18 || 16 || 17 || 13 || 15 || 13 || 15 || 11 || 11 || 16 || 17 || 15 || 13 || 13 || 13 || 13 || 13 || 13 || 13 || 14 || 14 || 14 || 14 || 15 || 18 || 17
+|-
+|align=left|[[UD Almería|Almería]] || style="background:#ffb;"|5 || style="background:#ffb;"|5 || 12 || style="background:#ffb;"|7 || 11 || style="background:#ffb;"|5 || style="background:#ffb;"|5 || 11 || 15 || 14 || 16 || 17 || style="background:#fbb;"|20 || style="background:#fbb;"|20 || style="background:#fbb;"|19 || style="background:#fbb;"|20 || 15 || 18 || 14 || 16 || 14 || 15 || 17 || style="background:#fbb;"|19 || 15 || 18 || 16 || 14 || 14 || 15 || 16 || 17 || 18 || 17 || 17 || 18 || 18 || 17 || 15 || 16 || style="background:#fbb;"|19 || 18
+|-
+|align=left|[[Cultural y Deportiva Leonesa|Cultural]] || style="background:#fbb;"|22 || 11 || style="background:#ffb;"|6 || 9 || style="background:#ffb;"|4 || 8 || 9 || 10 || 13 || 12 || 13 || 12 || 14 || 15 || 16 || 16 || 16 || style="background:#fbb;"|19 || 15 || 17 || 18 || 16 || 18 || 15 || style="background:#fbb;"|19 || style="background:#fbb;"|19 || style="background:#fbb;"|19 || style="background:#fbb;"|19 || style="background:#fbb;"|19 || style="background:#fbb;"|19 || style="background:#fbb;"|19 || style="background:#fbb;"|19 || style="background:#fbb;"|19 || style="background:#fbb;"|19 || 18 || 17 || 16 || 15 || 16 || 18 || 17 || style="background:#fbb;"|19
+|-
+|align=left|[[FC Barcelona B|Barcelona B]] || 4 || 12 || 14 || 5 || 9 || 13 || 16 || 15 || 16 || 13 || 14 || 14 || 13 || 14 || 18 || 18 || style="background:#fbb;"|19 || 17 || style="background:#fbb;"|19 || style="background:#fbb;"|19 || style="background:#fbb;"|19 || style="background:#fbb;"|19 || style="background:#fbb;"|19 || 18 || 14 || 17 || 15 || 17 || 16 || 16 || 15 || 16 || 17 || 18 || style="background:#fbb;"|19 || style="background:#fbb;"|20 || style="background:#fbb;"|20 || style="background:#fbb;"|20 || style="background:#fbb;"|20 || style="background:#fbb;"|20 || style="background:#fbb;"|20 || style="background:#fbb;"|20
+|-
+|align=left|[[Lorca FC]] || style="background:gold"|1 || 10 || 13 || 16 || 17 || style="background:#fbb;"|19 || 17 || style="background:#fbb;"|19 || style="background:#fbb;"|19 || style="background:#fbb;"|21 || style="background:#fbb;"|20 || style="background:#fbb;"|21 || style="background:#fbb;"|19 || style="background:#fbb;"|19 || style="background:#fbb;"|20 || style="background:#fbb;"|19 || style="background:#fbb;"|20 || style="background:#fbb;"|20 || style="background:#fbb;"|20 || style="background:#fbb;"|21 || style="background:#fbb;"|21 || style="background:#fbb;"|20 || style="background:#fbb;"|21 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|21 || style="background:#fbb;"|21 || style="background:#fbb;"|21 || style="background:#fbb;"|21 || style="background:#fbb;"|21 || style="background:#fbb;"|21 || style="background:#fbb;"|21 || style="background:#fbb;"|21 || style="background:#fbb;"|21 || style="background:#fbb;"|21 || style="background:#fbb;"|21 || style="background:#fbb;"|21 || style="background:#fbb;"|21 || style="background:#fbb;"|21 || style="background:#fbb;"|22 || style="background:#fbb;"|21
+|-
+|align=left|[[Sevilla Atlético|Sevilla At.]] || 9 || 18 || style="background:#fbb;"|19 || style="background:#fbb;"|20 || style="background:#fbb;"|21 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|21 || style="background:#fbb;"|21 || style="background:#fbb;"|21 || style="background:#fbb;"|21 || style="background:#fbb;"|21 || style="background:#fbb;"|21 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|21 || style="background:#fbb;"|21 || style="background:#fbb;"|21 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|22 || style="background:#fbb;"|21 || style="background:#fbb;"|22
+|-
+|}
+</div>
+<small>Source: [http://www.bdfutbol.com/en/t/t2017-182a.html BDFútbol]</small>
+
+== Results ==
+{{#invoke:sports results|main
+| source = [http://www.bdfutbol.com/en/t/t2017-182a.html BDFútbol]
+| update = complete
+| matches_style=FBR
+| team1= ALB | team2= ALC | team3= ALM | team4= BAR | team5= CAD | team6= COR | team7= CUL | team8= GIM | team9= GRA | team10= HUE | team11= LOR | team12= LUG | team13= NUM | team14= OSA | team15= OVI | team16= RAY | team17= REU | team18= SAT | team19= SPO | team20= TFE | team21= VAD | team22= ZAR
+
+| name_ALB = [[Albacete Balompié|Albacete]]
+| name_ALC = [[AD Alcorcón|Alcorcón]]
+| name_ALM = [[UD Almería|Almería]]
+| name_BAR = [[FC Barcelona B|Barcelona B]]
+| name_CAD = [[Cádiz CF|Cádiz]]
+| name_COR = [[Córdoba CF|Córdoba]]
+| name_CUL = {{nowrap|[[Cultural y Deportiva Leonesa|Cultural Leonesa]]}}
+| name_GIM = [[Gimnàstic de Tarragona|Gimnàstic]]
+| name_GRA = [[Granada CF|Granada]]
+| name_HUE = [[SD Huesca|Huesca]]
+| name_LOR = [[Lorca FC]]
+| name_LUG = [[CD Lugo|Lugo]]
+| name_NUM = [[CD Numancia|Numancia]]
+| name_OSA = [[CA Osasuna|Osasuna]]
+| name_OVI = [[Real Oviedo|Oviedo]]
+| name_RAY = [[Rayo Vallecano]]
+| name_REU = [[CF Reus Deportiu|Reus]]
+| name_SAT = [[Sevilla Atlético]]
+| name_SPO = [[Sporting de Gijón|Sporting Gijón]]
+| name_TFE = [[CD Tenerife|Tenerife]]
+| name_VAD = [[Real Valladolid|Valladolid]]
+| name_ZAR = [[Real Zaragoza|Zaragoza]]
+
+| match_ALB_ALC = 2–0
+| match_ALB_ALM = 2–0
+| match_ALB_BAR = 0-0
+| match_ALB_CAD = 1-1
+| match_ALB_COR = 0–3
+| match_ALB_CUL = 0-0
+| match_ALB_GIM = 0–1
+| match_ALB_GRA = 2–1
+| match_ALB_HUE = 0–0
+| match_ALB_LOR = 2–1
+| match_ALB_LUG = 0–1
+| match_ALB_NUM = 1–0
+| match_ALB_OSA = 0-0
+| match_ALB_OVI = 2–1
+| match_ALB_RAY = 0-1
+| match_ALB_REU = 0-1
+| match_ALB_SAT = 2–1
+| match_ALB_SPO = 2–2
+| match_ALB_TFE = 1–2
+| match_ALB_VAD = 2–1
+| match_ALB_ZAR = 0–0
+
+| match_ALC_ALB = 1–0
+| match_ALC_ALM = 2–0
+| match_ALC_BAR = 1–1
+| match_ALC_CAD = 1–0
+| match_ALC_COR = 1–2
+| match_ALC_CUL = 0–0
+| match_ALC_GIM = 1-0
+| match_ALC_GRA = 1–2
+| match_ALC_HUE = 1–1
+| match_ALC_LOR = 1–1
+| match_ALC_LUG = 0–1
+| match_ALC_NUM = 0-1
+| match_ALC_OSA = 0-0
+| match_ALC_OVI = 2–0
+| match_ALC_RAY = 4-0
+| match_ALC_REU = 3-0
+| match_ALC_SAT = 0–0
+| match_ALC_SPO = 0–0
+| match_ALC_TFE = 1–1
+| match_ALC_VAD = 0-0
+| match_ALC_ZAR = 1–1
+
+| match_ALM_ALB = 1-1
+| match_ALM_ALC = 0-0
+| match_ALM_BAR = 1-0
+| match_ALM_CAD = 0–2
+| match_ALM_COR = 1–0
+| match_ALM_CUL = 2–1
+| match_ALM_GIM = 1–1
+| match_ALM_GRA = 2-0
+| match_ALM_HUE = 0–3
+| match_ALM_LOR = 2–1
+| match_ALM_LUG = 1–0
+| match_ALM_NUM = 0–0
+| match_ALM_OSA = 0–1
+| match_ALM_OVI = 1–1
+| match_ALM_RAY = 0-1
+| match_ALM_REU = 0–1
+| match_ALM_SAT = 3–0
+| match_ALM_SPO = 1-3
+| match_ALM_TFE = 2–1
+| match_ALM_VAD = 1–1
+| match_ALM_ZAR = 3–0
+
+| match_BAR_ALB = 0–1
+| match_BAR_ALC = 0–1
+| match_BAR_ALM = 1–1
+| match_BAR_CAD = 3-1
+| match_BAR_COR = 4–0
+| match_BAR_CUL = 0-1
+| match_BAR_GIM = 1–1
+| match_BAR_GRA = 3–0
+| match_BAR_HUE = 0–2
+| match_BAR_LOR = 1–0
+| match_BAR_LUG = 1–2
+| match_BAR_NUM = 2-2
+| match_BAR_OSA = 0-2
+| match_BAR_OVI = 1–1
+| match_BAR_RAY = 2-3
+| match_BAR_REU = 0-1
+| match_BAR_SAT = 1–1
+| match_BAR_SPO = 2–1
+| match_BAR_TFE = 0–3
+| match_BAR_VAD = 0–1
+| match_BAR_ZAR = 0-2
+
+| match_CAD_ALB = 2–0
+| match_CAD_ALC = 0–0
+| match_CAD_ALM = 0-0
+| match_CAD_BAR = 3–1
+| match_CAD_COR = 2–0
+| match_CAD_CUL = 2–2
+| match_CAD_GIM = 2–0
+| match_CAD_GRA = 1–0
+| match_CAD_HUE = 1-1
+| match_CAD_LOR = 0–0
+| match_CAD_LUG = 1–1
+| match_CAD_NUM = 0–0
+| match_CAD_OSA = 0–2
+| match_CAD_OVI = 2–1
+| match_CAD_RAY = 0–0
+| match_CAD_REU = 1–0
+| match_CAD_SAT = 4-1
+| match_CAD_SPO = 0-0
+| match_CAD_TFE = 1-1
+| match_CAD_VAD = 1–0
+| match_CAD_ZAR = 2-0
+
+| match_COR_ALB = 1–0
+| match_COR_ALC = 3–0
+| match_COR_ALM = 2-0
+| match_COR_BAR = 1–2
+| match_COR_CAD = 1–2
+| match_COR_CUL = 2–2
+| match_COR_GIM = 1–5
+| match_COR_GRA = 1–2
+| match_COR_HUE = 2-4
+| match_COR_LOR = 1-0
+| match_COR_LUG = 1-0
+| match_COR_NUM = 1–1
+| match_COR_OSA = 0–1
+| match_COR_OVI = 1-1
+| match_COR_RAY = 2–2
+| match_COR_REU = 5–0
+| match_COR_SAT = 3-0
+| match_COR_SPO = 3-0
+| match_COR_TFE = 2–0
+| match_COR_VAD = 2–1
+| match_COR_ZAR = 1–2
+
+| match_CUL_ALB = 0–0
+| match_CUL_ALC = 2–2
+| match_CUL_ALM = 0–0
+| match_CUL_BAR = 1–1
+| match_CUL_CAD = 0-1
+| match_CUL_COR = 2-1
+| match_CUL_GIM = 2–0
+| match_CUL_GRA = 1–1
+| match_CUL_HUE = 3–2
+| match_CUL_LOR = 2–1
+| match_CUL_LUG = 1-1
+| match_CUL_NUM = 2–2
+| match_CUL_OSA = 2–1
+| match_CUL_OVI = 2-0
+| match_CUL_RAY = 2–3
+| match_CUL_REU = 2–0
+| match_CUL_SAT = 2–1
+| match_CUL_SPO = 0–2
+| match_CUL_TFE = 3-2
+| match_CUL_VAD = 4–4
+| match_CUL_ZAR = 0-1
+
+| match_GIM_ALB = 3–1
+| match_GIM_ALC = 0–3
+| match_GIM_ALM = 0–1
+| match_GIM_BAR = 0–0
+| match_GIM_CAD = 0–0
+| match_GIM_COR = 0-2
+| match_GIM_CUL = 5-3
+| match_GIM_GRA = 2–0
+| match_GIM_HUE = 1–2
+| match_GIM_LOR = 0–2
+| match_GIM_LUG = 3-0
+| match_GIM_NUM = 0-0
+| match_GIM_OSA = 0-2
+| match_GIM_OVI = 1–2
+| match_GIM_RAY = 2-0
+| match_GIM_REU = 1–2
+| match_GIM_SAT = 2-1
+| match_GIM_SPO = 0–4
+| match_GIM_TFE = 1–2
+| match_GIM_VAD = 1-0
+| match_GIM_ZAR = 0–2
+
+| match_GRA_ALB = 0–0
+| match_GRA_ALC = 2–0
+| match_GRA_ALM = 3–2
+| match_GRA_BAR = 2–2
+| match_GRA_CAD = 2-1
+| match_GRA_COR = 3–1
+| match_GRA_CUL = 3-3
+| match_GRA_GIM = 0-1
+| match_GRA_HUE = 2–0
+| match_GRA_LOR = 4–1
+| match_GRA_LUG = 2–0
+| match_GRA_NUM = 1-0
+| match_GRA_OSA = 1-1
+| match_GRA_OVI = 2–0
+| match_GRA_RAY = 0-2
+| match_GRA_REU = 1-0
+| match_GRA_SAT = 1–2
+| match_GRA_SPO = 2–1
+| match_GRA_TFE = 2–1
+| match_GRA_VAD = 1–0
+| match_GRA_ZAR = 2–1
+
+| match_HUE_ALB = 0–0
+| match_HUE_ALC = 1-1
+| match_HUE_ALM = 2–2
+| match_HUE_BAR = 2-1
+| match_HUE_CAD = 1–0
+| match_HUE_COR = 3–1
+| match_HUE_CUL = 1–0
+| match_HUE_GIM = 0-1
+| match_HUE_GRA = 2-1
+| match_HUE_LOR = 2–0
+| match_HUE_LUG = 3–0
+| match_HUE_NUM = 2–1
+| match_HUE_OSA = 1–0
+| match_HUE_OVI = 1–1
+| match_HUE_RAY = 2–1
+| match_HUE_REU = 1–1
+| match_HUE_SAT = 0–0
+| match_HUE_SPO = 0-2
+| match_HUE_TFE = 3–0
+| match_HUE_VAD = 1–0
+| match_HUE_ZAR = [[Aragonese derby|3–1]]
+
+| match_LOR_ALB = 1–2
+| match_LOR_ALC = 1-1
+| match_LOR_ALM = 1–2
+| match_LOR_BAR = 1-1
+| match_LOR_CAD = 3–0
+| match_LOR_COR = 1–0
+| match_LOR_CUL = 2–0
+| match_LOR_GIM = 1–0
+| match_LOR_GRA = 3-2
+| match_LOR_HUE = 2–3
+| match_LOR_LUG = 1–2
+| match_LOR_NUM = 2-1
+| match_LOR_OSA = 0–1
+| match_LOR_OVI = 0–2
+| match_LOR_RAY = 0–0
+| match_LOR_REU = 1–1
+| match_LOR_SAT = 2-1
+| match_LOR_SPO = 0–0
+| match_LOR_TFE = 2–2
+| match_LOR_VAD = 1-5
+| match_LOR_ZAR = 0–2
+
+| match_LUG_ALB = 1–1
+| match_LUG_ALC = 2-1
+| match_LUG_ALM = 1-1
+| match_LUG_BAR = 1–2
+| match_LUG_CAD = 0–1
+| match_LUG_COR = 2–0
+| match_LUG_CUL = 3–1
+| match_LUG_GIM = 1–0
+| match_LUG_GRA = 2–1
+| match_LUG_HUE = 0–2
+| match_LUG_LOR = 1-1
+| match_LUG_NUM = 0–1
+| match_LUG_OSA = 1–0
+| match_LUG_OVI = 0-1
+| match_LUG_RAY = 1–2
+| match_LUG_REU = 0–0
+| match_LUG_SAT = 1-0
+| match_LUG_SPO = 3–1
+| match_LUG_TFE = 1–0
+| match_LUG_VAD = 0-0
+| match_LUG_ZAR = 2–1
+
+| match_NUM_ALB = 5–1
+| match_NUM_ALC = 1–0
+| match_NUM_ALM = 1–0
+| match_NUM_BAR = 1–0
+| match_NUM_CAD = 1–0
+| match_NUM_COR = 2-1
+| match_NUM_CUL = 2-1
+| match_NUM_GIM = 1–2
+| match_NUM_GRA = 1–3
+| match_NUM_HUE = 1–0
+| match_NUM_LOR = 1–0
+| match_NUM_LUG = 2-0
+| match_NUM_OSA = 1-1
+| match_NUM_OVI = 3–0
+| match_NUM_RAY = 0–0
+| match_NUM_REU = 1–0
+| match_NUM_SAT = 3–0
+| match_NUM_SPO = 3–0
+| match_NUM_TFE = 2-0
+| match_NUM_VAD = 0-1
+| match_NUM_ZAR = 1–2
+
+| match_OSA_ALB = 1–0
+| match_OSA_ALC = 2–3
+| match_OSA_ALM = 2–1
+| match_OSA_BAR = 2–2
+| match_OSA_CAD = 1–0
+| match_OSA_COR = 1-1
+| match_OSA_CUL = 2–1
+| match_OSA_GIM = 0–2
+| match_OSA_GRA = 0–0
+| match_OSA_HUE = 1–1
+| match_OSA_LOR = 1-0
+| match_OSA_LUG = 1-1
+| match_OSA_NUM = 2–2
+| match_OSA_OVI = 2-1
+| match_OSA_RAY = 1–1
+| match_OSA_REU = 0–0
+| match_OSA_SAT = 1–1
+| match_OSA_SPO = 2–0
+| match_OSA_TFE = 0-1
+| match_OSA_VAD = 4–2
+| match_OSA_ZAR = 1-2
+
+| match_OVI_ALB = 0–0
+| match_OVI_ALC = 0-1
+| match_OVI_ALM = 2–1
+| match_OVI_BAR = 0–0
+| match_OVI_CAD = 1–0
+| match_OVI_COR = 2–0
+| match_OVI_CUL = 3–0
+| match_OVI_GIM = 1-0
+| match_OVI_GRA = 2-1
+| match_OVI_HUE = 2-1
+| match_OVI_LOR = 2-0
+| match_OVI_LUG = 3–2
+| match_OVI_NUM = 3–1
+| match_OVI_OSA = 1–0
+| match_OVI_RAY = 2–3
+| match_OVI_REU = 3–0
+| match_OVI_SAT = 2-1
+| match_OVI_SPO = [[Asturian derby|2–1]]
+| match_OVI_TFE = 1–1
+| match_OVI_VAD = 1-2
+| match_OVI_ZAR = 2–2
+
+| match_RAY_ALB = 1–1
+| match_RAY_ALC = 2–1
+| match_RAY_ALM = 1–0
+| match_RAY_BAR = 1–0
+| match_RAY_CAD = 1-1
+| match_RAY_COR = 1-2
+| match_RAY_CUL = 3–1
+| match_RAY_GIM = 2–3
+| match_RAY_GRA = 1–0
+| match_RAY_HUE = 3–0
+| match_RAY_LOR = 5–1
+| match_RAY_LUG = 1-0
+| match_RAY_NUM = 2–2
+| match_RAY_OSA = 0–3
+| match_RAY_OVI = 2–2
+| match_RAY_REU = 3-2
+| match_RAY_SAT = 2–0
+| match_RAY_SPO = 1–1
+| match_RAY_TFE = 3-1
+| match_RAY_VAD = 4–1
+| match_RAY_ZAR = 2-1
+
+| match_REU_ALB = 1–1
+| match_REU_ALC = 1–1
+| match_REU_ALM = 1-0
+| match_REU_BAR = 2–1
+| match_REU_CAD = 1-0
+| match_REU_COR = 1-2
+| match_REU_CUL = 1–1
+| match_REU_GIM = 1–1
+| match_REU_GRA = 0–0
+| match_REU_HUE = 0–0
+| match_REU_LOR = 3–0
+| match_REU_LUG = 0–1
+| match_REU_NUM = 1–0
+| match_REU_OSA = 0–0
+| match_REU_OVI = 0–0
+| match_REU_RAY = 0–2
+| match_REU_SAT = 2–0
+| match_REU_SPO = 1–0
+| match_REU_TFE = 1-1
+| match_REU_VAD = 2–2
+| match_REU_ZAR = 1-1
+
+| match_SAT_ALB = 1-2
+| match_SAT_ALC = 1-0
+| match_SAT_ALM = 0–3
+| match_SAT_BAR = 3-1
+| match_SAT_CAD = 0–0
+| match_SAT_COR = 1–1
+| match_SAT_CUL = 1–2
+| match_SAT_GIM = 1-0
+| match_SAT_GRA = 0-0
+| match_SAT_HUE = 0–1
+| match_SAT_LOR = 3–2
+| match_SAT_LUG = 1–1
+| match_SAT_NUM = 2-1
+| match_SAT_OSA = 0–1
+| match_SAT_OVI = 0–1
+| match_SAT_RAY = 0–0
+| match_SAT_REU = 0–1
+| match_SAT_SPO = 0–1
+| match_SAT_TFE = 1–1
+| match_SAT_VAD = 1–2
+| match_SAT_ZAR = 2–2
+
+| match_SPO_ALB = 2-1
+| match_SPO_ALC = 3–0
+| match_SPO_ALM = 2–0
+| match_SPO_BAR = 2-3
+| match_SPO_CAD = 0–3
+| match_SPO_COR = 3–2
+| match_SPO_CUL = 4-0
+| match_SPO_GIM = 2–0
+| match_SPO_GRA = 2-1
+| match_SPO_HUE = 1–1
+| match_SPO_LOR = 1–0
+| match_SPO_LUG = 2–0
+| match_SPO_NUM = 2–0
+| match_SPO_OSA = 2–0
+| match_SPO_OVI = [[Asturian derby|1–1]]
+| match_SPO_RAY = 1-0
+| match_SPO_REU = 2-1
+| match_SPO_SAT = 3–0
+| match_SPO_TFE = 3–0
+| match_SPO_VAD = 1–1
+| match_SPO_ZAR = 0–1
+
+| match_TFE_ALB = 1-1
+| match_TFE_ALC = 4–0
+| match_TFE_ALM = 0-0
+| match_TFE_BAR = 1–3
+| match_TFE_CAD = 1–1
+| match_TFE_COR = 5–1
+| match_TFE_CUL = 2–0
+| match_TFE_GIM = 2–0
+| match_TFE_GRA = 2–2
+| match_TFE_HUE = 2-4
+| match_TFE_LOR = 2-0
+| match_TFE_LUG = 3–1
+| match_TFE_NUM = 1–1
+| match_TFE_OSA = 0–0
+| match_TFE_OVI = 3–1
+| match_TFE_RAY = 2–2
+| match_TFE_REU = 3–0
+| match_TFE_SAT = 2-0
+| match_TFE_SPO = 1-0
+| match_TFE_VAD = 0–0
+| match_TFE_ZAR = 1–0
+
+| match_VAD_ALB = 3-2
+| match_VAD_ALC = 4–0
+| match_VAD_ALM = 2-1
+| match_VAD_BAR = 1–2
+| match_VAD_CAD = 1-1
+| match_VAD_COR = 4–1
+| match_VAD_CUL = 3–2
+| match_VAD_GIM = 0–3
+| match_VAD_GRA = 2–1
+| match_VAD_HUE = 3–2
+| match_VAD_LOR = 3–0
+| match_VAD_LUG = 2–2
+| match_VAD_NUM = 2–3
+| match_VAD_OSA = 2-0
+| match_VAD_OVI = 3–1
+| match_VAD_RAY = 1–1
+| match_VAD_REU = 1-0
+| match_VAD_SAT = 1–0
+| match_VAD_SPO = 0-1
+| match_VAD_TFE = 2–0
+| match_VAD_ZAR = 3–2
+
+| match_ZAR_ALB = 4-1
+| match_ZAR_ALC = 0–1
+| match_ZAR_ALM = 2-1
+| match_ZAR_BAR = 1–1
+| match_ZAR_CAD = 0–2
+| match_ZAR_COR = 1–0
+| match_ZAR_CUL = 0–0
+| match_ZAR_GIM = 1–1
+| match_ZAR_GRA = 1–1
+| match_ZAR_HUE = [[Aragonese derby|1-0]]
+| match_ZAR_LOR = 3-1
+| match_ZAR_LUG = 2–0
+| match_ZAR_NUM = 3–0
+| match_ZAR_OSA = 1–1
+| match_ZAR_OVI = 2–1
+| match_ZAR_RAY = 3–2
+| match_ZAR_REU = 0–0
+| match_ZAR_SAT = 0-1
+| match_ZAR_SPO = 2-1
+| match_ZAR_TFE = 1–0
+| match_ZAR_VAD = 3-2
+
+}}
+
+==Promotion play-offs==
+{{Main|2018 Segunda División play-offs}}
+Teams placed between 3rd and 6th position (excluding reserve teams) took part in the promotion play-offs.
+
+{{#lst:2018 Segunda División play-offs}}
+
+==Season statistics==
+
+===Top goalscorers===
+
+{| class="wikitable" style="text-align:center"
+! Rank
+! Player
+! Club
+! Goals<ref>{{Cite web|url=https://www.worldfootball.net/competition/co110/se24213/statistics-goals/|title = Segunda División 2017/2018 - Top Scorer| date=27 May 2023 }}</ref>
+|-
+|1
+|align="left"|{{flagicon|ESP}} [[Jaime Mata]]
+|align="left"|Valladolid
+|33
+|-
+|2
+|align="left"|{{flagicon|ESP}} [[Raúl de Tomás]]
+|align="left"|Rayo Vallecano
+|24
+|-
+|rowspan=2|3
+|align="left"|{{flagicon|ESP}} [[Sergi Guardiola]]
+|align="left"|Córdoba
+|rowspan=2|22
+|-
+|align="left"|{{flagicon|ESP}} [[Borja Iglesias]]
+|align="left"|Zaragoza
+|-
+|5
+|align="left"|{{flagicon|URU}} [[Michael Santos (footballer)|Michael Santos]]
+|align="left"|Sporting Gijón
+|17
+|-
+|rowspan=2|6
+|align="left"|{{flagicon|COL}} [[Cucho Hernández]]
+|align="left"|Huesca
+|rowspan=2|16
+|-
+|align="left"|{{flagicon|ESP}} [[Gonzalo Melero]]
+|align="left"|Huesca
+|-
+|8
+|align="left"|{{flagicon|VEN}} [[Darwin Machís]]
+|align="left"|Granada
+|14
+|-
+|rowspan=2|9
+|align="left"|{{flagicon|ITA}} [[Samuele Longo]]
+|align="left"|Tenerife
+|rowspan=2|12
+|-
+|align="left"|{{flagicon|ARG}} [[Óscar Trejo]]
+|align="left"|Rayo Vallecano
+|}
+
+===Top assists===
+
+{| class="wikitable" style="text-align:center"
+! Rank
+! Player
+! Club
+! Assists<ref>{{Cite web|url=https://www.worldfootball.net/competition/co110/se24213/statistics-assists/|title = Segunda División 2017/2018 - Assists| date=27 May 2023 }}</ref>
+|-
+|1
+|align="left"|{{flagicon|ESP}} [[Adri Embarba]]
+|align="left"|Rayo Vallecano
+|14
+|-
+|rowspan=2|2
+|align="left"|{{flagicon|ESP}} [[Saúl Berjón]]
+|align="left"|Oviedo
+|rowspan=2|13
+|-
+|align="left"|{{flagicon|ARG}} [[Emiliano Buendía|Emi Buendía]]
+|align="left"|Cultural Leonesa
+|-
+|4
+|align="left"|{{flagicon|ESP}} [[David Ferreiro]]
+|align="left"|Huesca
+|11
+|-
+|5
+|align="left"|{{flagicon|ESP}} [[Carlos Carmona Bonet|Carlos Carmona]]
+|align="left"|Sporting Gijón
+|10
+|-
+|rowspan=5|6
+|align="left"|{{flagicon|ESP}} [[José Ángel Pozo]]
+|align="left"|Almería
+|rowspan=5|8
+|-
+|align="left"|{{flagicon|ESP}} [[Rubén García Santos|Rubén García]]
+|align="left"|Sporting Gijón
+|-
+|align="left"|{{flagicon|ESP}} [[Sergi Guardiola]]
+|align="left"|Córdoba
+|-
+|align="left"|{{flagicon|ESP}} [[Marc Mateu]]
+|align="left"|Numancia
+|-
+|align="left"|{{flagicon|ESP}} [[Óscar Plano]]
+|align="left"|Valladolid
+|}
+
+===Zamora Trophy===
+The [[Ricardo Zamora Trophy|Zamora Trophy]] was awarded by newspaper ''[[Marca (newspaper)|Marca]]'' to the goalkeeper with the least goals-to-games ratio. Keepers had to play at least 28 games of 60 or more minutes to be eligible for the trophy.<ref>{{cite web|url=http://www.marca.com/deporte/futbol/segunda-division/zamora.html|title=Trofeo Zamora Liga Adelante - MARCA.com|work=MARCA.com|date=4 September 2017}}</ref>
+
+{|class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Goals <br> Against
+!Matches
+!Average
+|-
+|1
+|align="left" |{{flagicon|ESP}} [[Alberto Cifuentes Martínez|Alberto Cifuentes]]
+|align="left" |Cádiz
+|29
+|42
+|0.69
+|-
+|2
+|align="left" |{{flagicon|ESP}} [[Sergio Herrera Pirón|Sergio Herrera]]
+|align="left" |Osasuna
+|29
+|40
+|0.73
+|-
+|3
+|align="left" |{{flagicon|ESP}} [[Álex Remiro]]
+|align="left" |Huesca
+|38
+|40
+|0.95
+|-
+|4
+|align="left" |{{flagicon|ESP}} [[Casto (footballer)|Casto]]
+|align="left" |Alcorcón
+|38
+|39
+|0.97
+|-
+|5
+|align="left" |{{flagicon|ESP}} [[Diego Mariño]]
+|align="left" |Sporting Gijón
+|42
+|43
+|0.98
+|}
+
+===Hat-tricks===
+<!--WIN TALLYS ARE LISTED FIRST-->
+{| class="wikitable sortable"
+|-
+! Player!! For !! Against !! Result !! Date !! Round !! Reference
+|-
+|{{flagicon|VEN}} [[Darwin Machís]]
+|Granada
+|Lorca FC
+|align=center|4–1 (H)
+|30 October 2017
+|align=center|12
+|align=center|<ref>{{Cite web|url=http://www.laliga.es/directo/temporada-2017-2018/laliga-123/12/granada_lorca|title=Granada CF vs Lorca FC - LaLiga SmartBank}}</ref>
+|-
+|{{flagicon|ESP}} [[Sergi Guardiola]]
+|Córdoba
+|Reus
+|align=center|5–0 (H)
+|20 December 2017
+|align=center|20
+|align=center|<ref>{{Cite web|url=http://www.laliga.es/directo/temporada-2017-2018/laliga-123/20/cordoba_reus-deportiu|title = Córdoba CF vs CF Reus - LaLiga SmartBank}}</ref>
+|-
+|{{flagicon|ESP}} [[Carles Pérez]]
+|Barcelona B
+|Tenerife
+|align=center|3–1 (A)
+|21 January 2018
+|align=center|23
+|align=center|<ref>{{Cite web|url=http://www.laliga.es/directo/temporada-2017-2018/laliga-123/23/tenerife_barcelona-b|title = CD Tenerife vs FC Barcelona B - LaLiga SmartBank}}</ref>
+|-
+|{{flagicon|ESP}} [[Raúl de Tomás]]
+|Rayo Vallecano
+|Lorca FC
+|align=center|5–1 (H)
+|27 January 2018
+|align=center|24
+|align=center|<ref>{{Cite web|url=http://www.laliga.es/directo/temporada-2017-2018/laliga-123/24/rayo_lorca|title=Rayo Vallecano vs Lorca FC - LaLiga SmartBank}}</ref>
+|-
+|{{flagicon|ESP}} [[Raúl de Tomás]]
+|Rayo Vallecano
+|Cultural Leonesa
+|align=center|3–2 (A)
+|18 February 2018
+|align=center|27
+|align=center|<ref>{{Cite web|url=http://www.laliga.es/directo/temporada-2017-2018/laliga-123/27/cultural-leonesa_rayo|title = Cultural Leonesa vs Rayo Vallecano - LaLiga SmartBank}}</ref>
+|-
+|{{flagicon|ESP}} [[Raúl de Tomás]]
+|Rayo Vallecano
+|Reus
+|align=center|3–2 (H)
+|18 March 2018
+|align=center|31
+|align=center|<ref>{{Cite web|url=http://www.laliga.es/directo/temporada-2017-2018/laliga-123/31/rayo_reus-deportiu|title = Rayo Vallecano vs CF Reus - LaLiga SmartBank}}</ref>
+|-
+|{{flagicon|ESP}} [[Jaime Mata]]
+|Valladolid
+|Lorca FC
+|align=center|5–1 (A)
+|19 May 2018
+|align=center|40
+|align=center|<ref>{{Cite web|url=http://www.laliga.es/directo/temporada-2017-2018/laliga-123/40/lorca_valladolid|title=Lorca FC vs Real Valladolid CF - LaLiga SmartBank}}</ref>
+|-
+|{{flagicon|GEO}} [[Giorgi Papunashvili]]
+|Zaragoza
+|Albacete
+|align=center|4–1 (H)
+|20 May 2018
+|align=center|40
+|align=center|<ref>{{Cite web|url=http://www.laliga.es/directo/temporada-2017-2018/laliga-123/40/zaragoza_albacete|title = Real Zaragoza vs Albacete BP - LaLiga SmartBank}}</ref>
+|-
+|{{flagicon|ESP}} [[Borja Iglesias]]
+|Zaragoza
+|Valladolid
+|align=center|3–2 (H)
+|27 May 2018
+|align=center|41
+|align=center|<ref>{{Cite web|url=http://www.laliga.es/directo/temporada-2017-2018/laliga-123/41/zaragoza_valladolid|title=Real Zaragoza vs Real Valladolid CF - LaLiga SmartBank}}</ref>
+|}
+
+<small>(H) – Home; (A) – Away</small>
+
+== Average attendances ==
+Attendances include play-off games.
+{{fb a header}}
+{{fb a2 team|p=1 |s=458392|h=27506|l=15436|a=20836|pr=22543|t=[[Sporting de Gijón|Sporting Gijón]]|nt=1}}
+{{fb a2 team|p=2 |s=421606|h=29741|l=10177|a=19164|pr=15762|t=[[Real Zaragoza|Zaragoza]]}}
+{{fb a2 team|p=3 |s=294062|h=25996|l=10312|a=14003|pr=13548|t=[[Real Oviedo|Oviedo]]}}
+{{fb a2 team|p=4 |s=290626|h=16292|l=9836 |a=13839|pr=14813|t=[[CA Osasuna|Osasuna]]|nt=1}}
+{{fb a2 team|p=5 |s=276303|h=16705|l=8758 |a=13157|pr=13809|t=[[Cádiz CF|Cádiz]]}}
+{{fb a2 team|p=6 |s=273745|h=20341|l=4814 |a=13035|pr=12283|t=[[Córdoba CF|Córdoba]]}}
+{{fb a2 team|p=7 |s=253073|h=19125|l=7937 |a=12051|pr=12387|t=[[CD Tenerife|Tenerife]]}}
+{{fb a2 team|p=8 |s=268836|h=24677|l=5570 |a=11689|pr=8201|t=[[Real Valladolid|Valladolid]]}}
+{{fb a2 team|p=9 |s=227937|h=14106|l=6092 |a=10854|pr=14994|t=[[Granada CF|Granada]]|nt=1}}
+{{fb a2 team|p=10|s=197237|h=13724|l=6285 |a=9392 |pr=8301|t=[[Rayo Vallecano]]}}
+{{fb a2 team|p=11|s=179918|h=12354|l=6608 |a=8568 |pr=5499|t=[[Cultural y Deportiva Leonesa|Cultural Leonesa]]|nt=2}}
+{{fb a2 team|p=12|s=148954|h=11789|l=4928 |a=7093 |pr=7530|t=[[UD Almería|Almería]]}}
+{{fb a2 team|p=13|s=140226|h=12438|l=4550 |a=6677 |pr=6314|t=[[Albacete Balompié|Albacete]]|nt=2}}
+{{fb a2 team|p=14|s=121853|h=11133|l=3939 |a=5803 |pr=5367|t=[[Gimnàstic de Tarragona|Gimnàstic]]}}
+{{fb a2 team|p=15|s=92511 |h=6727 |l=1491 |a=4405 |pr=0|t=[[Lorca FC]]|nt=2}}
+{{fb a2 team|p=16|s=87949 |h=5282 |l=3005 |a=4188 |pr=3452|t=[[SD Huesca|Huesca]]}}
+{{fb a2 team|p=17|s=93484 |h=8069 |l=2174 |a=4065 |pr=2912|t=[[CD Numancia|Numancia]]}}
+{{fb a2 team|p=18|s=79053 |h=6512 |l=2960 |a=3764 |pr=3629|t=[[CD Lugo|Lugo]]}}
+{{fb a2 team|p=19|s=60127 |h=4166 |l=1808 |a=2863 |pr=2693|t=[[AD Alcorcón|Alcorcón]]}}
+{{fb a2 team|p=20|s=55705 |h=5592 |l=1327 |a=2653 |pr=2334||t=[[FC Barcelona B|Barcelona B]]|nt=2}}
+{{fb a2 team|p=21|s=54274 |h=4235 |l=1548 |a=2584 |pr=3835|t=[[CF Reus Deportiu|Reus]]}}
+{{fb a2 team|p=22|s=28530 |h=4663 |l=409  |a=1359 |pr=4709|t=[[Sevilla Atlético]]|nt=3}}
+{{fb a footer   |s=4104401|h=29741|l=409  |a=8770|pr=7607|source=[http://www.laliga.es/laliga-123 LaLiga.es]|notes=1: Team played last season in La Liga.<br/>2: Team played last season in Segunda División B.<br/>3: Sevilla Atlético played last season at [[Ramón Sánchez Pizjuán Stadium]].|date=August 2016}}
+
+==Monthly awards==
+{| class="wikitable"
+|-
+!rowspan="2"|Month
+!colspan="2"|[[Segunda División Player of the Month|Player of the Month]]
+!rowspan="2"|Reference
+|-
+!Player
+!Club
+|-
+|September
+|{{flagicon|ESP}} [[Jaime Mata]]
+|Valladolid
+|align=center|<ref>{{cite web|url=http://www.laliga.es/noticias/jaime-mata-mejor-jugador-de-laliga-1l2l3-en-septiembre|publisher=La Liga|date=18 October 2017|access-date=18 October 2017|title=Jaime Mata, Mejor Jugador de LaLiga 1{{!}}2{{!}}3 en septiembre|trans-title=Jaime Mata, best LaLiga 1{{!}}2{{!}}3 player in September}}</ref>
+|-
+|October
+|{{flagicon|ESP}} [[Borja Iglesias]]
+|Zaragoza
+|align=center|<ref>{{cite web|url=http://www.laliga.es/noticias/borja-iglesias-mejor-jugador-de-laliga-1l2l3-en-octubre|publisher=La Liga|date=22 November 2017|access-date=22 November 2017|title=Borja Iglesias, Mejor Jugador de LaLiga 1{{!}}2{{!}}3 en octubre|trans-title=Borja Iglesias, best LaLiga 1{{!}}2{{!}}3 player in October}}</ref>
+|-
+|November
+|{{flagicon|COL}} [[Cucho Hernández]]
+|Huesca
+|align=center|<ref>{{cite web|url=http://www.laliga.es/noticias/cucho-hernandez-mejor-jugador-de-laliga-1l2l3-en-noviembre|publisher=La Liga|date=15 November 2017|access-date=15 November 2017|title='Cucho' Hernández, Mejor Jugador de LaLiga 1{{!}}2{{!}}3 en noviembre|trans-title=Cucho Hernández, best LaLiga 1{{!}}2{{!}}3 player in November}}</ref>
+|-
+|December
+|{{flagicon|ESP}} [[Carlos Hernández Alarcón|Carlos Hernández]]
+|Oviedo
+|align=center|<ref>{{cite web|url=http://www.laliga.es/noticias/carlos-hernandez-mejor-jugador-de-laliga-1l2l3-en-diciembre|publisher=La Liga|date=18 January 2018|access-date=18 January 2018|title=Carlos Hernández, Mejor Jugador de LaLiga 1{{!}}2{{!}}3 en diciembre|trans-title=Carlos Hernández, best LaLiga 1{{!}}2{{!}}3 player in December}}</ref>
+|-
+|January
+|{{flagicon|ESP}} [[Juan Carlos Martín Corral|Juan Carlos]]
+|Lugo
+|align=center|<ref>{{cite web|url=http://www.laliga.es/noticias/juan-carlos-mejor-jugador-de-laliga-1l2l3-en-enero|publisher=La Liga|date=16 February 2018|access-date=17 February 2018|title=Juan Carlos, Mejor Jugador de LaLiga 1{{!}}2{{!}}3 en enero|trans-title=Juan Carlos, best LaLiga 1{{!}}2{{!}}3 player in January}}</ref>
+|-
+|February
+|{{flagicon|ESP}} [[Raúl de Tomás]]
+|Rayo Vallecano
+|align=center|<ref>{{cite web|url=http://www.laliga.es/noticias/raul-de-tomas-mejor-jugador-de-laliga-1l2l3-en-febrero|publisher=La Liga|date=15 March 2018|access-date=17 March 2018|title=Raúl de Tomás, Mejor Jugador de LaLiga 1{{!}}2{{!}}3 en febrero|trans-title=Raúl de Tomás, best LaLiga 1{{!}}2{{!}}3 player in February}}</ref>
+|-
+|March
+|{{flagicon|ESP}} [[Jony Rodríguez|Jony]]
+|Sporting Gijón
+|align=center|<ref>{{cite web|url=http://www.laliga.es/noticias/jony-rodriguez-mejor-jugador-de-laliga-1l2l3-en-marzo|publisher=La Liga|date=25 April 2018|access-date=25 April 2018|title=Jony Rodríguez, Mejor Jugador de LaLiga 1{{!}}2{{!}}3 en marzo|trans-title=Jony Rodríguez, best LaLiga 1{{!}}2{{!}}3 player in March}}</ref>
+|-
+|April
+|{{flagicon|ESP}} [[Raúl de Tomás]]
+|Rayo Vallecano
+|align=center|<ref>{{cite web|url=http://www.laliga.es/noticias/raul-de-tomas-mejor-jugador-de-laliga-1l2l3-en-abril|publisher=La Liga|date=11 May 2018|access-date=13 May 2018|title=Raúl de Tomás, Mejor Jugador de LaLiga 1{{!}}2{{!}}3 en febrero|trans-title=Raúl de Tomás, best LaLiga 1{{!}}2{{!}}3 player in April}}</ref>
+|-
+|}
+
+==References==
+{{Reflist|30em}}
+
+==External links==
+*[http://www.laliga.es/en La Liga website]
+
+{{Segunda División seasons}}
+{{2017–18 in Spanish football}}
+
+{{DEFAULTSORT:Segunda División}}
+[[Category:2017–18 Segunda División| ]]
+[[Category:Segunda División seasons|2017–18]]
+[[Category:2017–18 in Spanish men's football leagues|2]]
+[[Category:2017–18 in European men's second-tier association football leagues|Spain]]

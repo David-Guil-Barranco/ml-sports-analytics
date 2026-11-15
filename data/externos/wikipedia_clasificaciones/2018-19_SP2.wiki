@@ -1,0 +1,1426 @@
+{{Short description|88th season of the second-tier football league in Spain}}
+{{Infobox football league season
+| competition               = [[Segunda División]]
+| season                    = [[2018–19 in Spanish football|2018–19]]
+| dates                     = 17 August 2018 – 9 June 2019 (regular season)
+| winners                   = [[CA Osasuna|Osasuna]]
+| promoted                  = [[CA Osasuna|Osasuna]]<br>[[Granada CF|Granada]]<br/>[[RCD Mallorca|Mallorca]]
+| relegated                 = [[CF Rayo Majadahonda|Rayo Majadahonda]]<br />[[Córdoba CF|Córdoba]]<br>[[Gimnàstic de Tarragona|Gimnàstic]]<br>[[CF Reus|Reus]] (expelled)(relegated to the [[2019-20 Tercera División|Tercera División]])
+| matches                   = 446
+| total goals               = 1001
+| best player               =
+| league topscorer          = [[Álvaro Giménez|Álvaro]] <br>(20 goals)
+| best goalkeeper           =
+| biggest home win          = {{nowrap|[[UD Las Palmas|Las Palmas]] 4–0 [[Gimnàstic de Tarragona|Gimnàstic]]<br>(7 September 2018)<br>[[Deportivo de La Coruña]] 4–0 [[Elche CF|Elche]]<br>(12 October 2018)<br>[[Cádiz CF|Cádiz]] 5–1 [[Elche CF|Elche]]<br>(4 November 2018)<br>[[Deportivo de La Coruña]] 4–0 [[Real Oviedo|Oviedo]]<br>(10 November 2018)<br>[[CF Rayo Majadahonda|Rayo Majadahonda]] 4–0 [[CD Numancia|Numancia]]<br>(24 March 2019)}}
+| biggest away win          = {{nowrap|[[Real Oviedo|Oviedo]] 0–4 [[Real Zaragoza|Zaragoza]]<br>(8 September 2018)<br>[[Córdoba CF|Córdoba]] 0–4 [[CD Lugo|Lugo]]<br>(14 April 2019)}}
+| highest scoring           = {{nowrap|[[UD Almería|Almería]] 5–3 [[Elche CF|Elche]]<br>(12 May 2019)}}
+| longest wins              = [[Cádiz CF|Cádiz]] <br> (7 matches)
+| longest unbeaten          = [[Deportivo de La Coruña]] <br>(13 matches)
+| longest winless           = [[CF Reus Deportiu|Reus]] <br>(22 matches)
+| longest losses            = [[CF Reus Deportiu|Reus]] <br>(21 matches)
+| highest attendance        = 29,365<br/>{{Nowrap|[[Deportivo de La Coruña|Deportivo La Coruña]] 2–0 [[RCD Mallorca|Mallorca]]<br/>(20 June 2019)}}
+| lowest attendance         = 1,515<br/>{{Nowrap|[[AD Alcorcón|Alcorcón]] 1–4 [[Málaga CF|Málaga]]<br />(19 April 2019)}}
+| attendancecalc            = 
+| prevseason                = [[2017–18 Segunda División|2017–18]]
+| nextseason                = [[2019–20 Segunda División|2019–20]]
+| updated                   =
+| extra information         =
+}}
+
+The '''2018–19 [[Segunda División]]''' season, also known as '''LaLiga 1|2|3''' for sponsorship reasons,<ref name="sponsorship">{{cite web|url=http://www.laliga.es/en/news/laliga-and-santander-strike-title-sponsorship-deal|publisher=La Liga|date=21 July 2016|access-date=21 July 2016|title=LaLiga and Santander strike title sponsorship deal|archive-url=https://web.archive.org/web/20160725161336/http://www.laliga.es/en/news/laliga-and-santander-strike-title-sponsorship-deal|archive-date=25 July 2016|url-status=dead}}</ref> was the 88th season of the Spanish football second division since its establishment.
+
+==Summary==
+On 18 January 2019, just one day before the start of the second half of the season, the [[Liga de Fútbol Profesional|LFP]] expelled [[CF Reus Deportiu|Reus]], due to their failure to pay their players.<ref name="Reus Suspension">{{cite web|url=https://www.laliga.es/noticias/nota-informativa-cf-reus-deportiu|publisher=La Liga|date=18 January 2019|access-date=18 January 2019|title=Nota Informativa|trans-title=Information note}}</ref> On 1 June 2019, [[Extremadura UD]] player [[José Antonio Reyes]] was killed in a car crash in his native hometown [[Utrera]] ahead of the last matchday 2018–19 season.
+
+== Team changes ==
+This was the first edition without [[reserve team]]s since the [[2002–03 Segunda División|2002–03 season]].
+{|
+|valign=top width=30%|
+
+===To Segunda División===
+;Promoted from [[2017–18 Segunda División B]]
+* [[RCD Mallorca|Mallorca]]
+* [[CF Rayo Majadahonda|Rayo Majadahonda]]
+* [[Elche CF|Elche]]
+* [[Extremadura UD|Extremadura]]
+;Relegated from [[2017–18 La Liga]]
+* [[Deportivo de La Coruña|Deportivo La Coruña]]
+* [[UD Las Palmas|Las Palmas]]
+* [[Málaga CF|Málaga]]
+|valign=top width=30%|
+
+===From Segunda División===
+;Relegated to [[2018–19 Segunda División B]] 
+* [[Cultural y Deportiva Leonesa|Cultural Leonesa]]
+* [[FC Barcelona B|Barcelona B]]
+* [[Sevilla Atlético]]
+
+;Promoted to [[2018–19 La Liga]]
+* [[SD Huesca|Huesca]]
+* [[Rayo Vallecano]]
+* [[Real Valladolid|Valladolid]]
+
+;Relegated to [[2018–19 Tercera División]]
+* [[Lorca FC]]{{efn|Lorca was relegated to Tercera División due to financial troubles.}}
+|}
+{{notelist}}
+
+==Stadiums and locations==
+{{Location map+ |Spain |width=500 |float=right |caption=Location of teams in '''2018–19 Segunda División''' |places=
+{{Location map~ |Spain |lat=38.981136 |long=-1.852131 |label=<small>[[Albacete Balompié|Albacete]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=40.338847 |long=-3.840475 |label=<small>[[AD Alcorcón|Alcorcón]]</small> |position=right}}
+{{Location map~ |Spain |lat=36.840028 |long=-2.435436 |label=<small>[[UD Almería|Almería]]</small> |position=right}}
+{{Location map~ |Spain |lat=36.502778 |long=-6.273056 |label=<small>[[Cádiz CF|Cádiz]]</small> |position=left}}
+{{Location map~ |Spain |lat=37.872219 |long=-4.764550 |label=<small>[[Córdoba CF|Córdoba]]</small> |position=top}}
+{{Location map~ |Spain |lat=43.368717 |long=-8.417514 |label=<small>[[Deportivo de La Coruña|Deportivo]]</small> |position=top}}
+{{Location map~ |Spain |lat=38.267111 |long=-0.663272 |label=<small>[[Elche CF|Elche]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=38.644583 |long=-6.091256 |label=<small>[[Extremadura UD|Extremadura]]</small> |position=top}}
+{{Location map~ |Spain |lat=41.127039 |long= 1.2728472|label=<small>[[Gimnàstic de Tarragona|Gimnàstic]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=37.152925 |long=-3.595744 |label=<small>[[Granada CF|Granada]]</small> |position=left}}
+{{Location map~ |Spain |lat=43.016667 |long=-7.55000  |label=<small>[[CD Lugo|Lugo]]</small> |position=left}}
+{{Location map~ |Spain |lat=36.734217 |long=-4.426603 |label=<small>[[Málaga CF|Málaga]]</small> |position=left}}
+{{Location map~ |Spain |lat=42.796675 |long=-1.637128 |label=<small>[[CA Osasuna|Osasuna]]</small> |position=left}}
+{{Location map~ |Spain |lat=43.360783 |long=-5.870222 |label=<small>[[Real Oviedo|Oviedo]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=40.4575   |long=-3.860278  |label=<small>[[CF Rayo Majadahonda|Majadahonda]]</small> |position=left}}
+{{Location map~ |Spain |lat=39.589936 |long=2.6300778 |label=<small>[[RCD Mallorca|Mallorca]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=41.754619 |long=-2.467950 |label=<small>[[CD Numancia|Numancia]]</small> |position=top}}
+{{Location map~ |Spain |lat=41.15556  |long=1.108333  |label=<small><s>[[CF Reus Deportiu|Reus]]</s></small> |position=left}}
+{{Location map~ |Spain |lat=43.536256 |long=-5.637419 |label=<small>[[Sporting de Gijón|Sporting]]</small> |position=right}}
+{{Location map~ |Spain |lat=41.636472 |long=-0.901828 |label=<small>[[Real Zaragoza|Zaragoza]]</small>|position=bottom}}
+}}
+{{Location map+ |Spain Canary Islands |width=350 |float=right |caption=Location of teams in '''2018–19 Segunda División''' (Canary Islands) |places=
+{{Location map~ |Spain Canary Islands |lat=28.100367 |long=-15.456714 |label=<small>[[UD Las Palmas|Las Palmas]]</small> |position=right}}
+{{Location map~ |Spain Canary Islands |lat=28.463289 |long=-16.260528 |label=<small>[[CD Tenerife|Tenerife]]</small> |position=right}}
+}}
+
+{| class="wikitable sortable" style="text-align: left;"
+! Team
+! Location
+! Stadium
+! Capacity
+|-
+| [[Albacete Balompié|Albacete]] || [[Albacete]] || [[Estadio Carlos Belmonte|Carlos Belmonte]] || align="center"| {{Nts|17300}}
+|-
+| [[AD Alcorcón|Alcorcón]] || [[Alcorcón]] || [[Estadio Municipal de Santo Domingo (Alcorcón)|Santo Domingo]] || align="center"| {{Nts|5100}}<ref>{{cite web|url=https://www.adalcorcon.com/club/informacion|title=Información|language=es|publisher=AD Alcorcón|access-date=4 June 2016|archive-date=24 March 2019|archive-url=https://web.archive.org/web/20190324143736/https://www.adalcorcon.com/club/informacion|url-status=dead}}</ref>
+|-
+| [[UD Almería|Almería]] || [[Almería]] || [[Estadio de los Juegos Mediterráneos|Juegos Mediterráneos]] || align="center"| {{Nts|15000}}<ref>{{cite web|url=http://www.udalmeriasad.com/club/estadio-juegos-del-mediterraneo|title=Estadio de los Juegos del Mediterráneo|publisher=UD Almería|language=es|access-date=4 June 2016|archive-url=https://web.archive.org/web/20160530234923/http://www.udalmeriasad.com/club/estadio-juegos-del-mediterraneo|archive-date=2016-05-30|url-status=dead}}</ref>
+|-
+| [[Cádiz CF|Cádiz]] || [[Cádiz]] || [[Estadio Ramón de Carranza|Ramón de Carranza]] || align="center"| {{Nts|25033}}<ref>{{cite web|url=http://www.nuevoestadiocarranza.es/|title=El Nuevo Estadio Carranza|publisher=NuevoEstadioCarranza.es|language=es|access-date=27 June 2016}}</ref>
+|-
+| [[Córdoba CF|Córdoba]] || [[Córdoba, Andalusia|Córdoba]] || [[Estadio Nuevo Arcángel|El Arcángel]] || align="center"| {{Nts|20989}}<ref>{{cite web|language=es|access-date=24 June 2016|publisher=Córdoba CF|url=http://www.cordobacf.com/club/datos-del-club|title=Datos del club}}</ref>
+|-
+| [[Deportivo de La Coruña|Deportivo La Coruña]] || [[A Coruña]] || [[Estadio Riazor|Abanca-Riazor]] || align="center" | {{Nts|32912}}<ref>{{cite web|url=http://www.rcdeportivo.es/anosacasa/riazor/|title=Riazor|publisher=Deportivo de La Coruña|access-date=18 May 2017}}</ref>
+|-
+| [[Elche CF|Elche]] || [[Elche]] || [[Estadio Manuel Martínez Valero|Martínez Valero]] || align=center | {{Nts|33732}}<ref>{{cite web|url=http://www.elchecf.es/club/estadio-martinez-valero|publisher=Elche CF|title=Estadio Martínez Valero|access-date=30 May 2016|language=es|archive-date=22 December 2015|archive-url=https://web.archive.org/web/20151222234615/http://www.elchecf.es/club/estadio-martinez-valero|url-status=dead}}</ref>
+|-
+| [[Extremadura UD|Extremadura]] || [[Almendralejo]] || [[Estadio Francisco de la Hera|Francisco de la Hera]] || align=center| {{Nts|11580}}
+|-
+| [[Gimnàstic de Tarragona|Gimnàstic]] || [[Tarragona]] || [[Nou Estadi de Tarragona|Nou Estadi]] || align="center"| {{Nts|14591}}<ref>{{cite web|url=http://www.gimnasticdetarragona.cat/es/s-a-e/nou-estadi/|title=Nou Estadi|publisher=Gimnàstic Tarragona|language=ca, es|access-date=11 June 2016|archive-url=https://web.archive.org/web/20160601235730/http://www.gimnasticdetarragona.cat/es/s-a-e/nou-estadi/|archive-date=1 June 2016|url-status=dead|df=dmy-all}}</ref>
+|-
+| [[Granada CF|Granada]] || [[Granada]] || [[Estadio Nuevo Los Cármenes|Nuevo Los Cármenes]] || align="center" | {{Nts|19336}}<ref>{{cite web|url=https://granadacf.ideal.es/carmenes-lucira-esquinas-20190610231633-nt.html|title=Los Cármenes no lucirá esquinas provisionales esta campaña|publisher=ideal.es|language=es|date=10 June 2019}}</ref>
+|-
+| [[UD Las Palmas|Las Palmas]] || [[Las Palmas]] || [[Estadio Gran Canaria|Gran Canaria]] || align="center" | {{Nts|32400}}<ref>{{cite web |title=Estadio de Gran Canaria |url=http://www.udlaspalmas.es/en/club/gran-canaria-stadium |publisher=UD Las Palmas |access-date=23 August 2017 |archive-date=10 September 2017 |archive-url=https://web.archive.org/web/20170910043932/http://www.udlaspalmas.es/en/club/gran-canaria-stadium |url-status=dead }}</ref>
+|-
+| [[CD Lugo|Lugo]] || [[Lugo]] || [[Estadio Anxo Carro|Anxo Carro]] || align="center" | {{Nts|7840}}<ref>{{cite web|url=http://www.cdlugo.com/datos-del-club |publisher=CD Lugo |access-date=26 May 2016 |language=gl |title=Datos del club |url-status=dead |archive-url=https://web.archive.org/web/20160330233020/http://www.cdlugo.com/datos-del-club |archive-date=30 March 2016 }}</ref>
+|-
+| [[Málaga CF|Málaga]] || [[Málaga]] || [[La Rosaleda Stadium|La Rosaleda]] || align="center" | {{Nts|30044}}<ref>{{cite web|title=ESTADIO LA ROSALEDA|url=http://www.malagacf.com/club/la-rosaleda|publisher=Málaga CF|access-date=25 April 2016}}</ref>
+|-
+| [[RCD Mallorca|Mallorca]] || [[Palma, Majorca|Palma]] || [[Estadi de Son Moix|Son Moix]] || align=center| {{Nts|23142}}<ref>{{cite web|url=http://www.rcdmallorca.es/club/instalaciones/estadio|title=Estadio|publisher=RCD Mallorca|language=es|access-date=4 June 2016|archive-url=https://web.archive.org/web/20170123080232/http://www.rcdmallorca.es/club/instalaciones/estadio|archive-date=2017-01-23|url-status=dead}}</ref>
+|-
+| [[CD Numancia|Numancia]] || [[Soria]] || [[Nuevo Estadio Los Pajaritos|Los Pajaritos]] || style="text-align:center;"| {{Nts|8727}}<ref>{{cite web |title=INSTALACIONES|url=http://www.cdnumancia.com/club/instalaciones|publisher=CD Numancia|access-date=30 June 2017}}</ref>
+|-
+| [[CA Osasuna|Osasuna]] || [[Pamplona]] || [[El Sadar Stadium|El Sadar]] || align="center" | {{Nts|18761}}<ref>{{cite web|url=http://www.osasuna.es/el-club.html|title=El Club. Datos Generales.|publisher=CA Osasuna|language=es|access-date=23 June 2016|archive-url=https://web.archive.org/web/20160702233938/http://www.osasuna.es/el-club.html|archive-date=2 July 2016|url-status=dead}}</ref>
+|-
+| [[Real Oviedo|Oviedo]] || [[Oviedo]] || [[Estadio Carlos Tartiere|Carlos Tartiere]] || align="center"| {{Nts|30500}}<ref>{{cite web|url=http://www.realoviedo.es/en/club/stadiums|title=Stadiums|publisher=Real Oviedo|access-date=30 May 2016|archive-date=3 May 2016|archive-url=https://web.archive.org/web/20160503115440/http://www.realoviedo.es/en/club/stadiums|url-status=dead}}</ref>
+|-
+| [[CF Rayo Majadahonda|Rayo Majadahonda]] || [[Majadahonda]] || [[Estadio Cerro del Espino|Cerro del Espino]]{{efn|Rayo Majadahonda played in Wanda Metropolitano, in [[Madrid]], during the first stage of the works of improvement of their stadium.<ref>{{cite web|url=https://www.marca.com/futbol/segunda-division/majadahonda/2018/06/29/5b364572268e3e4c768b456f.html|publisher=[[Marca (newspaper)|Marca]]|language=es|date=29 June 2018|access-date=1 July 2018|title=El Wanda, la última solución para el Rayo Majadahonda|trans-title=Wanda, the last solution for Rayo Majadahonda}}</ref>}} || align=center|{{Nts|3376}}
+|-
+| <s>[[CF Reus Deportiu|Reus]]</s> || <s>[[Reus]]</s> || <s>[[Estadi Municipal de Reus|Municipal]]</s> || align="center"| <s>{{Nts|4300}}</s><ref>{{cite web |url=http://www.cfreusdeportiu.com/club/installacions |title=Instal·lacions |language=ca |publisher=Reus Deportiu |access-date=30 June 2017 |archive-url=https://web.archive.org/web/20171012122242/http://www.cfreusdeportiu.com/club/installacions |archive-date=12 October 2017 |url-status=dead }}</ref>
+|-
+| [[Sporting de Gijón|Sporting Gijón]] || [[Gijón]] || [[El Molinón]] || align="center" | {{Nts|29029}}<ref>[https://www.ivoox.com/gijon-ser-deportivos-09-03-2015-audios-mp3_rf_4187952_1.html Podcast Gijón Ser Deportivos]; 9 March 2015</ref>
+|-
+| [[CD Tenerife|Tenerife]] || [[Santa Cruz de Tenerife]] || [[Estadio Heliodoro Rodríguez López|Heliodoro Rodríguez López]] || align="center"| {{Nts|22824}}<ref>{{cite web|url=http://www.clubdeportivotenerife.es/el-club/instalaciones/instalaciones-estadio-heliodoro-rodriguez-lopez|publisher=CD Tenerife|title=Instalaciones|language=es|access-date=26 May 2016|archive-date=20 June 2016|archive-url=https://web.archive.org/web/20160620143903/http://www.clubdeportivotenerife.es/el-club/instalaciones/instalaciones-estadio-heliodoro-rodriguez-lopez|url-status=dead}}</ref>
+|-
+| [[Real Zaragoza|Zaragoza]] || [[Zaragoza]] || [[La Romareda]] || align="center"| {{Nts|34596}}<ref>{{cite web|url=http://www.realzaragoza.com/club/laromareda|title=Estadio La Romareda|publisher=Real Zaragoza|language=es|access-date=4 May 2016|archive-date=10 May 2016|archive-url=https://web.archive.org/web/20160510063353/http://www.realzaragoza.com/club/laromareda|url-status=dead}}</ref>
+|-
+|}
+{{notelist}}
+
+===Personnel and sponsorship===
+{| class="wikitable sortable" style="text-align: left;"
+! Team
+! Manager
+! Captain<ref>{{cite web|url=https://as.com/futbol/2018/10/05/segunda/1538732578_151540.html|title=Ricca, capitán más joven en Primera y Segunda División|date=5 October 2018|language=es|publisher=Marca|access-date=10 October 2018}}</ref>
+! Kit manufacturer
+! Shirt main sponsor
+|-
+|{{nowrap|Albacete}}
+|{{nowrap|{{flagicon|Spain}} [[Luis Miguel Ramis]]}}
+|{{nowrap|{{flagicon|Spain}} [[Álvaro Arroyo]]}}
+|{{nowrap|[[Hummel International|Hummel]]}}
+|{{nowrap|Seguros Solíss}}
+|-
+|{{nowrap|Alcorcón}}
+|{{nowrap|{{flagicon|Spain}} [[Cristóbal Parralo]]}}
+|{{nowrap|{{flagicon|Spain}} [[Daniel Toribio]]}}
+|{{nowrap|[[Kelme (company)|Kelme]]}}
+|{{nowrap|ADA Academy}}
+|-
+|{{nowrap|Almería}}
+|{{nowrap|{{flagicon|Spain}} [[Francisco Javier Fernández Díaz|Fran Fernández]]}}
+|{{nowrap|{{flagicon|Spain}} [[Ángel Trujillo]]}}
+|{{nowrap|[[Nike, Inc.|Nike]]}}
+|{{nowrap|Urcisol}}
+|-
+|{{nowrap|Cádiz}}
+|{{nowrap|{{flagicon|Spain}} [[Álvaro Cervera]]}}
+|{{nowrap|{{flagicon|Spain}} [[Servando Sánchez|Servando]]}}
+|{{nowrap|[[Adidas]]}}
+|{{nowrap|Torrot}}
+|-
+|{{nowrap|Córdoba}}
+|{{nowrap|{{Flagicon|Spain}} [[Rafael Navarro Rivas|Rafa Navarro]]}}
+|{{nowrap|{{flagicon|Spain}} [[Alejandro Alfaro]]}}
+|{{nowrap|[[Kappa (company)|Kappa]]}}
+|{{nowrap|Electrocosto.com}}
+|-
+|{{nowrap|Deportivo La Coruña}}
+|{{nowrap| {{Flagicon|Spain}} [[José Luis Martí]]}}
+|{{nowrap|{{flagicon|Spain}} [[Álex Bergantiños]]}}
+|{{nowrap|[[Macron (sportswear)|Macron]]}}
+|{{nowrap|[[Estrella Galicia]]}}
+|-
+|{{nowrap|Elche}}
+|{{nowrap|{{flagicon|Spain}} [[Pacheta]]}}
+|{{nowrap|{{flagicon|Spain}} [[Nino (footballer, born 1980)|Nino]]}}
+|{{nowrap|Kelme}}
+|{{nowrap|TM Inmobiliaria}}
+|-
+|{{nowrap|Extremadura}}
+|{{nowrap|{{flagicon|Spain}} [[Manuel Alfredo Mosquera Bastida|Manuel Mosquera]]}}
+|{{nowrap|{{flagicon|Spain}} [[Luis Alfonso Ledesma Galán|Willy Ledesma]]}}
+|{{nowrap|Kappa}}
+|{{nowrap|Destilerías Espronceda}}
+|-
+|{{nowrap|Gimnàstic}}
+|{{nowrap|{{flagicon|Spain}} [[Enrique Martín Monreal|Enrique Martín]]}}
+|{{nowrap|{{flagicon|Spain}} [[Javi Márquez]]}}
+|{{nowrap|Hummel}}
+|{{nowrap|Sorigué}}
+|-
+|{{nowrap|Granada}}
+|{{nowrap|{{flagicon|Spain}} [[Diego Martínez Penas|Diego Martínez]]}}
+|{{nowrap|{{flagicon|Spain}} [[Alberto Martín (footballer)|Alberto Martín]]}}
+|{{nowrap|[[Erreà]]}}
+|{{nowrap|}}
+|-
+|{{nowrap|Las Palmas}}
+|{{nowrap|{{flagicon|Spain}} [[Pepe Mel]]}}
+|{{nowrap|{{flagicon|Spain}} [[David García (footballer, born 1982)|David García]]}}
+|{{nowrap|[[Acerbis]]}}
+|{{nowrap|[[Gran Canaria]]}}
+|-
+|{{nowrap|Lugo}}
+|{{nowrap|{{flagicon|Spain}} [[José Eloy Jiménez Moreno|Eloy Jiménez]]}}
+|{{nowrap|{{flagicon|Spain}} [[Carlos Pita (footballer)|Carlos Pita]]}}
+|{{nowrap|Hummel}}
+|{{nowrap|Estrella Galicia}}
+|-
+|{{nowrap|Málaga}}
+|{{nowrap|{{flagicon|Spain}} [[Víctor Sánchez del Amo|Víctor Sánchez]]}}
+|{{nowrap|{{flagicon|Uruguay}} [[Federico Ricca]]}}
+|{{nowrap|Nike}}
+|{{nowrap|Tesesa}}
+|-
+|{{nowrap|Mallorca}}
+|{{nowrap|{{flagicon|Spain}} [[Vicente Moreno]]}}
+|{{nowrap|{{flagicon|Spain}} [[Xisco Campos]]}}
+|{{nowrap|[[Umbro]]}}
+|{{nowrap|Betpoint}}
+|-
+|{{nowrap|Numancia}}
+|{{nowrap|{{flagicon|Spain}} [[Aritz López Garai]]}}
+|{{nowrap|{{flagicon|Spain}} [[Adrián Ripa]]}}
+|{{nowrap|Erreà}}
+|{{nowrap|hiStORIA}}
+|-
+|{{nowrap|Osasuna}}
+|{{nowrap|{{flagicon|Spain}} [[Jagoba Arrasate]]}}
+|{{nowrap|{{flagicon|Spain}} [[Oier Sanjurjo]]}}
+|{{nowrap|Hummel}}
+|{{nowrap|Kirolbet}}
+|-
+|{{nowrap|Oviedo}}
+|{{nowrap|{{flagicon|Argentina}} [[Sergio Egea]]}}
+|{{nowrap|{{flagicon|Spain}} [[Saúl Berjón]]}}
+|{{nowrap|Adidas}}
+|{{nowrap|}}
+|-
+|{{nowrap|Rayo Majadahonda}}
+|{{nowrap|{{flagicon|Spain}} [[Antonio Iriondo]]}}
+|{{nowrap|{{flagicon|Spain}} [[Basilio Sancho]]}}
+|{{nowrap|Hummel}}
+|{{nowrap|Emirates Khalifa Capital}}
+|-
+|{{nowrap|Reus}}
+|colspan=2 align=center|N/A<ref name="Reus Suspension"/>
+|{{nowrap|Kelme}}
+|
+|-
+|{{nowrap|Sporting Gijón}}
+|{{nowrap|{{Flagicon|ESP}} [[José Alberto López Menéndez|José Alberto]]}}
+|{{nowrap|{{Flagicon|ESP}} [[Roberto Canella]]}}
+|{{nowrap|Nike}}
+|{{nowrap|Pastón.es}}, {{nowrap|Integra Energía}}, {{nowrap|[[Telecable]]}}, {{nowrap|[[Nissan]]}}
+|-
+|{{nowrap|Tenerife}}
+|{{nowrap|{{flagicon|ESP}} [[Luis César Sampedro]]}}
+|{{nowrap|{{flagicon|Spain}} [[Suso Santana|Suso]]}}
+|{{nowrap|Hummel}}
+|{{nowrap|}}
+|-
+|Zaragoza
+|{{nowrap|{{flagicon|Spain}} [[Víctor Fernández]]}}
+|{{nowrap|{{flagicon|Spain}} [[Alberto Zapater]]}}
+|{{nowrap|Adidas}}
+|{{nowrap|Caravan Fragancias}}
+|}
+
+===Managerial changes===
+{| class="wikitable sortable"
+|-
+! Team
+! Outgoing manager
+! Manner of departure
+! Date of vacancy
+! Position in table
+! Replaced by
+! Date of appointment
+|-
+|[[Deportivo de La Coruña|Deportivo La Coruña]]
+|{{flagicon|NED}} [[Clarence Seedorf]]
+|rowspan=2 align=center|Resigned
+|22 May 2018<ref>{{cite news|url=http://www.goal.com/en/news/clarence-seedorf-leaves-relegated-deportivo-la-coruna/6lsbne1n3ksm1hd2l6frdn2l5|title=Seedorf to leave relegated Deportivo|publisher=www.goal.com|date=22 May 2018|access-date=22 May 2018|archive-date=23 May 2018|archive-url=https://web.archive.org/web/20180523172932/http://www.goal.com/en/news/clarence-seedorf-leaves-relegated-deportivo-la-coruna/6lsbne1n3ksm1hd2l6frdn2l5|url-status=dead}}</ref>
+|align=center rowspan=13|Pre-season
+|{{Flagicon|ESP}} [[Natxo González]]
+|15 June 2018<ref>{{cite web|url=https://www.marca.com/futbol/deportivo/2018/06/15/5b23a0e5468aeb43338b4672.html|title=Natxo González nuevo entrenador del Dépor|trans-title=Natxo González new coach of Dépor|publisher=[[Marca (newspaper)|Marca]]|language=es|date=15 June 2018}}</ref>
+|-
+|[[AD Alcorcón|Alcorcón]]
+|{{flagicon|ESP}} [[Julio Velázquez]]
+|4 June 2018<ref>{{cite web|url=https://www.adalcorcon.com/noticia/gracias-julio|title=Gracias Julio|trans-title=Thanks Julio|publisher=AD Alcorcón|language=es|date=4 June 2018|access-date=4 June 2018|archive-date=12 June 2018|archive-url=https://web.archive.org/web/20180612142350/https://www.adalcorcon.com/noticia/gracias-julio|url-status=dead}}</ref>
+|{{flagicon|ESP}} [[Cristóbal Parralo]]
+|19 June 2018<ref>{{cite web|url=http://www.adalcorcon.com/cristobal-parralo-nuevo-entrenador-de-la-a-d-alcorcon|title=Cristóbal Parralo, nuevo entrenador de la A.D. Alcorcón|trans-title=Cristóbal Parralo, new manager of A.D. Alcorcón|publisher=AD Alcorcón|language=es|date=19 June 2018|access-date=19 June 2018}}{{Dead link|date=April 2019 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+|-
+|[[CD Lugo|Lugo]]
+|{{flagicon|ESP}} [[Francisco (footballer, born 1978)|Francisco]]
+|align=center|Mutual consent
+|5 June 2018<ref>{{cite web|url=http://www.cdlugo.com/noticia/francisco-rodriguez-deja-de-ser-entrenador-del-cd-lugo|title=Francisco Rodríguez deja de ser entrenador del CD Lugo|trans-title=Francisco Rodríguez stops being coach of CD Lugo|publisher=CD Lugo|language=es|date=7 June 2018|access-date=12 June 2018|archive-date=12 June 2018|archive-url=https://web.archive.org/web/20180612162611/http://www.cdlugo.com/noticia/francisco-rodriguez-deja-de-ser-entrenador-del-cd-lugo|url-status=dead}}</ref>
+|{{flagicon|ESP}} [[Francisco Javier López Castro|Javi López]]
+|17 June 2018<ref>{{cite web|url=https://www.lavanguardia.com/deportes/20180617/45198299284/el-lugo-ficha-a-javi-lopez-para-el-banquillo-hasta-2020.html|publisher=La Vanguardia|language=es|title=El Lugo ficha a Javi López para el banquillo hasta 2020|date=17 June 2018|access-date=17 June 2018}}</ref>
+|-
+|[[CA Osasuna|Osasuna]]
+|{{flagicon|ESP}} [[Diego Martínez Penas|Diego Martínez]]
+|align=center|Sacked
+|7 June 2018<ref>{{cite web|url=https://www.osasuna.es/noticia/_/11841/06-06-2018-diego-martinez-no-continuara-en-osasuna-la-proxima-temporada.html|title=Diego Martínez no continuará en Osasuna la próxima temporada|trans-title=Diego Martínez will not continue at Osasuna the next season|publisher=CA Osasuna|language=es|date=7 June 2018|access-date=8 June 2018|archive-url=https://web.archive.org/web/20180612144003/https://www.osasuna.es/noticia/_/11841/06-06-2018-diego-martinez-no-continuara-en-osasuna-la-proxima-temporada.html|archive-date=12 June 2018|url-status=dead}}</ref>
+|{{flagicon|ESP}} [[Jagoba Arrasate]]
+|20 June 2018<ref>{{cite web|url=https://www.osasuna.es/noticia/_/11871/20-06-2018-jagoba-arrasate-nuevo-entrenador-de-osasuna.html|title=Jagoba Arrasate, nuevo entrenador de Osasuna|trans-title=Jagoba Arrasate, new manager of Osasuna|publisher=CA Osasuna|language=es|date=20 June 2018|access-date=20 June 2018|archive-url=https://web.archive.org/web/20180621015743/https://www.osasuna.es/noticia/_/11871/20-06-2018-jagoba-arrasate-nuevo-entrenador-de-osasuna.html|archive-date=21 June 2018|url-status=dead}}</ref>
+|-
+|[[Córdoba CF|Córdoba]]
+|{{flagicon|ESP}} [[José Ramón Sandoval]]
+|align=center|End of contract
+|12 June 2018<ref>{{cite web|url=https://www.unionrayo.es/el-cordoba-anuncia-la-no-continuidad-de-jose-ramon-sandoval/|title=El Córdoba anuncia la no continuidad de José Ramón Sandoval|trans-title=The Cordoba announces the non-continuity of José Ramón Sandoval|publisher=Union Rayo|language=es|date=12 June 2018|access-date=19 June 2018}}</ref>
+|{{Flagicon|ESP}} [[Francisco (footballer, born 1978)|Francisco]]
+|28 June 2018<ref>{{cite web|url=http://www.cordobacf.com/noticia/comunicado-oficial-francisco-nuevo-entrenador-del-cordoba-cf|title=COMUNICADO OFICIAL: Francisco, nuevo entrenador del Córdoba CF|trans-title=OFFICIAL ANNOUNCEMENT: Francisco, new manager of Córdoba CF|publisher=Córdoba CF|language=es|date=28 June 2018|access-date=28 June 2018|archive-date=28 June 2018|archive-url=https://web.archive.org/web/20180628153926/http://www.cordobacf.com/noticia/comunicado-oficial-francisco-nuevo-entrenador-del-cordoba-cf|url-status=dead}}</ref>
+|-
+|[[Real Zaragoza|Zaragoza]]
+|{{flagicon|ESP}} [[Natxo González]]
+|rowspan=2 align=center|Resigned
+|12 June 2018<ref>{{cite web|url=https://www.mundodeportivo.com/futbol/zaragoza/20180611/4515816288/natxo-gonzalez-deportivo-zaragoza-marcha-segunda-division-liga-123.html|title=Natxo González anuncia su marcha del Zaragoza|trans-title=Natxo González announces his departure from Zaragoza|publisher=Mundo Deportivo|language=es|date=11 June 2018}}</ref>
+|{{flagicon|ESP}} [[Imanol Idiakez]]
+|18 June 2018<ref>{{cite web|url=https://www.realzaragoza.com/noticias/imanol-idiakez-nuevo-entrenador-del-real-zaragoza|title=Imanol Idiakez, nuevo entrenador del Real Zaragoza|trans-title=Imanol Idiakez, new Real Zaragoza manager|publisher=Real Zaragoza|language=es|date=18 June 2018|access-date=18 June 2018}}</ref>
+|-
+|[[CD Numancia|Numancia]]
+|{{flagicon|ESP}} [[Jagoba Arrasate]]
+|18 June 2018<ref>{{cite web|url=http://www.cdnumancia.com/noticia/arrasate-se-despide-como-tecnico-del-c-d-numancia|title=Arrasate se despide como técnico del C. D. Numancia|trans-title=Arrasate bids farewell as C.D. Numancia manager|publisher=CD Numancia|language=es|date=18 June 2018|access-date=18 June 2018}}</ref>
+|{{flagicon|ESP}} [[Aritz López Garai]]
+|24 June 2018<ref>{{cite web|url=http://www.cdnumancia.com/noticia/lopez-garai-nuevo-entrenador-del-c-d-numancia|title=López Garai, nuevo entrenador del C. D. Numancia|trans-title=López Garai, C. D. Numancia's new coach|publisher=CD Numancia|language=es|date=24 June 2018}}</ref>
+|-
+|[[CF Reus Deportiu|Reus]]
+|{{flagicon|ESP}} [[Aritz López Garai]]
+|align=center|Mutual consent
+|23 June 2018<ref name="cfreusdeportiu_20180623141703">{{cite web|url=http://www.cfreusdeportiu.com/noticia/20180623141703|title=Xavi Bartolo, nou entrenador del CF Reus|trans-title=Xavi Bartolo new CF Reus coach|publisher=CF Reus|language=ca|date=23 June 2018|access-date=23 June 2018|archive-url=https://web.archive.org/web/20180624063946/http://www.cfreusdeportiu.com/noticia/20180623141703|archive-date=24 June 2018|url-status=dead}}</ref>
+|{{flagicon|ESP}} [[Xavi Bartolo]]
+|23 June 2018<ref name="cfreusdeportiu_20180623141703"/>
+|-
+|[[Albacete Balompié|Albacete]]
+|{{flagicon|ESP}} [[Enrique Martín Monreal|Enrique Martín]]
+|rowspan=4 align=center|End of contract
+|4 June 2018<ref>{{cite web|url=http://www.albacetebalompie.es/gracias-enrique-martin/|title=Gracias, Enrique Martín|trans-title=Thanks, Enrique Martín|publisher=Albacete Balompié|language=es|date=4 June 2018|access-date=4 June 2018|archive-url=https://web.archive.org/web/20180802193336/http://www.albacetebalompie.es/gracias-enrique-martin/|archive-date=2 August 2018|url-status=dead|df=dmy-all}}</ref>
+|{{flagicon|ESP}} [[Luis Miguel Ramis]]
+|24 June 2018<ref>{{cite web|url=https://as.com/futbol/2018/06/24/segunda/1529835977_188289.html|title=Ramis, nuevo técnico del Alba|trans-title=Ramis, new Alba manager|publisher=AS|language=ca|date=24 June 2018}}</ref>
+|-
+|[[Málaga CF|Málaga]]
+|{{flagicon|ESP}} [[José Manuel González López|José González]]
+|20 June 2018
+|{{flagicon|ESP}} [[Juan Ramón López Muñiz|Juan Muñiz]]
+|20 June 2018<ref>{{cite web|url=https://www.malagacf.com/noticia/muniz-guiara-el-camino-del-equipo|title=Muñiz guiará el camino del equipo|trans-title=Muñiz will lead the team's path|publisher=Málaga CF|language=es|date=20 June 2018|access-date=20 June 2018}}</ref>
+|-
+|[[UD Las Palmas|Las Palmas]]
+|{{flagicon|ESP}} [[Paco Jémez]]
+|25 May 2018
+|{{flagicon|ESP}} [[Manuel Jiménez Jiménez|Manolo Jiménez]]
+|26 May 2018<ref>{{cite web|url=https://www.laliga.es/noticias/manolo-jimenez-nuevo-entrenador-de-la-ud-las-palmas|publisher=La Liga|language=es|date=26 May 2018|access-date=27 May 2018|title=Manolo Jiménez, nuevo entrenador de la UD Las Palmas|trans-title=Manolo Jiménez, new coach of UD Las Palmas}}</ref>
+|-
+|[[Granada CF|Granada]]
+|{{flagicon|ESP}} [[Miguel Ángel Portugal]]
+|4 June 2018<ref>{{cite web|url=https://www.mundodeportivo.com/futbol/granada/20180604/444077957719/miguel-angel-portugal-granada-tecnico-segunda-division-liga-123.html|title=Portugal no seguirá como técnico del Granada|trans-title=Portugal will not continue as Granada manager|publisher=Mundo Deportivo|language=es|date=4 June 2018}}</ref>
+|{{flagicon|ESP}} [[Diego Martínez Penas|Diego Martínez]]
+|14 June 2018<ref>{{cite web|url=https://as.com/futbol/2018/06/14/segunda/1529000422_216683.html|title=Diego Martínez entrenará al Granada la próxima temporada|trans-title=Diego Martínez will manage Granada next season|publisher=AS.com|language=es|date=14 June 2018}}</ref>
+|-
+|[[Córdoba CF|Córdoba]]
+|{{flagicon|ESP}} [[Francisco (footballer, born 1978)|Francisco]]
+|align=center|Resigned
+|2 August 2018<ref>{{cite web|url=http://www.cordobacf.com/noticia/comunicado-oficial-45|title=COMUNICADO OFICIAL|trans-title=OFFICIAL ANNOUNCEMENT|publisher=Córdoba CF|language=es|date=2 August 2018|access-date=2 August 2018|archive-date=24 May 2022|archive-url=https://web.archive.org/web/20220524154503/http://www.cordobacf.com/noticia/comunicado-oficial-45|url-status=dead}}</ref>
+|{{flagicon|ESP}} [[José Ramón Sandoval]]
+|3 August 2018<ref>{{cite web|url=http://www.cordobacf.com/noticia/comunicado-oficial-46|title=COMUNICADO OFICIAL|trans-title=OFFICIAL ANNOUNCEMENT|publisher=Córdoba CF|language=es|date=3 August 2018|access-date=3 August 2018|archive-date=7 August 2018|archive-url=https://web.archive.org/web/20180807142058/http://www.cordobacf.com/noticia/comunicado-oficial-46|url-status=dead}}</ref>
+|-
+|[[CD Tenerife|Tenerife]]
+|{{flagicon|ESP}} [[Joseba Etxeberria]]
+|rowspan=9 align=center|Sacked
+|17 September 2018<ref>{{Cite web|title=El Tenerife destituye a Joseba Etxeberria|trans-title=Tenerife sacks Joseba Etxeberria|url=https://www.sport.es/es/noticias/futbol/tenerife-destituye-joseba-etxeberria-7038370|publisher=Sport.es|date=17 September 2018|access-date=17 September 2018|language=es}}</ref>
+|align=center|19th
+|{{flagicon|ESP}} [[José Luis Oltra]]
+|17 September 2018<ref>{{Cite web|title=José Luis Oltra regresa al CD Tenerife|trans-title=José Luis Oltra returns to CD Tenerife|url=https://www.clubdeportivotenerife.es/noticia/jose-luis-oltra-regresa-al-cd-tenerife|publisher=CD Tenerife|date=17 September 2018|access-date=17 September 2018|language=es}}</ref>
+|-
+| [[Real Zaragoza|Zaragoza]]
+|{{flagicon|ESP}} [[Imanol Idiakez]]
+|21 October 2018<ref>{{Cite web|title=El Real Zaragoza prescinde de los servicios del técnico Imanol Idiakez|trans-title=Real Zaragoza dispenses with the services of coach Imanol Idiakez|url=http://www.realzaragoza.com/noticias/el-real-zaragoza-prescinde-de-los-servicios-del-t-cnico-imanol-idiakez|publisher=realzaragoza.com|date=21 October 2018|access-date=22 October 2018|language=es|archive-date=22 October 2018|archive-url=https://web.archive.org/web/20181022232626/http://www.realzaragoza.com/noticias/el-real-zaragoza-prescinde-de-los-servicios-del-t-cnico-imanol-idiakez|url-status=dead}}</ref>
+|align=center|16th
+|{{flagicon|ESP}} [[Lucas Alcaraz]]
+|22 October 2018<ref>{{Cite web|title=El Real Zaragoza apuesta por el magisterio de Lucas Alcaraz|trans-title=Real Zaragoza bets on Lucas Alcaraz's teaching|url=http://www.realzaragoza.com/noticias/el-real-zaragoza-prescinde-de-los-servicios-del-t-cnico-imanol-idiakez|publisher=realzaragoza.com|date=22 October 2018|access-date=22 October 2018|language=es|archive-date=22 October 2018|archive-url=https://web.archive.org/web/20181022232626/http://www.realzaragoza.com/noticias/el-real-zaragoza-prescinde-de-los-servicios-del-t-cnico-imanol-idiakez|url-status=dead}}</ref>
+|-
+| [[Gimnàstic de Tarragona|Gimnàstic]]
+|{{flagicon|ESP}} [[José Antonio Gordillo]]
+|22 October 2018<ref>{{Cite web|title=Gordillo finalitza la seva etapa a la banqueta grana|trans-title=Gordillo finalizes his stage in the grand banquet|url=http://www.gimnasticdetarragona.cat/gordillo-finalitza-la-seva-etapa-a-la-banqueta-grana/|archive-url=https://web.archive.org/web/20221016113310/http://www.gimnasticdetarragona.cat/gordillo-finalitza-la-seva-etapa-a-la-banqueta-grana/|url-status=dead|archive-date=October 16, 2022|publisher=gimnasticdetarragona.cat|date=22 October 2018|access-date=23 October 2018|language=es}}</ref>
+|align=center|22nd
+|{{Flagicon|ESP}} [[Enrique Martín Monreal|Enrique Martín]]
+|23 October 2018<ref>{{Cite web|title=Enrique Martín, nou entrenador del Nàstic|trans-title=Enrique Martín, new coach of Nàstic|url=http://www.gimnasticdetarragona.cat/enrique-martin-nou-entrenador-del-nastic/|archive-url=https://web.archive.org/web/20221016043513/http://www.gimnasticdetarragona.cat/enrique-martin-nou-entrenador-del-nastic/|url-status=dead|archive-date=October 16, 2022|publisher=gimnasticdetarragona.cat|date=23 October 2018|access-date=23 October 2018|language=es}}</ref>
+|-
+| [[CD Lugo|Lugo]]
+| {{flagicon|ESP}} [[Francisco Javier López Castro|Javi López]]
+|27 October 2018
+|align=center|15th
+|{{flagicon|ESP}} [[Alberto Monteagudo]]
+|28 October 2018
+|-
+| [[Extremadura UD|Extremadura]]
+| {{flagicon|ESP}} [[Juan Sabas]]
+|10 November 2018
+|align=center|21st
+|{{flagicon|Spain}} [[Rodri (footballer, born 1971)|Rodri]]
+|13 November 2018<ref>{{cite web|url=https://www.extremaduraud.com/rodri-nuevo-entrenador-del-extremadura/|title='Rodri', nuevo entrenador del Extremadura|trans-title='Rodri', new manager of Extremadura|publisher=Extremadura UD|language=es|date=13 November 2018|access-date=14 November 2018}}</ref>
+|-
+| [[UD Las Palmas|Las Palmas]]
+| {{flagicon|ESP}} [[Manuel Jiménez Jiménez|Manolo Jiménez]]
+|16 November 2018
+|align=center|5th
+|{{flagicon|Spain}} [[Paco Herrera]]
+|16 November 2018
+|-
+| [[Sporting de Gijón|Sporting Gijón]]
+| {{flagicon|ESP}} [[Rubén Baraja]]
+|18 November 2018<ref>{{cite web|url=https://www.laliga.es/noticias/ruben-baraja-deja-de-ser-entrenador-del-r-sporting|publisher=La Liga|date=18 November 2018|access-date=18 November 2018|language=es-ES|title=Rubén Baraja deja de ser entrenador del R. Sporting}}</ref>
+|align=center|14th
+|{{flagicon|Spain}} [[José Alberto López Menéndez|José Alberto]]
+|18 November 2018<ref>{{cite web|url=https://www.laliga.es/noticias/jose-alberto-lopez-nuevo-tecnico-del-r-sporting|publisher=La Liga|date=18 November 2018|access-date=18 November 2018|language=es-ES|title=José Alberto López, nuevo técnico del R. Sporting}}</ref>
+|-
+|[[Córdoba CF|Córdoba]]
+|{{flagicon|ESP}} [[José Ramón Sandoval]]
+|18 November 2018
+|align=center|21st
+|{{Flagicon|ESP}} [[Curro Torres]]
+|19 November 2018
+|-
+| Zaragoza
+|{{flagicon|ESP}} [[Lucas Alcaraz]]
+|17 December 2018
+|align=center|20th
+|{{flagicon|ESP}} [[Víctor Fernández]]
+|17 December 2018
+|-
+| Reus
+|{{flagicon|ESP}} [[Xavi Bartolo]]
+|align=center|Resigned
+|5 February 2019<ref>{{cite news|url=https://www.mundodeportivo.com/futbol/liga-segunda-division/20190201/46144909714/reus-jugadores-equipo.html|title=Xavi Bartolo se harta: "Hasta aquí hemos llegado"|newspaper=Sport|language=es|access-date=5 February 2019}}</ref>
+|align=center|22nd
+|colspan=2 align=center|N/A<ref name="Reus Suspension"/>
+|-
+| Extremadura
+| {{flagicon|ESP}} [[Rodri (footballer, born 1971)|Rodri]]
+|rowspan=8 align=center|Sacked
+|16 February 2019<ref>{{cite web|url=https://www.laliga.es/noticias/rodri-deja-de-ser-entrenador-del-extremadura|title=Rodri deja de ser entrenador del Extremadura|trans-title=Rodri ceases to be manager of Extremadura|publisher=Laliga.es|language=es|date=16 February 2019|access-date=16 February 2018}}</ref>
+|align=center|19th
+| {{flagicon|ESP}} [[Manuel Alfredo Mosquera Bastida|Manuel Mosquera]]
+|27 February 2019<ref>{{cite web|url=https://www.extremaduraud.com/manuel-nuevo-entrenador/|title=Manuel, nuevo entrenador|trans-title=Manuel, new manager|publisher=Extremadura UD|language=es|date=27 February 2019|access-date=27 February 2019|archive-date=10 September 2020|archive-url=https://web.archive.org/web/20200910223805/https://www.extremaduraud.com/manuel-nuevo-entrenador/|url-status=dead}}</ref>
+|-
+|Córdoba
+|{{flagicon|ESP}} [[Curro Torres]]
+|25 February 2019<ref name="laliga_2019-02-25">{{cite web|url=https://www.laliga.es/noticias/rafa-navarro-nuevo-entrenador-del-cordoba|title=Curro Torres, destituido como entrenador del Córdoba|trans-title=Curro Torres, sacked as Córdoba manager|publisher=Laliga.es|language=es|date=25 February 2019|access-date=25 February 2019}}</ref>
+|align=center|21st
+|{{Flagicon|ESP}} [[Rafael Navarro Rivas|Rafa Navarro]]
+|25 February 2019<ref name="laliga_2019-02-25"/>
+|-
+|[[UD Las Palmas|Las Palmas]]
+|{{flagicon|ESP}} [[Paco Herrera]]
+|4 March 2019<ref>{{cite web|url=https://www.udlaspalmas.es/noticias/noticia/la-ud-las-palmas-destituye-a-paco-herrera|title=La UD Las Palmas destituye a Paco Herrera|trans-title=UD Las Palmas dismisses Paco Herrera|publisher=udlaspalmas.es|language=es|date=4 March 2019|access-date=4 March 2019}}</ref>
+|align=center|11th
+|{{Flagicon|ESP}} [[Pepe Mel]]
+|4 March 2019<ref>{{cite web|url=https://www.udlaspalmas.es/noticias/noticia/pepe-mel-nuevo-entrenador-de-la-ud-las-palmas|title=Pepe Mel, nuevo entrenador de la UD Las Palmas|trans-title=Pepe Mel, new coach at UD Las Palmas|publisher=udlaspalmas.es|language=es|date=4 March 2019|access-date=4 March 2019}}</ref>
+|-
+|[[Deportivo de La Coruña|Deportivo La Coruña]]
+|{{flagicon|ESP}} [[Natxo González]]
+|7 April 2019<ref>{{cite web|url=https://www.rcdeportivo.es/noticia/natxo-gonzalez-deja-de-ser-entrenador-del-real-club-deportivo|title=Natxo González deja de ser entrenador del Real Club Deportivo|trans-title=Natxo González stops being coach of Real Club Deportivo|publisher=rcdeportivo.es|language=es|date=7 April 2019|access-date=7 April 2019}}</ref>
+|align=center|5th
+|{{Flagicon|ESP}} [[José Luis Martí]]
+| 8 April 2019<ref>{{cite web|url=https://www.rcdeportivo.es/noticia/jose-luis-marti-nuevo-entrenador-del-deportivo|title=José Luis Martí, nuevo entrenador del Deportivo|trans-title=José Luis Martí, new coach of Deportivo|publisher=rcdeportivo.es|language=es|date=8 April 2019|access-date=8 April 2019}}</ref>
+|-
+|[[Málaga CF|Málaga]]
+|{{flagicon|ESP}} [[Juan Ramón López Muñiz|Juan Muñiz]]
+|14 April 2019<ref>{{cite web|url=https://www.malagacf.com/noticia/el-malaga-cf-y-muniz-separan-sus-caminos|title=El Málaga CF y Muñiz separan sus caminos|trans-title=Málaga CF and Muñiz separate their paths|publisher=malagacf.com|language=es|date=14 April 2019|access-date=14 April 2019}}</ref>
+|align=center|5th
+|{{Flagicon|ESP}} [[Víctor Sánchez del Amo|Víctor Sánchez]]
+| 15 April 2019<ref>{{cite web|url=https://www.malagacf.com/en/news/youth-and-experience-with-victor-sanchez-del-amo|title=Youth and experience with Víctor Sánchez del Amo |publisher=malagacf.com|date=15 April 2019 |access-date=15 April 2019}}</ref>
+|-
+|[[CD Lugo|Lugo]]
+|{{flagicon|ESP}} [[Alberto Monteagudo]]
+|20 April 2019<ref>{{cite web|url=http://www.cdlugo.com/noticia/comunicado-oficial-17|title=Comunicado Oficial|trans-title=Official Statement|publisher=cdlugo.com|language=es|date=20 April 2019|access-date=21 April 2019|archive-date=11 September 2020|archive-url=https://web.archive.org/web/20200911110907/https://www.cdlugo.com/noticia/comunicado-oficial-17|url-status=dead}}</ref>
+|align=center|19th
+|{{Flagicon|ESP}} [[José Eloy Jiménez Moreno|Eloy Jiménez]]
+| 21 April 2019<ref>{{cite web|url=http://www.cdlugo.com/noticia/eloy-jimenez-nuevo-tecnico-del-cd-lugo|title=Eloy Jiménez, nuevo técnico del CD Lugo|trans-title=Eloy Jiménez, new technician of CD Lugo|publisher=cdlugo.com|language=es|date=21 April 2019|access-date=21 April 2019|archive-url=https://web.archive.org/web/20190421131856/http://www.cdlugo.com/noticia/eloy-jimenez-nuevo-tecnico-del-cd-lugo|archive-date=21 April 2019|url-status=dead}}</ref>
+|-
+|[[Real Oviedo|Oviedo]]
+|{{flagicon|ESP}} [[Juan Antonio Anquela]]
+|22 April 2019<ref>{{cite web|url=https://www.realoviedo.es/noticia/anquela-finaliza-su-etapa-en-el-real-oviedo|title=Anquela finaliza su etapa en el Real Oviedo|trans-title=Anquela finishes his stage at Real Oviedo|publisher=realoviedo.es|language=es|date=22 April 2019|access-date=23 April 2019}}</ref>
+|align=center|9th
+|{{Flagicon|ARG}} [[Sergio Egea]]
+|22 April 2019<ref>{{cite web|url=https://www.realoviedo.es/noticia/sergio-egea-regresa-como-entrenador-del-real-oviedo|title=Sergio Egea regresa como entrenador del Real Oviedo|trans-title=Sergio Egea returns as coach of Real Oviedo|publisher=realoviedo.es|language=es|date=22 April 2019|access-date=23 April 2019}}</ref>
+|-
+|[[CD Tenerife|Tenerife]]
+|{{flagicon|ESP}} [[José Luis Oltra]]
+|12 May 2019<ref>{{Cite web|title=El CD Tenerife rescinde la relación contractual con José Luis Oltra|trans-title=CD Tenerife terminates the contractual relationship with José Luis Oltra|url=https://www.clubdeportivotenerife.es/noticia/el-cd-tenerife-rescinde-la-relacion-contractual-con-jose-luis-oltra|publisher=clubdeportivotenerife.es|date=12 May 2019|access-date=13 May 2019|language=es}}</ref>
+|align=center|17th
+|{{Flagicon|ESP}} [[Luis César Sampedro]]
+|13 May 2019<ref>{{Cite web|title=Luis César Sampedro, nuevo técnico del CD Tenerife|trans-title=Luis César Sampedro, new coach of CD Tenerife|url=https://www.clubdeportivotenerife.es/noticia/luis-cesar-sampedro-nuevo-tecnico-del-cd-tenerife|publisher=clubdeportivotenerife.es|date=13 May 2019|access-date=13 May 2019|language=es}}</ref>
+|}
+
+==League table==
+
+===Standings===
+{{2018–19 Segunda División table}}
+
+===Positions by round===
+The table lists the positions of teams after each week of matches. In order to preserve chronological evolvements, any postponed matches are not included to the round at which they were originally scheduled, but added to the full round they were played immediately afterwards. For example, if a match is scheduled for matchday 13, but then postponed and played between days 16 and 17, it will be added to the standings for day 16.
+{{#invoke:sports rbr table|table|sortable=y|legendpos=br
+|team1=  [[CA Osasuna|Osasuna]]
+| pos1= 21/18/21/15/15/14/13/13/11/12/12/9/8/7/9/8/8/7/7/5/6/5/4/3/2/3/1/1/1/1/1/1/1/1/1/1/1/1/1/1/1/1
+|team2=  [[Granada CF|Granada]]
+| pos2= 17/13/7/6/3/4/2/2/2/3/2/1/1/3/4/3/1/1/1/1/1/1/1/1/5/5/3/2/2/2/2/2/2/3/3/2/2/2/2/2/2/2
+|team3=  [[Málaga CF|Málaga]]
+| pos3= 2/1/1/1/1/1/1/1/1/1/1/2/4/2/3/5/4/3/3/4/3/2/2/2/4/2/4/4/4/5/4/4/4/6/6/6/7/5/5/4/3/3
+|team4=  [[Albacete Balompié|Albacete]]
+| pos4= 8/10/4/5/5/3/6/7/7/8/6/5/5/5/5/4/5/4/2/2/2/4/5/5/1/1/2/3/3/3/3/3/3/2/2/3/3/3/3/3/4/4
+|team5=  [[RCD Mallorca|Mallorca]]
+| pos5= 5/2/3/2/4/7/8/6/6/6/7/8/7/8/6/6/7/8/8/8/8/8/8/7/9/8/8/9/7/6/6/7/6/5/5/4/4/4/4/5/5/5
+|team6=  [[Deportivo de La Coruña|Deportivo]]
+| pos6= 10/7/8/7/8/6/5/5/3/4/3/4/3/4/2/2/3/2/4/3/4/3/3/4/3/4/5/5/5/4/5/5/5/7/7/7/6/7/7/7/6/6
+|team7=  [[Cádiz CF|Cádiz]]
+| pos7= 4/6/9/11/13/16/17/18/20/20/19/12/9/9/7/7/6/6/6/7/7/7/7/9/8/7/6/6/6/7/7/6/7/4/4/5/5/6/6/6/7/7
+|team8=  [[Real Oviedo|Oviedo]]
+| pos8= 13/3/5/13/10/8/11/8/12/7/8/10/12/10/10/10/11/12/12/10/9/9/9/8/6/6/7/7/8/8/8/8/9/9/9/8/8/8/8/8/8/8
+|team9=  [[Sporting de Gijón|Sporting]]
+| pos9= 14/5/2/8/7/10/7/9/10/10/10/13/14/14/13/11/12/9/9/11/12/11/11/10/12/12/13/12/12/11/10/10/8/8/8/9/9/10/10/10/9/9
+|team10=  [[UD Almería|Almería]]
+| pos10= 20/16/18/20/17/13/9/11/8/9/9/7/10/12/11/12/10/11/10/9/10/10/10/11/10/10/10/8/9/9/9/9/10/10/10/10/10/9/9/9/10/10
+|team11=  [[Elche CF|Elche]]
+| pos11= 16/12/17/18/20/21/20/16/19/17/11/14/15/16/19/18/18/15/15/17/13/15/17/18/15/15/14/14/13/14/13/12/11/12/12/12/12/12/11/11/11/11
+|team12=  [[UD Las Palmas|Las Palmas]]
+| pos12= 1/4/6/3/2/2/3/3/5/5/5/6/6/6/8/9/9/10/11/12/11/12/12/12/11/11/11/11/11/12/12/13/13/13/13/13/13/13/12/13/12/12
+|team13=  [[Extremadura UD|Extremadura]]
+| pos13= 11/17/19/21/22/20/19/22/17/18/20/21/21/20/17/15/16/18/19/19/19/19/19/19/19/19/19/19/19/19/19/19/19/19/18/15/14/15/15/15/13/13
+|team14=  [[AD Alcorcón|Alcorcón]]
+| pos14= 9/15/12/12/9/5/4/4/4/2/4/3/2/1/1/1/2/5/5/6/5/6/6/6/7/9/9/10/10/10/11/11/12/11/11/11/11/11/13/12/14/14
+|team15=  [[Real Zaragoza|Zaragoza]]
+| pos15= 3/8/10/4/6/9/10/10/14/16/18/19/16/15/18/19/19/20/17/15/16/17/15/14/14/14/15/15/18/15/17/15/16/17/14/14/15/14/14/14/15/15
+|team16=  [[CD Tenerife|Tenerife]]
+| pos16= 15/11/14/17/19/19/15/19/18/19/15/18/18/18/16/17/17/17/18/16/17/14/16/15/16/16/17/16/16/16/15/16/17/14/15/18/16/17/18/17/17/16
+|team17=  [[CD Numancia|Numancia]]
+| pos17= 7/9/16/10/12/15/16/12/9/11/13/11/11/13/14/13/13/13/13/14/15/13/13/13/13/13/12/13/14/13/14/14/15/16/17/17/18/16/16/16/16/17
+|team18=  [[CD Lugo|Lugo]]
+| pos18= 18/14/11/14/16/12/12/15/15/13/16/15/17/17/15/16/15/14/14/13/14/16/14/16/18/18/18/18/17/18/18/18/18/18/19/19/19/18/17/18/18/18
+|team19=  [[CF Rayo Majadahonda|Rayo]]
+| pos19= 19/22/15/9/14/17/18/14/13/15/14/17/13/11/12/14/14/16/16/18/18/18/18/17/17/17/16/17/15/17/16/17/14/15/16/16/17/19/19/19/19/19
+|team20=  [[Gimnàstic de Tarragona|Gimnàstic]]
+| pos20= 12/20/20/22/18/18/21/20/21/22/21/22/22/22/22/22/22/22/22/22/22/21/21/21/21/21/21/21/20/20/20/21/21/20/20/20/21/20/21/21/20/20
+|team21=  [[Córdoba CF|Córdoba]]
+| pos21= 6/19/22/19/21/22/22/21/22/21/22/20/20/21/21/21/21/21/20/21/21/20/20/20/20/20/20/20/21/21/21/20/20/21/21/21/20/21/20/20/21/21
+|team22=  [[CF Reus Deportiu|Reus]]
+| pos22= 22/21/13/16/11/11/14/17/16/14/17/16/19/19/20/20/20/19/21/20/20/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22/22
+
+|color_-2=green1 |text_-2=Promotion to [[2019–20 La Liga|La Liga]]
+|color_-6=yellow1|text_-6=Qualification to [[2019 Segunda División play-offs|promotion play-offs]]
+|color_19-=red1|text_19-=Relegation to [[2019–20 Segunda División B|Segunda División B]]
+|source=[http://www.bdfutbol.com/en/t/t2018-192a.html BDFútbol] 
+}}
+
+===Results===
+{{#invoke:sports results|main
+| source = [http://www.laliga.es/en/laliga-123/ LaLiga]
+| update = complete
+| matches_style = FBR
+| team1= ALB | team2= ALC | team3= ALM | team4= CAD | team5= COR | team6= DEP | team7= ELC | team8= EXT | team9= GIM | team10= GRA | team11= LPA | team12= LUG | team13= MGA | team14= MLL | team15= NUM | team16= OSA | team17= OVI | team18= MAJ | team19= REU | team20= SPO | team21= TFE | team22= ZAR
+
+| name_ALB = [[Albacete Balompié|Albacete]]
+| name_ALC = [[AD Alcorcón|Alcorcón]]
+| name_ALM = [[UD Almería|Almería]]
+| name_CAD = [[Cádiz CF|Cádiz]]
+| name_COR = [[Córdoba CF|Córdoba]]
+| name_DEP = [[Deportivo de La Coruña|Deportivo La Coruña]]
+| name_ELC = [[Elche CF|Elche]]
+| name_EXT = [[Extremadura UD|Extremadura]]
+| name_GIM = [[Gimnàstic de Tarragona|Gimnàstic]]
+| name_GRA = [[Granada CF|Granada]]
+| name_LPA = [[UD Las Palmas|Las Palmas]]
+| name_LUG = [[CD Lugo|Lugo]]
+| name_MGA = [[Málaga CF|Málaga]]
+| name_MLL = [[RCD Mallorca|Mallorca]]
+| name_NUM = [[CD Numancia|Numancia]]
+| name_OSA = [[CA Osasuna|Osasuna]]
+| name_OVI = [[Real Oviedo|Oviedo]]
+| name_MAJ = [[CF Rayo Majadahonda|Rayo Majadahonda]]
+| name_REU = [[CF Reus Deportiu|Reus]]
+| name_SPO = [[Sporting de Gijón|Sporting Gijón]]
+| name_TFE = [[CD Tenerife|Tenerife]]
+| name_ZAR = [[Real Zaragoza|Zaragoza]]
+
+| match_ALB_ALC = 2-1
+| match_ALB_ALM = 1-1
+| match_ALB_CAD = 1-1
+| match_ALB_COR = 3-0
+| match_ALB_DEP = 1-1
+| match_ALB_ELC = 1-1
+| match_ALB_EXT = 1-0
+| match_ALB_GIM = 2-0
+| match_ALB_GRA = 0-1
+| match_ALB_LPA = 4-2
+| match_ALB_LUG = 1-0
+| match_ALB_MGA = 1-2
+| match_ALB_MLL = 2-0
+| match_ALB_NUM = 0-0
+| match_ALB_OSA = 2-2
+| match_ALB_OVI = 0-0
+| match_ALB_MAJ = 1-0
+| match_ALB_REU = 1-0<sup>1</sup>
+| match_ALB_SPO = 1-1
+| match_ALB_TFE = 2-2
+| match_ALB_ZAR = 2-2
+
+| match_ALC_ALB = 0-1
+| match_ALC_ALM = 0-0
+| match_ALC_CAD = 1-2
+| match_ALC_COR = 2-1
+| match_ALC_DEP = 1-0
+| match_ALC_ELC = 1-0
+| match_ALC_EXT = 0-1
+| match_ALC_GIM = 0-1
+| match_ALC_GRA = 1-0
+| match_ALC_LPA = 2-0
+| match_ALC_LUG = 0-0
+| match_ALC_MGA = 1-4
+| match_ALC_MLL = 1–0
+| match_ALC_NUM = 1-1
+| match_ALC_OSA = 0-0
+| match_ALC_OVI = 2-0
+| match_ALC_MAJ = 2-0
+| match_ALC_REU = 0-1
+| match_ALC_SPO = 1–1
+| match_ALC_TFE = 1-1
+| match_ALC_ZAR = 2-0
+
+| match_ALM_ALB = 3-0
+| match_ALM_ALC = 0-0
+| match_ALM_CAD = 0-0
+| match_ALM_COR = 3-1
+| match_ALM_DEP = 1-1
+| match_ALM_ELC = 5-3
+| match_ALM_EXT = 1-1
+| match_ALM_GIM = 3-0
+| match_ALM_GRA = 0-0
+| match_ALM_LPA = 3-0
+| match_ALM_LUG = 1-1
+| match_ALM_MGA = 0-1
+| match_ALM_MLL = 2-0
+| match_ALM_NUM = 1-0
+| match_ALM_OSA = 0-1
+| match_ALM_OVI = 0-1
+| match_ALM_MAJ = 2-2
+| match_ALM_REU = 2-0
+| match_ALM_SPO = 2-1
+| match_ALM_TFE = 1-1
+| match_ALM_ZAR = 2-1
+
+| match_CAD_ALB = 1-0
+| match_CAD_ALC = 0-2
+| match_CAD_ALM = 1-0
+| match_CAD_COR = 1-1
+| match_CAD_DEP = 3-0
+| match_CAD_ELC = 5-1
+| match_CAD_EXT = 0-1
+| match_CAD_GIM = 1-1
+| match_CAD_GRA = 0–0 
+| match_CAD_LPA = 4-1
+| match_CAD_LUG = 1-1
+| match_CAD_MGA = 1-1
+| match_CAD_MLL = 1-1
+| match_CAD_NUM = 2-1
+| match_CAD_OSA = 0-0
+| match_CAD_OVI = 1-1
+| match_CAD_MAJ = 1-0
+| match_CAD_REU = 2-0
+| match_CAD_SPO = 0-0
+| match_CAD_TFE = 2-0
+| match_CAD_ZAR = 3-3
+
+| match_COR_ALB = 1-3
+| match_COR_ALC = 0-0
+| match_COR_ALM = 1-0
+| match_COR_CAD = 1-3
+| match_COR_DEP = 1-1
+| match_COR_ELC = 1-1
+| match_COR_EXT = 4-2
+| match_COR_GIM = 4-3
+| match_COR_GRA = 1-2
+| match_COR_LPA = 4-1
+| match_COR_LUG = 0-4
+| match_COR_MGA = 1-1
+| match_COR_MLL = 3-2
+| match_COR_NUM = 3–3
+| match_COR_OSA = 2-3
+| match_COR_OVI = 2-4
+| match_COR_MAJ = 1-1
+| match_COR_REU = 1-0<sup>1</sup>
+| match_COR_SPO = 1-2
+| match_COR_TFE = 1-1
+| match_COR_ZAR = 0-3
+
+| match_DEP_ALB = 2-0
+| match_DEP_ALC = 2-2
+| match_DEP_ALM = 0-0
+| match_DEP_CAD = 1-1
+| match_DEP_COR = 2-0
+| match_DEP_ELC = 4-0
+| match_DEP_EXT = 1-2
+| match_DEP_GIM = 1-1
+| match_DEP_GRA = 2-1
+| match_DEP_LPA = 0-1
+| match_DEP_LUG = 0-0
+| match_DEP_MGA = 1-1
+| match_DEP_MLL = 1-0
+| match_DEP_NUM = 2-2
+| match_DEP_OSA = 2-0
+| match_DEP_OVI = 4-0
+| match_DEP_MAJ = 0-2
+| match_DEP_REU = 2-0
+| match_DEP_SPO = 1-0
+| match_DEP_TFE = 0-0
+| match_DEP_ZAR = 3-1
+
+| match_ELC_ALB = 0-1
+| match_ELC_ALC = 3-1
+| match_ELC_ALM = 2-2
+| match_ELC_CAD = 1-0
+| match_ELC_COR = 1-0
+| match_ELC_DEP = 0-0
+| match_ELC_EXT = 2-0
+| match_ELC_GIM = 1-0
+| match_ELC_GRA = 0-0
+| match_ELC_LPA = 0-0
+| match_ELC_LUG = 2-1
+| match_ELC_MGA = 2–0
+| match_ELC_MLL = 1-1
+| match_ELC_NUM = 1-1
+| match_ELC_OSA = 1-2
+| match_ELC_OVI = 1-2
+| match_ELC_MAJ = 2-1
+| match_ELC_REU = 0-2
+| match_ELC_SPO = 0-0
+| match_ELC_TFE = 3-0
+| match_ELC_ZAR = 2-0
+
+| match_EXT_ALB = 1-2
+| match_EXT_ALC = 3-0
+| match_EXT_ALM = 1-0
+| match_EXT_CAD = 2-1
+| match_EXT_COR = 3-0
+| match_EXT_DEP = 0–1
+| match_EXT_ELC = 2–2
+| match_EXT_GIM = 0-1
+| match_EXT_GRA = 1-3
+| match_EXT_LPA = 1-2
+| match_EXT_LUG = 0-0
+| match_EXT_MGA = 1-0
+| match_EXT_MLL = 0-0
+| match_EXT_NUM = 0-1
+| match_EXT_OSA = 2-3
+| match_EXT_OVI = 0-2
+| match_EXT_MAJ = 1-1
+| match_EXT_REU = 1-0<sup>1</sup>
+| match_EXT_SPO = 0-3
+| match_EXT_TFE = 1-0
+| match_EXT_ZAR = 0-3
+
+| match_GIM_ALB = 1-0
+| match_GIM_ALC = 1–3
+| match_GIM_ALM = 2-2
+| match_GIM_CAD = 2-3
+| match_GIM_COR = 1-0
+| match_GIM_DEP = 1-3
+| match_GIM_ELC = 3-3
+| match_GIM_EXT = 0-1
+| match_GIM_GRA = 0-1
+| match_GIM_LPA = 0-0
+| match_GIM_LUG = 1-1
+| match_GIM_MGA = 0-1
+| match_GIM_MLL = 2-1
+| match_GIM_NUM = 2-0
+| match_GIM_OSA = 1-0
+| match_GIM_OVI = 2-1
+| match_GIM_MAJ = 0–1
+| match_GIM_REU = 1-0<sup>1</sup>
+| match_GIM_SPO = 0-0
+| match_GIM_TFE = 1–1
+| match_GIM_ZAR = 1-3
+
+| match_GRA_ALB = 1-1
+| match_GRA_ALC = 2-1
+| match_GRA_ALM = 1-0
+| match_GRA_CAD = 1-1
+| match_GRA_COR = 4-2
+| match_GRA_DEP = 0-1
+| match_GRA_ELC = 2-1
+| match_GRA_EXT = 0-0
+| match_GRA_GIM = 2-0
+| match_GRA_LPA = 1-1
+| match_GRA_LUG = 1-1
+| match_GRA_MGA = [[Derby of eastern Andalusia|1-0]]
+| match_GRA_MLL = 1-0
+| match_GRA_NUM = 0-0
+| match_GRA_OSA = 2-0
+| match_GRA_OVI = 1-0
+| match_GRA_MAJ = 3-0
+| match_GRA_REU = 1-0<sup>1</sup>
+| match_GRA_SPO = 1–2
+| match_GRA_TFE = 2-1
+| match_GRA_ZAR = 1-0
+
+| match_LPA_ALB = 1-1
+| match_LPA_ALC = 0-0
+| match_LPA_ALM = 0-0
+| match_LPA_CAD = 0-3
+| match_LPA_COR = 1-0
+| match_LPA_DEP = 1-1
+| match_LPA_ELC = 0-1
+| match_LPA_EXT = 1-1
+| match_LPA_GIM = 4–0
+| match_LPA_GRA = 2-2
+| match_LPA_LUG = 4-1
+| match_LPA_MGA = 1-0
+| match_LPA_MLL = 1-2
+| match_LPA_NUM = 3-0
+| match_LPA_OSA = 4-1
+| match_LPA_OVI = 0-0
+| match_LPA_MAJ = 3-2
+| match_LPA_REU = 2–0
+| match_LPA_SPO = 1-0
+| match_LPA_TFE = [[Canary Islands derby|1-1]]
+| match_LPA_ZAR = 1-1
+
+| match_LUG_ALB = 0-3
+| match_LUG_ALC = 0-1
+| match_LUG_ALM = 4-2
+| match_LUG_CAD = 1-2
+| match_LUG_COR = 2-1
+| match_LUG_DEP = 1-0
+| match_LUG_ELC = 2-2
+| match_LUG_EXT = 1-1
+| match_LUG_GIM = 1-0
+| match_LUG_GRA = 1-2
+| match_LUG_LPA = 4-2
+| match_LUG_MGA = 1-2
+| match_LUG_MLL = 1-1
+| match_LUG_NUM = 3-2
+| match_LUG_OSA = 2-2
+| match_LUG_OVI = 0-2
+| match_LUG_MAJ = 3-2
+| match_LUG_REU = 1-0<sup>1</sup>
+| match_LUG_SPO = 0-0
+| match_LUG_TFE = 0-0
+| match_LUG_ZAR = 1-2
+
+| match_MGA_ALB = 2-1
+| match_MGA_ALC = 1–0
+| match_MGA_ALM = 1-1
+| match_MGA_CAD = 1-0
+| match_MGA_COR = 3-0
+| match_MGA_DEP = 0-0
+| match_MGA_ELC = 3-0
+| match_MGA_EXT = 1-2
+| match_MGA_GIM = 2-0
+| match_MGA_GRA = [[Derby of eastern Andalusia|0-1]]
+| match_MGA_LPA = 0-0
+| match_MGA_LUG = 2-1
+| match_MGA_MLL = 0-1
+| match_MGA_NUM = 2-0
+| match_MGA_OSA = 1-2
+| match_MGA_OVI = 3-0
+| match_MGA_MAJ = 1-0
+| match_MGA_REU = 0-3
+| match_MGA_SPO = 1-1
+| match_MGA_TFE = 1-0
+| match_MGA_ZAR = 3-1
+
+| match_MLL_ALB = 1-3
+| match_MLL_ALC = 2-0
+| match_MLL_ALM = 1-0
+| match_MLL_CAD = 1–0
+| match_MLL_COR = 3-0
+| match_MLL_DEP = 1-0
+| match_MLL_ELC = 1-1
+| match_MLL_EXT = 1-1
+| match_MLL_GIM = 2-0
+| match_MLL_GRA = 1-1
+| match_MLL_LPA = 2-2
+| match_MLL_LUG = 3-0
+| match_MLL_MGA = 1-2
+| match_MLL_NUM = 1-0
+| match_MLL_OSA = 1-0
+| match_MLL_OVI = 1-0
+| match_MLL_MAJ = 2-0
+| match_MLL_REU = 1-0<sup>1</sup>
+| match_MLL_SPO = 2-1
+| match_MLL_TFE = 4-1
+| match_MLL_ZAR = 3-0
+
+| match_NUM_ALB = 1-2
+| match_NUM_ALC = 2-0
+| match_NUM_ALM = 0-2
+| match_NUM_CAD = 1-1
+| match_NUM_COR = 3-2
+| match_NUM_DEP = 1-2
+| match_NUM_ELC = 1-0
+| match_NUM_EXT = 1-0
+| match_NUM_GIM = 3-0
+| match_NUM_GRA = 2-1
+| match_NUM_LPA = 1-1
+| match_NUM_LUG = 3-0
+| match_NUM_MGA = 1-1
+| match_NUM_MLL = 1-1
+| match_NUM_OSA = 1-1
+| match_NUM_OVI = 2-3
+| match_NUM_MAJ = 1-2
+| match_NUM_REU = 1-0<sup>1</sup>
+| match_NUM_SPO = 1-2
+| match_NUM_TFE = 2-0
+| match_NUM_ZAR = 1-0
+
+| match_OSA_ALB = 2-0
+| match_OSA_ALC = 2-1
+| match_OSA_ALM = 3-1
+| match_OSA_CAD = 2-1
+| match_OSA_COR = 3-1
+| match_OSA_DEP = 2-1
+| match_OSA_ELC = 1-1
+| match_OSA_EXT = 1-0
+| match_OSA_GIM = 1-0
+| match_OSA_GRA = 1-0
+| match_OSA_LPA = 2-0
+| match_OSA_LUG = 1-0
+| match_OSA_MGA = 2-1
+| match_OSA_MLL = 2-0
+| match_OSA_NUM = 0-0
+| match_OSA_OVI = 1-0
+| match_OSA_MAJ = 3-0
+| match_OSA_REU = 1-0<sup>1</sup>
+| match_OSA_SPO = 1-0
+| match_OSA_TFE = 2-0
+| match_OSA_ZAR = 1-0
+
+| match_OVI_ALB = 1-0
+| match_OVI_ALC = 1-0
+| match_OVI_ALM = 1-2
+| match_OVI_CAD = 2-1
+| match_OVI_COR = 3-3
+| match_OVI_DEP = 1-1
+| match_OVI_ELC = 1-1
+| match_OVI_EXT = 1-1
+| match_OVI_GIM = 2-0
+| match_OVI_GRA = 1-1
+| match_OVI_LPA = 1-1
+| match_OVI_LUG = 1-1
+| match_OVI_MGA = 0-0
+| match_OVI_MLL = 1-1
+| match_OVI_NUM = 1-0
+| match_OVI_OSA = 2-1
+| match_OVI_MAJ = 4-3
+| match_OVI_REU = 3-0
+| match_OVI_SPO = [[Asturian derby|2-1]]
+| match_OVI_TFE = 1-0
+| match_OVI_ZAR = 0-4
+
+| match_MAJ_ALB = 2-3
+| match_MAJ_ALC = 2-0
+| match_MAJ_ALM = 2-0
+| match_MAJ_CAD = 1-1
+| match_MAJ_COR = 0-0
+| match_MAJ_DEP = 0-0
+| match_MAJ_ELC = 1-3
+| match_MAJ_EXT = 1-4
+| match_MAJ_GIM = 1-0
+| match_MAJ_GRA = 0-3
+| match_MAJ_LPA = 0-0
+| match_MAJ_LUG = 1-0
+| match_MAJ_MGA = 0-1
+| match_MAJ_MLL = 0-1
+| match_MAJ_NUM = 4-0
+| match_MAJ_OSA = 1-1
+| match_MAJ_OVI = 1-0
+| match_MAJ_REU = 1-0<sup>1</sup>
+| match_MAJ_SPO = 2-1
+| match_MAJ_TFE = 1-3
+| match_MAJ_ZAR = 2-2
+
+| match_REU_ALB = 1-2
+| match_REU_ALC = 0-1<sup>1</sup>
+| match_REU_ALM = 0-1<sup>1</sup>
+| match_REU_CAD = 0-1<sup>1</sup>
+| match_REU_COR = 1-1
+| match_REU_DEP = 0-1<sup>1</sup>
+| match_REU_ELC = 0-1<sup>1</sup>
+| match_REU_EXT = 1-4
+| match_REU_GIM = 1-1
+| match_REU_GRA = 1-2
+| match_REU_LPA = 0-1<sup>1</sup>
+| match_REU_LUG = 0-0
+| match_REU_MGA = 0-1<sup>1</sup>
+| match_REU_MLL = 0-2
+| match_REU_NUM = 1-1
+| match_REU_OSA = 0-1
+| match_REU_OVI = 0-1<sup>1</sup>
+| match_REU_MAJ = 2-1
+| match_REU_SPO = 0-1<sup>1</sup>
+| match_REU_TFE = 0-1<sup>1</sup>
+| match_REU_ZAR = 0-0
+
+| match_SPO_ALB = 0-2
+| match_SPO_ALC = 2-0
+| match_SPO_ALM = 1-0
+| match_SPO_CAD = 1–0
+| match_SPO_COR = 0-0
+| match_SPO_DEP = 1-2
+| match_SPO_ELC = 1-1
+| match_SPO_EXT = 2-0
+| match_SPO_GIM = 2-0
+| match_SPO_GRA = 1-0
+| match_SPO_LPA = 1-0
+| match_SPO_LUG = 0-0
+| match_SPO_MGA = 2-2
+| match_SPO_MLL = 1-0
+| match_SPO_NUM = 1-1
+| match_SPO_OSA = 0-2
+| match_SPO_OVI = [[Asturian derby|1-0]]
+| match_SPO_MAJ = 2-3
+| match_SPO_REU = 1-1
+| match_SPO_TFE = 2-1
+| match_SPO_ZAR = 1-2
+
+| match_TFE_ALB = 0-0
+| match_TFE_ALC = 3-2
+| match_TFE_ALM = 1-3
+| match_TFE_CAD = 1-0
+| match_TFE_COR = 0-2
+| match_TFE_DEP = 2-2
+| match_TFE_ELC = 2-1
+| match_TFE_EXT = 0-0
+| match_TFE_GIM = 2-0
+| match_TFE_GRA = 1-1
+| match_TFE_LPA = [[Canary Islands derby|2-1]]
+| match_TFE_LUG = 0-0
+| match_TFE_MGA = 0-0
+| match_TFE_MLL = 2-2
+| match_TFE_NUM = 1-1
+| match_TFE_OSA = 3-2
+| match_TFE_OVI = 2-1
+| match_TFE_MAJ = 2-1
+| match_TFE_REU = 0-1
+| match_TFE_SPO = 0-1
+| match_TFE_ZAR = 1-0
+
+| match_ZAR_ALB = 0-0
+| match_ZAR_ALC = 0-2
+| match_ZAR_ALM = 1-2
+| match_ZAR_CAD = 0-1
+| match_ZAR_COR = 0-0
+| match_ZAR_DEP = 0-1
+| match_ZAR_ELC = 1-0
+| match_ZAR_EXT = 2-1
+| match_ZAR_GIM = 3-0
+| match_ZAR_GRA = 0-2
+| match_ZAR_LPA = 1-1
+| match_ZAR_LUG = 0-2
+| match_ZAR_MGA = 0-2
+| match_ZAR_MLL = 2-2
+| match_ZAR_NUM = 0-0
+| match_ZAR_OSA = 1-1
+| match_ZAR_OVI = 2-0
+| match_ZAR_MAJ = 2-1
+| match_ZAR_REU = 1–0<sup>1</sup>
+| match_ZAR_SPO = 4-2
+| match_ZAR_TFE = 1-1
+
+}}
+*<small><sup>1</sup> The opponents of Reus awarded a 1–0 [[Walkover#Sports|w/o]] win each.</small>
+
+==Promotion play-offs==
+{{main|2019 Segunda División play-offs}}
+{{:2019 Segunda División play-offs}}
+
+==Season statistics==
+
+===Scoring===
+*'''First goal of the season''': <br> {{flagicon|ESP}} [[Álex Fernández (footballer, born 1992)|Álex Fernández]] for [[Cádiz CF|Cádiz]] against [[UD Almería|Almería]] (17 August 2018)<ref>{{cite web|url=https://www.laliga.es/directo/temporada-2018-2019/laliga-123/1/cadiz_almeria|title=Partido Cádiz CF - UD Almería|date=17 August 2018|website=laliga.es}}</ref>
+*'''Last goal of the season''': <br>''Regular season:'' {{flagicon|ESP}} [[Nano (Spanish footballer, born 1995)|Nano]] for [[CD Tenerife|Tenerife]] against [[Real Zaragoza|Zaragoza]] (9 June 2019)<ref>{{cite web|url=https://www.laliga.es/directo/temporada-2018-2019/laliga-123/42/tenerife_zaragoza|title=Partido CD Tenerife - R. Zaragoza|date=9 June 2019|website=laliga.es}}</ref><br>''Play-offs:'' {{flagicon|ESP}} [[Abdón Prats]] for [[RCD Mallorca|Mallorca]] against [[Deportivo de La Coruña|Deportivo La Coruña]] (23 June 2019)<ref>{{cite web|url=https://www.laliga.es/directo/temporada-2018-2019/laliga-123/46/mallorca_deportivo|title=Partido RCD Mallorca - RC Deportivo|date=23 June 2019|website=laliga.es}}</ref>
+
+===Top goalscorers===
+
+{| class="wikitable" style="text-align:center"
+! Rank
+! Player
+! Club
+! Goals<ref>{{cite web |url=https://www.worldfootball.net/competition/co110/se28351/statistics-goals/|title=Segunda División 2018/2019 » Top Scorer|work=World Football|access-date=25 September 2018}}</ref>
+|-
+|1
+|align="left"|{{flagicon|ESP}} [[Álvaro Giménez|Álvaro]]
+|align="left"|Almería
+|20
+|-
+|2
+|align="left"|{{flagicon|ESP}} [[Enrique González Casín|Quique]]
+|align="left"|Deportivo La Coruña
+|16
+|-
+|rowspan=2|3
+|align="left"|{{flagicon|ESP}} [[Rubén Castro]]
+|align="left"|Las Palmas
+|rowspan=2|15
+|-
+|align="left"|{{flagicon|ESP}} [[Enric Gallego]]
+|align="left"|Extremadura
+|-
+|5
+|align="left"|{{flagicon|ESP}} [[Juan Muñoz Muñoz|Juan Muñoz]]
+|align="left"|Alcorcón
+|13
+|-
+|rowspan=3|6
+|align="left"|{{flagicon|ITA}} [[Federico Piovaccari]]
+|align="left"|Córdoba
+|rowspan=3|12
+|-
+|align="left"|{{flagicon|ESP}} [[Roberto Torres (footballer, born 1989)|Roberto Torres]]
+|align="left"|Osasuna
+|-
+|align="left"|{{flagicon|ESP}} [[Juan Villar]]
+|align="left"|Osasuna
+|}
+
+===Top assists===
+
+{| class="wikitable" style="text-align:center"
+! Rank
+! Player
+! Club
+! Assists<ref>{{cite web |url=https://www.worldfootball.net/competition/co110/se28351/statistics-assists/|title=Segunda División 2018/2019 » Top Assists|work=World Football|access-date=25 September 2018}}</ref>
+|-
+|1
+|align="left"|{{flagicon|ESP}} [[Rubén García Santos|Rubén García]]
+|align="left"|Osasuna
+|12
+|-
+|2
+|align="left"|{{flagicon|ESP}} [[Álvaro Vadillo]]
+|align="left"|Granada
+|11
+|-
+|3
+|align="left"|{{flagicon|ESP}} [[Álvaro Tejero]]
+|align="left"|Albacete
+|10
+|-
+|4
+|align="left"|{{flagicon|ESP}} [[Salva Sevilla]]
+|align="left"|Mallorca
+|9
+|-
+|rowspan=3|5
+|align="left"|{{flagicon|ARG}} [[Gustavo Blanco Leschuk|Gustavo Blanco]]
+|align="left"|Málaga
+|rowspan=3|8
+|-
+|align="left"|{{flagicon|CIV}} [[Lago Junior]]
+|align="left"|Mallorca
+|-
+|align="left"|{{flagicon|ESP}} [[Alain Oyarzun]]
+|align="left"|Numancia
+|-
+|rowspan=2|8
+|align="left"|{{flagicon|ESP}} [[Néstor Susaeta]]
+|align="left"|Albacete
+|rowspan=2|7
+|-
+|align="left"|{{flagicon|ESP}} [[Fede Vico]]
+|align="left"|Granada
+|-
+|rowspan=4|10
+|align="left"|{{flagicon|ESP}} [[Kike Barja]]
+|align="left"|Osasuna
+|rowspan=4|6
+|-
+|align="left"|{{flagicon|ARG}} [[Federico Cartabia|Fede Cartabia]]
+|align="left"|Deportivo La Coruña
+|-
+|align="left"|{{flagicon|ESP}} [[Marco Sangalli]]
+|align="left"|Alcorcón
+|-
+|align="left"|{{flagicon|ESP}} [[Fran Villalba]]
+|align="left"|Numancia
+|}
+
+===Zamora Trophy===
+The [[Ricardo Zamora Trophy|Zamora Trophy]] was awarded by newspaper ''[[Marca (newspaper)|Marca]]'' to the goalkeeper with the least goals-to-games ratio. Keepers had to play at least 28 games of 60 or more minutes to be eligible for the trophy.<ref>{{cite web|url=https://www.marca.com/deporte/futbol/segunda-division/zamora.html|title=Trofeo Zamora Liga Adelante - MARCA.com|work=MARCA.com|date=4 September 2017}}</ref>
+
+{|class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Goals <br> Against
+!Matches
+!Average
+|-
+|1
+|align="left" |{{flagicon|POR}} [[Rui Silva (footballer, born 1994)|Rui Silva]]
+|align="left" |Granada
+|27
+|40
+|0.68
+|-
+|2
+|align="left" |{{flagicon|ESP}} [[Dani Giménez]]
+|align="left" |Deportivo La Coruña
+|32
+|41
+|0.78
+|-
+|2
+|align="left" |{{flagicon|ESP}} [[Rubén Iván Martínez|Rubén]]
+|align="left" |Osasuna
+|28
+|35
+|0.80
+|-
+|4
+|align="left" |{{flagicon|MAR}} [[Munir Mohand Mohamedi|Munir]]
+|align="left" |Málaga
+|30
+|36
+|0.83
+|-
+|5
+|align="left" |{{flagicon|ESP}} [[Diego Mariño]]
+|align="left" |Sporting Gijón
+|31
+|37
+|0.84
+|-
+|}
+
+===Hat-tricks===
+<!--WIN TALLYS ARE LISTED FIRST-->
+{| class="wikitable sortable"
+|-
+! Player!! For !! Against !! Result !! Date !! Round !! Reference
+|-
+|{{flagicon|ESP}} [[Enric Gallego]]
+|Extremadura
+|Rayo Majadahonda
+|align=center|4–1 (A)
+|22 September 2018
+|align=center|6
+|align=center|<ref>{{Cite web|url=https://www.laliga.es/directo/temporada-2018-2019/laliga-123/6/rayo-majadahonda_extremadura-ud|title=CF Rayo vs Extremadura UD - LaLiga SmartBank}}</ref>
+|-
+|{{flagicon|ESP}} [[Carlos Fernández Luna|Carlos Fernández]]
+|Deportivo La Coruña
+|Elche
+|align=center|4–0 (H)
+|12 October 2018
+|align=center|9
+|align=center|<ref>{{Cite web|url=https://www.laliga.es/directo/temporada-2018-2019/laliga-123/9/deportivo_elche|title = RC Deportivo vs Elche CF - LaLiga SmartBank}}</ref>
+|-
+|{{flagicon|ESP}} [[Enric Gallego]] <sup>4</sup>
+|Extremadura
+|Reus
+|align=center|4–1 (A)
+|17 November 2018
+|align=center|14
+|align=center|<ref>{{Cite web|url=https://www.laliga.es/directo/temporada-2018-2019/laliga-123/14/reus-deportiu_extremadura-ud|title = CF Reus vs Extremadura UD - LaLiga SmartBank}}</ref>
+|-
+|{{flagicon|VEN}} [[Darwin Machís]]
+|Cádiz
+|Las Palmas
+|align=center|3–0 (A)
+|14 April 2019
+|align=center|34
+|align=center|<ref>{{Cite web|url=https://www.laliga.es/directo/temporada-2018-2019/laliga-123/34/las-palmas_cadiz|title = UD las Palmas vs Cádiz CF - LaLiga SmartBank}}</ref>
+|-
+|{{flagicon|ESP}} [[Marc Gual]]
+|Zaragoza
+|Córdoba
+|align=center|3–0 (A)
+|28 April 2019
+|align=center|36
+|align=center|<ref>{{Cite web|url=https://www.laliga.es/directo/temporada-2018-2019/laliga-123/36/cordoba_zaragoza|title = Córdoba CF vs Real Zaragoza - LaLiga SmartBank}}</ref>
+|-
+|{{flagicon|ESP}} [[Álvaro Giménez|Álvaro]]
+|Almería
+|Elche
+|align=center|5–3 (H)
+|12 May 2019
+|align=center|38
+|align=center|<ref>{{Cite web|url=https://www.laliga.es/directo/temporada-2018-2019/laliga-123/38/almeria_elche|title = UD Almería vs Elche CF - LaLiga SmartBank}}</ref>
+|-
+|}
+;Note
+<sup>4</sup> <small>Player scored 4 goals; (H) – Home; (A) – Away</small>
+
+===Discipline===
+<ref>{{Cite web|url=https://www.laliga.es/en/statistics/players/totales=total&jornada=J-45&competicion=laliga-123&tipo=discipline|title=Statistics LaLiga Santander {{!}} Player Discipline|website=La Liga|access-date=23 June 2019}}</ref><ref>{{Cite web|url=https://www.laliga.es/en/statistics/teams/totales=total&jornada=J-45&competicion=laliga-123&tipo=discipline|title=Statistics LaLiga Santander {{!}} Team Discipline|website=La Liga|access-date=23 June 2019}}</ref>
+
+====Player====
+* Most yellow cards: '''20'''
+** {{flagicon|ESP}} [[Manuel Sánchez López|Manuel Sánchez]] (Elche)
+* Most red cards: '''3'''
+** {{flagicon|ESP}} [[Carlos Bellvís]] (Alcorcón)
+** {{flagicon|UKR}} [[Roman Zozulya]] (Albacete)
+
+====Team====
+* Most yellow cards: '''141'''
+** Tenerife
+* Most red cards: '''9'''
+** Deportivo La Coruña
+* Fewest yellow cards: '''42'''
+** Reus
+* Fewest red cards: '''0'''
+** Reus
+
+== Average attendances ==
+Attendances include play-off games.
+{{fb a header}}
+{{fb a2 team|p=1 |s=409702|h=25978|l=14912|a=20485|pr=19164|t=[[Real Zaragoza|Zaragoza]]}}
+{{fb a2 team|p=2 |s=407443|h=27450|l=12758|a=18520|pr=20380|nt=1|t=[[Málaga CF|Málaga]]}}
+{{fb a2 team|p=3 |s=386070|h=26748|l=8600 |a=18384|pr=20836|t=[[Sporting de Gijón|Sporting Gijón]]}}
+{{fb a2 team|p=4 |s=406001|h=29271|l=13602|a=17652|pr=20635|nt=1||t=[[Deportivo de La Coruña|Deportivo La Coruña]]}}
+{{fb a2 team|p=5 |s=296882|h=16884|l=12818|a=14841|pr=13839|t=[[CA Osasuna|Osasuna]]}}
+{{fb a2 team|p=6 |s=282031|h=23175|l=5683 |a=13430|pr=14003|t=[[Real Oviedo|Oviedo]]}}
+{{fb a2 team|p=7 |s=278737|h=15914|l=10434|a=13273|pr=13157|t=[[Cádiz CF|Cádiz]]}}
+{{fb a2 team|p=8 |s=256262|h=21319|l=7288 |a=12203|pr=16133|nt=1|t=[[UD Las Palmas|Las Palmas]]}}
+{{fb a2 team|p=9 |s=231321|h=18282|l=8321 |a=11566|pr=10854|t=[[Granada CF|Granada]]}}
+{{fb a2 team|p=10|s=235540|h=18717|l=8952 |a=11216|pr=12051|t=[[CD Tenerife|Tenerife]]}}
+{{fb a2 team|p=11|s=205539|h=14312|l=2313 |a=10277|pr=13035|t=[[Córdoba CF|Córdoba]]}}
+{{fb a2 team|p=12|s=201363|h=11580|l=7707 |a=10068|pr=6939|nt=2|t=[[Extremadura UD|Extremadura]]}}
+{{fb a2 team|p=13|s=204011|h=15065|l=5849 |a=9715 |pr=6677|t=[[Albacete Balompié|Albacete]]}}
+{{fb a2 team|p=14|s=197896|h=12868|l=5914 |a=9424 |pr=8180|nt=2|t=[[Elche CF|Elche]]}}
+{{fb a2 team|p=15|s=196330|h=21210|l=5795 |a=8924 |pr=6519|nt=2|t=[[RCD Mallorca|Mallorca]]}}
+{{fb a2 team|p=16|s=146706|h=11532|l=4329 |a=6986 |pr=7093|t=[[UD Almería|Almería]]}}
+{{fb a2 team|p=17|s=84280 |h=8625 |l=1669 |a=4214 |pr=5803|t=[[Gimnàstic de Tarragona|Gimnàstic]]}}
+{{fb a2 team|p=18|s=75266 |h=6113 |l=2662 |a=3763 |pr=3764|t=[[CD Lugo|Lugo]]}}
+{{fb a2 team|p=19|s=69001 |h=6069 |l=2537 |a=3450 |pr=4065|t=[[CD Numancia|Numancia]]}}
+{{fb a2 team|p=20|s=67118 |h=7217 |l=1764 |a=3356 |pr=0|nt=2,3|t=[[CF Rayo Majadahonda|Rayo Majadahonda]]}}
+{{fb a2 team|p=21|s=31401 |h=4194 |l=2056 |a=2855 |pr=2584|t=[[CF Reus Deportiu|Reus]]|nt=4}}
+{{fb a2 team|p=22|s=59337 |h=3665 |l=1515 |a=2826 |pr=2863|t=[[AD Alcorcón|Alcorcón]]}}
+{{fb a footer   |s=4728177|h=29271|l=1515 |a=10578|pr=8770|source=[https://www.laliga.es/laliga-123 LaLiga.es]|notes=1: Team played last season in La Liga.<br/>2: Team played last season in Segunda División B.<br/>3: Rayo Majadahonda played seven games at [[Metropolitano Stadium|Wanda Metropolitano]] during the renovations works of [[Estadio Cerro del Espino|Cerro del Espino]].<br/>4: Reus was excluded after the round 21 and only played 11 home matches.|date=August 2016}}
+
+==Monthly awards==
+{| class="wikitable"
+|-
+!rowspan="2"|Month
+!colspan="2"|[[Segunda División Player of the Month|Player of the Month]]
+!rowspan="2"|Reference
+|-
+!Player
+!Club
+|-
+|September
+|{{flagicon|MAR}} [[Munir Mohand Mohamedi|Munir]]
+|Málaga
+|align=center|<ref>{{cite web|url=https://www.laliga.es/noticias/munir-mejor-jugador-de-laliga-123-en-septiembre|publisher=La Liga|date=24 October 2018|access-date=24 October 2018|title=Munir, Mejor Jugador de LaLiga 1{{!}}2{{!}}3 en septiembre|trans-title=Munir, best LaLiga 1{{!}}2{{!}}3 player in September}}</ref>
+|-
+|October
+|{{flagicon|ESP}} [[Carlos Fernández Luna|Carlos Fernández]]
+|Deportivo La Coruña
+|align=center|<ref>{{cite web|url=https://www.laliga.es/noticias/carlos-fernandez-mejor-jugador-de-laliga-123-en-octubre|publisher=La Liga|date=21 November 2018|access-date=21 November 2018|title=Carlos Fernández, Mejor Jugador de LaLiga 1{{!}}2{{!}}3 en octubre|trans-title=Carlos Fernández, best LaLiga 1{{!}}2{{!}}3 player in October}}</ref>
+|-
+|November
+|{{flagicon|ESP}} [[Enric Gallego]]
+|Extremadura
+|align=center|<ref>{{cite web|url=https://www.laliga.es/en/news/enric-gallego-is-the-november-player-of-the-month-in-laliga-123|publisher=La Liga|date=12 December 2018|access-date=12 December 2018|title=Enric Gallego is the November Player of the Month in LaLiga 1{{!}}2{{!}}3|archive-url=https://web.archive.org/web/20190404031715/https://www.laliga.es/en/news/enric-gallego-is-the-november-player-of-the-month-in-laliga-123|archive-date=4 April 2019|url-status=dead}}</ref>
+|-
+|December
+|{{flagicon|ESP}} [[Eugeni Valderrama|Eugeni]]
+|Albacete
+|align=center|<ref>{{cite web|url=https://www.laliga.es/noticias/eugeni-mejor-jugador-de-laliga-123-en-diciembre|publisher=La Liga|date=9 January 2019|access-date=9 January 2019|title=Eugeni, Mejor Jugador de LaLiga 1{{!}}2{{!}}3 en diciembre}}</ref>
+|-
+|January
+|{{flagicon|ESP}} [[Roberto Torres Morales|Roberto Torres]]
+|Osasuna
+|align=center|<ref>{{cite web|url=https://www.laliga.es/noticias/roberto-torres-mejor-jugador-de-laliga-123-en-enero|publisher=La Liga|date=1 February 2019|access-date=1 February 2019|title=Roberto Torres, Mejor Jugador de LaLiga 1{{!}}2{{!}}3 en enero}}</ref>
+|-
+|February
+|{{flagicon|VEN}} [[Darwin Machís]]
+|Cádiz
+|align=center|<ref>{{cite web|url=https://www.laliga.es/noticias/darwin-machis-mejor-jugador-de-laliga-123-en-febrero|publisher=La Liga|date=13 March 2019|access-date=18 March 2019|title=Darwin Machís, Mejor Jugador de LaLiga 1{{!}}2{{!}}3 en febrero}}</ref>
+|-
+|March
+|{{flagicon|ESP}} [[Luis Milla Manzanares|Luis Milla]]
+|Tenerife
+|align=center|<ref>{{cite web|url=https://www.laliga.es/noticias/luis-milla-mejor-jugador-de-laliga-123-en-marzo|publisher=La Liga|date=16 April 2019|access-date=16 April 2019|title=Luis Milla, Mejor Jugador de LaLiga 1{{!}}2{{!}}3 en marzo}}</ref>
+|-
+|April
+|{{flagicon|ESP}} [[Salva Sevilla]]
+|Mallorca
+|align=center|<ref>{{cite web|url=https://www.laliga.es/noticias/salva-sevilla-mejor-jugador-de-laliga-123-en-abril|publisher=La Liga|date=16 May 2019|access-date=16 May 2019|title=Salva Sevilla, Mejor Jugador de LaLiga 1{{!}}2{{!}}3 en abril}}</ref>
+|-
+|}
+
+==References==
+{{Reflist|30em}}
+
+==External links==
+*[http://www.laliga.es/en La Liga website]
+
+{{Segunda División seasons}}
+{{2018–19 in Spanish football}}
+
+{{DEFAULTSORT:Segunda División}}
+[[Category:2018–19 Segunda División| ]]
+[[Category:Segunda División seasons|2018–19]]
+[[Category:2018–19 in Spanish men's football leagues|2]]
+[[Category:2018–19 in European men's second-tier association football leagues|Spain]]

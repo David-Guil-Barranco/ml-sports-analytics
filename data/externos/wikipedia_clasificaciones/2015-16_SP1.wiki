@@ -1,0 +1,1400 @@
+{{Short description|Spanish football league season}}
+{{Use British English|date=September 2020}}
+{{Use dmy dates|date=September 2020}}
+{{Infobox football league season
+| competition        = [[La Liga]]
+| season             = 2015–16
+| dates              = 21 August 2015 – 15 May 2016
+| winners            = [[FC Barcelona|Barcelona]]<br><small>24th title</small>
+| relegated          = [[Rayo Vallecano]]<br>[[Getafe CF|Getafe]]<br>[[Levante UD|Levante]]
+| continentalcup1    = [[2016–17 UEFA Champions League|Champions League]]
+| continentalcup1 qualifiers = Barcelona<br>[[Real Madrid CF|Real Madrid]]<br>[[Atlético Madrid]]<br>[[Villarreal CF|Villarreal]]<br>[[Sevilla FC|Sevilla]] (as [[2016 UEFA Europa League final|Europa League winners]])
+| continentalcup2    = [[2016–17 UEFA Europa League|Europa League]]
+| continentalcup2 qualifiers = [[Athletic Bilbao]]<br>[[RC Celta de Vigo|Celta Vigo]]
+| league topscorer   = [[Luis Suárez (Uruguayan footballer)|Luis Suárez]]<br>(40 goals)
+| best goalkeeper    = [[Jan Oblak]]<br>(0.47 goals per match)
+| biggest home win   = Real Madrid 10–2 Rayo Vallecano<br>(20 December 2015)
+| biggest away win   = {{Nowrap|[[Deportivo de La Coruña|Deportivo La Coruña]] 0–8 Barcelona}}<br>(20 April 2016)
+| highest scoring    = Real Madrid 10–2 Rayo Vallecano<br>(20 December 2015)
+| matches            = 380
+| total goals        = 1043
+| longest wins       = 12 matches<ref name="ESPN">{{cite web |url=http://www.espnfc.com/spanish-primera-division/15/statistics/performance |title=La Liga Statistics – 2015–16 |publisher=Entertainment and Sports Programming Network (ESPN) |work=ESPN FC |access-date=26 September 2015}}</ref><br>Barcelona<br />Real Madrid
+| longest unbeaten   = 23 matches<ref name="ESPN" /><br>Barcelona
+| longest winless    = 13 matches<ref name="ESPN" /><br>Deportivo La Coruña<br>Getafe
+| longest losses     = 7 matches<ref name="ESPN" /><br>Getafe
+| highest attendance = 98,902<br />Barcelona 1–2 Real Madrid<br>(2 April 2016)<ref name="ESPN" />
+| lowest attendance  = 4,215<br>[[SD Eibar|Eibar]] 5–1 [[Granada CF|Granada]]<br>(18 January 2016)<ref name="ESPN" />
+| attendance         = 10,554,764<ref name="ESPN" />
+| average attendance = 27,775<ref name="ESPN" />
+| prevseason = [[2014–15 La Liga|2014–15]]
+| nextseason = [[2016–17 La Liga|2016–17]]
+}}
+
+The '''2015–16 [[La Liga]]''' season (known as the ''Liga [[Banco Bilbao Vizcaya Argentaria|BBVA]]'' for sponsorship reasons) was the 85th since its establishment. [[FC Barcelona|Barcelona]] were the defending champions. The season began on 21 August 2015, and concluded on 15 May 2016.
+
+Barcelona successfully retained the title (their 24th Liga overall) following a 3–0 win against [[Granada CF|Granada]] on the final matchday.<ref>{{cite web|url=http://www.mundodeportivo.com/futbol/la-liga-bbva/20160514/401793583944/campeones-a-lo-grande.html|title = El FC Barcelona, campeón a lo grande &#124; Liga BBVA|date = 15 May 2016}}</ref> Barcelona, [[Real Madrid CF|Real Madrid]] and [[Atlético Madrid]] were engaged in an intense title race, with the three teams finishing with 91, 90 and 88 points respectively.
+
+Barcelona's [[Luis Suárez (Uruguayan footballer)|Luis Suárez]] finished as the league's top scorer, becoming the first player apart from [[Lionel Messi]] or [[Cristiano Ronaldo]] to do so since the [[2008–09 La Liga|2008–09 season]].
+
+==Teams==
+===Promotion and relegation (pre-season)===
+A total of twenty teams contested the league, including seventeen sides from the [[2014–15 La Liga|2014–15 season]] and three promoted from the [[2014–15 Segunda División]]. This included the two top teams from the Segunda División, [[Real Betis]] and [[Sporting de Gijón|Sporting Gijón]], and the winners of the [[2015 Segunda División play-offs|play-offs]], [[UD Las Palmas|Las Palmas]].<ref>{{cite web|title=Segunda División:Season Rules|url=http://www.scoresway.com/?sport=soccer&page=competition&id=12&view=rules|website=scoresway.com|access-date=22 March 2015|archive-url=https://web.archive.org/web/20150924123202/http://www.scoresway.com/?sport=soccer&page=competition&id=12&view=rules|archive-date=24 September 2015|url-status=dead}}</ref>
+
+[[UD Almería|Almería]] and [[Córdoba CF|Córdoba]] were relegated to [[2015–16 Segunda División]] in the previous season, after spending two and one years in La Liga, respectively. [[Elche CF|Elche]] was administratively relegated despite finishing in 13th.<ref name="Elche">{{cite web|url=http://www.lfp.es/en/news/official-statement-27|title=Official statement|publisher=LFP.es|date=5 June 2015}}</ref> Following the competition rules, [[SD Eibar|Eibar]], who finished 18th, remained in the league.<ref>{{cite web|url=http://www.lfp.es/en/news/javier-tebas-we-are-certain-the-royal-decree-will-soon-be-signed|title=Javier Tebas: "We are certain the Royal Decree will soon be signed"|publisher=LFP.es|date=25 March 2015}}</ref>
+
+[[Real Betis]] was the first team from the [[2014–15 Segunda División|Segunda División]] to achieve promotion, after a one-year absence from La Liga, on 24 May 2015 after winning 3–0 over [[AD Alcorcón|Alcorcón]].<ref>{{cite web |title=A Primera por la puerta grande|url=http://www.marca.com/2015/05/24/futbol/2adivision/1432499778.html|newspaper=Marca |access-date=24 March 2015}}</ref>
+
+On 7 June 2015, [[Sporting de Gijón|Sporting Gijón]] secured promotion on the final matchday, after their 3–0 win against Betis allowed the club to leapfrog [[Girona FC|Girona]], who drew their final match and could not retain second place and automatic promotion. Sporting returned to the top level after three years.
+
+[[UD Las Palmas|Las Palmas]] achieved promotion on 21 June 2015, after defeating [[Real Zaragoza|Zaragoza]] in the promotion play-off final on away goals. Las Palmas won the second 2–0 leg at home after losing the first leg away 3–1, and returned to the first division after thirteen years away. They also became the first island team to play in La Liga since [[RCD Mallorca|Mallorca]]'s relegation from the top flight in the [[2012–13 La Liga|2012–13 season]]. During those thirteen seasons, the club spent two of them in the third-tier [[Segunda División B]].
+
+===Stadiums and locations===
+{{Location map+ |Spain |width=500 |float=right |caption=Location of teams in '''2015–16 La Liga''' |places=
+{{Location map~ |Spain |lat=43.256944 |long=-2.923611 |label=[[Athletic Bilbao]] |position=left}}
+{{Location map~ |Spain |lat=40.401703 |long=-3.720628 |label=[[Atlético Madrid]] |position=left}}
+{{Location map~ |Spain |lat=41.380889 |long=2.1228167 |label=[[FC Barcelona|Barcelona]] |position=right}}
+{{Location map~ |Spain |lat=42.231356 |long=-8.712447 |label=[[RC Celta de Vigo|Celta Vigo]] |position=right}}
+{{Location map~ |Spain |lat=43.368717 |long=-8.417514 |label=[[Deportivo de La Coruña|Deportivo La Coruña]] |position=top}}
+{{Location map~ |Spain |lat=43.181706 |long=-2.475803 |label=[[SD Eibar|Eibar]] |position=bottom}}
+{{Location map~ |Spain |lat=41.347861 |long=2.0756667 |label=[[RCD Espanyol|Espanyol]] |position=left}}
+{{Location map~ |Spain |lat=40.325728 |long=-3.714950 |label=[[Getafe CF|Getafe]] |position=bottom}}
+{{Location map~ |Spain |lat=37.152925 |long=-3.595744 |label=[[Granada CF|Granada]] |position=top}}
+{{Location map~ |Spain |lat=39.494703 |long=-0.363842 |label=[[Levante UD|Levante]]}}
+{{Location map~ |Spain |lat=36.734217 |long=-4.426603 |label=[[Málaga CF|Málaga]] |position=bottom}}
+{{Location map~ |Spain |lat=40.391828 |long=-3.658586 |label=[[Rayo Vallecano]] |position=right}}
+{{Location map~ |Spain |lat=37.356419 |long=-5.981750 |label=[[Real Betis]] |position=bottom}}
+{{Location map~ |Spain |lat=40.391828 |long=-3.658586 |label=[[Real Madrid CF|Real Madrid]] |position=top}}
+{{Location map~ |Spain |lat=43.301364 |long=-1.973536 |label=[[Real Sociedad]] |position=right}}
+{{Location map~ |Spain |lat=37.384039 |long=-5.970583 |label=[[Sevilla FC|Sevilla]] |position=top}}
+{{Location map~ |Spain |lat=43.536256 |long=-5.637419 |label=[[Sporting de Gijón|Sporting Gijón]] |position=top}}
+{{Location map~ |Spain |lat=39.474616 |long=-0.358219 |label=[[Valencia CF|Valencia]] |position=bottom}}
+{{Location map~ |Spain |lat=39.944128 |long=-0.103472 |label=[[Villarreal CF|Villarreal]] |position=top}}
+{{Location map~ |Spain |lat=35.0 |long=-9.75 |mark=Arrows 12x12 sw.svg |marksize=18|label=''[[Canary Islands]]&nbsp;(see below)''}}
+}}
+
+{{Location map |Spain Canary Islands |width=350 |float=right |caption=Location of teams in '''2015–16 La Liga''' (Canary Islands) |lat=28.100367 |long=-15.456714 |label=[[UD Las Palmas|Las Palmas]] |position=right
+}}
+
+{| class="wikitable sortable" style="text-align: left;"
+! Team
+! Location
+! Stadium
+! Capacity
+|-
+| [[Athletic Bilbao]]
+| [[Bilbao]]
+| [[San Mamés Stadium (2013)|San Mamés]]
+| align="center" | 53,289
+|-
+| [[Atlético Madrid]]
+| [[Madrid]]
+| [[Vicente Calderón Stadium|Vicente Calderón]]
+| align="center" | 54,907
+|-
+| [[FC Barcelona|Barcelona]]
+| [[Barcelona]]
+| [[Camp Nou]]
+| align="center" | 99,354
+|-
+| [[RC Celta de Vigo|Celta Vigo]]
+| [[Vigo]]
+| [[Balaídos]]
+| align="center" | 30,000
+|-
+| [[Deportivo de La Coruña|Deportivo La Coruña]]
+| [[A Coruña]]
+| [[Estadio Riazor|Riazor]]
+| align="center" | 34,600
+|-
+| [[SD Eibar|Eibar]]
+| [[Eibar]]
+| [[Estadio Municipal de Ipurua|Ipurua]]
+| align="center" | 6,267
+|-
+| [[RCD Espanyol|Espanyol]]
+| [[Barcelona]]
+| [[RCDE Stadium]]
+| align="center" | 40,500
+|-
+| [[Getafe CF|Getafe]]
+| [[Getafe]]
+| [[Coliseum Alfonso Pérez]]
+| align="center" | 17,393
+|-
+| [[Granada CF|Granada]]
+| [[Granada]]
+| [[Estadio Nuevo Los Cármenes|Nuevo Los Cármenes]]
+| align="center" | 23,156
+|-
+| [[UD Las Palmas|Las Palmas]]
+| [[Las Palmas]]
+| [[Estadio Gran Canaria|Gran Canaria]]
+| align="center" | 32,150
+|-
+| [[Levante UD|Levante]]
+| [[Valencia]]
+| [[Estadi Ciutat de València|Ciutat de València]]
+| align="center" | 26,354
+|-
+| [[Málaga CF|Málaga]]
+| [[Málaga]]
+| [[La Rosaleda Stadium|La Rosaleda]]
+| align="center" | 30,044
+|-
+| [[Rayo Vallecano]]
+| [[Madrid]]
+| [[Campo de Fútbol de Vallecas|Vallecas]]
+| align="center" | 14,708
+|-
+| [[Real Betis]]
+| [[Seville]]
+| [[Estadio Benito Villamarín|Benito Villamarín]]
+| align="center" | 52,500
+|-
+| [[Real Madrid CF|Real Madrid]]
+| [[Madrid]]
+| [[Santiago Bernabéu Stadium|Santiago Bernabéu]]
+| align="center" | 85,454
+|-
+| [[Real Sociedad]]
+| [[San Sebastián]]
+| [[Anoeta Stadium|Anoeta]]
+| align="center" | 32,076
+|-
+| [[Sevilla FC|Sevilla]]
+| [[Seville]]
+| [[Ramón Sánchez Pizjuán Stadium|Ramón Sánchez Pizjuán]]
+| align="center" | 42,500
+|-
+| [[Sporting de Gijón|Sporting Gijón]]
+| [[Gijón]]
+| [[El Molinón]]
+| align="center" | 29,029
+|-
+| [[Valencia CF|Valencia]]
+| [[Valencia]]
+| [[Mestalla Stadium|Mestalla]]
+| align="center" | 55,000
+|-
+| [[Villarreal CF|Villarreal]]
+| [[Villarreal]]
+| [[Estadio El Madrigal|El Madrigal]]
+| align="center" |24,890
+|}
+{{clear}}
+
+===Personnel and sponsorship===
+{| class="wikitable sortable" style="text-align: left;"
+! Team
+! Head coach
+! Captain
+! Kit
+! Shirt sponsor
+|-
+| Athletic Bilbao
+| {{flagicon|ESP}} [[Ernesto Valverde]]
+| {{flagicon|ESP}} [[Carlos Gurpegui]]
+| [[Nike, Inc.|Nike]]
+| [[Kutxabank|Kutkabank]]
+|-
+| Atlético Madrid
+| {{flagicon|ARG}} [[Diego Simeone]]
+| {{flagicon|ESP}} [[Gabi (footballer, born 1983)|Gabi]]
+| Nike
+| [[Plus500]], [[The Land of Fire|Azerbaijan Land of Fire]]{{ref|n1|1}}, [[Huawei]]{{ref|n2|2}}
+|-
+| Barcelona
+| {{flagicon|ESP}} [[Luis Enrique]]
+| {{flagicon|ESP}} [[Andrés Iniesta]]
+| Nike
+| [[Qatar Airways]], [[Beko]]{{ref|n2|2}}, [[UNICEF]]{{ref|n4|4}}
+|-
+| Celta Vigo
+| {{flagicon|ARG}} [[Eduardo Berizzo]]
+| {{flagicon|ESP}} [[Hugo Mallo]]
+| Adidas
+| [[Citroën]], [[Estrella Galicia|Estrella Galicia 0,0]]{{ref|n1|1}} {{ref|n3|3}}, [[Abanca]]{{ref|n3|3}}
+|-
+| {{nobreak|Deportivo La Coruña}}
+| {{flagicon|ESP}} [[Víctor Sánchez (footballer, born 1976)|Víctor Sánchez]]
+| {{flagicon|ESP}} [[Manuel Pablo]]
+| [[Lotto Sport Italia|Lotto]]
+|{{nobreak|[[Estrella Galicia|Estrella Galicia 0,0]], [[Abanca]]{{ref|n1|1}}, 西甲欢乐多{{ref|n5|5}}}}
+|-
+| Eibar
+| {{nobreak|{{flagicon|ESP}} [[José Luis Mendilibar]]}}
+| {{flagicon|ESP}} [[Daniel García (footballer, born 1990)|Daniel García]]
+| [[Puma SE|Puma]]
+| AVIA, [[Wiko]]{{ref|n1|1}} {{ref|n3|3}}, Eibar Energia Hiria{{ref|n2|2}}
+|-
+| Espanyol
+| {{flagicon|ROU}} [[Constantin Gâlcă]]
+| {{flagicon|ESP}} [[Javi López (footballer, born 1986)|Javi López]]
+| [[Joma]]
+| Power8/Rastar, [[Riviera Maya]]{{ref|n2|2}} {{ref|n3|3}}
+|-
+| Getafe
+| {{flagicon|ARG}} [[Juan Esnáider]]
+| {{flagicon|ESP}} [[Pedro León]]
+| Joma
+| Tecnocasa Group, Gedesco{{ref|n1|1}}
+|-
+| Granada
+| {{flagicon|ESP}} [[José Manuel González López|José González]]
+| {{flagicon|Spain}} [[Diego Mainz]]
+| Joma
+| Solver Sports Capital, Banco Mare Nostrum{{ref|n1|1}}, Coviran{{ref|n1|1}}, Caja Rural Granada{{ref|n2|2}}
+|-
+| Las Palmas
+| {{flagicon|ESP}} [[Quique Setién]]
+| {{flagicon|ESP}} [[David García Santana|David García]]
+| Acerbis
+| [[Gran Canaria]], Grupo DISA{{ref|n1|1}}, [[Canary Islands|Islas Canarias]]{{ref|n1|1}}/[[Air Europa]]{{ref|n1|1}}, [[CajaSur]]{{ref|n2|2}}, BeCordial Hotels & Resorts{{ref|n3|3}}, [[Binter Canarias|Binter]]{{ref|n3|3}}/Domingo Alonso{{ref|n3|3}}, [[Volkswagen]]{{ref|n3|3}}
+|-
+| Levante
+| {{flagicon|ESP}} [[Rubi (footballer)|Rubi]]
+| {{flagicon|ESP}} [[Juanfran (footballer, born 1976)|Juanfran]]
+| Nike
+| East United/BetEast, [[Baleària]]{{ref|n1|1}}, [[Valencia]]{{ref|n1|1}}, BetEast{{ref|n2|2}}
+|-
+| Málaga
+| {{flagicon|ESP}} [[Javi Gracia]]
+| {{flagicon|POR}} [[Duda (footballer, born 1980)|Duda]]
+| Nike
+|[[Benahavís|Benahavis]]{{ref|n1|1}}
+|- 
+| Rayo Vallecano
+| {{flagicon|ESP}} [[Paco Jémez]]
+| {{flagicon|ESP}} [[David Cobeño]]
+| [[Kelme (company)|Kelme]]
+| Qbao.com, Halcón Viajes{{ref|n3|3}}
+|-
+| Real Betis
+| {{flagicon|URU}} [[Gus Poyet]]
+| {{flagicon|ESP}} [[Jorge Molina Vidal|Jorge Molina]]
+| [[Adidas]]
+| UED Sports, [[Wiko]]{{ref|n1|1}} {{ref|n3|3}}
+|-
+| Real Madrid
+| {{flagicon|FRA|1974}} [[Zinedine Zidane]]
+| {{flagicon|ESP}} [[Sergio Ramos]]
+| Adidas
+| [[Emirates (airline)|Fly Emirates]]
+|-
+| Real Sociedad
+| {{flagicon|ESP}} [[Eusebio Sacristán]]
+| {{flagicon|ESP}} [[Xabi Prieto]]
+| Adidas
+| Qbao.com, [[Kutxabank]]{{ref|n1|1}}, [[Canal+ (Spanish TV channel)|Canal+]]{{ref|n2|2}}
+|-
+| Sevilla
+| {{flagicon|ESP}} [[Unai Emery]]
+| {{nobreak|{{flagicon|ESP}} [[José Antonio Reyes]]}}
+|{{nobreak|[[New Balance]]}}
+|Reale Seguros{{ref|n6|6}}, [[Andalusia|Andalucía]]{{ref|n1|1}} {{ref|n6|6}}, [[ZTE]]{{ref|n3|3}} {{ref|n6|6}}
+|-
+| Sporting Gijón
+| {{flagicon|ESP}} [[Abelardo Fernández]]
+| {{flagicon|ESP}} [[Alberto Lora]]
+| [[Kappa (company)|Kappa]]
+| [[Gijón]], [[Asturian Mountain cattle|Ternera Asturiana]]{{ref|n2|2}}, [[Telecable]]{{ref|n3|3}}, [[Nissan]]{{ref|n3|3}}
+|-
+| Valencia
+| {{flagicon|ESP}} [[Pako Ayestarán]]
+| {{flagicon|ESP}} [[Paco Alcácer]]
+| Adidas
+| Codere (only in UEFA matches), [[Gol Televisión]]/[[beIN Sports]]{{ref|n1|1}}, Codere{{ref|n2|2}}
+|-
+| Villarreal
+| {{flagicon|ESP}} [[Marcelino García Toral|Marcelino]]
+| {{flagicon|Spain}} [[Bruno Soriano]]
+| [[Xtep]]
+| Pamesa Cerámica, Endavant
+|}
+:1. {{note|n1}}On the back of shirt.
+:2. {{note|n2}}On the sleeves.
+:3. {{note|n3}}On the shorts.
+:4. {{note|n4}}Barcelona made a donation to UNICEF in order to display the charity's logo on the back of the club's kit.
+:5. {{note|n5}}Deportivo had a phrase in Chinese characters on the back of its shorts meaning "La Liga is Diverse".
+:6. {{note|n5}}Sevilla featured these sponsors only for the [[2016 Copa del Rey Final]].
+:7. Referee kits were made by Adidas, sponsored by [[Würth]], and Nike had a new match ball, the Ordem LFP.
+:8. Additionally, 14 teams showed the logo of Sockatyes in their socks as a result of a sponsorship agreement with the [[Liga Nacional de Fútbol Profesional|LFP]] (all except Athletic Bilbao, FC Barcelona, Real Madrid, Real Sociedad, Sevilla and Valencia). Also, in these agreement those teams showed the logo of [[EA Sports]] since matchday 13.<ref>{{cite web |title=EA Sports y LaLiga refuerzan su acuerdo de colaboración |url=https://www.laliga.com/noticias/ea-sports-y-laliga-refuerzan-su-acuerdo-de-colaboracion |website=laliga.com |access-date=10 August 2026 |location=Madrid |language=es |date=26 November 2015}}</ref>
+
+===Managerial changes===
+{| class="wikitable sortable"
+|-
+! Team
+! Outgoing manager
+! Manner of <br> departure
+! Date of vacancy
+! Position <br> in table
+! Replaced by
+! Date of appointment
+|-
+| [[Real Madrid CF|Real Madrid]]
+| {{flagicon|ITA}} [[Carlo Ancelotti]]
+| rowspan="2"|Sacked
+| 25 May 2015<ref>{{cite news|url=https://www.bbc.com/sport/0/football/32877349|publisher=BBC Sport|title=Real Madrid sack Carlo Ancelotti; Rafael Benitez tipped to take over|date=25 May 2015 |access-date=3 June 2015}}</ref>
+| rowspan="3"|Pre-season
+| {{flagicon|ESP}} [[Rafael Benítez]]  
+| 3 June 2015<ref>{{cite news |url=http://www1.skysports.com/football/news/11835/9873743/rafa-benitez-named-new-coach-of-real-madrid |title=Rafa Benitez named new coach of Real Madrid |publisher=Sky Sports |date=3 June 2015 |access-date=3 June 2015}}</ref> 
+|- 
+| [[Getafe CF|Getafe]]
+| {{flagicon|ESP}} [[Pablo Franco Martín|Pablo Franco]]
+| 1 June 2015<ref>{{cite web|url=http://www.lfp.es/noticias/pablo-franco-no-entrenara-al-getafe-la-proxima-temporada|title=Pablo Franco no entrenará al Getafe la próxima temporada|publisher=LFP.es|language=es|date=1 June 2015}}</ref>
+| {{flagicon|ESP}} [[Fran Escribá]]
+| 26 June 2015<ref>{{cite web |title=Fran Escriba named new Getafe coach |url=https://www.espn.com/soccer/getafe/story/2504847/fran-escriba-named-new-getafe-coach |website=ESPN |access-date=3 September 2020 |date=26 June 2015}}</ref>
+|- 
+| [[SD Eibar|Eibar]]
+| {{flagicon|ESP}} [[Gaizka Garitano]]
+| Mutual consent
+| 30 June 2015<ref>{{cite web|url=http://www.sdeibar.com/-/sd-eibar-y-gaizka-garitano-rescinden-el-contrato |archive-url=https://web.archive.org/web/20150924095942/http://www.sdeibar.com/-/sd-eibar-y-gaizka-garitano-rescinden-el-contrato |url-status=dead |archive-date=24 September 2015 |title=SD Eibar y Gaizka Garitano rescinden el contrato |publisher=SD Eibar |language=es |date=30 June 2015 }}</ref>
+| {{flagicon|ESP}} [[José Luis Mendilibar]]
+| 30 June 2015<ref>{{cite news|url=http://www.sdeibar.com/-/jose-luis-mendilibar-nuevo-entrenador-de-sd-eibar |publisher=SD Eibar |language=es |title=José Luis Mendilibar nuevo entrenador de SD Eibar |date=30 June 2015 |url-status=dead |archive-url=https://web.archive.org/web/20150924095907/http://www.sdeibar.com/-/jose-luis-mendilibar-nuevo-entrenador-de-sd-eibar |archive-date=24 September 2015 }}</ref>
+|- 
+| [[UD Las Palmas|Las Palmas]]
+| {{flagicon|ESP}} [[Paco Herrera]]
+| rowspan="3"|Sacked
+| 19 October 2015<ref>{{cite web|url=http://www.espnfc.com/las-palmas/story/2671604/paco-herrera-sacked-at-las-palmas-after-poor-start|title=Las Palmas sack Paco Herrera as manager after poor start|date=19 October 2015|publisher=ESPN}}</ref>
+| 19th
+| {{flagicon|ESP}} [[Quique Setién]]
+| 19 October 2015<ref>{{cite web|url=http://www.laliga.es/noticias/quique-setien-toma-el-mando-en-la-ud-las-palmas|title=Quique Setién toma el mando en la UD Las Palmas|publisher=LFP|language=es|date=19 October 2015}}</ref>
+|-
+| [[Levante UD|Levante]]
+| {{flagicon|Spain}} [[Lucas Alcaraz]]
+| 26 October 2015<ref>{{cite web|url=http://as.com/diarioas/2015/10/26/english/1445860384_083658.html|title=Lucas Alcaraz says goodbye at Levante training ground|publisher=As|date=26 October 2015|access-date=26 October 2015|archive-date=28 October 2015|archive-url=https://web.archive.org/web/20151028025419/http://as.com/diarioas/2015/10/26/english/1445860384_083658.html|url-status=dead}}</ref>
+| 20th
+| {{flagicon|Spain}} [[Rubi (footballer)|Rubi]]
+| 27 October 2015
+|-
+| [[Real Sociedad]]
+| {{flagicon|SCO}} [[David Moyes]]
+| 9 November 2015<ref>{{cite news|url=https://www.theguardian.com/football/2015/nov/09/david-moyes-sacked-real-sociedad|title=David Moyes sacked by Real Sociedad after a year in charge|work=The Guardian}}</ref>
+| 16th
+| {{flagicon|ESP}} [[Eusebio Sacristán]]
+| 9 November 2015
+|-
+| [[Valencia CF|Valencia]]
+| {{flagicon|POR}} [[Nuno Espírito Santo]]
+| Resigned
+| 29 November 2015<ref>{{cite news|url=https://www.theguardian.com/football/2015/nov/29/nuno-valencia-resigns-sevilla|title=Nuno Espírito Santo resigns as Valencia coach after defeat by Sevilla|work=The Guardian|date=29 November 2015|access-date=29 November 2015}}</ref>
+| 9th
+| {{flagicon|ENG}} [[Gary Neville]]
+| 2 December 2015<ref>{{cite web|url=http://en.valenciacf.com/ver/47728/vcf-official-statement.html|title=VCF Official Statement Gary Neville|publisher=Valencia CF|access-date=2 December 2015|archive-date=13 March 2016|archive-url=https://web.archive.org/web/20160313043844/http://en.valenciacf.com/ver/47728/vcf-official-statement.html|url-status=dead}}</ref>
+|-
+| [[RCD Espanyol|Espanyol]]
+| {{flagicon|ESP}} [[Sergio (footballer, born 1976)|Sergio González]]
+| rowspan="6"|Sacked
+| 14 December 2015
+| 12th
+| {{flagicon|ROU}} [[Constantin Gâlcă]]
+| 14 December 2015<ref>{{cite web|url=http://www.laliga.es/noticias/galca-nuevo-entrenador-del-rcd-espanyol|title=Galca nuevo entrenador del RCD Espanyol|language=es}}</ref>
+|-
+| Real Madrid
+| {{flagicon|Spain}} Rafael Benítez
+| 4 January 2016<ref name="auto">{{cite news|url=https://www.bbc.com/sport/0/football/35226296|title=Zinedine Zidane replaces Rafael Benitez as Real Madrid coach|work=BBC Sport|date=5 January 2016}}</ref>
+| 3rd
+| {{flagicon|France|1974}} [[Zinedine Zidane]]
+| 4 January 2016<ref name="auto"/>
+|-
+| [[Real Betis]]
+| {{flagicon|ESP}} [[Pepe Mel]]
+| 10 January 2016<ref>{{cite news|url=http://www.laliga.es/en/news/betis-part-company-with-coach-pepe-mel|publisher=LFP.es|date=10 January 2016|title=Betis part company with coach Pepe Mel|access-date=11 January 2016|archive-url=https://web.archive.org/web/20160418234620/http://www.laliga.es/en/news/betis-part-company-with-coach-pepe-mel|archive-date=18 April 2016|url-status=dead}}</ref>
+| 15th
+| {{flagicon|ESP}} [[Juan Merino]] (caretaker)
+| 3 February 2016
+|-
+| [[Granada CF|Granada]]
+| {{flagicon|ESP}} [[José Ramón Sandoval]]
+| 22 February 2016<ref>{{cite news|url=http://usa.laliga.es/en/news/jose-ramon-sandoval-and-granada-cf-part-company|publisher=LFP.es|date=22 February 2016|title=José Ramón Sandoval and Granada CF part company|access-date=22 February 2016|archive-url=https://web.archive.org/web/20160418173818/http://usa.laliga.es/en/news/jose-ramon-sandoval-and-granada-cf-part-company|archive-date=18 April 2016|url-status=dead}}</ref>
+| 20th
+| {{flagicon|ESP}} [[José Manuel González López|José González]]
+| 22 February 2016<ref>{{cite news|url=http://www.espnfc.us/granada/story/2813030/jose-gonzalez-replaces-jose-ramon-sandoval-as-granada-coach|publisher=ESPN|date=22 February 2016|title=José González replaces José Ramón Sandoval as Granada coach}}</ref>
+|-
+| Valencia
+| {{flagicon|ENG}} Gary Neville
+| 30 March 2016<ref name="Neville out">{{cite news|url=http://www.marca.com/en/football/spanish-football/2016/03/30/56fbf72ce2704eb40f8b45ee.html|title=Valencia give Gary Neville the chop|date=30 March 2016|access-date=30 March 2016|publisher=Marca}}</ref>
+| 14th
+| {{flagicon|ESP}} [[Pako Ayestarán]]
+| 30 March 2016<ref name="Neville out" />
+|-
+| Getafe
+| {{flagicon|ESP}} Fran Escribá
+| 11 April 2016<ref>{{cite news|url=http://www.marca.com/futbol/getafe/2016/04/11/570bc5dce2704e2d1c8b466a.html|title=Fran Escribá deja de ser entrenador del Getafe|publisher=Marca|language=es|date=11 April 2016}}</ref>
+| 19th
+| {{flagicon|ARG}} [[Juan Esnáider]]
+| 12 April 2016
+|-
+| Real Betis
+| {{flagicon|ESP}} Juan Merino
+| End of caretaker spell
+| 9 May 2016<ref>{{cite news|url=http://www.laliga.es/en/news/gustavo-poyet-named-new-betis-coach|title=Gustavo Poyet named new Betis coach|publisher=LFP.es|date=9 May 2016|access-date=19 May 2016|archive-url=https://web.archive.org/web/20160619185153/http://www.laliga.es/en/news/gustavo-poyet-named-new-betis-coach|archive-date=19 June 2016|url-status=dead}}</ref>
+| 14th
+| {{flagicon|URU}} [[Gus Poyet]]
+| 9 May 2016
+|}
+
+==Overview==
+On 14 May 2016, [[FC Barcelona|Barcelona]] won their second consecutive and 24th overall La Liga title, following a 3–0 win over [[Granada CF|Granada]] at the [[Estadio Nuevo Los Cármenes]] on the final matchday.<ref>{{cite web|url=http://www.goal.com/en-us/news/88/spain/2016/05/14/23516642/barcelona-wins-la-liga-title|title=Barcelona wins La Liga title|website=Goal.com|date=14 May 2016|access-date=30 May 2016}}</ref> [[Real Madrid CF|Real Madrid]] finished one point behind Barcelona as runners-up, having gone on a twelve-match win streak to close out the season.<ref>{{cite web|url=https://www.bbc.com/sport/football/36250293|publisher=BBC Sport|title=Deportivo La Coruna 0–2 Real Madrid|date=14 May 2016|access-date=30 May 2016}}</ref> [[Atlético Madrid]] ended the season three points off the top in third place, having been eliminated from title contention after a loss to [[Levante UD|Levante]] on the penultimate matchday.<ref>{{cite web|url=https://www.bbc.com/sport/football/36187568|publisher=BBC Sport|title=Levante 2–1 Atlético Madrid|date=8 May 2016|access-date=30 May 2016}}</ref>
+
+Levante were the first team to be mathematically relegated to the [[2016–17 Segunda División|Segunda División]], following a 1–3 loss against [[Málaga CF|Málaga]] on 2 May 2016.<ref>{{cite web|url=http://www.eurosport.com/football/levante-relegated-after-3-1-defeat-at-malaga_sto5558232/story.shtml|archive-url=https://web.archive.org/web/20161011060755/http://www.eurosport.com/football/levante-relegated-after-3-1-defeat-at-malaga_sto5558232/story.shtml|url-status=dead|archive-date=11 October 2016|title=Levante relegated after 3-1 defeat at Malaga|publisher=Eurosport|date=2 May 2016|access-date=30 May 2016}}</ref> On 15 May 2016, [[Sporting de Gijón|Sporting Gijón]] ensured they would remain in the top flight after defeating [[Villarreal CF|Villarreal]] 2–0 and taking advantage of [[Getafe CF|Getafe]]'s loss against [[Real Betis]], which saw Getafe relegated from La Liga for the first time in club history. [[Rayo Vallecano]] also went down despite winning their final match of the season.<ref>{{cite web|url=http://en.as.com/en/2016/05/15/football/1463343024_658570.html|title=Sporting Gijón escape drop as Getafe, Rayo Vallecano go down|publisher=AS|date=15 May 2016|access-date=30 May 2016|archive-date=11 February 2018|archive-url=https://web.archive.org/web/20180211071635/https://en.as.com/en/2016/05/15/football/1463343024_658570.html|url-status=dead}}</ref>
+
+==League table==
+
+===Standings===
+<onlyinclude>{{#invoke:Sports table|main|style=WDL
+|source=[http://www.laliga.es/en/liga-bbva#clasificacion La Liga], [https://www.soccerway.com/spain/laliga-2015-2016/results/ Soccerway]
+
+<!--Update team positions here-->
+|team1=BAR |team2=RMA |team3=ATM |team4=VIL |team5=ATH |team6=CEL |team7=SEV |team8=MLG |team9=RSO |team10=BET |team11=LPA |team12=VAL |team13=ESP |team14=EIB |team15=DEP |team16=GRA |team17=SPO |team18=RAY |team19=GET |team20=LEV
+
+<!--Update team qualifications here (defined below)-->
+|result1=CLGS |result2=CLGS |result3=CLGS |result4=CLPO |result5=ELGS |result6=ELGS |result7=ELTH |result18=REL |result19=REL |result20=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_ATH=18|draw_ATH=8 |loss_ATH=12|gf_ATH=58 |ga_ATH=45
+|win_ATM=28|draw_ATM=4 |loss_ATM=6 |gf_ATM=63 |ga_ATM=18
+|win_BAR=29|draw_BAR=4 |loss_BAR=5 |gf_BAR=112|ga_BAR=29
+|win_BET=11|draw_BET=12|loss_BET=15|gf_BET=34 |ga_BET=52
+|win_CEL=17|draw_CEL=9 |loss_CEL=12|gf_CEL=51 |ga_CEL=59
+|win_DEP=8 |draw_DEP=18|loss_DEP=12|gf_DEP=45 |ga_DEP=61
+|win_EIB=11|draw_EIB=10|loss_EIB=17|gf_EIB=49 |ga_EIB=61
+|win_ESP=12|draw_ESP=7 |loss_ESP=19|gf_ESP=40 |ga_ESP=74
+|win_GET=9 |draw_GET=9 |loss_GET=20|gf_GET=37 |ga_GET=67
+|win_GRA=10|draw_GRA=9 |loss_GRA=19|gf_GRA=46 |ga_GRA=69
+|win_LPA=12|draw_LPA=8 |loss_LPA=18|gf_LPA=45 |ga_LPA=53
+|win_LEV=8 |draw_LEV=8 |loss_LEV=22|gf_LEV=37 |ga_LEV=70
+|win_MLG=12|draw_MLG=12|loss_MLG=14|gf_MLG=38 |ga_MLG=35
+|win_RAY=9 |draw_RAY=11|loss_RAY=18|gf_RAY=52 |ga_RAY=73
+|win_RMA=28|draw_RMA=6 |loss_RMA=4 |gf_RMA=110|ga_RMA=34
+|win_RSO=13|draw_RSO=9 |loss_RSO=16|gf_RSO=45 |ga_RSO=48
+|win_SEV=14|draw_SEV=10|loss_SEV=14|gf_SEV=51 |ga_SEV=50
+|win_SPO=10|draw_SPO=9 |loss_SPO=19|gf_SPO=40 |ga_SPO=62
+|win_VAL=11|draw_VAL=11|loss_VAL=16|gf_VAL=46 |ga_VAL=48
+|win_VIL=18|draw_VIL=10|loss_VIL=10|gf_VIL=44 |ga_VIL=35
+
+<!--Head-to-head-->
+|hth_MLG=Málaga finished ahead of Real Sociedad on head-to-head record; Málaga 3–1 Real Sociedad, Real Sociedad 1–1 Málaga.
+|hth_RSO=MLG
+|hth_VAL=Las Palmas finished ahead of Valencia on head-to-head record; Valencia 1–1 Las Palmas, Las Palmas 2–1 Valencia.
+|hth_LPA=VAL
+|hth_ESP=Espanyol finished ahead of Eibar on head-to-head goal difference; Eibar 2–1 Espanyol, Espanyol 4–2 Eibar.
+|hth_EIB=ESP
+|hth_SPO=Granada finished ahead of Sporting Gijón on head-to-head record; Granada 2–0 Sporting Gijón, Sporting Gijón 3–3 Granada.
+|hth_GRA=SPO
+
+<!--Status-->
+|status_BAR=C
+|status_RAY=R
+|status_GET=R
+|status_LEV=R
+
+<!--Team definitions (wikilinks in table)-->
+|name_ATH=[[Athletic Bilbao]]
+|name_ATM=[[Atlético Madrid]]
+|name_BAR=[[FC Barcelona|Barcelona]]
+|name_BET=[[Real Betis]]
+|name_CEL=[[RC Celta de Vigo|Celta Vigo]]
+|name_DEP=[[Deportivo de La Coruña|Deportivo La Coruña]]
+|name_EIB=[[SD Eibar|Eibar]]
+|name_ESP=[[RCD Espanyol|Espanyol]]
+|name_GET=[[Getafe CF|Getafe]]
+|name_GRA=[[Granada CF|Granada]]
+|name_LPA=[[UD Las Palmas|Las Palmas]]
+|name_LEV=[[Levante UD|Levante]]
+|name_MLG=[[Málaga CF|Málaga]]
+|name_RAY=[[Rayo Vallecano]]
+|name_RMA=[[Real Madrid CF|Real Madrid]]
+|name_RSO=[[Real Sociedad]]
+|name_SEV=[[Sevilla FC|Sevilla]]
+|name_SPO=[[Sporting de Gijón|Sporting Gijón]]
+|name_VAL=[[Valencia CF|Valencia]]
+|name_VIL=[[Villarreal CF|Villarreal]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) Points; 2) Head-to-head points; 3) Head-to-head goal difference; 4) Goal difference; 5) Goals scored; 6) Fair-play points; 7) Play-off.
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CLGS=green1 |text_CLGS=Qualification for the [[2016–17 UEFA Champions League#Group stage|Champions League group stage]]
+|col_ELTH=green1 |text_ELTH=Qualification for the [[2016–17 UEFA Champions League#Group stage|Champions League group stage]]
+|col_CLPO=green2 |text_CLPO=Qualification for the [[2016–17 UEFA Champions League#Play-off round|Champions League play-off round]]
+|col_ELGS=blue1  |text_ELGS=Qualification for the [[2016–17 UEFA Europa League#Group stage|Europa League group stage]]
+|col_REL=red1    |text_REL=Relegation to [[2016–17 Segunda División|Segunda División]]
+
+|note_res_ELGS=Since the winners of the [[2015–16 Copa del Rey]], [[FC Barcelona|Barcelona]], qualified for European competition based on league position, the spot awarded to the cup winners ([[2016–17 UEFA Europa League#Group stage|Europa League group stage]]) was passed to the sixth-placed team and the spot awarded to the sixth-placed team ([[2016–17 UEFA Europa League#Third qualifying round|Europa League third qualifying round]]) was passed to the seventh-placed team.
+
+|note_res_ELTH=[[Sevilla FC|Sevilla]] qualified for the [[2016–17 UEFA Champions League#Group stage|Champions League group stage]] by winning the [[2015–16 UEFA Europa League]]. Based on their league position (7th), they would have received the spot above to enter the [[2016–17 UEFA Europa League#Third qualifying round|Europa League third qualifying round]]. This spot was vacated without replacement as per UEFA regulations.
+}}</onlyinclude>
+
+===Results===
+
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=ATH|team2=ATM|team3=FCB|team4=CEL|team5=RCD
+|team6=EIB|team7=ESP|team8=GET|team9=GCF|team10=LPA
+|team11=LEV|team12=MCF|team13=RVA|team14=RBB|team15=RMA
+|team16=RSO|team17=SFC|team18=RSG|team19=VCF|team20=VIL
+
+|name_ATH=[[Athletic Bilbao]]
+|match_ATH_ATM=0–1
+|match_ATH_FCB=[[Athletic–Barcelona clásico|0–1]]
+|match_ATH_CEL=2–1
+|match_ATH_RCD=4–1
+|match_ATH_EIB=5–2
+|match_ATH_ESP=2–1
+|match_ATH_GET=3–1
+|match_ATH_GCF=1–1
+|match_ATH_LPA=2–2
+|match_ATH_LEV=2–0
+|match_ATH_MCF=0–0
+|match_ATH_RVA=1–0
+|match_ATH_RBB=3–1
+|match_ATH_RMA=[[El Viejo Clásico|1–2]]
+|match_ATH_RSO=[[Basque derby|0–1]]
+|match_ATH_SFC=3–1
+|match_ATH_RSG=3–0
+|match_ATH_VCF=3–1
+|match_ATH_VIL=0–0
+
+|name_ATM=[[Atlético Madrid]]
+|match_ATM_ATH=2–1
+|match_ATM_FCB=1–2
+|match_ATM_CEL=2–0
+|match_ATM_RCD=3–0
+|match_ATM_EIB=3–1
+|match_ATM_ESP=1–0
+|match_ATM_GET=2–0
+|match_ATM_GCF=3–0
+|match_ATM_LPA=1–0
+|match_ATM_LEV=1–0
+|match_ATM_MCF=1–0
+|match_ATM_RVA=1–0
+|match_ATM_RBB=5–1
+|match_ATM_RMA=[[Madrid Derby|1–1]]
+|match_ATM_RSO=3–0
+|match_ATM_SFC=0–0
+|match_ATM_RSG=1–0
+|match_ATM_VCF=2–1
+|match_ATM_VIL=0–0
+
+|name_FCB=[[FC Barcelona|Barcelona]]
+|match_FCB_ATH=[[Athletic–Barcelona clásico|6–0]]
+|match_FCB_ATM=2–1
+|match_FCB_CEL=6–1
+|match_FCB_RCD=2–2
+|match_FCB_EIB=3–1
+|match_FCB_ESP=[[Derbi barceloní|5–0]]
+|match_FCB_GET=6–0
+|match_FCB_GCF=4–0
+|match_FCB_LPA=2–1
+|match_FCB_LEV=4–1
+|match_FCB_MCF=1–0
+|match_FCB_RVA=5–2
+|match_FCB_RBB=4–0
+|match_FCB_RMA=[[El Clásico|1–2]]
+|match_FCB_RSO=4–0
+|match_FCB_SFC=2–1
+|match_FCB_RSG=6–0
+|match_FCB_VCF=1–2
+|match_FCB_VIL=3–0
+
+|name_CEL=[[RC Celta de Vigo|Celta Vigo]]
+|match_CEL_ATH=0–1
+|match_CEL_ATM=0–2
+|match_CEL_FCB=4–1
+|match_CEL_RCD=[[Galician derby|1–1]]
+|match_CEL_EIB=3–2
+|match_CEL_ESP=1–0
+|match_CEL_GET=0–0
+|match_CEL_GCF=2–1
+|match_CEL_LPA=3–3
+|match_CEL_LEV=4–3
+|match_CEL_MCF=1–0
+|match_CEL_RVA=3–0
+|match_CEL_RBB=1–1
+|match_CEL_RMA=1–3
+|match_CEL_RSO=1–0
+|match_CEL_SFC=1–1
+|match_CEL_RSG=2–1
+|match_CEL_VCF=1–5
+|match_CEL_VIL=0–0
+
+|name_RCD=[[Deportivo de La Coruña|Deportivo La Coruña]]
+|match_RCD_ATH=2–2
+|match_RCD_ATM=1–1
+|match_RCD_FCB=0–8
+|match_RCD_CEL=[[Galician derby|2–0]]
+|match_RCD_EIB=2–0
+|match_RCD_ESP=3–0
+|match_RCD_GET=0–2
+|match_RCD_GCF=0–1
+|match_RCD_LPA=1–3
+|match_RCD_LEV=2–1
+|match_RCD_MCF=3–3
+|match_RCD_RVA=2–2
+|match_RCD_RBB=2–2
+|match_RCD_RMA=0–2
+|match_RCD_RSO=0–0
+|match_RCD_SFC=1–1
+|match_RCD_RSG=2–3
+|match_RCD_VCF=1–1
+|match_RCD_VIL=1–2
+
+|name_EIB=[[SD Eibar|Eibar]]
+|match_EIB_ATH=2–0
+|match_EIB_ATM=0–2
+|match_EIB_FCB=0–4
+|match_EIB_CEL=1–1
+|match_EIB_RCD=1–1
+|match_EIB_ESP=2–1
+|match_EIB_GET=3–1
+|match_EIB_GCF=5–1
+|match_EIB_LPA=0–1
+|match_EIB_LEV=2–0
+|match_EIB_MCF=1–2
+|match_EIB_RVA=1–0
+|match_EIB_RBB=1–1
+|match_EIB_RMA=0–2
+|match_EIB_RSO=2–1
+|match_EIB_SFC=1–1
+|match_EIB_RSG=2–0
+|match_EIB_VCF=1–1
+|match_EIB_VIL=1–2
+
+|name_ESP=[[RCD Espanyol|Espanyol]]
+|match_ESP_ATH=2–1
+|match_ESP_ATM=1–3
+|match_ESP_FCB=[[Derbi barceloní|0–0]]
+|match_ESP_CEL=1–1
+|match_ESP_RCD=1–0
+|match_ESP_EIB=4–2
+|match_ESP_GET=1–0
+|match_ESP_GCF=1–1
+|match_ESP_LPA=1–0
+|match_ESP_LEV=1–1
+|match_ESP_MCF=2–0
+|match_ESP_RVA=2–1
+|match_ESP_RBB=0–3
+|match_ESP_RMA=0–6
+|match_ESP_RSO=0–5
+|match_ESP_SFC=1–0
+|match_ESP_RSG=1–2
+|match_ESP_VCF=1–0
+|match_ESP_VIL=2–2
+
+|name_GET=[[Getafe CF|Getafe]]
+|match_GET_ATH=0–1
+|match_GET_ATM=0–1
+|match_GET_FCB=0–2
+|match_GET_CEL=0–1
+|match_GET_RCD=0–0
+|match_GET_EIB=1–1
+|match_GET_ESP=3–1
+|match_GET_GCF=1–2
+|match_GET_LPA=4–0
+|match_GET_LEV=3–0
+|match_GET_MCF=1–0
+|match_GET_RVA=1–1
+|match_GET_RBB=1–0
+|match_GET_RMA=1–5
+|match_GET_RSO=1–1
+|match_GET_SFC=1–1
+|match_GET_RSG=1–1
+|match_GET_VCF=2–2
+|match_GET_VIL=2–0
+
+|name_GCF=[[Granada CF|Granada]]
+|match_GCF_ATH=2–0
+|match_GCF_ATM=0–2
+|match_GCF_FCB=0–3
+|match_GCF_CEL=0–2
+|match_GCF_RCD=1–1
+|match_GCF_EIB=1–3
+|match_GCF_ESP=1–1
+|match_GCF_GET=3–2
+|match_GCF_LPA=3–2
+|match_GCF_LEV=5–1
+|match_GCF_MCF=[[Derby of eastern Andalusia|0–0]]
+|match_GCF_RVA=2–2
+|match_GCF_RBB=1–1
+|match_GCF_RMA=1–2
+|match_GCF_RSO=0–3
+|match_GCF_SFC=2–1
+|match_GCF_RSG=2–0
+|match_GCF_VCF=1–2
+|match_GCF_VIL=1–3
+
+|name_LPA=[[UD Las Palmas|Las Palmas]]
+|match_LPA_ATH=0–0
+|match_LPA_ATM=0–3
+|match_LPA_FCB=1–2
+|match_LPA_CEL=2–1
+|match_LPA_RCD=0–2
+|match_LPA_EIB=0–2
+|match_LPA_ESP=4–0
+|match_LPA_GET=4–0
+|match_LPA_GCF=4–1
+|match_LPA_LEV=0–0
+|match_LPA_MCF=1–1
+|match_LPA_RVA=0–1
+|match_LPA_RBB=1–0
+|match_LPA_RMA=1–2
+|match_LPA_RSO=2–0
+|match_LPA_SFC=2–0
+|match_LPA_RSG=1–1
+|match_LPA_VCF=2–1
+|match_LPA_VIL=0–0
+
+|name_LEV=[[Levante UD|Levante]]
+|match_LEV_ATH=2–2
+|match_LEV_ATM=2–1
+|match_LEV_FCB=0–2
+|match_LEV_CEL=1–2
+|match_LEV_RCD=1–1
+|match_LEV_EIB=2–2
+|match_LEV_ESP=2–1
+|match_LEV_GET=3–0
+|match_LEV_GCF=1–2
+|match_LEV_LPA=3–2
+|match_LEV_MCF=0–1
+|match_LEV_RVA=2–1
+|match_LEV_RBB=0–1
+|match_LEV_RMA=1–3
+|match_LEV_RSO=0–4
+|match_LEV_SFC=1–1
+|match_LEV_RSG=0–0
+|match_LEV_VCF=[[Valencia derby|1–0]]
+|match_LEV_VIL=1–0
+
+|name_MCF=[[Málaga CF|Málaga]]
+|match_MCF_ATH=0–1
+|match_MCF_ATM=1–0
+|match_MCF_FCB=1–2
+|match_MCF_CEL=2–0
+|match_MCF_RCD=2–0
+|match_MCF_EIB=0–0
+|match_MCF_ESP=1–1
+|match_MCF_GET=3–0
+|match_MCF_GCF=[[Derby of eastern Andalusia|2–2]]
+|match_MCF_LPA=4–1
+|match_MCF_LEV=3–1
+|match_MCF_RVA=1–1
+|match_MCF_RBB=0–1
+|match_MCF_RMA=1–1
+|match_MCF_RSO=3–1
+|match_MCF_SFC=0–0
+|match_MCF_RSG=1–0
+|match_MCF_VCF=1–2
+|match_MCF_VIL=0–1
+
+|name_RVA=[[Rayo Vallecano]]
+|match_RVA_ATH=0–3
+|match_RVA_ATM=0–2
+|match_RVA_FCB=1–5
+|match_RVA_CEL=3–0
+|match_RVA_RCD=1–3
+|match_RVA_EIB=1–1
+|match_RVA_ESP=3–0
+|match_RVA_GET=2–0
+|match_RVA_GCF=2–1
+|match_RVA_LPA=2–0
+|match_RVA_LEV=3–1
+|match_RVA_MCF=1–2
+|match_RVA_RBB=0–2
+|match_RVA_RMA=2–3
+|match_RVA_RSO=2–2
+|match_RVA_SFC=2–2
+|match_RVA_RSG=2–1
+|match_RVA_VCF=0–0
+|match_RVA_VIL=2–1
+
+|name_RBB=[[Real Betis]]
+|match_RBB_ATH=1–3
+|match_RBB_ATM=0–1
+|match_RBB_FCB=0–2
+|match_RBB_CEL=1–1
+|match_RBB_RCD=1–2
+|match_RBB_EIB=0–4
+|match_RBB_ESP=1–3
+|match_RBB_GET=2–1
+|match_RBB_GCF=2–0
+|match_RBB_LPA=1–0
+|match_RBB_LEV=1–0
+|match_RBB_MCF=0–1
+|match_RBB_RVA=2–2
+|match_RBB_RMA=1–1
+|match_RBB_RSO=1–0
+|match_RBB_SFC=[[Seville derby|0–0]]
+|match_RBB_RSG=1–1
+|match_RBB_VCF=1–0
+|match_RBB_VIL=1–1
+
+|name_RMA=[[Real Madrid C.F.|Real Madrid]]
+|match_RMA_ATH=[[El Viejo Clásico|4–2]]
+|match_RMA_ATM=[[Madrid Derby|0–1]]
+|match_RMA_FCB=[[El Clásico|0–4]]
+|match_RMA_CEL=7–1
+|match_RMA_RCD=5–0
+|match_RMA_EIB=4–0
+|match_RMA_ESP=6–0
+|match_RMA_GET=4–1
+|match_RMA_GCF=1–0
+|match_RMA_LPA=3–1
+|match_RMA_LEV=3–0
+|match_RMA_MCF=0–0
+|match_RMA_RVA=10–2
+|match_RMA_RBB=5–0
+|match_RMA_RSO=3–1
+|match_RMA_SFC=4–0
+|match_RMA_RSG=5–1
+|match_RMA_VCF=3–2
+|match_RMA_VIL=3–0
+
+|name_RSO=[[Real Sociedad]]
+|match_RSO_ATH=[[Basque derby|0–0]]
+|match_RSO_ATM=0–2
+|match_RSO_FCB=1–0
+|match_RSO_CEL=2–3
+|match_RSO_RCD=1–1
+|match_RSO_EIB=2–1
+|match_RSO_ESP=2–3
+|match_RSO_GET=1–2
+|match_RSO_GCF=3–0
+|match_RSO_LPA=0–1
+|match_RSO_LEV=1–1
+|match_RSO_MCF=1–1
+|match_RSO_RVA=2–1
+|match_RSO_RBB=2–1
+|match_RSO_RMA=0–1
+|match_RSO_SFC=2–0
+|match_RSO_RSG=0–0
+|match_RSO_VCF=2–0
+|match_RSO_VIL=0–2
+
+|name_SFC=[[Sevilla FC|Sevilla]]
+|match_SFC_ATH=2–0
+|match_SFC_ATM=0–3
+|match_SFC_FCB=2–1
+|match_SFC_CEL=1–2
+|match_SFC_RCD=1–1
+|match_SFC_EIB=1–0
+|match_SFC_ESP=2–0
+|match_SFC_GET=5–0
+|match_SFC_GCF=1–4
+|match_SFC_LPA=2–0
+|match_SFC_LEV=3–1
+|match_SFC_MCF=2–1
+|match_SFC_RVA=3–2
+|match_SFC_RBB=[[Seville derby|2–0]]
+|match_SFC_RMA=3–2
+|match_SFC_RSO=1–2
+|match_SFC_RSG=2–0
+|match_SFC_VCF=1–0
+|match_SFC_VIL=4–2
+
+|name_RSG=[[Sporting de Gijón|Sporting Gijón]]
+|match_RSG_ATH=0–2
+|match_RSG_ATM=2–1
+|match_RSG_FCB=1–3
+|match_RSG_CEL=0–1
+|match_RSG_RCD=1–1
+|match_RSG_EIB=2–0
+|match_RSG_ESP=2–4
+|match_RSG_GET=1–2
+|match_RSG_GCF=3–3
+|match_RSG_LPA=3–1
+|match_RSG_LEV=0–3
+|match_RSG_MCF=1–0
+|match_RSG_RVA=2–2
+|match_RSG_RBB=1–2
+|match_RSG_RMA=0–0
+|match_RSG_RSO=5–1
+|match_RSG_SFC=2–1
+|match_RSG_VCF=0–1
+|match_RSG_VIL=2–0
+
+|name_VCF=[[Valencia CF|Valencia]]
+|match_VCF_ATH=0–3
+|match_VCF_ATM=1–3
+|match_VCF_FCB=1–1
+|match_VCF_CEL=0–2
+|match_VCF_RCD=1–1
+|match_VCF_EIB=4–0
+|match_VCF_ESP=2–1
+|match_VCF_GET=2–2
+|match_VCF_GCF=1–0
+|match_VCF_LPA=1–1
+|match_VCF_LEV=[[Valencia derby|3–0]]
+|match_VCF_MCF=3–0
+|match_VCF_RVA=2–2
+|match_VCF_RBB=0–0
+|match_VCF_RMA=2–2
+|match_VCF_RSO=0–1
+|match_VCF_SFC=2–1
+|match_VCF_RSG=0–1
+|match_VCF_VIL=0–2
+
+|name_VIL=[[Villarreal CF|Villarreal]]
+|match_VIL_ATH=3–1
+|match_VIL_ATM=1–0
+|match_VIL_FCB=2–2
+|match_VIL_CEL=1–2
+|match_VIL_RCD=0–2
+|match_VIL_EIB=1–1
+|match_VIL_ESP=3–1
+|match_VIL_GET=2–0
+|match_VIL_GCF=1–0
+|match_VIL_LPA=0–1
+|match_VIL_LEV=3–0
+|match_VIL_MCF=1–0
+|match_VIL_RVA=2–1
+|match_VIL_RBB=0–0
+|match_VIL_RMA=1–0
+|match_VIL_RSO=0–0
+|match_VIL_SFC=2–1
+|match_VIL_RSG=2–0
+|match_VIL_VCF=1–0
+
+|source=[http://www.laliga.es/en/liga-bbva#liga_bbva_box2 La Liga] 
+|update=complete
+}}
+
+==Season statistics==
+
+===Scoring===
+*'''First goal of the season''': <br> {{flagicon|ESP}} [[Salva Sevilla]] for [[RCD Espanyol|Espanyol]] against [[Getafe CF|Getafe]] (22 August 2015)<ref>{{cite web|url=http://actas.rfef.es/actas/RFEF_CmpPartido?cod_primaria=1000144&CodActa=27683|title=RFEF|website=actas.rfef.es}}{{Dead link|date=September 2026 |bot=InternetArchiveBot }}</ref>
+*'''Last goal of the season''': <br> {{flagicon|ESP}} [[Álvaro Medrán]] for [[Getafe CF|Getafe]] against [[Real Betis]] (15 May 2016)<ref>{{cite web|url=http://www.laliga.es/directo/temporada-2015-2016/liga-bbva/38/betis_getafe|title=Partido R. Betis – Getafe en directo, en vivo. Temporada 2015/2016 - Liga de Fútbol Profesional|website=Liga de Fútbol Profesional|access-date=19 May 2016|archive-url=https://web.archive.org/web/20160521143828/http://www.laliga.es/directo/temporada-2015-2016/liga-bbva/38/betis_getafe|archive-date=21 May 2016|url-status=dead}}</ref>
+
+===Top goalscorers===
+[[File:Luis Suarez FCB 2014.jpg|thumb|upright|Barcelona's [[Luis Suárez (Uruguayan footballer)|Luis Suárez]] won the [[Pichichi Trophy]], with his 40 goals in the season also enough for the [[European Golden Shoe]].]]
+{|class=wikitable style=text-align:center
+|-
+!Rank
+!Player
+!Club
+!Goals<ref name=topscorer>{{cite web |url=http://espnfc.com/stats/scorers/_/league/esp.1/spanish-primera-division?cc=5901 |title=2015–16 La Liga top goalscorers |work=ESPN FC |publisher=Entertainment and Sports Programming Network |access-date=1 November 2015}}</ref><ref>{{cite web |url=https://www.neogol.com/goleadores-liga-espanola-2015-2016/ |title=Pichichi 2015-16<!--Title in the url is incorrect--> |work=Neogol |access-date=1 November 2015 |language=es}}</ref>
+|-
+|1
+|align=left|{{flagicon|URU}} [[Luis Suárez (Uruguayan footballer)|Luis Suárez]]
+|align=left|Barcelona
+|40
+|-
+|2
+|align=left|{{flagicon|POR}} [[Cristiano Ronaldo]]
+|align=left|Real Madrid
+|35
+|-
+|3
+|align=left|{{flagicon|ARG}} [[Lionel Messi]]
+|align=left|Barcelona
+|26
+|-
+|rowspan=2|4
+|align=left|{{flagicon|FRA|1974}} [[Karim Benzema]]
+|align=left|Real Madrid
+|rowspan=2|24
+|-
+|align="left"|{{flagicon|BRA}} [[Neymar]]
+|align="left"|Barcelona
+|-
+|6
+|align="left"|{{flagicon|FRA|1974}} [[Antoine Griezmann]]
+|align="left"|Atlético Madrid
+|22
+|-
+|7
+|align="left"|{{flagicon|ESP}} [[Aritz Aduriz]]
+|align="left"|Athletic Bilbao
+|20
+|-
+|rowspan="2"|8
+|align="left"|{{flagicon|WAL}} [[Gareth Bale]]
+|align="left"|Real Madrid
+|rowspan="2"|19
+|-
+|align="left"|{{flagicon|ESP}} [[Rubén Castro]]
+|align="left"|Real Betis
+|-
+|10
+|align="left"|{{flagicon|ESP}} [[Borja Bastón]]
+|align="left"|Eibar
+|18
+|}
+
+===Top assists===
+
+{|class=wikitable style=text-align:center
+|-
+!Rank
+!Player
+!Club
+!Assists<ref name=topassists>{{cite web |url=http://www.espnfc.com/spanish-primera-division/15/statistics/assists |title=Assists at ESPN |work=ESPN FC |publisher=Entertainment and Sports Programming Network }}</ref>
+|-
+|rowspan="2"|1
+|align="left"|{{flagicon|ARG}} [[Lionel Messi]]
+|align="left"|Barcelona
+|rowspan="2"|16
+|-
+|align="left"|{{flagicon|URU}} [[Luis Suárez (Uruguayan footballer)|Luis Suárez]]
+|align="left"|Barcelona
+|-
+|3
+|align="left"|{{flagicon|ESP}} [[Koke (footballer, born 1992)|Koke]]
+|align="left"|Atlético Madrid
+|14
+|-
+|4
+|align="left"|{{flagicon|BRA}} [[Neymar]]
+|align="left"|Barcelona
+|12
+|-
+|5
+|align="left"|{{flagicon|POR}} [[Cristiano Ronaldo]]
+|align="left"|Real Madrid
+|11
+|-
+|rowspan="4"|6
+|align="left"|{{flagicon|ESP}} [[Marco Asensio]]
+|align="left"|Espanyol
+|rowspan="4"|10
+|-
+|align="left"|{{flagicon|WAL}} [[Gareth Bale]]
+|align="left"|Real Madrid
+|-
+|align="left"|{{flagicon|GER}} [[Toni Kroos]]
+|align="left"|Real Madrid
+|-
+|align="left"|{{flagicon|ESP}} [[Roberto Soldado]]
+|align="left"|Villarreal
+|-
+|10
+|align="left"|{{flagicon|ESP}} [[Jonathan Viera]]
+|align="left"|Las Palmas
+|9
+|}
+
+===Zamora Trophy===
+The [[Ricardo Zamora Trophy]] was awarded by newspaper ''[[Marca (newspaper)|Marca]]'' to the goalkeeper with the lowest ratio of goals conceded to matches played. A goalkeeper had to play at least 28 matches of 60 or more minutes to be eligible for the trophy.<ref>{{cite web|url=http://www.marca.com/deporte/futbol/trofeos/2015-2016/zamora/primera.html|title=Trofeo Zamora La Liga Santander|newspaper=Marca|language=es}}</ref>
+
+{|class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Goals<br>against
+!Matches
+!Average<ref>{{cite web|url=http://www.marca.com/deporte/futbol/trofeos/2015-2016/zamora/primera.html|title=Trofeo Zamora Liga BBVA|newspaper=Marca|language=es}}</ref>
+|-
+|1
+|align="left"|{{flagicon|SVN}} [[Jan Oblak]] 
+|align="left"|Atlético Madrid 
+|18
+|38
+|0.47
+|-
+|2
+|align="left"|{{flagicon|CHI}} [[Claudio Bravo]]
+|align="left"|Barcelona
+|22
+|32
+|0.69
+|-
+|3
+|align="left"|{{flagicon|FRA|1974}} [[Alphonse Areola]]
+|align="left"|Villarreal
+|26
+|32
+|0.81
+|-
+|4
+|align="left"|{{flagicon|CRC}} [[Keylor Navas]]
+|align="left"|Real Madrid
+|28
+|34
+|0.82
+|-
+|5
+|align="left"|{{flagicon|ESP}} [[Gorka Iraizoz]]
+|align="left"|Athletic Bilbao
+|37
+|36
+|1.03
+|}
+
+===Hat-tricks===
+<!--WIN TALLYS ARE LISTED FIRST-->
+{{main|List of La Liga hat-tricks}}
+{| class="wikitable sortable"
+|-
+! Player !! For !! Against !! Result !! Date !! Reference
+|-
+|{{flagicon|POR}} [[Cristiano Ronaldo]]<sup>5</sup> || Real Madrid || Espanyol || style="text-align:center"| 6–0 (A) || 12 September 2015 || [https://web.archive.org/web/20150914232429/http://www.laliga.es/en/live/temporada-2015-2016/liga-bbva/3/espanyol_real-madrid Report]
+|-
+|{{flagicon|ESP}} [[Imanol Agirretxe]] || Real Sociedad || Granada || style="text-align:center"| 3–0 (A) || 22 September 2015 || [https://web.archive.org/web/20150727200951/http://www.laliga.es/en/live/temporada-2015-2016/liga-bbva/5/granada_real-sociedad Report]
+|-
+|{{flagicon|BRA}} [[Charles (footballer, born 1984)|Charles]] || Málaga || Real Sociedad || style="text-align:center"| 3–1 (H) || 3 October 2015  || [https://web.archive.org/web/20151005071405/http://www.laliga.es/en/live/temporada-2015-2016/liga-bbva/7/malaga_real-sociedad Report]
+|-
+|{{flagicon|BRA}} [[Neymar]]<sup>4</sup> || Barcelona || Rayo Vallecano || style="text-align:center"| 5–2 (H) || 17 October 2015 || [https://web.archive.org/web/20150727182252/http://www.laliga.es/en/live/temporada-2015-2016/liga-bbva/8/barcelona_rayo Report]
+|-
+|{{flagicon|FRA|1974}} [[Kevin Gameiro]] || Sevilla || Getafe || style="text-align:center"| 5–0 (H) || 24 October 2015 || [https://web.archive.org/web/20150727180903/http://www.laliga.es/en/live/temporada-2015-2016/liga-bbva/9/sevilla_getafe Report]
+|-
+|{{flagicon|URU}} [[Luis Suárez (Uruguayan footballer)|Luis Suárez]] || Barcelona || Eibar || style="text-align:center"| 3–1 (H) || 25 October 2015 || [https://web.archive.org/web/20150728025814/http://www.laliga.es/en/live/temporada-2015-2016/liga-bbva/9/barcelona_eibar Report]
+|-
+|{{flagicon|ESP}} [[Aritz Aduriz]] || Athletic Bilbao || Rayo Vallecano || style="text-align:center"| 3–0 (A) ||29 November 2015 || [https://web.archive.org/web/20151128061159/http://www.laliga.es/directo/temporada-2015-2016/liga-bbva/13/rayo_athletic Report]
+|-
+|{{flagicon|PAR}} [[Antonio Sanabria]] || Sporting Gijón || Las Palmas || style="text-align:center"| 3–1 (H) || 6 December 2015 || [https://web.archive.org/web/20151208214446/http://www.laliga.es/directo/temporada-2015-2016/liga-bbva/14/sporting_las-palmas Report]
+|-
+|{{flagicon|WAL}} [[Gareth Bale]]<sup>4</sup> || Real Madrid || Rayo Vallecano || style="text-align:center"| 10–2 (H) || rowspan=2|20 December 2015 || [https://web.archive.org/web/20151222192926/http://www.laliga.es/directo/temporada-2015-2016/liga-bbva/16/real-madrid_rayo Report]
+|-
+|{{flagicon|FRA|1974}} [[Karim Benzema]] || Real Madrid || Rayo Vallecano || style="text-align:center"| 10–2 (H) || [https://web.archive.org/web/20151222192926/http://www.laliga.es/directo/temporada-2015-2016/liga-bbva/16/real-madrid_rayo Report]
+|-
+|{{flagicon|ARG}} [[Lionel Messi]] || Barcelona || Granada || style="text-align:center"| 4–0 (H) || rowspan=2|9 January 2016 || [https://web.archive.org/web/20151231040155/http://www.laliga.es/directo/temporada-2015-2016/liga-bbva/19/barcelona_granada Report]
+|-
+|{{flagicon|WAL}} [[Gareth Bale]] || Real Madrid || Deportivo La Coruña || style="text-align:center"| 5–0 (H) || [https://web.archive.org/web/20160112054048/http://www.laliga.es/directo/temporada-2015-2016/liga-bbva/19/real-madrid_deportivo Report]
+|-
+|{{flagicon|URU}} [[Luis Suárez (Uruguayan footballer)|Luis Suárez]] || Barcelona || Athletic Bilbao || style="text-align:center"| 6–0 (H) || 17 January 2016 || [https://web.archive.org/web/20151213142942/http://www.laliga.es/en/live/temporada-2015-2016/liga-bbva/20/barcelona_athletic Report]
+|-
+|{{flagicon|PAR}} [[Antonio Sanabria]] || Sporting Gijón || Real Sociedad || style="text-align:center"| 5–1 (H) || 22 January 2016 || [https://web.archive.org/web/20160127180819/http://www.laliga.es/directo/temporada-2015-2016/liga-bbva/21/sporting_real-sociedad Report]
+|-
+|{{flagicon|POR}} [[Cristiano Ronaldo]] || Real Madrid || Espanyol || style="text-align:center"| 6–0 (H) || 31 January 2016 || [https://rowdie.co.uk/fixtures/404986/2016-01-31-19-30-real-madrid-vs-espanyol Report] {{Webarchive|url=https://web.archive.org/web/20210924230942/https://rowdie.co.uk/fixtures/404986/2016-01-31-19-30-real-madrid-vs-espanyol |date=24 September 2021 }}
+|-
+|{{flagicon|URU}} [[Luis Suárez (Uruguayan footballer)|Luis Suárez]] || Barcelona || Celta Vigo || style="text-align:center"| 6–1 (H) || 14 February 2016 || [https://web.archive.org/web/20160211041917/http://www.laliga.es/directo/temporada-2015-2016/liga-bbva/24/barcelona_celta Report]
+|-
+|{{flagicon|ESP}} [[Aritz Aduriz]] || Athletic Bilbao || Deportivo La Coruña || style="text-align:center"| 4–1 (H) ||2 March 2016 || [https://web.archive.org/web/20160302082005/http://www.laliga.es/directo/temporada-2015-2016/liga-bbva/27/athletic_deportivo Report]
+|-
+|{{flagicon|ARG}} [[Lionel Messi]] || Barcelona || Rayo Vallecano || style="text-align:center"| 5–1 (A) || 3 March 2016 || [https://web.archive.org/web/20160302082049/http://www.laliga.es/directo/temporada-2015-2016/liga-bbva/27/rayo_barcelona Report]
+|-
+|{{flagicon|POR}} [[Cristiano Ronaldo]]<sup>4</sup> || Real Madrid || Celta Vigo || style="text-align:center"| 7–1 (H) || 5 March 2016 || [https://web.archive.org/web/20160306081351/http://www.laliga.es/en/live/temporada-2015-2016/liga-bbva/28/real-madrid_celta Report]
+|-
+|{{flagicon|URU}} [[Luis Suárez (Uruguayan footballer)|Luis Suárez]]<sup>4</sup> || Barcelona || Deportivo La Coruña || style="text-align:center"| 8–0 (A) || rowspan=2|20 April 2016 || [https://web.archive.org/web/20160422201405/http://www.laliga.es/en/live/temporada-2015-2016/liga-bbva/34/deportivo_barcelona Report]
+|-
+|{{flagicon|ESP}} [[Paco Alcácer]] || Valencia || Eibar || style="text-align:center"| 4–0 (H) || [https://web.archive.org/web/20160423122741/http://www.laliga.es/directo/temporada-2015-2016/liga-bbva/34/valencia_eibar Report]
+|-
+|{{flagicon|MAR}} [[Youssef El-Arabi]] || Granada || Levante || style="text-align:center"| 5–1 (H) || 21 April 2016 || [https://web.archive.org/web/20160423154939/http://www.laliga.es/directo/temporada-2015-2016/liga-bbva/34/granada_levante Report]
+|-
+|{{flagicon|URU}} [[Luis Suárez (Uruguayan footballer)|Luis Suárez]]<sup>4</sup> || Barcelona || Sporting Gijón || style="text-align:center"| 6–0 (H) || 23 April 2016 || [https://web.archive.org/web/20160426094845/http://www.laliga.es/directo/temporada-2015-2016/liga-bbva/35/barcelona_sporting Report]
+|-
+|{{flagicon|URU}} [[Luis Suárez (Uruguayan footballer)|Luis Suárez]] || Barcelona || Granada || style="text-align:center"| 3–0 (A) || 14 May 2016 || [https://web.archive.org/web/20160517124321/http://www.laliga.es/directo/temporada-2015-2016/liga-bbva/38/granada_barcelona Report]
+|}
+<sup>4</sup> Player scored four goals<br /><sup>5</sup> Player scored five goals<br />(H) – Home; (A) – Away
+
+===Discipline===
+<ref>{{cite web|url=http://www.laliga.es/en/statistics/liga-bbva/yellow-cards/|title=Yellow cards|access-date=26 April 2016|archive-url=https://web.archive.org/web/20160504010154/http://www.laliga.es/en/statistics/liga-bbva/yellow-cards|archive-date=4 May 2016|url-status=dead}}</ref><ref>{{cite web|url=http://www.laliga.es/en/statistics/liga-bbva/red-cards/|title=Red cards|access-date=26 April 2016|archive-url=https://web.archive.org/web/20160504010043/http://www.laliga.es/en/statistics/liga-bbva/red-cards|archive-date=4 May 2016|url-status=dead}}</ref>
+* Most yellow cards (club): '''136'''
+** Granada
+* Most yellow cards (player): '''17'''
+** [[Rubén Pérez del Mármol|Rubén Pérez]] (Granada)
+* Most red cards (club): '''10'''
+** Rayo Vallecano
+* Most red cards (player): '''2'''
+** [[Aythami Artiles]] (Las Palmas)
+** [[Gustavo Cabral]] (Celta Vigo)
+** [[Nacho Cases]] (Sporting Gijón)
+** [[Deyverson]] (Levante)
+** [[Sergio Ramos]] (Real Madrid)
+** [[Víctor Sánchez (footballer, born 1987)|Víctor Sánchez]] (Espanyol)
+** [[Simão Mate Junior|Simão]] (Levante)
+
+===Overall===
+*Most wins - [[FC Barcelona|Barcelona]] (29)
+*Fewest wins - [[Deportivo de La Coruña|Deportivo La Coruña]] and [[Levante UD|Levante]] (8)
+*Most draws - [[Deportivo de La Coruña|Deportivo La Coruña]] (18)
+*Fewest draws - [[FC Barcelona|Barcelona]] and [[Atlético Madrid]] (4)
+*Most losses - [[Levante UD|Levante]] (22)
+*Fewest losses - [[Real Madrid CF|Real Madrid]] (4)
+*Most goals scored - [[FC Barcelona|Barcelona]] (112)
+*Fewest goals scored - [[Real Betis]] (34)
+*Most goals conceded - [[RCD Espanyol|Espanyol]] (74)
+*Fewest goals conceded - [[Atlético Madrid]] (18)
+
+== Attendance ==
+{{fb a header}}
+<!-- Review the attendance data at LFP.es until the tag "dato provisional" disappears of the boxscores. -->
+{{fb a2 team|p=1 |t=[[FC Barcelona|Barcelona]]|s=1486763|h=98902|l=65531|a=78251|pr=77632}}
+{{fb a2 team|p=2 |t=[[Real Madrid CF|Real Madrid]]|s=1286433|h=80148|l=61564|a=67707|pr=73436}}
+{{fb a2 team|p=3 |t=[[Atlético Madrid]]|s=820812|h=51933|l=29737|a=43201|pr=46532}}
+{{fb a2 team|p=4 |t=[[Athletic Bilbao]]|s=797268|h=47785|l=37552|a=41961|pr=40634}}
+{{fb a2 team|p=5 |t=[[Valencia CF|Valencia]]|s=709329|h=47217|l=27876|a=37333|pr=43831}}
+{{fb a2 team|p=6 |t=[[Real Betis]]|s=686700|h=46061|l=24879|a=36142|pr=30640|nt=1}}
+{{fb a2 team|p=7 |t=[[Sevilla FC|Sevilla]]|s=646007|h=40395|l=21915|a=34000|pr=31107}}
+{{fb a2 team|p=8 |t=[[Sporting de Gijón|Sporting Gijón]]|s=440723|h=28140|l=19536|a=23196|pr=19318|nt=1}}
+{{fb a2 team|p=9 |t=[[Deportivo de La Coruña|Deportivo La Coruña]]|s=437148|h=29666|l=16185|a=23008|pr=21275}}
+{{fb a2 team|p=10|t=[[UD Las Palmas|Las Palmas]]|s=402922|h=28414|l=15819|a=21206|pr=16019|nt=1}}
+{{fb a2 team|p=11|t=[[Málaga CF|Málaga]]|s=401292|h=28290|l=13909|a=21121|pr=22248}}
+{{fb a2 team|p=12|t=[[Real Sociedad]]|s=386468|h=27484|l=12755|a=20340|pr=22105}}
+{{fb a2 team|p=13|t=[[RCD Espanyol|Espanyol]]|s=348353|h=27395|l=12461|a=18334|pr=18691}}
+{{fb a2 team|p=14|t=[[RC Celta de Vigo|Celta Vigo]]|s=342272|h=24519|l=13584|a=18014|pr=19138}}
+{{fb a2 team|p=15|t=[[Villarreal CF|Villarreal]]|s=318573|h=23450|l=12843|a=16767|pr=15965}}
+{{fb a2 team|p=16|t=[[Granada CF|Granada]]|s=301361|h=20552|l=12711|a=15861|pr=16482}}
+{{fb a2 team|p=17|t=[[Levante UD|Levante]]|s=259258|h=22424|l=9225 |a=13645|pr=15264}}
+{{fb a2 team|p=18|t=[[Rayo Vallecano]]|s=218308|h=13775|l=9301 |a=11490|pr=10631}}
+{{fb a2 team|p=19|t=[[Getafe CF|Getafe]]|s=138861|h=12772|l=4532 |a=7308 |pr=7361}}
+{{fb a2 team|p=20|t=[[SD Eibar|Eibar]]|s=98868 |h=5941 |l=4215 |a=5204 |pr=4777}}
+{{fb a footer                      |s=10527719|h=98902|l=4215|a=27705|pr=26741|source={{citation needed|date=April 2016}}|notes=1: Team played last season in Segunda División.|date=August 2015}}
+
+== Awards ==
+===Seasonal===
+La Liga's governing body, the [[Liga Nacional de Fútbol Profesional]], honoured the competition's best players and coach with the [[La Liga Awards]].<ref name="2015–16">{{cite web |title=The Premios La Liga gala hailed as a resounding success |publisher=Liga de Fútbol Profesional |date=24 October 2016 |url=http://www.laliga.es/en/news/the-premioslaliga-201516-gala-hailed-as-a-resounding-success |access-date=25 October 2016 |archive-url=https://web.archive.org/web/20190405211939/https://www.laliga.es/en/news/the-premioslaliga-201516-gala-hailed-as-a-resounding-success |archive-date=5 April 2019 |url-status=dead }}</ref>
+
+{| class="wikitable"
+|-
+!width="150"|Award
+!Recipient
+|-
+!Best Player
+|{{nobreak|{{flagicon|FRA|1974}} [[Antoine Griezmann]]}} ([[Atlético Madrid]])
+|-
+!Best Coach
+|{{flagicon|ARG}} [[Diego Simeone]] ([[Atlético Madrid]])
+|-
+!Best Goalkeeper
+|{{flagicon|SVN}} [[Jan Oblak]] ([[Atlético Madrid]])
+|-
+!Best Defender
+|{{flagicon|URU}} [[Diego Godín]] ([[Atlético Madrid]])
+|-
+!Best Midfielder
+|{{flagicon|CRO}} [[Luka Modrić]] ([[Real Madrid C.F.|Real Madrid]])
+|-
+!Best Forward
+|{{flagicon|ARG}} [[Lionel Messi]] ([[FC Barcelona|Barcelona]])
+|}
+
+=== Team of the Year ===
+{{Image label begin|image=Soccer Field Transparant.svg|width=175|font-size=80%}}
+{{Image label|x=0.45|y=1.33|scale=175|text={{font color|Red|Oblak}}}}
+{{Image label|x=0.59|y=1.13|scale=175|text={{font color|Blue|Piqué}}}}
+{{Image label|x=0.77|y=1.00|scale=175|text={{font color|White|Ramos}}}}
+{{Image label|x=0.24|y=1.13|scale=175|text={{font color|Red|Godín}}}}
+{{Image label|x=0.12|y=1.00|scale=175|text={{font color|White|Marcelo}}}}
+{{Image label|x=0.25|y=0.70|scale=175|text={{font color|Blue|Busquets}}}}
+{{Image label|x=0.60|y=0.70|scale=175|text={{font color|Blue|Iniesta}}}}
+{{Image label|x=0.11|y=0.45|scale=175|text={{font color|White|Ronaldo}}}}
+{{Image label|x=0.40|y=0.45|scale=175|text={{font color|White|Modrić}}}}
+{{Image label|x=0.40|y=0.30|scale=175|text={{font color|Blue|Suárez}}}}
+{{Image label|x=0.69|y=0.45|scale=175|text={{font color|Blue|Messi}}}}
+{{Image label end}}
+{| class="wikitable"
+|-
+! colspan="7"| Team of the Year<ref>{{cite web |title=The Liga BBVA 2015/16 Team of the Season |publisher=Liga de Fútbol Profesional |date=1 June 2016 |url=http://www.laliga.es/en/news/the-liga-bbva-201516-team-of-the-season |access-date=4 June 2016 |archive-url=https://web.archive.org/web/20181118134749/http://www.laliga.es/en/news/the-liga-bbva-201516-team-of-the-season |archive-date=18 November 2018 |url-status=dead }}</ref>
+|-
+| '''Goalkeeper'''
+| colspan="6" align="center" | {{flagicon|SVN}} [[Jan Oblak]] (Atlético Madrid)
+|-
+| '''Defence'''
+| align="center" | {{flagicon|ESP}} [[Sergio Ramos]] (Real Madrid)
+| colspan="2" align="center" | {{flagicon|ESP}} [[Gerard Piqué]] (Barcelona)
+| colspan="2" align="center" | {{flagicon|URU}} [[Diego Godín]] (Atlético Madrid)
+| align="center" | {{flagicon|BRA}} [[Marcelo (footballer, born 1988)|Marcelo]] (Real Madrid)
+|-
+| '''Midfield'''
+| colspan="2" align="center" | {{flagicon|ESP}}
+[[Andrés Iniesta]]
+(Barcelona)
+| colspan="2" align="center" | {{flagicon|CRO}} [[Luka Modrić]] (Real Madrid)
+| colspan="2" align="center" | {{flagicon|ESP}} [[Sergio Busquets]] (Barcelona)
+|-
+| '''Attack'''
+| colspan="2" align="center" | {{flagicon|ARG}} [[Lionel Messi]] (Barcelona)
+| colspan="2" align="center" | {{flagicon|URU}} [[Luis Suárez (Uruguayan footballer)|Luis Suárez]] (Barcelona)
+| colspan="2" align="center" | {{flagicon|POR}} [[Cristiano Ronaldo]] (Real Madrid)
+|}
+
+===Monthly===
+{| class="wikitable"
+|-
+!rowspan="2"|Month
+!colspan="2"|[[La Liga Manager of the Month|Manager of the Month]]
+!colspan="2"|[[La Liga Player of the Month|Player of the Month]]
+!rowspan="2"|Reference
+|-
+!Manager
+!Club
+!Player
+!Club
+|-
+|September
+|{{flagicon|ESP}} [[Marcelino García Toral|Marcelino]]
+|Villarreal
+|{{flagicon|ESP}} [[Nolito]]
+|Celta Vigo
+|align=center|<ref>[http://www.laliga.es/en/news/marcelino-wins-liga-bbva-manager-of-the-month-of-september Marcelino wins Liga BBVA Manager of the Month for September] {{Webarchive|url=https://web.archive.org/web/20170912234749/http://www.laliga.es/en/news/marcelino-wins-liga-bbva-manager-of-the-month-of-september |date=12 September 2017 }}; LFP.es 5 October 2015</ref><ref>[http://www.laliga.es/en/news/nolito-named-liga-bbva-player-of-the-month-of-september : Nolito named liga BBVA player of the month for September] {{Webarchive|url=https://web.archive.org/web/20180705150738/http://www.laliga.es/en/news/nolito-named-liga-bbva-player-of-the-month-of-september |date=5 July 2018 }}; LFP.es 1 October 2015</ref>
+|-
+|October
+|{{flagicon|ESP}} [[Ernesto Valverde]]
+|Athletic Bilbao
+|{{flagicon|ESP}} [[Borja Bastón]]
+|Eibar
+|align=center|<ref>{{cite web|url=http://www.laliga.es/en/news/ernesto-valverde-named-liga-bbva-manager-of-the-month-for-october|title=Ernesto Valverde named Liga BBVA manager of the Month for October|date=6 November 2015|access-date=9 November 2015|publisher=La Liga|archive-url=https://web.archive.org/web/20151208232843/http://www.laliga.es/en/news/ernesto-valverde-named-liga-bbva-manager-of-the-month-for-october|archive-date=8 December 2015|url-status=dead}}</ref><ref>[http://www.laliga.es/en/news/borja-baston-named-liga-bbva-player-of-the-month-for-october Borja Bastón named Liga BBVA Player of the Month for October] {{Webarchive|url=https://web.archive.org/web/20151208233911/http://www.laliga.es/en/news/borja-baston-named-liga-bbva-player-of-the-month-for-october |date=8 December 2015 }}; LFP.es 5 November 2015</ref>
+|-
+|November
+|{{flagicon|ARG}} [[Diego Simeone]]
+|Atlético Madrid
+|{{flagicon|BRA}} [[Neymar]]
+|Barcelona
+|align=center|<ref>[http://www.laliga.es/en/news/diego-pablo-simeone-named-liga-bbva-manager-of-the-month-for-november Diego Simeone named Liga BBVA Manager of the Month for November] {{Webarchive|url=https://web.archive.org/web/20170912234655/http://www.laliga.es/en/news/diego-pablo-simeone-named-liga-bbva-manager-of-the-month-for-november |date=12 September 2017 }}; LFP.es 8 December 2015</ref><ref>[http://www.laliga.es/en/news/neymar-named-liga-bbva-player-of-the-month-for-november Neymar named Liga BBVA Player of the Month for November] {{Webarchive|url=https://web.archive.org/web/20170912234658/http://www.laliga.es/en/news/neymar-named-liga-bbva-player-of-the-month-for-november |date=12 September 2017 }}; LFP.es 8 December 2015</ref>
+|-
+|December
+|{{flagicon|ESP}} [[Javi Gracia]]
+|Málaga
+|{{flagicon|ESP}} [[Lucas Pérez]]
+|Deportivo La Coruña
+|align=center|<ref>[http://www.laliga.es/noticias/lucas-perez-mejor-jugador-de-la-liga-bbva-en-diciembre Lucas Pérez, mejor jugador de la Liga BBVA en diciembre]; LaLiga.es, 8 January 2016 (in Spanish)</ref><ref>[http://www.laliga.es/noticias/javi-gracia-mejor-entrenador-de-la-liga-bbva-en-diciembre]; LaLiga.es, 12 January 2016 (in Spanish)</ref>
+|-
+|January
+|{{flagicon|ESP}} [[Unai Emery]]
+|Sevilla
+|{{flagicon|ARG}} [[Lionel Messi]]
+|Barcelona
+|align=center|<ref>[http://www.laliga.es/en/news/unai-emery-named-liga-bbva-manager-of-the-month-for-january Unai Emery, Liga BBVA manager of the month for January] {{Webarchive|url=https://web.archive.org/web/20170913043804/http://www.laliga.es/en/news/unai-emery-named-liga-bbva-manager-of-the-month-for-january |date=13 September 2017 }}; LFP.es, 12 February 2016</ref><ref>[http://www.laliga.es/en/news/lionel-messi-named-liga-bbva-player-of-the-month-for-january Messi named Liga BBVA Player of the Month for January] {{Webarchive|url=https://web.archive.org/web/20190801144755/https://www.laliga.es/en/news/lionel-messi-named-liga-bbva-player-of-the-month-for-january |date=1 August 2019 }}; LFP.es 12 February 2016</ref>
+|-
+|February
+|{{flagicon|ESP}} [[Eusebio Sacristán]]
+|Real Sociedad
+|{{flagicon|VEN}} [[Miku (footballer)|Miku]]
+|Rayo Vallecano
+|align=center|<ref>[http://www.laliga.es/en/news/eusebio-sacristan-named-liga-bbva-manager-of-the-month-for-february Eusebio Sacristan named Liga BBVA Manager of the Month for February] {{Webarchive|url=https://web.archive.org/web/20170912234316/http://www.laliga.es/en/news/eusebio-sacristan-named-liga-bbva-manager-of-the-month-for-february |date=12 September 2017 }}; LFP.es, 4 March 2016</ref><ref>[http://www.laliga.es/en/news/miku-named-liga-bbva-player-of-the-month-for-february Miku named Liga BBVA Player of the Month for February] {{Webarchive|url=https://web.archive.org/web/20170912234638/http://www.laliga.es/en/news/miku-named-liga-bbva-player-of-the-month-for-february |date=12 September 2017 }}; LFP.es, 4 March 2016</ref>
+|-
+|March
+|{{flagicon|ESP}} [[Quique Setién]]
+|Las Palmas
+|{{flagicon|ESP}} [[Aritz Aduriz]]
+|Athletic Bilbao
+|align=center|<ref>{{cite web|url=http://www.laliga.es/en/news/quique-setien-named-liga-bbva-manager-of-the-month-for-march|title=Quique Setien named Liga BBVA Manager of the Month for March|date=1 April 2016|publisher=LaLiga.es|access-date=1 April 2016|archive-url=https://web.archive.org/web/20170913044018/http://www.laliga.es/en/news/quique-setien-named-liga-bbva-manager-of-the-month-for-march|archive-date=13 September 2017|url-status=dead}}</ref><ref>{{cite web|url=http://www.laliga.es/en/news/aduriz-named-liga-bbva-player-of-the-month-for-march|title=Aduriz named Liga BBVA Player of the Month for March|date=1 April 2016|publisher=LaLiga.es|access-date=1 April 2016|archive-url=https://web.archive.org/web/20160417065829/http://www.laliga.es/en/news/aduriz-named-liga-bbva-player-of-the-month-for-march|archive-date=17 April 2016|url-status=dead}}</ref>
+|-
+|April
+|{{flagicon|FRA|1974}} [[Zinedine Zidane]]
+|Real Madrid
+|{{flagicon|ESP}} [[Koke (footballer, born 1992)|Koke]]
+|Atlético Madrid
+|align=center|<ref>{{cite web|url=http://www.laliga.es/en/news/zinedine-zidane-named-liga-bbva-manager-of-the-month-for-april|title=Zinedine Zidane named Liga BBVA Manager of the Month for April|date=19 May 2016|access-date=19 May 2016|publisher=LFP.es|archive-url=https://web.archive.org/web/20170725094558/http://www.laliga.es/en/news/zinedine-zidane-named-liga-bbva-manager-of-the-month-for-april|archive-date=25 July 2017|url-status=dead}}</ref><ref>{{cite web|url=http://www.laliga.es/en/news/koke-named-liga-bbva-player-of-the-month-for-april|title=Koke named Liga BBVA Player of the Month for April|date=19 May 2016|access-date=19 May 2016|publisher=LFP.es|archive-url=https://web.archive.org/web/20170814055120/http://www.laliga.es/en/news/koke-named-liga-bbva-player-of-the-month-for-april|archive-date=14 August 2017|url-status=dead}}</ref>
+|-
+|May
+|{{flagicon|ESP}} [[Luis Enrique]]
+|Barcelona
+|{{flagicon|URU}} [[Luis Suárez (Uruguayan footballer)|Luis Suárez]]
+|Barcelona
+|align=center|<ref>{{cite web|url=http://www.laliga.es/en/news/luis-enrique-named-liga-bbva-manager-of-the-month-for-may|title=Luis Enrique named Liga BBVA Manager of the Month for May|date=21 May 2016|access-date=21 May 2016|publisher=LaLiga.es|archive-url=https://web.archive.org/web/20160624112012/http://www.laliga.es/en/news/luis-enrique-named-liga-bbva-manager-of-the-month-for-may|archive-date=24 June 2016|url-status=dead}}</ref><ref>{{cite web|url=http://www.laliga.es/en/news/luis-suarez-named-liga-bbva-player-of-the-month-for-may|title=Luis Suarez named Liga BBVA Player of the Month for May|date=21 May 2016|access-date=21 May 2016|publisher=LaLiga.es|archive-url=https://web.archive.org/web/20160624092351/http://www.laliga.es/en/news/luis-suarez-named-liga-bbva-player-of-the-month-for-may|archive-date=24 June 2016|url-status=dead}}</ref>
+|}
+
+==Broadcasting rights==
+[[Telefónica]] purchased the exclusive television broadcasting rights to telecast the 2015–16 season in Spain. [[Sky Sports]] had exclusive rights in the United Kingdom, and [[beIN Sports]] had exclusive rights to air the season in various countries, including the United States, Canada, [[MENA]], France and the Middle East.<ref>{{cite web| title=Spanish La Liga 2015-16 TV Channels Broadcast, Coverage| url=http://www.sportsmirchi.com/spanish-la-liga-2015-16-tv-channels-broadcast-coverage/|publisher= Sports Mirchi| access-date= 13 July 2015}}</ref> KBSN Sports had the exclusive television broadcasting rights in South Korea, apart from internet broadcasting.<ref>{{cite web|url=http://www.kbsn.co.kr/sports/program_self_intro.do?pageIndex=1&searchBrdcstSn=0000000184&searchBdcstCode=sports&searchOnslfMnfctAt=N&searchMenuSn=110&searchMenuKnd=0001&searchCondition=0&searchKeyword=|publisher=KBSN|language=ko|title=프로그램 소개}}</ref>
+
+==References==
+{{reflist}}
+
+==External links==
+*{{Official website|http://www.laliga.es/en}}
+
+{{La Liga seasons}}
+{{2015–16 in Spanish football}}
+{{2015–16 in European football (UEFA)}}
+
+{{DEFAULTSORT:La Liga}}
+[[Category:2015–16 La Liga| ]]
+[[Category:La Liga seasons|2015–16]]
+[[Category:2015–16 in Spanish men's football leagues|1]]
+[[Category:2015–16 in European men's top-tier association football leagues|Spain]]

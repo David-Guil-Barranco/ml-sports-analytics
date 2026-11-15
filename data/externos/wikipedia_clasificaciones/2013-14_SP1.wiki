@@ -1,0 +1,1365 @@
+{{Short description|Spanish football league season}}
+{{Use British English|date=February 2026}}
+{{Use dmy dates|date=February 2026}}
+{{Infobox football league season
+|competition        = [[La Liga]]
+|season             = [[2013–14 in Spanish football|2013–14]]
+|dates              = {{nowrap|17 August 2013 – 18 May 2014}}
+|winners            = [[Atlético Madrid]]<br><small>10th title</small>
+|relegated          = [[CA Osasuna|Osasuna]]<br>[[Real Valladolid|Valladolid]]<br>[[Real Betis]]
+|continentalcup1    = [[2014–15 UEFA Champions League|Champions League]]
+|continentalcup1 qualifiers = [[Atlético Madrid]]<br>[[FC Barcelona|Barcelona]]<br>[[Real Madrid CF|Real Madrid]]<br>[[Athletic Bilbao]]
+|continentalcup2    = [[2014–15 UEFA Europa League|Europa League]]
+|continentalcup2 qualifiers = [[Sevilla FC|Sevilla]]<br>[[Villarreal CF|Villarreal]]<br>[[Real Sociedad]]
+|league topscorer   = [[Cristiano Ronaldo]]<br>(31 goals)<ref name=topscorer/>
+|best goalkeeper    = 
+|biggest home win   = Barcelona 7–0 [[Levante UD|Levante]]<br>(18 August 2013)<ref name=stats/><br>Atlético Madrid 7–0 [[Getafe CF|Getafe]]<br>(23 November 2013)<ref name=stats/><br>Barcelona 7–0 Osasuna<br>(16 March 2014)<ref name=stats/>
+|biggest away win   = Real Betis 0–5 Real Madrid<br>(19 January 2014)<ref name=stats/><br> [[UD Almería|Almería]] 0–5 Real Madrid<br>(23 November 2013)<ref name=stats/><br>[[Málaga CF|Málaga]] 0–5 [[RC Celta de Vigo|Celta Vigo]]<br>(27 October 2013)<ref name=stats/>
+|highest scoring    = Real Madrid 7–3 Sevilla<br>(30 October 2013)<ref name=stats/>
+|matches            = 380
+|total goals        = 1045
+|longest wins       = 9 matches<br/>Atlético Madrid
+|longest unbeaten   = 18 matches<br>Real Madrid<ref name=stats/>
+|longest winless    = 14 matches<br>Real Betis<ref name=stats/>
+|longest losses     = 6 matches<br>[[Rayo Vallecano]]<ref name=stats/>
+|highest attendance = 98,761<ref name=stats/><br>{{nobreak|Barcelona 2–1 Real Madrid}}<br>(<small>26 October 2013</small>)
+|lowest attendance  = 500<ref name=stats/><br>{{nobreak|[[Getafe CF|Getafe]] 2–2 Real Sociedad}}<br>(<small>19 January 2014</small>)
+|average attendance = 26,702<ref name=stats/>
+|prevseason         = [[2012–13 La Liga|2012–13]]
+|nextseason         = [[2014–15 La Liga|2014–15]]
+}}
+
+The '''2013–14 [[La Liga]]''' season (known as the ''Liga BBVA'' for sponsorship reasons) was the 83rd since its establishment. Matchdays were drawn on 9 July 2013. The season began on 17 August 2013 and concluded on 18 May 2014; all top-flight European leagues ended earlier than the previous season due to the upcoming [[2014 FIFA World Cup]]. [[Elche CF|Elche]], [[Villarreal CF|Villarreal]] and [[UD Almería|Almería]] competed in La Liga this season after being promoted from the [[2012–13 Segunda División|second tier]].
+
+[[Atlético Madrid]], [[Real Madrid CF|Real Madrid]] and [[FC Barcelona|Barcelona]] traded the lead several times throughout the season. Entering the final weekend of play, Atlético Madrid were three points ahead of 2013 champions Barcelona. However, with the two teams facing off, Barcelona could claim the title with a win. The game [[Barcelona 1–1 Atlético Madrid (May 2014)|ended in a draw]], giving the ''Colchoneros'' their first league title in eighteen years, and their tenth overall. It was the first time since the [[2003–04 La Liga|2003–04 season]] that a club other than Barcelona or Real Madrid, who finished second and third respectively, had won the title. [[CA Osasuna|Osasuna]], [[Real Valladolid|Valladolid]] and [[Real Betis]] finished in the bottom three and were relegated.
+
+[[Cristiano Ronaldo]] won the [[La Liga Awards|La Liga Award for Best Player]] for the first time. As the top scorer with 31 goals, Ronaldo also won the [[Pichichi Trophy]], along with sharing the [[European Golden Shoe]]. [[Ángel Di María]] had the most assists, with 17. [[Thibaut Courtois]] won the [[Zamora Trophy]] for best goalkeeper.
+
+==Teams==
+
+===Promotion and relegation (pre-season)===
+A total of twenty teams contested the league, including seventeen sides from the [[2012–13 La Liga|2012–13 season]] and three promoted from the [[2012–13 Segunda División]]. This included the top two ranked teams from the Segunda División, and the victorious team of the [[2013 Segunda División play-offs|play-offs]].
+
+[[RCD Mallorca|Mallorca]], [[Deportivo de La Coruña|Deportivo La Coruña]] and [[Real Zaragoza|Zaragoza]] were relegated to the [[2013–14 Segunda División]] at the end of the previous season; Mallorca were relegated after sixteen years in [[La Liga]], the longest period in the club's history, Zaragoza returned to the Segunda División after a four-year tenure in La Liga, and Deportivo made an immediate return to the second tier after being promoted the previous year. All three teams were relegated on the final matchday.<ref>{{cite news|title=Mallorca, Deportivo de La Coruña y Zaragoza, pierden la categoría y descienden de la Liga BBVA|trans-title=Mallorca, Deportivo de La Coruña and Zaragoza, are relegated from Liga BBVA|url=https://www.lfp.es/Noticias2/DetalleNoticia2/tabid/444/article/4592/language/es-ES/Default.aspx|language=es|publisher=[[Liga de Fútbol Profesional|LFP]]|date=2 June 2013|access-date=9 June 2013}}</ref>
+
+The three relegated teams were replaced by three [[2012–13 Segunda División]] sides: [[Elche CF|Elche]] returned to the top level as Segunda División champions, after 24 years of absence and having spent the last fourteen consecutive seasons in the Segunda División.<ref>{{cite news|last=Pérez|first=Javier|title=Un líder absoluto y austero|trans-title=An absolute leader and austere|url=https://deportes.elpais.com/deportes/2013/05/18/actualidad/1368902119_242372.html|language=es|work=[[El País]]|date=18 May 2013|access-date=24 February 2026}}</ref> Second-placed [[Villarreal CF|Villarreal]] were also promoted to La Liga, making an immediate return to the top flight<ref>{{cite news|last=López|first=Víctor|title=El Villarreal es de Primera|trans-title=Villarreal is in the First division|language=es|work=[[Diario AS|As]]|date=8 June 2013|access-date=24 February 2026|url=https://futbol.as.com/futbol/2013/06/08/mas_futbol/1370706510_996039.html}}</ref> after a win over [[UD Almería|Almería]] in a decisive match near the end of the season which would see the winners directly promoted to La Liga.<ref>{{cite news|title=La gran final por el ascenso|trans-title=The grand final for promotion|last=Artús|first=José Luis|url=https://www.mundodeportivo.com/20130608/futbol/liga-segunda-division/ultima-jornada-liga-adelante-villarreal-almeria_54375457942.html|language=es|work=[[El Mundo Deportivo]]|date=8 June 2013|access-date=24 February 2026}}</ref> Almería themselves also eventually achieved promotion; the club returned to the Spanish top flight after spending two years in the Segunda by defeating [[Girona FC|Girona]] in the final of the promotion play-offs.<ref>{{cite news|url=https://www.marca.com/reportajes/2013/06/ascenso_del_almeria/seccion_00.html|title=El Almería cierra su triángulo mágico|last=Ferrero|first=Txabi|language=es|work=Marca|date=22 June 2013|access-date=24 February 2026}}</ref>
+
+This was the first season since the [[1988–89 La Liga|1988–89 campaign]] without any teams from the [[archipelago]]s of Spain (teams located on the [[Balearic Islands]] and [[Canary Islands]]) in the top flight, as Mallorca were relegated and [[UD Las Palmas|Las Palmas]] failed to return to La Liga after losing in the semi-finals of the promotion play-offs.
+
+===Stadium and locations===
+{{Location map+|Spain|width=500|float=right|caption=Location of teams in '''2013–14 La Liga'''|places=
+{{Location map~|Spain|lat=36.840028|long=-2.435436|label=<small>[[UD Almería]]</small>|position=top}}
+{{Location map~|Spain|lat=43.264283|long=-2.950153|label=<small>[[Athletic Bilbao]]</small>|position=bottom}}
+{{Location map~|Spain|lat=40.401703|long=-3.720628|label=<small>[[Atlético Madrid]]</small>|position=left}}
+{{Location map~|Spain|lat=41.380889|long=2.1228167|label=<small>[[FC Barcelona|Barcelona]]</small>|position=right}}
+{{Location map~|Spain|lat=42.211842|long=-8.739706|label=<small>[[RC Celta de Vigo|Celta Vigo]]</small>|position=top}}
+{{Location map~|Spain|lat=38.267111|long=-0.663272|label=<small>[[Elche CF|Elche]]</small>|position=bottom}}
+{{Location map~|Spain|lat=41.347861|long=2.0756667|label=<small>[[RCD Espanyol|Espanyol]]</small>|position=left}}
+{{Location map~|Spain|lat=40.325728|long=-3.714950|label=<small>[[Getafe CF|Getafe]]</small>|position=bottom}}
+{{Location map~|Spain|lat=37.152925|long=-3.595744|label=<small>[[Granada CF|Granada]]</small>|position=top}}
+{{Location map~|Spain|lat=36.734217|long=-4.426603|label=<small>[[Málaga CF|Málaga]]</small>|position=bottom}}
+{{Location map~|Spain|lat=39.494703|long=-0.363842|label=<small>[[Levante UD|Levante]]</small>}}
+{{Location map~|Spain|lat=42.796675|long=-1.637128|label=<small>[[CA Osasuna|Osasuna]]</small>|position=bottom}}
+{{Location map~|Spain|lat=40.391828|long=-3.658586|label=<small>[[Rayo Vallecano]]</small>|position=right}}
+{{Location map~|Spain|lat=37.356419|long=-5.981750|label=<small>[[Real Betis]]</small>|position=bottom}}
+{{Location map~|Spain|lat=40.453053|long=-3.688356|label=<small>[[Real Madrid CF|Real Madrid]]</small>|position=top}}
+{{Location map~|Spain|lat=43.301364|long=-1.973536|label=<small>[[Real Sociedad]]</small>|position=right}}
+{{Location map~|Spain|lat=37.384039|long=-5.970583|label=<small>[[Sevilla FC|Sevilla]]</small>|position=top}}
+{{Location map~|Spain|lat=39.474616|long=-0.358219|label=<small>[[Valencia CF|Valencia]]</small>|position=bottom}}
+{{Location map~|Spain|lat=41.644583|long=-4.761256|label=<small>[[Real Valladolid|Valladolid]]</small>|position=top}}
+{{Location map~|Spain|lat=39.944128|long=-0.103472|label=<small>[[Villarreal CF|Villarreal]]</small>|position=top}}
+}}
+
+{| class="wikitable sortable" style="text-align: left;"
+|-
+!Team
+!Location of stadium
+!Stadium
+!Capacity
+|-
+|[[UD Almería|Almería]]
+|[[Almería]]
+|[[Estadio de los Juegos Mediterráneos|Juegos Mediterráneos]]
+|style="text-align:center;"|22,000
+|-
+|[[Athletic Bilbao]]
+|[[Bilbao]]
+|[[San Mamés Stadium (2013)|San Mamés]]
+|style="text-align:center;"|53,332
+|-
+|[[Atlético Madrid]]
+|[[Madrid]]
+|[[Vicente Calderón Stadium|Vicente Calderón]]
+|style="text-align:center;"|54,851
+|-
+|[[FC Barcelona|Barcelona]]
+|[[Barcelona]]
+|[[Camp Nou]]
+|style="text-align:center;"|99,354
+|-
+|[[RC Celta de Vigo|Celta Vigo]]
+|[[Vigo]]
+|[[Balaídos]]
+|style="text-align:center;"|31,800
+|-
+|[[Elche CF|Elche]]
+|[[Elche]]
+|[[Estadio Manuel Martínez Valero|Martínez Valero]]
+|style="text-align:center;"|36,017
+|-
+|[[RCD Espanyol|Espanyol]]
+|[[Barcelona]]
+|[[Estadi Cornellà-El Prat]]
+|style="text-align:center;"|40,500
+|-
+|[[Getafe CF|Getafe]]
+|[[Getafe]]
+|[[Coliseum Alfonso Pérez]]
+|style="text-align:center;"|17,700
+|-
+|[[Granada CF|Granada]]
+|[[Granada]]
+|[[Estadio Nuevo Los Cármenes|Nuevo Los Cármenes]]
+|style="text-align:center;"|22,524
+|-
+|[[Levante UD|Levante]]
+|[[Valencia]]
+|[[Estadi Ciutat de València|Ciutat de València]]
+|style="text-align:center;"|25,534
+|-
+|[[Málaga CF|Málaga]]
+|[[Málaga]]
+|[[La Rosaleda Stadium|La Rosaleda]]
+|style="text-align:center;"|30,044
+|-
+|[[CA Osasuna|Osasuna]]
+|[[Pamplona]]
+|[[El Sadar Stadium|El Sadar]]
+|style="text-align:center;"|19,553
+|-
+|[[Rayo Vallecano]]
+|[[Madrid]]
+|[[Campo de Fútbol de Vallecas|Campo de Vallecas]]
+|style="text-align:center;"|15,489
+|-
+|[[Real Betis]]
+|[[Seville]]
+|[[Estadio Benito Villamarín|Benito Villamarín]]
+|style="text-align:center;"|52,500
+|-
+|[[Real Madrid CF|Real Madrid]]
+|[[Madrid]]
+|[[Santiago Bernabéu Stadium|Santiago Bernabéu]]
+|style="text-align:center;"|85,454
+|-
+|[[Real Sociedad]]
+|[[San Sebastián]]
+|[[Anoeta Stadium|Anoeta]]
+|style="text-align:center;"|32,076
+|-
+|[[Sevilla FC|Sevilla]]
+|[[Seville]]
+|[[Ramón Sánchez Pizjuán Stadium|Ramón Sánchez Pizjuán]]
+|style="text-align:center;"|45,500
+|-
+|[[Valencia CF|Valencia]]
+|[[Valencia]]
+|[[Mestalla Stadium|Mestalla]]
+|style="text-align:center;"| 55,000
+|-
+|[[Real Valladolid|Valladolid]]
+|[[Valladolid]]
+|[[Estadio José Zorrilla|José Zorrilla]]
+|style="text-align:center;"| 26,512
+|-
+|[[Villarreal CF|Villarreal]]
+|[[Villarreal]]
+|[[Estadio El Madrigal|El Madrigal]]
+|style="text-align:center;"| 24,890
+|}
+{{clear}}
+
+===Personnel and sponsorship===
+{| class="wikitable sortable" style="text-align: left;"
+|-
+!Team
+!Head coach
+!Captain
+!Kit manufacturer
+!Shirt sponsor
+|-
+|Almería
+|{{flagicon|ESP}} [[Francisco Javier Rodríguez Vílchez|Francisco Rodríguez]]
+|{{flagicon|ESP}} [[Corona (footballer)|Corona]]
+|[[Nike, Inc.|Nike]]
+|Urcisol.com
+|-
+|Athletic Bilbao
+|{{flagicon|ESP}} [[Ernesto Valverde]]
+|{{flagicon|ESP}} [[Carlos Gurpegui]]
+|[[Nike, Inc.|Nike]]
+|[[Petronor]]
+|-
+|Atlético Madrid
+|{{flagicon|ARG}} [[Diego Simeone]]
+|{{flagicon|ESP}} [[Gabi (footballer, born 1983)|Gabi]]
+|[[Nike, Inc.|Nike]]
+|[[SOCAR]] and [[Kyocera]]{{ref|n2|2}}
+|-
+|Barcelona
+|{{flagicon|ARG}} [[Gerardo Martino]]
+|{{flagicon|ESP}} [[Carles Puyol]]
+|[[Nike, Inc.|Nike]]
+|[[Qatar Airways]] and [[UNICEF]]{{ref|n2|2}} {{ref|n3|3}}
+|-
+| Celta Vigo
+|{{flagicon|ESP}} [[Luis Enrique]]
+|{{flagicon|ESP}} [[Borja Oubiña]]
+|[[Adidas]]
+|[[Citroën]]{{ref|n4|4}}, [[Estrella Galicia]]{{ref|n2|2}} {{ref|n4|4}} and Grupo Recalvi{{ref|n2|2}}
+|-
+| Elche
+|{{flagicon|ESP}} [[Fran Escribá]]
+|{{flagicon|ESP}} [[Sergio Mantecón]]
+|[[Acerbis]]
+| Gioseppo
+|-
+|Espanyol
+|{{flagicon|MEX}} [[Javier Aguirre]]
+|{{flagicon|ESP}} [[Sergio García (footballer, born 1983)|Sergio García]]
+|[[Puma SE|Puma]]
+|[[Quintana Roo|Cancún]]
+|-
+|Getafe
+|{{flagicon|ROU}} [[Cosmin Contra]]
+|{{flagicon|ESP}} [[Jaime Gavilán]]
+|[[Joma]]
+|Confremar and [[IG Group|IG Markets]]{{ref|n4|4}}
+|-
+|Granada
+|{{flagicon|ESP}} [[Lucas Alcaraz]]
+|{{flagicon|ESP}} [[Diego Mainz]]
+|[[Luanvi]]
+|[[:es:Caja Granada|Caja Granada]]
+|-
+|Levante
+|{{flagicon|ESP}} [[Joaquín Caparrós]]
+|{{flagicon|ESP}} [[Juanfran (footballer, born 1976)|Juanfran]]
+|[[Kelme (company)|Kelme]]
+|[[Valencian Community|Comunitat Valenciana]]
+|-
+|Málaga
+|{{flagicon|GER}} [[Bernd Schuster]]
+|{{flagicon|POR}} [[Duda (footballer, born 1980)|Duda]]
+|[[Nike, Inc.|Nike]]
+|[[UNESCO]]{{ref|n5|5}} and BlueBay resorts{{ref|n2|2}}
+|-
+|Osasuna
+|{{flagicon|ESP}} [[Javi Gracia]]
+|{{flagicon|ESP}} [[Francisco Puñal|Patxi Puñal]]
+|[[Adidas]]
+|Lacturale and Nevir{{ref|n2|2}}
+|-
+|{{nobreak|Rayo Vallecano}}
+|{{flagicon|ESP}} [[Paco Jémez]]
+|{{nobreak|{{flagicon|ESP}} [[Roberto Trashorras]]}}
+|[[Erreà]]
+|{{nobreak|Adquisiciones Empresariales and Nevir{{ref|n2|2}}}}
+|-
+|Real Betis
+|{{flagicon|ARG}} [[Gabriel Calderón]]
+|{{flagicon|ESP}} [[Nacho (footballer, born 1980)|Nacho]]
+|[[Macron (sportswear)|Macron]]
+|[[:es:Cirsa|Cirsa]] and [[Andalusia|Andalucía]]{{ref|n4|4}}
+|-
+|Real Madrid
+|{{flagicon|ITA}} [[Carlo Ancelotti]]
+|{{flagicon|ESP}} [[Iker Casillas]]
+|[[Adidas]]
+|[[Emirates (airline)|Fly Emirates]]
+|-
+|Real Sociedad
+|{{flagicon|ESP}} [[Jagoba Arrasate]]
+|{{flagicon|ESP}} [[Xabi Prieto]]
+|[[Nike, Inc.|Nike]]
+|[[Canal+ (Spanish satellite broadcasting company)|Canal+]] and [[Kutxa]]{{ref|n2|2}}
+|-
+|Sevilla
+|{{flagicon|ESP}} [[Unai Emery]]
+|{{flagicon|ARG}} [[Federico Fazio]]
+|[[Warrior Sports|Warrior]]
+|[[Interwetten]]
+|-
+|Valencia
+|{{flagicon|ESP}} [[Juan Antonio Pizzi]]
+|{{flagicon|POR}} [[Ricardo Costa (footballer, born 1981)|Ricardo Costa]]
+|[[Joma]]
+|JinKO Solar
+|-
+|Valladolid
+|{{nobreak|{{flagicon|ESP}} [[Juan Ignacio Martínez]]}}
+|{{flagicon|ESP}} [[Javier Baraja]]
+|[[Hummel International|Hummel]]
+|[[El Norte de Castilla]]{{ref|n4|4}}
+|-
+|Villarreal
+|{{flagicon|ESP}} [[Marcelino García Toral|Marcelino]]
+|{{flagicon|ESP}} [[Bruno Soriano|Bruno]]
+|[[Xtep]]
+|Pamesa Cerámica
+|}
+:2. {{note|n2}}<small>On the back of shirt.</small>
+:3. {{note|n3}}<small>Barcelona made a donation to UNICEF in order to display the charity's logo on the back of the club's kit.</small>
+:4. {{note|n4}}<small>On the shorts.</small>
+:5. {{note|n5}}<small>Málaga made a donation to UNESCO in order to display the charity's logo on the club's kit.</small>
+
+As in the previous years, [[Nike, Inc.|Nike]] provided the official ball for all matches, with a new Nike Incyte Liga BBVA model being used throughout the season for all matches.<ref>{{cite news |title='Nike Incyte', balón de la Liga BBVA la próxima temporada |trans-title='Nike Incyte', Liga BBVA ball for next season |url=http://futbol.as.com/futbol/2013/07/01/primera/1372672180_767709.html |work=[[Diario AS|As]] |date=1 July 2013 |access-date=1 July 2013}}</ref>
+
+===Managerial changes===
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing manager
+!Manner of departure
+!Date of vacancy
+!Position in table
+!Replaced by
+!Date of appointment
+|-
+|[[Málaga CF|Málaga]]
+|{{flagicon|CHI}} [[Manuel Pellegrini]]
+|rowspan=5| Mutual consent
+|2 June 2013<ref>{{cite news|title=Pellegrini: "Tengo un compromiso con el City, espero que se ejecute"|trans-title=Pellegrini: "I have a commitment with City, I hope it will run"|url=http://www.marca.com/2013/05/29/futbol/equipos/malaga/1369860453.html|language=es|work=[[Marca (newspaper)|Marca]]|date=29 May 2013 |access-date=2 June 2013}}</ref>
+|rowspan=10|''Pre-season''
+|{{flagicon|GER}} [[Bernd Schuster]]
+|12 June 2013
+|-
+|[[Real Valladolid|Valladolid]]
+|{{flagicon|SRB}} [[Miroslav Đukić]]
+|2 June 2013<ref>{{cite news|title=Djukic no seguirá en el Pucela |trans-title=Djukic will not follow in the Pucela|url=https://www.realvalladolid.es/noticias/actualidad/30052013/Djukic-seguira-Pucela/|language=es|publisher=[[Real Valladolid]]|date=30 May 2013|access-date=30 May 2013|archive-url=https://web.archive.org/web/20130622075146/https://www.realvalladolid.es/noticias/actualidad/30052013/Djukic-seguira-Pucela/|archive-date=22 June 2013|url-status=dead}}</ref>
+|{{flagicon|ESP}} [[Juan Ignacio Martínez]]
+|17 June 2013
+|-
+|[[Real Madrid CF|Real Madrid]]
+|{{flagicon|POR}} [[José Mourinho]]
+|2 June 2013<ref>{{cite news|title=Florentino Pérez: "Hemos llegado al acuerdo con José Mourinho de dar por finalizada la relación al término de la temporada"|trans-title=Florentino Pérez: "We have reached an agreement with José Mourinho to end the relationship at the end of the season"|url=https://www.realmadrid.com/cs/Satellite/es/Actualidad/1330148841388/noticia/Noticia/Florentino_Perez:_%E2%80%9CHemos_llegado_al_acuerdo_con_Jose_Mourinho_de_dar_por_finalizada_la_relacion_.htm|language=es|publisher=[[Real Madrid CF]]|date=20 May 2013|access-date=21 May 2013|url-status=dead|archive-url=https://web.archive.org/web/20130607111728/https://www.realmadrid.com/cs/Satellite/es/Actualidad/1330148841388/noticia/Noticia/Florentino_Perez%3A_%E2%80%9CHemos_llegado_al_acuerdo_con_Jose_Mourinho_de_dar_por_finalizada_la_relacion_.htm|archive-date=7 June 2013}}</ref>
+|{{flagicon|ITA}} [[Carlo Ancelotti]]
+|25 June 2013
+|-
+|[[RC Celta de Vigo|Celta Vigo]]
+|{{flagicon|ESP}} [[Abel Resino]]
+|8 June 2013<ref>{{cite news|title=O Real Club Celta e Abel Resino acordan pór fin á súa relación|trans-title=Real Club Celta and Abel Resino agree to terminate their relationship|url=https://www.celtavigo.net/gl/primer-equipo/novas/6516-o-real-club-celta-e-abel-resino-acordan-por-fin-a-sua-relacion|archive-url=https://web.archive.org/web/20130611232055/https://www.celtavigo.net/gl/primer-equipo/novas/6516-o-real-club-celta-e-abel-resino-acordan-por-fin-a-sua-relacion|url-status=dead|archive-date=11 June 2013|language=gl|publisher=[[RC Celta de Vigo]] |date=8 June 2013|access-date=9 June 2013}}</ref>
+|{{flagicon|ESP}} [[Luis Enrique]]
+|8 June 2013<ref>{{cite news|title=Luis Enrique, new manager of Real Club Celta|url=https://www.celtavigo.net/en/first-team/news/6522-luis-enrique-new-manager-of-real-club-celta|archive-url=https://web.archive.org/web/20130616090834/https://www.celtavigo.net/en/first-team/news/6522-luis-enrique-new-manager-of-real-club-celta|url-status=dead|archive-date=16 June 2013|publisher=[[RC Celta de Vigo]]|date=8 June 2013|access-date=9 June 2013}}</ref>
+|-
+|[[UD Almería|Almería]]
+|{{flagicon|ESP}} [[Javi Gracia]]
+|28 June 2013<ref>{{cite news|title=El Almería y Javi Gracia no llegan a un acuerdo de renovación|trans-title=Almería and Javi Gracia do not reach an agreement for contract renewal|url=https://www.udalmeriasad.com/uda/index.php/inicio/noticias/5482-el-almeria-y-javi-gracia-no-llegan-a-un-acuerdo-de-renovacion|language=es|publisher=UD Almería|date=28 June 2013|access-date=3 July 2013|url-status=dead|archive-url=https://web.archive.org/web/20130701034302/https://www.udalmeriasad.com/uda/index.php/inicio/noticias/5482-el-almeria-y-javi-gracia-no-llegan-a-un-acuerdo-de-renovacion|archive-date=1 July 2013}}</ref>
+|{{flagicon|ESP}} [[Francisco Javier Rodríguez Vílchez|Francisco]]
+|29 June 2013<ref>{{cite news|title=Francisco es el nuevo entrenador del Almería|trans-title=Francisco is Almería's new manager|url=https://www.udalmeriasad.com/uda/index.php/inicio/noticias/5485-francisco-es-el-nuevo-entrenador-del-almeria|language=es|publisher=UD Almería|date=29 June 2013|access-date=3 July 2013|url-status=dead|archive-url=https://web.archive.org/web/20130702202303/https://www.udalmeriasad.com/uda/index.php/inicio/noticias/5485-francisco-es-el-nuevo-entrenador-del-almeria|archive-date=2 July 2013}}</ref>
+|-
+|[[Valencia CF|Valencia]]
+|{{flagicon|ESP}} [[Ernesto Valverde]]
+|rowspan=4| End of contract
+|30 June 2013<ref>{{cite news |title=Valverde anuncia que se marcha y Djukic entrenará al Valencia |trans-title=Valverde announces that goes away and Djukic will train Valencia |url=http://futbol.as.com/futbol/2013/06/01/primera/1370114147_808819.html |language=es |work=[[Diario AS|As]] |date=1 June 2013 |access-date=2 June 2013}}</ref>
+|{{flagicon|SER}} [[Miroslav Đukić]]
+|4 June 2013<sup>[[#Notes|1]]</sup><ref>{{cite news|title=Miroslav Djukic, new manager of Valencia CF |url=https://www.valenciacf.com/contenidos/Actualidad/Noticias/2013/06/Noticia_98990.html?__locale=en|archive-url=https://archive.today/20130616045007/https://www.valenciacf.com/contenidos/Actualidad/Noticias/2013/06/Noticia_98990.html?__locale=en|url-status=dead |archive-date=16 June 2013|publisher=[[Valencia CF]]|date=5 June 2013|access-date=9 June 2013}}</ref>
+|-
+|[[Real Sociedad]]
+|{{flagicon|FRA|1974}} [[Philippe Montanier]]
+|30 June 2013<ref>{{cite news|title=Fin de contrato de Montanier|trans-title=End of contract of Montanier|url=https://www.realsociedad.com/document/view/spa/0/164520/comunicado-oficial|language=es|publisher=[[Real Sociedad]]|date=21 May 2013|access-date=21 May 2013|archive-url=https://web.archive.org/web/20130607181439/https://www.realsociedad.com/document/view/spa/0/164520/comunicado-oficial|archive-date=7 June 2013|url-status=dead}}</ref>
+|{{flagicon|ESP}} [[Jagoba Arrasate]]
+|8 June 2013<sup>[[#Notes|1]]</sup><ref>{{cite news|title=Komunikatu ofiziala: Jagoba Arrasate Realaren entrenatzaile berria|trans-title=Official statement: Jagoba Arrasate, new Real Sociedad manager|url=https://www.realsociedad.com/document/view/eus/169/164824/komunikatu-ofiziala--jagoba-arrasate-realaren-entrenatzaile-berria|language=eu|publisher=[[Real Sociedad]]|date=8 June 2013|access-date=9 June 2013|archive-url=https://web.archive.org/web/20130921054957/https://www.realsociedad.com/document/view/eus/169/164824/komunikatu-ofiziala--jagoba-arrasate-realaren-entrenatzaile-berria|archive-date=21 September 2013|url-status=dead}}</ref>
+|-
+|[[Levante UD|Levante]]
+|{{flagicon|ESP}} [[Juan Ignacio Martínez]]
+|30 June 2013<ref>{{cite news|url=https://www.marca.com/2013/06/04/futbol/equipos/levante/1370378192.html|title=JIM, fin de trayecto|language=es|publisher=[[Diario Marca|Marca]]|date=5 June 2013|access-date=5 June 2013}}</ref>
+|{{flagicon|ESP}} [[Joaquín Caparrós]]
+|10 June 2013<sup>[[#Notes|1]]</sup>
+|-
+|[[Athletic Bilbao]]
+|{{flagicon|ARG}} [[Marcelo Bielsa]]
+|30 June 2013<ref>{{cite news|title=El Athletic no renueva a Marcelo Bielsa|trans-title=Athletic do not renew Marcelo Bielsa|url=https://www.marca.com/2013/06/07/futbol/equipos/athletic/1370630056.html|last=Uriarte|first=Mikel|language=es|work=[[Marca (newspaper)|Marca]]|date=29 May 2013|access-date=24 February 2026}}</ref>
+|{{flagicon|ESP}} [[Ernesto Valverde]]
+|21 June 2013<sup>[[#Notes|1]]</sup>
+|-
+|[[FC Barcelona|Barcelona]]
+|{{flagicon|ESP}} [[Tito Vilanova]]
+|Resigned
+|19 July 2013
+|{{flagicon|ARG}} [[Gerardo Martino]]
+|23 July 2013
+|-
+|[[CA Osasuna|Osasuna]]
+|{{flagicon|ESP}} [[José Luis Mendilibar]]
+|rowspan=5|Sacked
+|3 September 2013
+|rowspan=2|20th
+|{{flagicon|ESP}} [[Javi Gracia]]
+|4 September 2013
+|-
+|[[Real Betis]]
+|{{flagicon|ESP}} [[Pepe Mel]]
+|2 December 2013<ref>{{cite news|title=Primera Liga: Real Betis sack head coach Pepe Mel|url=https://www1.skysports.com/football/news/12040/9054502/primera-liga-real-betis-sack-head-coach-pepe-mel|publisher=Sky Sports|date=2 December 2013|access-date=2 December 2013}}</ref>
+|{{flagicon|ESP}} [[Juan Carlos Garrido]]
+|2 December 2013
+|-
+|[[Valencia CF|Valencia]]
+|{{flagicon|SER}} [[Miroslav Đukić]]
+|16 December 2013
+|9th
+|{{flagicon|ESP}} [[Juan Antonio Pizzi]]
+|26 December 2013
+|-
+|[[Real Betis]]
+|{{flagicon|ESP}} [[Juan Carlos Garrido]]
+|19 January 2014<ref>{{cite news|last=González|first=Nacho|title=Garrido, destituido (Garrido, sacked)|url=https://www.marca.com/2014/01/19/futbol/equipos/betis/1390159907.html|work=Marca|date=19 January 2013|access-date=24 February 2026}}</ref>
+|20th
+|{{flagicon|ARG}} [[Gabriel Calderón]]
+|19 January 2014
+|-
+|[[Getafe CF|Getafe]]
+|{{flagicon|ESP}} [[Luis García Plaza]]
+|10 March 2014
+|15th
+|{{flagicon|ROU}} [[Cosmin Contra]]
+|10 March 2014
+|}
+;Notes
+# Announcement date. The appointment was made effective since 1 July 2013.
+
+==Season summary==
+{{See also|Barcelona 1–1 Atlético Madrid (May 2014)}}
+The 2013–14 [[La Liga]] season was the 83rd since its establishment. Match days were drawn on 9 July 2013.<ref>{{cite news|title=Calendario Liga BBVA 2013/14|url=https://www.lfp.es/portals/0/intercambio/Calendario2013_14BBVA.pdf|publisher=[[Liga de Fútbol Profesional|LFP]]|date=9 July 2013|access-date=9 July 2013|archive-url=https://web.archive.org/web/20130810205601/https://www.lfp.es/portals/0/intercambio/Calendario2013_14BBVA.pdf|archive-date=10 August 2013|url-status=dead}}</ref> The season began on 17 August 2013 and ended on 18 May 2014.<ref>{{cite news|url=https://www.lfp.es/Noticias2/DetalleNoticia2/tabid/444/Article/4688/language/es-ES/proyecto-de-calendario-para-la-temporada-201314.aspx|title=Proyecto de calendario para la temporada 2013/14|trans-title=Calendar proposal for 2013–14 season|language=es|publisher=[[Liga de Fútbol Profesional|LFP]]|date=6 June 2013|access-date=9 June 2013|url-status=dead|archive-url=https://web.archive.org/web/20130609041425/https://www.lfp.es/Noticias2/DetalleNoticia2/tabid/444/Article/4688/language/es-ES/proyecto-de-calendario-para-la-temporada-201314.aspx|archive-date=9 June 2013}}</ref>
+
+For the first time since 1951 and just the third time in league history, the [[La Liga]] title came down to a head-to-head match on the final weekend of play. [[Atlético Madrid]] were three points ahead of 2013 champion [[FC Barcelona|Barcelona]], but had its final game on the road in [[Barcelona]].<ref>{{cite news|title=Last day drama in Spain|publisher=ESPN|last=Yokhin|first=Michael|date=16 May 2014|url=https://www.espnfc.com/blog/_/name/laliga/id/1879?cc=5901|access-date=19 May 2014|archive-url=https://web.archive.org/web/20140520043638/https://www.espnfc.com/blog/_/name/laliga/id/1879?cc=5901|archive-date=20 May 2014|url-status=dead}}</ref> Barcelona took a 1–0 lead into the half and Atlético lost two starters to injury in the half.  A second half header, however, secured a 1–1 draw, earning the ''Colchoneros'' their first league title in 18 years, and their 10th overall. It was the first time since the [[2003–04 La Liga]] that a club other than Barcelona or Real Madrid, which finished tied for second, won the title. It was also the first time in the 67-year history of the [[Camp Nou]] stadium that a visiting team had clinched the title in the stadium.<ref name=keys/>
+
+The emergence of [[Diego Costa]] and [[Koke (footballer, born 1992)|Koke]] was a large part of Atlético Madrid's success. Costa scored 36 goals on the season (27 in league play), including the winner in Atlético's first victory over Real Madrid since 1999. Koke had 18 assists on the year (13 in league play), to go with seven goals.<ref name=keys>{{cite news|title=The 10 key factors in Atletico's title glory|last=Walker|first=Joseph|date=19 May 2014|publisher=ESPN|url=https://www.espnfc.com/blog/_/name/laliga/id/1935?cc=5901|access-date=19 May 2014|archive-url=https://web.archive.org/web/20140520041210/https://www.espnfc.com/blog/_/name/laliga/id/1935?cc=5901|archive-date=20 May 2014|url-status=dead}}</ref>
+
+Earlier in the season, [[Lionel Messi]] scored a hat-trick as Barcelona ended a 31-match unbeaten streak for Real Madrid. The same day, Atlético beat Real Betis to claim the league lead. A loss against Levante and draw against Málaga left Atlético vulnerable heading into their final match.<ref name=keys/>
+
+[[Cristiano Ronaldo]] won the league scoring title with 31 goals. Messi was second and Costa third.<ref name=topscorer /> [[Ángel Di María]] had most assists with 17.<ref name=topassists/> [[Thibaut Courtois]] won the [[Ricardo Zamora Trophy]] for best goalkeeper.<ref name=zamora/> Barcelona was the least penalised team.<ref>{{cite web|title=Spanish La Liga Stats: Team Discipline – 2013–14|date=19 May 2014|publisher=ESPN|url=https://www.espnfc.com/stats/fairplay/_/league/ESP.1/spanish-primera-division?cc=5901|access-date=19 May 2014|archive-url=https://web.archive.org/web/20140520041740/https://www.espnfc.com/stats/fairplay/_/league/ESP.1/spanish-primera-division?cc=5901|archive-date=20 May 2014|url-status=dead}}</ref>
+
+==League table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit = 5
+|res_col_header=QR
+
+|team1=ATM|name_ATM=[[Atlético Madrid]]
+|team2=FCB|name_FCB=[[FC Barcelona|Barcelona]]
+|team3=RMA|name_RMA=[[Real Madrid CF|Real Madrid]]
+|team4=ATH|name_ATH=[[Athletic Bilbao]]
+|team5=SFC|name_SFC=[[Sevilla FC|Sevilla]]
+|team6=VIL|name_VIL=[[Villarreal CF|Villarreal]]
+|team7=RSO|name_RSO=[[Real Sociedad]]
+|team8=VCF|name_VCF=[[Valencia CF|Valencia]]
+|team9=CEL|name_CEL=[[RC Celta de Vigo|Celta Vigo]]
+|team10=LEV|name_LEV=[[Levante UD|Levante]]
+|team11=MCF|name_MCF=[[Málaga CF|Málaga]]
+|team12=RVA|name_RVA=[[Rayo Vallecano]]
+|team13=GET|name_GET=[[Getafe CF|Getafe]]
+|team14=ESP|name_ESP=[[RCD Espanyol|Espanyol]]
+|team15=GCF|name_GCF=[[Granada CF|Granada]]
+|team16=ELC|name_ELC=[[Elche CF|Elche]]
+|team17=ALM|name_ALM=[[UD Almería|Almería]]
+|team18=OSA|name_OSA=[[CA Osasuna|Osasuna]]
+|team19=VLD|name_VLD=[[Real Valladolid|Valladolid]]
+|team20=BET|name_BET=[[Real Betis]]
+|win_ATM=28|draw_ATM=6|loss_ATM=4|gf_ATM=77|ga_ATM=26|status_ATM=C
+|win_FCB=27|draw_FCB=6|loss_FCB=5|gf_FCB=100|ga_FCB=33
+|win_RMA=27|draw_RMA=6|loss_RMA=5|gf_RMA=104|ga_RMA=38
+|win_ATH=20|draw_ATH=10|loss_ATH=8|gf_ATH=66|ga_ATH=39
+|win_SFC=18|draw_SFC=9|loss_SFC=11|gf_SFC=69|ga_SFC=52
+|win_VIL=17|draw_VIL=8|loss_VIL=13|gf_VIL=60|ga_VIL=44
+|win_RSO=16|draw_RSO=11|loss_RSO=11|gf_RSO=62|ga_RSO=55
+|win_VCF=13|draw_VCF=10|loss_VCF=15|gf_VCF=51|ga_VCF=53
+|win_CEL=14|draw_CEL=7|loss_CEL=17|gf_CEL=49|ga_CEL=54
+|win_LEV=12|draw_LEV=12|loss_LEV=14|gf_LEV=35|ga_LEV=43
+|win_MCF=12|draw_MCF=9|loss_MCF=17|gf_MCF=39|ga_MCF=46
+|win_RVA=13|draw_RVA=4|loss_RVA=21|gf_RVA=46|ga_RVA=80
+|win_GET=11|draw_GET=9|loss_GET=18|gf_GET=35|ga_GET=54
+|win_ESP=11|draw_ESP=9|loss_ESP=18|gf_ESP=41|ga_ESP=51
+|win_GCF=12|draw_GCF=5|loss_GCF=21|gf_GCF=32|ga_GCF=56
+|win_ELC=9|draw_ELC=13|loss_ELC=16|gf_ELC=30|ga_ELC=50
+|win_ALM=11|draw_ALM=7|loss_ALM=20|gf_ALM=43|ga_ALM=71
+|win_OSA=10|draw_OSA=9|loss_OSA=19|gf_OSA=32|ga_OSA=62|status_OSA=R
+|win_VLD=7|draw_VLD=15|loss_VLD=16|gf_VLD=38|ga_VLD=60|status_VLD=R
+|win_BET=6|draw_BET=7|loss_BET=25|gf_BET=36|ga_BET=78|status_BET=R
+
+<!--Head-to-head-->
+|hth_FCB=Barcelona finished ahead of Real Madrid on head-to-head points: Barcelona 2–1 Real Madrid, Real Madrid 3–4 Barcelona.
+|hth_RMA=FCB
+|hth_VIL=Villarreal finished ahead of Real Sociedad on head-to-head points: Villarreal 5–1 Real Sociedad, Real Sociedad 1–2 Villarreal.
+|hth_RSO=VIL
+|hth_ELC=Elche finished ahead of Almería on head-to-head points: Elche 1–0 Almería, Almería 2–2 Elche.
+|hth_ALM=ELC
+
+|col_CLGS=green1|text_CLGS=Qualification for the [[2014–15 UEFA Champions League#Group stage|Champions League group stage]]
+|result1=CLGS|result2=CLGS|result3=CLGS
+|col_CLPO=green2|text_CLPO=Qualification for the [[2014–15 UEFA Champions League#Play-off round|Champions League play-off round]]
+|result4=CLPO
+|col_ELGS=blue1|text_ELGS=Qualification for the [[2014–15 UEFA Europa League#Group stage|Europa League group stage]] 
+|note_res_ELGS=[[Sevilla FC|Sevilla]] automatically qualified for the [[2014–15 UEFA Europa League]] group stage as the defending champions; the berth through their league position was vacated.
+|result5=ELGS
+|col_ELPO=blue2|text_ELPO=Qualification for the [[2014–15 UEFA Europa League#Play-off round|Europa League play-off round]] 
+|note_res_ELPO=Since both the [[2013–14 Copa del Rey]] champions ([[Real Madrid CF|Real Madrid]]) and runners-up ([[FC Barcelona|Barcelona]]) qualified for the [[2014–15 UEFA Champions League]], the 5th, 6th and 7th placed teams qualified for the group stage, play-off round and third qualifying round of the [[2014–15 UEFA Europa League]] respectively.<ref name="EL-regulations">{{cite web|url=https://www.uefa.com/MultimediaFiles/Download/Regulations/competitions/Regulations/01/94/62/40/1946240_DOWNLOAD.pdf|archive-url=https://web.archive.org/web/20130514121404/https://www.uefa.com/MultimediaFiles/Download/Regulations/competitions/Regulations/01/94/62/40/1946240_DOWNLOAD.pdf|url-status=dead|archive-date=14 May 2013|title=Regulations of the UEFA Europa League 2013/14, article 2.04|date=March 2013|publisher=[[UEFA]]|location=Nyon|access-date=18 August 2013}}</ref>
+|result6=ELPO
+|col_EL3Q=blue3|text_EL3Q=Qualification for the [[2014–15 UEFA Europa League#Third qualifying round|Europa League third qualifying round]] 
+|note_res_EL3Q=ELPO
+|result7=EL3Q
+|col_R=red1|text_R=Relegation to [[2014–15 Segunda División|Segunda División]]
+|result18=R|result19=R|result20=R
+|update=complete
+|class_rules=<ref>{{cite news|title=Reglamento General RFEF – Artículo 201. Sistema de puntos. (page 104)|url=https://www.rfef.es/sites/default/files/pdf/circulares/RG%201314.pdf|publisher=[[Royal Spanish Football Federation|RFEF]]|date=18 February 2013|access-date=8 July 2013}}</ref> 1st points; 2nd head-to-head points;  
+|source=[http://www.lfp.es/LigaBBVA/Liga_BBVA_Clasificacion.aspx La Liga], [http://espnfc.com/tables/_/league/esp.1/spanish-la-liga?cc=5901 ESPN]
+}}</onlyinclude>
+
+==Results==
+<!--
+For instructions how to use these templates, please, go to each template's page.
+
+Also, make sure that you understand how this table works. For each match, only list the result ONCE, in the row of the home team. Do NOT list the result of a game in the ROW of the away team.
+-->
+{{#invoke:Sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=ALM|team2=ATH|team3=ATM|team4=FCB|team5=CEL
+|team6=ELC|team7=ESP|team8=GET|team9=GCF|team10=LEV
+|team11=MCF|team12=OSA|team13=RVA|team14=BET|team15=RMA
+|team16=RSO|team17=SFC|team18=VCF|team19=VLD|team20=VIL
+
+|name_ALM=[[UD Almería|Almería]]
+|match_ALM_ATH=0–0
+|match_ALM_ATM=2–0
+|match_ALM_FCB=0–2
+|match_ALM_CEL=2–4
+|match_ALM_ELC=2–2
+|match_ALM_ESP=0–0
+|match_ALM_GET=1–0
+|match_ALM_GCF=3–0
+|match_ALM_LEV=2–2
+|match_ALM_MCF=0–0
+|match_ALM_OSA=1–2
+|match_ALM_RVA=0–1
+|match_ALM_BET=3–2
+|match_ALM_RMA=0–5
+|match_ALM_RSO=4–3
+|match_ALM_SFC=1–3
+|match_ALM_VCF=2–2
+|match_ALM_VLD=1–0
+|match_ALM_VIL=2–3
+
+|name_ATH=[[Athletic Bilbao]]
+|match_ATH_ALM=6–1
+|match_ATH_ATM=1–2
+|match_ATH_FCB=[[Athletic–Barcelona clásico|1–0]]
+|match_ATH_CEL=3–2
+|match_ATH_ELC=2–2
+|match_ATH_ESP=1–2
+|match_ATH_GET=1–0
+|match_ATH_GCF=4–0
+|match_ATH_LEV=2–1
+|match_ATH_MCF=3–0
+|match_ATH_OSA=2–0
+|match_ATH_RVA=2–1
+|match_ATH_BET=2–1
+|match_ATH_RMA=[[El Viejo Clásico|1–1]]
+|match_ATH_RSO=[[Basque derby|1–1]]
+|match_ATH_SFC=3–1
+|match_ATH_VCF=1–1
+|match_ATH_VLD=4–2
+|match_ATH_VIL=2–0
+
+|name_ATM=[[Atlético Madrid]]
+|match_ATM_ALM=4–2
+|match_ATM_ATH=2–0
+|match_ATM_FCB=0–0
+|match_ATM_CEL=2–1
+|match_ATM_ELC=2–0
+|match_ATM_ESP=1–0
+|match_ATM_GET=7–0
+|match_ATM_GCF=1–0
+|match_ATM_LEV=3–2
+|match_ATM_MCF=1–1
+|match_ATM_OSA=2–1
+|match_ATM_RVA=5–0
+|match_ATM_BET=5–0
+|match_ATM_RMA=[[Madrid Derby|2–2]]
+|match_ATM_RSO=4–0
+|match_ATM_SFC=1–1
+|match_ATM_VCF=3–0
+|match_ATM_VLD=3–0
+|match_ATM_VIL=1–0
+
+|name_FCB=[[FC Barcelona|Barcelona]]
+|match_FCB_ALM=4–1
+|match_FCB_ATH=[[Athletic–Barcelona clásico|2–1]]
+|match_FCB_ATM=[[Barcelona 1–1 Atlético Madrid (May 2014)|1–1]]
+|match_FCB_CEL=3–0
+|match_FCB_ELC=4–0
+|match_FCB_ESP=[[Derbi barceloní|1–0]]
+|match_FCB_GET=2–2
+|match_FCB_GCF=4–0
+|match_FCB_LEV=7–0
+|match_FCB_MCF=3–0
+|match_FCB_OSA=7–0
+|match_FCB_RVA=6–0
+|match_FCB_BET=3–1
+|match_FCB_RMA=[[El Clásico|2–1]]
+|match_FCB_RSO=4–1
+|match_FCB_SFC=3–2
+|match_FCB_VCF=2–3
+|match_FCB_VLD=4–1
+|match_FCB_VIL=2–1
+
+|name_CEL=[[RC Celta de Vigo|Celta Vigo]]
+|match_CEL_ALM=3–1
+|match_CEL_ATH=0–0
+|match_CEL_ATM=0–2
+|match_CEL_FCB=0–3
+|match_CEL_ELC=0–1
+|match_CEL_ESP=2–2
+|match_CEL_GET=1–1
+|match_CEL_GCF=1–1
+|match_CEL_LEV=0–1
+|match_CEL_MCF=0–2
+|match_CEL_OSA=1–1
+|match_CEL_RVA=0–2
+|match_CEL_BET=4–2
+|match_CEL_RMA=2–0
+|match_CEL_RSO=2–2
+|match_CEL_SFC=1–0
+|match_CEL_VCF=2–1
+|match_CEL_VLD=4–1
+|match_CEL_VIL=0–0
+
+|name_ELC=[[Elche CF|Elche]]
+|match_ELC_ALM=1–0
+|match_ELC_ATH=0–0
+|match_ELC_ATM=0–2
+|match_ELC_FCB=0–0
+|match_ELC_CEL=1–0
+|match_ELC_ESP=2–1
+|match_ELC_GET=1–0
+|match_ELC_GCF=0–1
+|match_ELC_LEV=1–1
+|match_ELC_MCF=0–1
+|match_ELC_OSA=0–0
+|match_ELC_RVA=2–0
+|match_ELC_BET=0–0
+|match_ELC_RMA=1–2
+|match_ELC_RSO=1–1
+|match_ELC_SFC=1–1
+|match_ELC_VCF=2–1
+|match_ELC_VLD=0–0
+|match_ELC_VIL=0–1
+
+|name_ESP=[[RCD Espanyol|Espanyol]]
+|match_ESP_ALM=1–2
+|match_ESP_ATH=3–2
+|match_ESP_ATM=1–0
+|match_ESP_FCB=[[Derbi barceloní|0–1]]
+|match_ESP_CEL=1–0
+|match_ESP_ELC=3–1
+|match_ESP_GET=0–2
+|match_ESP_GCF=1–0
+|match_ESP_LEV=0–0
+|match_ESP_MCF=0–0
+|match_ESP_OSA=1–1
+|match_ESP_RVA=2–2
+|match_ESP_BET=0–0
+|match_ESP_RMA=0–1
+|match_ESP_RSO=1–2
+|match_ESP_SFC=1–3
+|match_ESP_VCF=3–1
+|match_ESP_VLD=4–2
+|match_ESP_VIL=1–2
+
+|name_GET=[[Getafe CF|Getafe]]
+|match_GET_ALM=2–2
+|match_GET_ATH=0–1
+|match_GET_ATM=0–2
+|match_GET_FCB=2–5
+|match_GET_CEL=2–0
+|match_GET_ELC=1–1
+|match_GET_ESP=0–0
+|match_GET_GCF=3–3
+|match_GET_LEV=1–0
+|match_GET_MCF=1–0
+|match_GET_OSA=2–1
+|match_GET_RVA=0–1
+|match_GET_BET=3–1
+|match_GET_RMA=0–3
+|match_GET_RSO=2–2
+|match_GET_SFC=1–0
+|match_GET_VCF=0–1
+|match_GET_VLD=0–0
+|match_GET_VIL=0–1
+
+|name_GCF=[[Granada CF|Granada]]
+|match_GCF_ALM=0–2
+|match_GCF_ATH=2–0
+|match_GCF_ATM=1–2
+|match_GCF_FCB=1–0
+|match_GCF_CEL=1–2
+|match_GCF_ELC=1–0
+|match_GCF_ESP=0–1
+|match_GCF_GET=0–2
+|match_GCF_LEV=0–2
+|match_GCF_MCF=[[Derby of eastern Andalusia|3–1]]
+|match_GCF_OSA=0–0
+|match_GCF_RVA=0–3
+|match_GCF_BET=1–0
+|match_GCF_RMA=0–1
+|match_GCF_RSO=1–3
+|match_GCF_SFC=1–2
+|match_GCF_VCF=0–1
+|match_GCF_VLD=4–0
+|match_GCF_VIL=2–0
+
+|name_LEV=[[Levante UD|Levante]]
+|match_LEV_ALM=1–0
+|match_LEV_ATH=1–2
+|match_LEV_ATM=2–0
+|match_LEV_FCB=1–1
+|match_LEV_CEL=0–1
+|match_LEV_ELC=2–1
+|match_LEV_ESP=3–0
+|match_LEV_GET=0–0
+|match_LEV_GCF=0–1
+|match_LEV_MCF=1–0
+|match_LEV_OSA=2–0
+|match_LEV_RVA=0–0
+|match_LEV_BET=1–3
+|match_LEV_RMA=2–3
+|match_LEV_RSO=0–0
+|match_LEV_SFC=0–0
+|match_LEV_VCF=[[Valencia derby|2–0]]
+|match_LEV_VLD=1–1
+|match_LEV_VIL=0–3
+
+|name_MCF=[[Málaga CF|Málaga]]
+|match_MCF_ALM=2–0
+|match_MCF_ATH=1–2
+|match_MCF_ATM=0–1
+|match_MCF_FCB=0–1
+|match_MCF_CEL=0–5
+|match_MCF_ELC=0–1
+|match_MCF_ESP=1–2
+|match_MCF_GET=1–0
+|match_MCF_GCF=[[Derby of eastern Andalusia|4–1]]
+|match_MCF_LEV=1–0
+|match_MCF_OSA=0–1
+|match_MCF_RVA=5–0
+|match_MCF_BET=3–2
+|match_MCF_RMA=0–1
+|match_MCF_RSO=0–1
+|match_MCF_SFC=3–2
+|match_MCF_VCF=0–0
+|match_MCF_VLD=1–1
+|match_MCF_VIL=2–0
+
+|name_OSA=[[CA Osasuna|Osasuna]]
+|match_OSA_ALM=0–1
+|match_OSA_ATH=1–5
+|match_OSA_ATM=3–0
+|match_OSA_FCB=0–0
+|match_OSA_CEL=0–2
+|match_OSA_ELC=2–1
+|match_OSA_ESP=1–0
+|match_OSA_GET=2–0
+|match_OSA_GCF=1–2
+|match_OSA_LEV=0–1
+|match_OSA_MCF=0–2
+|match_OSA_RVA=3–1
+|match_OSA_BET=2–1
+|match_OSA_RMA=2–2
+|match_OSA_RSO=1–1
+|match_OSA_SFC=1–2
+|match_OSA_VCF=1–1
+|match_OSA_VLD=0–0
+|match_OSA_VIL=0–3
+
+|name_RVA=[[Rayo Vallecano]]
+|match_RVA_ALM=3–1
+|match_RVA_ATH=0–3
+|match_RVA_ATM=2–4
+|match_RVA_FCB=0–4
+|match_RVA_CEL=3–0
+|match_RVA_ELC=3–0
+|match_RVA_ESP=1–4
+|match_RVA_GET=1–2
+|match_RVA_GCF=0–2
+|match_RVA_LEV=1–2
+|match_RVA_MCF=4–1
+|match_RVA_OSA=1–0
+|match_RVA_BET=3–1
+|match_RVA_RMA=2–3
+|match_RVA_RSO=1–0
+|match_RVA_SFC=0–1
+|match_RVA_VCF=1–0
+|match_RVA_VLD=0–3
+|match_RVA_VIL=2–5
+
+|name_BET=[[Real Betis]]
+|match_BET_ALM=0–1
+|match_BET_ATH=0–2
+|match_BET_ATM=0–2
+|match_BET_FCB=1–4
+|match_BET_CEL=1–2
+|match_BET_ELC=1–2
+|match_BET_ESP=2–0
+|match_BET_GET=2–0
+|match_BET_GCF=0–0
+|match_BET_LEV=0–0
+|match_BET_MCF=1–2
+|match_BET_OSA=1–2
+|match_BET_RVA=2–2
+|match_BET_RMA=0–5
+|match_BET_RSO=0–1
+|match_BET_SFC=[[Seville derby|0–2]]
+|match_BET_VCF=3–1
+|match_BET_VLD=4–3
+|match_BET_VIL=1–0
+
+|name_RMA=[[Real Madrid CF|Real Madrid]]
+|match_RMA_ALM=4–0
+|match_RMA_ATH=[[El Viejo Clásico|3–1]]
+|match_RMA_ATM=[[Madrid Derby|0–1]]
+|match_RMA_FCB=[[El Clásico|3–4]]
+|match_RMA_CEL=3–0
+|match_RMA_ELC=3–0
+|match_RMA_ESP=3–1
+|match_RMA_GET=4–1
+|match_RMA_GCF=2–0
+|match_RMA_LEV=3–0
+|match_RMA_MCF=2–0
+|match_RMA_OSA=4–0
+|match_RMA_RVA=5–0
+|match_RMA_BET=2–1
+|match_RMA_RSO=5–1
+|match_RMA_SFC=7–3
+|match_RMA_VCF=2–2
+|match_RMA_VLD=4–0
+|match_RMA_VIL=4–2
+
+|name_RSO=[[Real Sociedad]]
+|match_RSO_ALM=3–0
+|match_RSO_ATH=[[Basque derby|2–0]]
+|match_RSO_ATM=1–2
+|match_RSO_FCB=3–1
+|match_RSO_CEL=4–3
+|match_RSO_ELC=4–0
+|match_RSO_ESP=2–1
+|match_RSO_GET=2–0
+|match_RSO_GCF=1–1
+|match_RSO_LEV=0–0
+|match_RSO_MCF=0–0
+|match_RSO_OSA=5–0
+|match_RSO_RVA=2–3
+|match_RSO_BET=5–1
+|match_RSO_RMA=0–4
+|match_RSO_SFC=1–1
+|match_RSO_VCF=1–0
+|match_RSO_VLD=1–0
+|match_RSO_VIL=1–2
+
+|name_SFC=[[Sevilla FC|Sevilla]]
+|match_SFC_ALM=2–1
+|match_SFC_ATH=1–1
+|match_SFC_ATM=1–3
+|match_SFC_FCB=1–4
+|match_SFC_CEL=0–1
+|match_SFC_ELC=3–1
+|match_SFC_ESP=4–1
+|match_SFC_GET=3–0
+|match_SFC_GCF=4–0
+|match_SFC_LEV=2–3
+|match_SFC_MCF=2–2
+|match_SFC_OSA=2–1
+|match_SFC_RVA=4–1
+|match_SFC_BET=[[Seville derby|4–0]]
+|match_SFC_RMA=2–1
+|match_SFC_RSO=1–0
+|match_SFC_VCF=0–0
+|match_SFC_VLD=4–1
+|match_SFC_VIL=0–0
+
+|name_VCF=[[Valencia CF|Valencia]]
+|match_VCF_ALM=1–2
+|match_VCF_ATH=1–1
+|match_VCF_ATM=0–1
+|match_VCF_FCB=2–3
+|match_VCF_CEL=2–1
+|match_VCF_ELC=2–1
+|match_VCF_ESP=2–2
+|match_VCF_GET=1–3
+|match_VCF_GCF=2–1
+|match_VCF_LEV=[[Valencia derby|2–0]]
+|match_VCF_MCF=1–0
+|match_VCF_OSA=3–0
+|match_VCF_RVA=1–0
+|match_VCF_BET=5–0
+|match_VCF_RMA=2–3
+|match_VCF_RSO=1–2
+|match_VCF_SFC=3–1
+|match_VCF_VLD=2–2
+|match_VCF_VIL=2–1
+
+|name_VLD=[[Real Valladolid|Valladolid]]
+|match_VLD_ALM=1–0
+|match_VLD_ATH=1–2
+|match_VLD_ATM=0–2
+|match_VLD_FCB=1–0
+|match_VLD_CEL=3–0
+|match_VLD_ELC=2–2
+|match_VLD_ESP=1–0
+|match_VLD_GET=1–0
+|match_VLD_GCF=0–1
+|match_VLD_LEV=1–1
+|match_VLD_MCF=2–2
+|match_VLD_OSA=0–1
+|match_VLD_RVA=1–1
+|match_VLD_BET=0–0
+|match_VLD_RMA=1–1
+|match_VLD_RSO=2–2
+|match_VLD_SFC=2–2
+|match_VLD_VCF=0–0
+|match_VLD_VIL=1–0
+
+|name_VIL=[[Villarreal CF|Villarreal]]
+|match_VIL_ALM=2–0
+|match_VIL_ATH=1–1
+|match_VIL_ATM=1–1
+|match_VIL_FCB=2–3
+|match_VIL_CEL=0–2
+|match_VIL_ELC=1–1
+|match_VIL_ESP=2–1
+|match_VIL_GET=0–2
+|match_VIL_GCF=3–0
+|match_VIL_LEV=1–0
+|match_VIL_MCF=1–1
+|match_VIL_OSA=3–1
+|match_VIL_RVA=4–0
+|match_VIL_BET=1–1
+|match_VIL_RMA=2–2
+|match_VIL_RSO=5–1
+|match_VIL_SFC=1–2
+|match_VIL_VCF=4–1
+|match_VIL_VLD=2–1
+
+|update=complete|source=[https://web.archive.org/web/20130727052830/http://www.lfp.es/LigaBBVA/Liga_BBVA_Tabla_Resultados.aspx LFP]
+}}
+
+==Season statistics==
+
+===Top goalscorers===
+The [[Pichichi Trophy]] is awarded by newspaper ''[[Marca (newspaper)|Marca]]'' to the player who scores the most goals in a season.
+{| class=wikitable style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Goals<ref name=topscorer>{{cite web|url=https://espnfc.com/stats/scorers/_/league/esp.1/spanish-primera-division?cc=5901|title=Spanish La Liga Stats: Top Goal Scorers&nbsp;– 2013–14|work=ESPN|publisher=Entertainment and Sports Programming Network|access-date=19 May 2014|archive-url=https://web.archive.org/web/20140507102833/https://espnfc.com/stats/scorers/_/league/esp.1/spanish-primera-division?cc=5901|archive-date=7 May 2014|url-status=dead}}</ref>
+|-
+|1
+|align=left|{{flagicon|POR}} [[Cristiano Ronaldo]]
+|align=left|Real Madrid
+|31
+|-
+|2
+|align=left|{{flagicon|ARG}} [[Lionel Messi]]
+|align=left|Barcelona
+|28
+|-
+|3
+|align=left|{{flagicon|SPA}} [[Diego Costa]]
+|align=left|Atlético Madrid
+|27
+|-
+|4
+|align=left|{{flagicon|CHI}} [[Alexis Sánchez]]
+|align=left|Barcelona
+|19
+|-
+|5
+|align=left|{{flagicon|FRA|1974}} [[Karim Benzema]]
+|align=left|Real Madrid
+|17
+|-
+|rowspan=3|6
+|align=left|{{flagicon|ESP}} [[Aritz Aduriz]]
+|align=left|Athletic Bilbao
+|rowspan=3|16
+|-
+|align=left|{{flagicon|FRA|1974}} [[Antoine Griezmann]]
+|align=left|Real Sociedad
+|-
+|align=left|{{flagicon|MEX}} [[Carlos Vela]]
+|align=left|Real Sociedad
+|-
+|rowspan=4|9
+|align=left|{{flagicon|WAL}} [[Gareth Bale]]
+|align=left|Real Madrid
+|rowspan=4|15
+|-
+|align=left|{{flagicon|FRA|1974}} [[Kevin Gameiro]]
+|align=left|Sevilla
+|-
+|align=left|{{flagicon|ESP}} [[Javi Guerra (footballer, born 1982)|Javi Guerra]]
+|align=left|Valladolid
+|-
+|align=left|{{flagicon|ESP}} [[Pedro (footballer, born 1987)|Pedro]]
+|align=left|Barcelona
+|}
+
+===Top assists===
+{|class=wikitable style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Assists<ref name=topassists>{{cite web |url=http://www.espnfc.com/spanish-primera-division/15/statistics/assists?season=2013|title=Spanish La Liga Stats: Assists Leaders&nbsp;– 2013–14|work=ESPN Soccernet|publisher=Entertainment and Sports Programming Network (ESPN)|access-date=19 May 2014}}</ref><ref>{{cite web|url=https://www.lfp.es/Estadisticas/EstadisticasJugadores.aspx|title=Intentional shot assists|work=La Liga official website|access-date=3 May 2013|url-status=dead|archive-url=https://web.archive.org/web/20130513205840/https://www.lfp.es/Estadisticas/EstadisticasJugadores.aspx|archive-date=13 May 2013}}</ref>
+|-
+|1
+|align=left|{{flagicon|ARG}} [[Ángel Di María]]
+|align=left|Real Madrid
+|17
+|-
+|rowspan=2|2
+|align=left|{{flagicon|ESP}} [[Cesc Fàbregas]]
+|align=left|Barcelona
+|rowspan=2|14
+|-
+|align=left|{{flagicon|ESP}} [[Koke (footballer, born 1992)|Koke]]
+|align=left|Atlético Madrid
+|-
+|4
+|align=left|{{flagicon|WAL}} [[Gareth Bale]]
+|align=left|Real Madrid
+|13
+|-
+|rowspan=2|5
+|align=left|{{flagicon|ESP}} [[Markel Susaeta]]
+|align=left|Athletic Bilbao
+|rowspan=2|12
+|-
+|align=left|{{flagicon|MEX}} [[Carlos Vela]]
+|align=left|Real Sociedad
+|-
+|7
+|align=left|{{flagicon|ARG}} [[Lionel Messi]]
+|align=left|Barcelona
+|11
+|-
+|rowspan=2|8
+|align=left|{{flagicon|CRO}} [[Ivan Rakitić]]
+|align=left|Sevilla
+|rowspan=2|10
+|-
+|align=left|{{flagicon|CHI}} [[Alexis Sánchez]]
+|align=left|Barcelona
+|-
+|rowspan=2|10
+|align=left|{{flagicon|FRA|1974}} [[Karim Benzema]]
+|align=left|Real Madrid
+|rowspan=2|9
+|-
+|align=left|{{flagicon|POR}} [[Cristiano Ronaldo]]
+|align=left|Real Madrid
+|}
+
+===Zamora Trophy===
+The [[Ricardo Zamora Trophy]] is awarded by newspaper ''[[Marca (newspaper)|Marca]]'' to the goalkeeper with the lowest ratio of goals conceded to matches played. A goalkeeper had to play at least 28 matches of 60 or more minutes to be eligible for the trophy.
+{|class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Goals against
+!Matches
+!Average<ref name=zamora>{{cite news|url=https://www.marca.com/deporte/futbol/trofeos/2013-2014/pichichi-zamora/zamora-primera.html|title=Zamora Trophy 2013–14|work=Marca|access-date=19 May 2014}}</ref>
+|-
+|1
+|align=left|{{flagicon|BEL}} [[Thibaut Courtois]]
+|align=left|Atlético Madrid
+|24
+|37
+|{{#expr:24/37 round 2}}
+|-
+|2
+|align=left|{{flagicon|ESP}} [[Gorka Iraizoz]]
+|align=left|Athletic Bilbao
+|32
+|33
+|{{#expr:32/33 round 2}}
+|-
+|3
+|align=left|{{flagicon|ESP}} [[Diego López (Spanish footballer, born 1981)|Diego López]]
+|align=left|Real Madrid
+|36
+|36
+|{{#expr:36/36 round 2}}
+|-
+|4
+|align=left|{{flagicon|CRC}} [[Keylor Navas]]
+|align=left|Levante
+|39
+|36
+|{{#expr:39/36 round 2}}
+|-
+|5
+|align=left|{{flagicon|ESP}} [[Sergio Asenjo]]
+|align=left|Villarreal
+|41
+|35
+|{{#expr:41/35 round 2}}
+|}
+
+===Hat-tricks===
+{{Main|List of La Liga hat-tricks}}
+{| class="wikitable sortable"
+|-
+!Player!!For!!Against!!Result!!Date
+|-
+|{{flagicon|ARG}} [[Lionel Messi]]||align=center|Barcelona||align=center|Valencia||style="text-align:center"|3–2 (A)||1 September 2013<ref>{{cite web|url=https://www.espnfc.com/news/story/_/id/1540443/la-liga-lionel-messi-scores-hat-trick-barcelona-win?cc=5901|title=Lionel Messi scores hat-trick in Barcelona win|publisher=ESPN|date=1 September 2013|access-date=20 May 2014|archive-url=https://web.archive.org/web/20140520055702/https://www.espnfc.com/news/story/_/id/1540443/la-liga-lionel-messi-scores-hat-trick-barcelona-win?cc=5901|archive-date=20 May 2014|url-status=dead}}</ref>
+|-
+|{{flagicon|MAR}} [[Mounir El Hamdaoui]]||align=center|Málaga||align=center|Rayo Vallecano||style="text-align:center"|5–0 (H)||15 September 2013<ref>{{cite web|url=https://www.insidespanishfootball.com/78428/la-liga-highlights-el-hamdaoui-hat-trick-for-malaga-vs-rayo/|title=La Liga Highlights: El Hamdaoui Hat-trick for Málaga vs. Rayo|publisher=Insidespanishfootball.com|date=15 September 2013|access-date=20 May 2014|url-status=dead|archive-url=https://web.archive.org/web/20140520060957/http://www.insidespanishfootball.com/78428/la-liga-highlights-el-hamdaoui-hat-trick-for-malaga-vs-rayo/|archive-date=20 May 2014}}</ref>
+|-
+|{{flagicon|ESP}} [[Pedro (footballer, born 1987)|Pedro]]||align=center|Barcelona||align=center|Rayo Vallecano||style="text-align:center"|4–0 (A)||21 September 2013<ref>{{cite web|url=http://www.goal.com/en/match/116122/rayo-vallecano-vs-fc-barcelona/report?ICID=HP_HN_1|title=Rayo Vallecano 0–4 Barcelona: Pedro hat-trick seals Blaugrana win|website=Goal.com|date=21 September 2013|access-date=19 May 2014|archive-date=15 October 2013|archive-url=https://web.archive.org/web/20131015035315/http://www.goal.com/en/match/116122/rayo-vallecano-vs-fc-barcelona/report?ICID=HP_HN_1|url-status=dead}}</ref>
+|-
+|{{flagicon|POR}} [[Cristiano Ronaldo]]||align=center|Real Madrid||align=center|Sevilla||style="text-align:center"|7–3 (H)||30 October 2013<ref>{{cite web|url=https://www.sport.net/cristiano-ronaldo-scored-his-22nd-hat-trick-for-real-madrid-against-sevilla-but-still-lionel-messi-and-pele-lead-the-way-with-trebles_62988|title=Cristiano Ronaldo scored his 22nd hat-trick for Real Madrid against Sevilla but still Lionel Messi and Pele lead the way with trebles|publisher=Sport.net|date=31 October 2013 |access-date=20 May 2014|archive-date=25 December 2014|archive-url=https://web.archive.org/web/20141225211928/http://www.sport.net/cristiano-ronaldo-scored-his-22nd-hat-trick-for-real-madrid-against-sevilla-but-still-lionel-messi-and-pele-lead-the-way-with-trebles_62988|url-status=dead}}</ref>
+|-
+|{{flagicon|MAR}} [[Youssef El-Arabi]]||align=center|Granada||align=center|Málaga||style="text-align:center"|3–1 (H)||8 November 2013<ref>{{cite web|last=Fish|first=Joe|url=https://www.sportsmole.co.uk/football/malaga/result/result-el-arabi-hat-trick-inspires-granada_116687.html|title=Youssef El-Arabi inspires Granada to win over Malaga|work=Sports Mole|date=8 November 2013|access-date=24 February 2026}}</ref>
+|-
+|{{flagicon|POR}} [[Cristiano Ronaldo]]||align=center|Real Madrid||align=center|Real Sociedad||style="text-align:center"|5–1 (H) ||9 November 2013<ref>{{cite web|url=https://www.complex.com/sports/2013/11/cristiano-ronaldo-hat-trick-real-sociedad|last=Martinez|first=Jose|title=Cristiano Ronaldo Hat Trick Against Real Sociedad (GIF)|publisher=Complex|date=9 November 2013|access-date=24 February 2026}}</ref>
+|-
+|{{flagicon|MEX}} [[Carlos Vela]]<sup>4</sup>||align=center|Real Sociedad||align=center|Celta Vigo||style="text-align:center"|4–3 (H) || 23 November 2013<ref>{{cite magazine|last=Abnos|first=Alexander|url=https://soccer.si.com/2013/11/23/carlos-vela-four-goals-real-sociedad/|title=Mexico's Carlos Vela nets four goals in Real Sociedad comeback victory|magazine=Sports Illustrated|date=23 November 2013|archive-url=https://web.archive.org/web/20140520080253/https://soccer.si.com/2013/11/23/carlos-vela-four-goals-real-sociedad/|archive-date=20 May 2014|url-status=dead}}</ref>
+|-
+|{{flagicon|ESP}} [[Sergio García (footballer, born 1983)|Sergio García]]||align=center|Espanyol||align=center|Rayo Vallecano||style="text-align:center"|4–1 (A)||24 November 2013<ref>{{cite web|url=https://www.insidespanishfootball.com/88045/rayo-vallecano-1-4-espanyol-sergio-garcia-hat-trick-punishes-ten-men-of-rayo/|title=Rayo Vallecano 1-4 Espanyol: Sergio García hat-trick punishes ten men of Rayo|publisher=InsideSpanishFootball.com|date=24 November 2013|access-date=20 May 2014|archive-url=https://web.archive.org/web/20140520061050/http://www.insidespanishfootball.com/88045/rayo-vallecano-1-4-espanyol-sergio-garcia-hat-trick-punishes-ten-men-of-rayo/|archive-date=20 May 2014|url-status=dead}}</ref>
+|-
+|{{flagicon|WAL}} [[Gareth Bale]]||align=center|Real Madrid||align=center|Valladolid||style="text-align:center"|4–0 (H)||30 November 2013<ref>Gareth Bale</ref>
+|-
+| {{flagicon|BRA}} [[Jonas (footballer, born 1984)|Jonas]]||align=center|Valencia||align=center|Osasuna||style="text-align:center"|3–0 (H)||1 December 2013<ref>{{cite web|url=http://www.espnfc.com/spanish-primera-division/match/373072/valencia-osasuna/report|title=Jonas treble sinks Osasuna|publisher=ESPN|date=1 December 2013|access-date=19 May 2014|archive-url=https://web.archive.org/web/20141129050401/http://www.espnfc.com/spanish-primera-division/match/373072/valencia-osasuna/report|archive-date=29 November 2014|url-status=dead}}</ref>
+|-
+|{{flagicon|ESP}} [[Javi Guerra (footballer, born 1982)|Javi Guerra]]||align=center|Valladolid||align=center|Celta Vigo|| style="text-align:center"|3–0 (H)||16 December 2013<ref>{{cite web|url=https://www.foxnews.com/sports/valladolid-tops-celta-vigo-behind-guerras-hat-trick|title=Valladolid tops Celta Vigo behind Guerra's hat trick|publisher=Fox News|date=15 December 2013|access-date=24 February 2026}}</ref>
+|-
+| {{flagicon|ESP}} [[Pedro (footballer, born 1987)|Pedro]]||align=center|Barcelona||align=center|Getafe||style="text-align:center"|5–2 (A)||22 December 2013<ref>{{cite news|url=https://www.marca.com/eventos/marcador/futbol/2013_14/primera/jornada_17/get_bar/|title=Líder sin defensa|trans-title=Leader with no defense|work=[[Marca (newspaper)|Marca]]|language=es|date=22 December 2013|access-date=19 May 2014}}</ref>
+|-
+|{{flagicon|CHI}} [[Alexis Sánchez]]||align=center|Barcelona||align=center|Elche||style="text-align:center"|4–0 (H)||5 January 2014<ref>{{cite web|url=https://www.goal.com/en-us/match/116286/barcelona-vs-elche/report|title=Barca 4-0 Elche: Sanchez hat trick|website=Goal.com|access-date=20 May 2014|archive-date=25 May 2014|archive-url=https://web.archive.org/web/20140525085922/http://www.goal.com/en-us/match/116286/barcelona-vs-elche/report|url-status=dead}}</ref>
+|-
+|{{flagicon|NGA}} [[Ikechukwu Uche]]||align=center|Villarreal||align=center|Rayo Vallecano||style="text-align:center"|5–2 (A)||6 January 2014<ref>{{cite news|url=http://www.kickoff.com/news/40256/ikechukwu-uche-scores-hattrick-for-villarreal|title=Ikechukwu Uche scores hattrick for Villarreal|publisher=Kick Off|date=7 January 2014|access-date=20 May 2014|archive-url=https://web.archive.org/web/20141129030814/http://www.kickoff.com/news/40256/ikechukwu-uche-scores-hattrick-for-villarreal|archive-date=29 November 2014|url-status=dead}}</ref>
+|-
+|{{flagicon|ESP}} [[Aritz Aduriz]]||align=center|Athletic Bilbao||align=center|Granada||style="text-align:center"|4–0 (H)||28 February 2014<ref>{{cite magazine|url=https://sportsillustrated.cnn.com/soccer/news/20140228/aritz-aduriz-hat-trick-granada-bilbao.ap/|archive-url=https://web.archive.org/web/20140520055830/https://sportsillustrated.cnn.com/soccer/news/20140228/aritz-aduriz-hat-trick-granada-bilbao.ap/|url-status=dead|archive-date=20 May 2014|title=Aduriz hat trick leads fourth-place Bilbao by Granada|magazine=Sports Illustrated|date=28 February 2014}}</ref>
+|-
+|{{flagicon|ARG}} [[Lionel Messi]]||align=center|Barcelona||align=center|Osasuna||style="text-align:center"|7–0 (H)||16 March 2014<ref>{{cite web|url=https://www.huffingtonpost.co.uk/2014/03/17/lionel-messi-barcelona-all-time-top-goalscorer_n_4977692.html|title=Lionel Messi Becomes Barcelona's All-Time Top Goalscorer|work=HuffPost|date=17 March 2014|access-date=20 May 2014}}</ref>
+|-
+|{{flagicon|ARG}} [[Lionel Messi]]||align=center|Barcelona||align=center|Real Madrid||style="text-align:center"|4–3 (A)||23 March 2014<ref>{{cite web|agency=Associated Press|url=https://www.usatoday.com/story/sports/soccer/2014/03/23/lionel-messi-hat-trick-barcelona-clasico-madrid/6799679/|title=Messi's hat trick gives Barcelona win at Madrid|work=USA Today|date=23 March 2014|access-date=20 May 2014}}</ref>
+|}
+<sup>4</sup> <small>Player scored four goals</small><br /><sup>5</sup> <small>Player scored five goals</small><br /><small>(H) – Home; (A) – Away</small>
+
+===Discipline===
+*Most yellow cards (club): '''102'''
+**Málaga
+*Most yellow cards (player): '''15'''
+**[[Alberto Botía]] (Elche)
+*Most red cards (club): '''8'''
+**Real Betis
+**Rayo Vallecano
+**Osasuna
+*Most red cards (player): '''2'''
+**6 players
+
+==Attendances==
+{{fb a header}}
+{{fb a team|p=1|t=[[FC Barcelona|Barcelona]]|s=1366658|h=98761|l=56455|a=71929|pr=75562}}
+{{fb a team|p=2|t=[[Real Madrid CF|Real Madrid]]|s=1356434|h=85454|l=51653|a=71391|pr=69707}}
+{{fb a team|p=3|t=[[Atlético Madrid]]|s=881149|h=55000|l=30000|a=46376|pr=43556}}
+{{fb a team|p=4|t=[[Valencia CF|Valencia]]|s=667663|h=45000|l=25860|a=35140|pr=34445}}
+{{fb a team|p=5|t=[[Athletic Bilbao]]|s=638316|h=36550|l=16000|a=33596|pr=32416|nt=2}}
+{{fb a team|p=6|t=[[Sevilla FC|Sevilla]]|s=583115|h=45000|l=23483|a=30690|pr=32333}}
+{{fb a team|p=7|t=[[Real Betis]]|s=574610|h=42421|l=12958|a=30243|pr=37550}}
+{{fb a team|p=8|t=[[Elche CF|Elche]]|s=476063|h=33069|l=19124|a=25056|pr=14600|nt=1}}
+{{fb a team|p=9|t=[[Real Sociedad]]|s=442275|h=30485|l=10492|a=23278|pr=22644}}
+{{fb a team|p=10|t=[[Málaga CF|Málaga]]|s=426762|h=30377|l=15102|a=22461|pr=23922}}
+{{fb a team|p=11|t=[[RC Celta de Vigo|Celta Vigo]]|s=399849|h=29457|l=14636|a=21045|pr=17392}}
+{{fb a team|p=12|t=[[RCD Espanyol|Espanyol]]|s=373223|h=32131|l=12650|a=19643|pr=20926}}
+{{fb a team|p=13|t=[[Villarreal CF|Villarreal]]|s=309317|h=23852|l=8000|a=16280|pr=10714|nt=1}}
+{{fb a team|p=14|t=[[Real Valladolid|Valladolid]]|s=293983|h=25133|l=6594|a=15473|pr=16590}}
+{{fb a team|p=15|t=[[Granada CF|Granada]]|s=291738|h=20445|l=11536|a=15355|pr=20301}}
+{{fb a team|p=16|t=[[Levante UD|Levante]]|s=290664|h=24102|l=10115|a=15298|pr=15409}}
+{{fb a team|p=17|t=[[CA Osasuna|Osasuna]]|s=282379|h=19714|l=11109|a=14862|pr=15009}}
+{{fb a team|p=18|t=[[UD Almería|Almería]]|s=194111|h=13605|l=8692|a=10216|pr=7715|nt=1}}
+{{fb a team|p=19|t=[[Rayo Vallecano]]|s=193113|h=13874|l=6395|a=10164|pr=10443}}
+{{fb a team|p=20|t=[[Getafe CF|Getafe]]|s=129640|h=16000|l=500|a=6823|pr=10063}}
+{{fb a footer|s=10171062|h=98761|l=500|a=26766|pr=29430|source=Official websites and other Spanish media<ref name=stats>{{cite web|url=http://espnfc.com/stats/_/league/esp.1/spanish-la-liga?cc=5901|title=Spanish La Liga Stats – 2013–14|work=ESPN FC|publisher=Entertainment and Sports Programming Network (ESPN)|access-date=18 August 2013}}</ref>|notes=Attendance numbers without playoff matches.<br>1: Team played last season in Segunda División<br>2: Athletic Bilbao played game 1 in Anoeta, with an attendance of 16,000.|date=August 2013}}
+
+==Awards==
+===Seasonal===
+La Liga's governing body, the [[Liga Nacional de Fútbol Profesional]], honoured the competition's best players and coach with the [[La Liga Awards]].<ref name="Independent 2013–14">{{cite news|last=Rigg|first=Nicholas|title=Atletico Madrid snubbed at La Liga awards despite winning league ahead of Spanish giants Real Madrid and Barcelona|newspaper=The Independent|date=28 October 2014|url=https://www.independent.co.uk/sport/football/european/atletico-madrid-snubbed-at-la-liga-awards-despite-winning-league-ahead-of-spanish-giants-real-madrid-9822760.html|access-date=8 March 2016}}</ref>
+
+{| class=wikitable
+|-
+!width=150|Award
+!width=250|Recipient
+|-
+!Best Player
+|{{flagicon|POR}} [[Cristiano Ronaldo]] ([[Real Madrid CF|Real Madrid]])
+|-
+!Best Coach
+|{{flagicon|ARG}} [[Diego Simeone]] ([[Atlético Madrid]]) 
+|-
+!Best Goalkeeper
+|{{flagicon|CRC}} [[Keylor Navas]] ([[Levante UD|Levante]])
+|-
+!Best Defender
+|{{flagicon|ESP}} [[Sergio Ramos]] ([[Real Madrid CF|Real Madrid]])
+|-
+!Best Midfielders
+|{{flagicon|CRO}} [[Luka Modrić]] ([[Real Madrid CF|Real Madrid]])<br>{{flagicon|ESP}} [[Andrés Iniesta]] ([[FC Barcelona|Barcelona]])
+|-
+!Best Forward
+|{{flagicon|POR}} [[Cristiano Ronaldo]] ([[Real Madrid CF|Real Madrid]])
+|}
+===Team of the Year===
+{{Image label begin|image=Soccer Field Transparant.svg|width=175|font-size=80%}}
+{{Image label|x=0.50|y=1.33|scale=175|text={{font color|Blue|Courtois}}}}
+{{Image label|x=0.59|y=1.13|scale=175|text={{font color|Red|Godín}}}}
+{{Image label|x=0.77|y=1.00|scale=175|text={{font color|Red|Juanfran}}}}
+{{Image label|x=0.24|y=1.13|scale=175|text={{font color|Blue|Laporte}}}}
+{{Image label|x=0.12|y=1.00|scale=175|text={{font color|Red|Filipe Luís}}}}
+{{Image label|x=0.20|y=0.70|scale=175|text={{font color|Blue|Iturraspe}}}}
+{{Image label|x=0.60|y=0.70|scale=175|text={{font color|Red|Gabi}}}}
+{{Image label|x=0.80|y=0.70|scale=175|text={{font color|Red|Koke}}}}
+{{Image label|x=0.40|y=0.45|scale=175|text={{font color|White|Rakitić}}}}
+{{Image label|x=0.25|y=0.22|scale=175|text={{font color|Red|Diego Costa}}}}
+{{Image label|x=0.76|y=0.30|scale=175|text={{font color|White|Cristiano Ronaldo}}}}
+{{Image label end}}
+
+{| class="wikitable"
+|-
+! colspan="7"| Team of the Year<ref>{{cite web
+|title=The Liga BBVA Team of the Season
+|publisher=Liga de Fútbol Profesional
+|date=20 May 2014
+|url=https://www.laliga.com/en-ES/news/the-liga-bbva-team-of-the-season
+|access-date=13 July 2026
+}}</ref>
+|-
+| '''Goalkeeper'''
+| colspan="6" align="center" | {{flagicon|BEL}} [[Thibaut Courtois]] (Atlético Madrid)
+|-
+| '''Defence'''
+| align="center" | {{flagicon|ESP}} [[Juanfran (footballer, born 1985)|Juanfran]] (Atlético Madrid)
+| colspan="2" align="center" | {{flagicon|FRA}} [[Aymeric Laporte]] (Athletic Bilbao)
+| colspan="2" align="center" | {{flagicon|URU}} [[Diego Godín]] (Atlético Madrid)
+| align="center" | {{flagicon|BRA}} [[Filipe Luís]] (Atlético Madrid)
+|-
+| '''Midfield'''
+| colspan="2" align="center" | {{flagicon|ESP}} [[Ander Iturraspe]] (Athletic Bilbao)
+| colspan="2" align="center" | {{flagicon|ESP}} [[Gabi (footballer, born 1983)|Gabi]] (Atlético Madrid)
+| colspan="2" align="center" | {{flagicon|ESP}} [[Koke (footballer, born 1992)|Koke]] (Atlético Madrid)
+|-
+| '''Attack'''
+| colspan="2" align="center" | {{flagicon|CRO}} [[Ivan Rakitić]] (Sevilla)
+| colspan="2" align="center" | {{flagicon|ESP}} [[Diego Costa]] (Atlético Madrid)
+| colspan="2" align="center" | {{flagicon|POR}} [[Cristiano Ronaldo]] (Real Madrid)
+|}
+
+===Monthly===
+{| class=wikitable
+|-
+!rowspan=2|Month
+!colspan=2|[[La Liga Manager of the Month|Manager of the Month]]
+!colspan=2|[[La Liga Player of the Month|Player of the Month]]
+!rowspan=2|Ref.
+|-
+!Manager
+!Club
+!Player
+!Club
+|-
+|September
+|{{flagicon|ESP}} [[Marcelino García Toral|Marcelino]]
+|Villarreal
+|{{flagicon|ESP}} [[Diego Costa]] <!-- He has now been capped for Spain -->
+|Atlético Madrid
+|align=center|<ref>{{cite web|url=https://www.lfp.es/noticias/la-lfp-premia-a-los-mejores-del-mes|title=Premios Liga BBVA y Liga Adelante a los mejores del mes|website=LFP.es|date=22 October 2013|language=es|access-date=22 October 2013|archive-date=23 October 2013|url-status=dead|archive-url=https://web.archive.org/web/20131023060056/https://www.lfp.es/noticias/la-lfp-premia-a-los-mejores-del-mes}}</ref>
+|-
+|October
+|{{flagicon|ARG}} [[Diego Simeone]]
+|Atlético Madrid
+|{{flagicon|ESP}} [[Koke (footballer, born 1992)|Koke]]
+|Atlético Madrid
+|align=center|<ref>{{cite web|url=https://www.lfp.es/noticias/premios-liga-bbva-y-liga-adelante-a-los-mejores-de-octubre|title=Premios Liga BBVA y Liga Adelante a los mejores de Octubre|website=LFP.es|date=6 November 2013|language=es|access-date=6 November 2013|archive-url=https://web.archive.org/web/20131109062052/https://www.lfp.es/noticias/premios-liga-bbva-y-liga-adelante-a-los-mejores-de-octubre|archive-date=9 November 2013|url-status=dead}}</ref>
+|-
+|November
+|{{flagicon|ESP}} [[Francisco (footballer, born 1978)|Francisco]]
+|Almería
+|{{flagicon|POR}} [[Cristiano Ronaldo]]
+|Real Madrid
+|align=center|<ref>{{cite web|url=https://www.lfp.es/noticias/premios-bbva-a-los-mejores-de-noviembre|title=Premios BBVA a los mejores de noviembre|website=LFP.es|date=10 December 2013|language=es|access-date=12 December 2013|archive-url=https://web.archive.org/web/20131213101739/https://www.lfp.es/noticias/premios-bbva-a-los-mejores-de-noviembre|archive-date=13 December 2013|url-status=dead}}</ref>
+|-
+|December
+|{{flagicon|ESP}} [[Jagoba Arrasate]]
+|Real Sociedad
+|{{flagicon|MEX}} [[Carlos Vela]]
+|Real Sociedad
+|align=center|<ref>{{cite web|url=https://www.lfp.es/noticias/premios-bbva-a-los-mejores-de-diciembre|title=Premios BBVA a los mejores de diciembre|website=LFP.es|date=20 January 2014|language=es|access-date=20 January 2014|archive-url=https://web.archive.org/web/20140126033211/https://www.lfp.es/noticias/premios-bbva-a-los-mejores-de-diciembre|archive-date=26 January 2014|url-status=dead}}</ref>
+|-
+|January
+|{{flagicon|ESP}} [[Ernesto Valverde]]
+|Athletic Bilbao
+|{{flagicon|CRO}} [[Ivan Rakitić]]
+|Sevilla
+|align=center|<ref>{{cite web|url=https://www.lfp.es/noticias/premios-bbva-a-los-mejores-de-enero|title=Premios BBVA a los mejores de enero|website=LFP.es|date=5 February 2014|language=es|access-date=5 February 2014|archive-url=https://web.archive.org/web/20140221071515/https://www.lfp.es/noticias/premios-bbva-a-los-mejores-de-enero|archive-date=21 February 2014|url-status=dead}}</ref>
+|-
+|February
+|{{flagicon|ESP}} [[Juan Antonio Pizzi]]
+|Valencia
+|{{flagicon|BRA}} [[Rafinha (footballer, born February 1993)|Rafinha]]
+|Celta Vigo
+|align=center|<ref>{{cite web|url=https://www.lfp.es/noticias/premios-bbva-a-los-mejores-de-febrero|title=Premios BBVA a los mejores de febrero|website=LFP.es|date=27 February 2014|language=es|access-date=27 February 2014|archive-url=https://web.archive.org/web/20140227205017/https://www.lfp.es/noticias/premios-bbva-a-los-mejores-de-febrero|archive-date=27 February 2014|url-status=dead}}</ref>
+|-
+|March
+|{{flagicon|ESP}} [[Unai Emery]]
+|Sevilla
+|{{flagicon|CRI}} [[Keylor Navas]]
+|Levante
+|align=center|<ref>{{cite web|url=https://www.lfp.es/noticias/premios-bbva-a-los-mejores-de-marzo|title=Premios BBVA a los mejores de marzo|website=LFP.es|date=7 April 2014|language=es|access-date=7 April 2014|archive-url=https://web.archive.org/web/20140408212022/https://www.lfp.es/noticias/premios-bbva-a-los-mejores-de-marzo|archive-date=8 April 2014|url-status=dead}}</ref>
+|-
+|April
+|{{flagicon|ESP}} [[Paco Jémez]]
+|Rayo Vallecano
+|{{flagicon|URU}} [[Diego Godín]]
+|Atlético Madrid
+|align=center|<ref>{{cite web|url=https://www.lfp.es/noticias/premios-bbva-a-los-mejores-de-abril|title=Premios BBVA a los mejores de marzo|website=LFP.es|date=30 April 2014|language=es|access-date=2 May 2014|archive-url=https://web.archive.org/web/20140502000728/https://www.lfp.es/noticias/premios-bbva-a-los-mejores-de-abril|archive-date=2 May 2014|url-status=dead}}</ref>
+|-
+|May
+|{{flagicon|ESP}} [[Francisco (footballer, born 1978)|Francisco]]
+|Almería
+|{{flagicon|URU}} [[Diego Godín]]
+|Atlético Madrid
+|align=center|<ref>{{cite web|url=https://www.lfp.es/noticias/premios-bbva-a-los-mejores-de-mayo|title=Premios BBVA a los mejores de mayo|website=LFP.es|date=19 May 2014|language=es|access-date=19 May 2014|archive-url=https://web.archive.org/web/20140519184759/https://www.lfp.es/noticias/premios-bbva-a-los-mejores-de-mayo|archive-date=19 May 2014}}</ref>
+|}
+
+==See also==
+*[[List of Spanish football transfers summer 2013]]
+*[[2013–14 Segunda División]]
+*[[2013–14 Copa del Rey]]
+
+==References==
+{{Reflist}}
+
+==External links==
+{{commons category}}
+*[https://www.laliga.com/en-GB Official website]
+
+{{La Liga seasons}}
+{{2013–14 in Spanish football}}
+{{2013–14 in European football (UEFA)}}
+
+{{DEFAULTSORT:La Liga}}
+[[Category:2013–14 La Liga| ]]
+[[Category:La Liga seasons|2013–14]]
+[[Category:2013–14 in Spanish men's football leagues|1]]
+[[Category:2013–14 in European men's top-tier association football leagues|Spain]]

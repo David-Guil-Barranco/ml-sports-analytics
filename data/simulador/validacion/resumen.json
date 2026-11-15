@@ -1,0 +1,30 @@
+{
+ "veredicto": {
+  "a_puntos_esperados": {
+   "delta_medio": -0.03689387957359307,
+   "ic95": [
+    -0.043714567808279224,
+    -0.029428673148223308
+   ],
+   "temporadas_mejor": 14,
+   "temporadas_no_peor": 14,
+   "temporadas": 14,
+   "veredicto": "cumple (IC95 % excluye 0)"
+  },
+  "b_proyeccion_lineal": {
+   "delta_medio": -0.03985203253174603,
+   "ic95": [
+    -0.04440266207212301,
+    -0.035173039952065305
+   ],
+   "temporadas_mejor": 14,
+   "temporadas_no_peor": 14,
+   "temporadas": 14,
+   "veredicto": "cumple (IC95 % excluye 0)"
+  },
+  "global_cumple": true
+ },
+ "texto_estado": "Validación retrospectiva: cumple el criterio del protocolo frente a las dos referencias (Δ Brier vs (a) -0.0369, vs (b) -0.0399); ver docs/simulador/validacion_simulador.md.",
+ "cortes": 84,
+ "previstos": 84
+}

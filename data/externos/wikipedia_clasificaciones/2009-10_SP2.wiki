@@ -1,0 +1,981 @@
+{{Short description|79th season of the second-tier football league in Spain}}
+{{Use dmy dates|date=March 2023}}
+{{Infobox football league season
+| competition      = Segunda División
+| season           = 2009–10
+| winners          = [[Real Sociedad]]
+| promoted         = [[Real Sociedad]]<br />[[Hércules CF]]<br />[[Levante UD]]
+| relegated        = [[Cádiz CF]]<br />[[Real Murcia]]<br />[[Real Unión]]<br />[[CD Castellón]]
+| continentalcup1  = 
+| continentalcup1 qualifiers = 
+| continentalcup2  = 
+| continentalcup2 qualifiers = 
+| league topscorer = {{flagicon|ESP}} [[Jorge Molina Vidal|Jorge Molina]]
+| biggest home win = 
+| biggest away win = 
+| highest scoring  = 
+| matches          = 462
+| total goals      = 1114
+| prevseason       = [[2008–09 Segunda División|2008–09]]
+| nextseason       = [[2010–11 Segunda División|2010–11]]
+}}
+The '''2009–10 Segunda División''' season (known as the [[Liga Adelante]] for sponsorship reasons) was the 79th since its establishment. The first matches of the season were played on 29 August 2009, and the season ended on 19 June 2010. [[Real Betis]], [[CD Numancia|Numancia]] and [[Recreativo de Huelva]] are the teams which were relegated from [[La Liga]] the previous season. The teams which were promoted from [[Segunda División B]] were: [[Cádiz CF|Cádiz]] (champion), [[FC Cartagena|Cartagena]] (runner-up), [[Real Unión]] (play-off winner) and [[Villarreal CF B|Villarreal B]] (play-off winner).
+
+The first goal of the season was scored by [[Enrique de Lucas|Quique de Lucas]], who scored a seventh-minute goal for Cartagena against [[Girona FC|Girona]] in the early kick-off. The first red card of the season was given to [[Francisco David González Borges|David González]] from [[UD Las Palmas|Las Palmas]] in their opening game against [[Real Sociedad]]. The first [[hat-trick]] was scored by [[Cristhian Stuani]] in the match between [[CD Castellón|Castellón]] and [[Albacete Balompié|Albacete]].
+
+== Teams ==
+{{Location map+ |Spain |width=350 |float=right |caption=Location of teams in Segunda División 2009–10 |places=
+{{Location map~ |Spain |lat=38.981136 |long=-1.852131 |label=<small>[[Albacete Balompié|Albacete]]</small> |position=left}}
+{{Location map~ |Spain |lat=37.356419 |long=-5.981750 |label=<small>[[Real Betis|Betis]]</small> |position=top}}
+{{Location map~ |Spain |lat=36.502539 |long=-6.272978 |label=<small>[[Cádiz CF|Cádiz]]</small> |position=right}}
+{{Location map~ |Spain |lat=37.609681 |long=-0.996039 |label=<small>[[FC Cartagena|Cartagena]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=39.996128 |long=-0.038628 |label=<small>[[CD Castellón|Castellón]]</small> |position=right}}
+{{Location map~ |Spain |lat=42.211842 |long=-8.739706 |label=<small>[[Celta de Vigo|Celta]]</small> |position=right}}
+{{Location map~ |Spain |lat=37.872219 |long=-4.764550 |label=<small>[[Córdoba CF|Córdoba]]</small> |position=top}}
+{{Location map~ |Spain |lat=38.267111 |long=-0.663272 |label=<small>[[Elche CF|Elche]]</small> |position=left}}
+{{Location map~ |Spain |lat=41.127039 |long=1.2728472 |label=<small>[[Gimnàstic de Tarragona|Gimnàstic]]</small> |position=right}}
+{{Location map~ |Spain |lat=41.961197 |long=2.8284917 |label=<small>[[Girona FC|Girona]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=38.357331 |long=-0.492706 |label=<small>[[Hércules CF|Hércules]]</small> |position=right}}
+{{Location map~ |Spain |lat=42.131881 |long=-0.424581 |label=<small>[[SD Huesca|Huesca]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=39.494703 |long=-0.363842 |label=<small>[[Levante UD|Levante]]</small> }}
+{{Location map~ |Spain |lat=38.042247 |long=-1.144739 |label=<small>[[Real Murcia|Murcia]]</small> |position=left}}
+{{Location map~ |Spain |lat=41.754619 |long=-2.467950 |label=<small>[[CD Numancia|Numancia]]</small> |position=left}}
+{{Location map~ |Spain |lat=40.391828 |long=-3.658586 |label=<small>[[Rayo Vallecano]]</small> |position=left}}
+{{Location map~ |Spain |lat=43.301364 |long=-1.973536 |label=<small>[[Real Sociedad]]</small> |position=left}}
+{{Location map~ |Spain |lat=37.246517 |long=-6.954050 |label=<small>[[Recreativo de Huelva|Recreativo]]</small> |position=left}}
+{{Location map~ |Spain |lat=40.995508 |long=-5.665058 |label=<small>[[UD Salamanca|Salamanca]]</small> |position=right}}
+{{Location map~ |Spain |lat=43.345472 |long=-1.785831 |label=<small>[[Real Unión]]</small> |position=right}}
+{{Location map~ |Spain |lat=39.939803 |long=-0.115217 |label=<small>[[Villarreal CF B|Villarreal B]]</small> |position=left}}
+{{Location map~ |Spain |lat=35.0 |long=-9.75 |mark=Arrows 12x12 sw.svg |marksize=18|label=<small>''[[Canary Islands|Canary&nbsp;Islands]]&nbsp;(see&nbsp;below)''</small> }}
+}}
+
+{{Location map |Spain Canary Islands |width=150 |float=right |caption=<small>Canary Islands</small> |lat=28.100367 |long=-15.456714 |label=<small>[[UD Las Palmas|Las Palmas]]</small> |position=right}}
+
+The '''2009–10 Segunda División''' was made up of the following teams:
+
+{| class="wikitable sortable"
+! Team
+! Home city
+! Stadium
+! Capacity
+|-
+| [[Albacete Balompié|Albacete]]
+| [[Albacete]]
+| [[Estadio Carlos Belmonte|Carlos Belmonte]]
+| 17,500
+|-
+| [[Real Betis|Betis]]
+| [[Seville]]
+| [[Estadio Benito Villamarín|Benito Villamarín]]
+| 55,500
+|-
+| [[Cádiz CF|Cádiz]]
+| [[Cádiz]]
+| [[Estadio Ramón de Carranza|Ramón de Carranza]]
+| 25,033
+|-
+| [[FC Cartagena|Cartagena]]
+| [[Cartagena, Spain|Cartagena]]
+| [[Estadio Cartagonova|Cartagonova]]
+| 14,500
+|-
+|[[CD Castellón|Castellón]]
+|[[Castellón de la Plana|Castellón]]
+|[[Nou Estadi Castàlia]]
+| 14,485
+|-
+| [[Celta de Vigo|Celta Vigo]]
+| [[Vigo]]
+| [[Balaídos]]
+| 31,800
+|-
+| [[Córdoba CF|Córdoba]]
+| [[Córdoba, Spain|Córdoba]]
+| [[Estadio Nuevo Arcángel|Nuevo Arcángel]]
+| 18,280
+|-
+| [[Elche CF|Elche]]
+| [[Elche]]
+| [[Estadio Manuel Martínez Valero|Martínez Valero]]
+| 36,017
+|-
+| [[Gimnàstic de Tarragona|Gimnàstic]]
+| [[Tarragona]]
+| [[Nou Estadi de Tarragona|Nou Estadi]]
+| 14,500
+|-
+| [[Girona FC|Girona]]
+| [[Girona]]
+| [[Estadi Montilivi|Montilivi]]
+| 9,500
+|-
+| [[Hércules CF|Hércules]]
+| [[Alicante]]
+| [[Estadio José Rico Pérez|José Rico Pérez]]
+| 29,500
+|-
+| [[SD Huesca|Huesca]]
+| [[Huesca]]
+| [[Estadio El Alcoraz|El Alcoraz]]
+| 5,300
+|-
+| [[UD Las Palmas|Las Palmas]]
+| [[Las Palmas de Gran Canaria]]
+| [[Estadio Gran Canaria|Gran Canaria]]
+| 31,250
+|-
+|[[Levante UD|Levante]]
+| [[Valencia]]
+| [[Estadi Ciutat de València|Ciutat de València]]
+| 26,354
+|-
+| [[CD Numancia|Numancia]]
+| [[Soria]]
+| [[Nuevo Estadio Los Pajaritos|Los Pajaritos]]
+| 9,025
+|-
+| [[Rayo Vallecano]]
+| [[Madrid]]
+| [[Estadio Teresa Rivero|Teresa Rivero]]
+| 15,500
+|-
+| [[Real Murcia]]
+| [[Murcia]]
+| [[Estadio Nueva Condomina|Nueva Condomina]]
+| 31,179
+|-
+| [[Real Sociedad]]
+| [[San Sebastián]]
+| [[Anoeta Stadium|Anoeta]]
+| 39,500
+|-
+|[[Real Unión]]
+| [[Irun]]
+| [[Stadium Gal|Gal]]
+| 6,344
+|-
+| [[Recreativo de Huelva|Recreativo]]
+|[[Huelva]]
+| [[Estadio Nuevo Colombino|Nuevo Colombino]]
+| 21,670
+|-
+| [[UD Salamanca|Salamanca]]
+| [[Villares de la Reina]]
+| [[Estadio El Helmántico|El Helmántico]]
+| 17,341
+|-
+| [[Villarreal CF B|Villarreal B]]
+| [[Villarreal|Vila-real]]
+| [[Ciudad Deportiva Villarreal CF|Ciudad Deportiva]]
+| 5,000
+|}
+
+== League table ==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit = 5
+|res_col_header = PR
+
+|team1=RSO|name_RSO=[[Real Sociedad]]
+|team2=HÉR|name_HÉR=[[Hércules CF|Hércules]]
+|team3=LEV|name_LEV=[[Levante UD|Levante]]
+|team4=BET|name_BET=[[Real Betis|Betis]]
+|team5=CAR|name_CAR=[[FC Cartagena|Cartagena]]
+|team6=ELC|name_ELC=[[Elche CF|Elche]]
+|team7=VIB|name_VIB=[[Villarreal CF B|Villarreal B]]
+|team8=NUM|name_NUM=[[CD Numancia|Numancia]]
+|team9=REC|name_REC=[[Recreativo de Huelva|Recreativo]]
+|team10=CÓR|name_CÓR=[[Córdoba CF|Córdoba]]
+|team11=RVA|name_RVA=[[Rayo Vallecano]]
+|team12=CdV|name_CdV=[[Celta de Vigo]]
+|team13=HUE|name_HUE=[[SD Huesca|Huesca]]
+|team14=GIR|name_GIR=[[Girona FC|Girona]]
+|team15=ALB|name_ALB=[[Albacete Balompié|Albacete]]
+|team16=SAL|name_SAL=[[UD Salamanca|Salamanca]]
+|team17=LPA|name_LPA=[[UD Las Palmas|Las Palmas]]
+|team18=GIM|name_GIM=[[Gimnàstic de Tarragona|Gimnàstic]]
+|team19=CÁD|name_CÁD=[[Cádiz CF|Cádiz]]
+|team20=MUR|name_MUR=[[Real Murcia|Murcia]]
+|team21=RUN|name_RUN=[[Real Unión]]
+|team22=CAS|name_CAS=[[CD Castellón|Castellón]]
+|win_RSO=20|draw_RSO=14|loss_RSO=8|gf_RSO=53|ga_RSO=37|status_RSO=C,P
+|win_HÉR=19|draw_HÉR=14|loss_HÉR=9|gf_HÉR=61|ga_HÉR=34|status_HÉR=P
+|win_LEV=19|draw_LEV=14|loss_LEV=9|gf_LEV=63|ga_LEV=45|status_LEV=P
+|win_BET=19|draw_BET=14|loss_BET=9|gf_BET=61|ga_BET=38
+|win_CAR=18|draw_CAR=11|loss_CAR=13|gf_CAR=58|ga_CAR=49
+|win_ELC=18|draw_ELC=9|loss_ELC=15|gf_ELC=67|ga_ELC=57
+|win_VIB=16|draw_VIB=13|loss_VIB=13|gf_VIB=60|ga_VIB=56
+|win_NUM=16|draw_NUM=11|loss_NUM=15|gf_NUM=55|ga_NUM=53
+|win_REC=14|draw_REC=15|loss_REC=13|gf_REC=40|ga_REC=42
+|win_CÓR=14|draw_CÓR=13|loss_CÓR=15|gf_CÓR=40|ga_CÓR=46
+|win_RVA=13|draw_RVA=14|loss_RVA=15|gf_RVA=67|ga_RVA=58
+|win_CdV=13|draw_CdV=13|loss_CdV=16|gf_CdV=38|ga_CdV=44
+|win_HUE=12|draw_HUE=16|loss_HUE=14|gf_HUE=36|ga_HUE=40
+|win_GIR=13|draw_GIR=13|loss_GIR=16|gf_GIR=45|ga_GIR=59
+|win_ALB=12|draw_ALB=16|loss_ALB=14|gf_ALB=60|ga_ALB=62
+|win_SAL=13|draw_SAL=13|loss_SAL=16|gf_SAL=44|ga_SAL=54
+|win_LPA=12|draw_LPA=15|loss_LPA=15|gf_LPA=49|ga_LPA=49
+|win_GIM=14|draw_GIM=9|loss_GIM=19|gf_GIM=42|ga_GIM=55
+|win_CÁD=12|draw_CÁD=14|loss_CÁD=16|gf_CÁD=49|ga_CÁD=64|status_CÁD=R
+|win_MUR=11|draw_MUR=17|loss_MUR=14|gf_MUR=49|ga_MUR=51|status_MUR=R
+|win_RUN=12|draw_RUN=10|loss_RUN=20|gf_RUN=40|ga_RUN=59|status_RUN=R
+|win_CAS=7|draw_CAS=12|loss_CAS=23|gf_CAS=37|ga_CAS=62|status_CAS=R
+|hth_HÉR=HÉR: 7 pts; LEV: 6 pts; BET: 4 pts
+|hth_LEV=HÉR|hth_BET=HÉR
+|hth_CdV=CEL: 13 pts; HUE: 12 pts; GIR: 11 pts; ALB: 9 pts; SAL: 8 pts
+|hth_HUE=CdV|hth_GIR=CdV|hth_ALB=CdV|hth_SAL=CdV
+|hth_GIM=GIM 2–1 LPA; LPA 1–0 GIM
+|hth_LPA=GIM
+|hth_MUR=MUR 2–2 CAD; CAD 1–0 MUR
+|hth_CÁD=MUR
+|col_P=green1|text_P=Promotion to [[2010–11 La Liga|La Liga]]
+|result1=P|result2=P|result3=P
+|col_R=red1|text_R=Relegation to [[2010–11 Segunda División B|Segunda División B]]
+|result19=R|result20=R|result21=R|result22=R
+|update=complete
+
+|class_rules=1st points; 2nd head-to-head points; 3rd head-to-head goal difference; 4th head-to-head goals scored; 5th goal difference; 6th number of goals scored; 7th Fair-play points
+|source=[http://www.lfp.es/?tabid=113&Controltype=clas&idDivision=2&idTemporada=109&idJornada=42 LFP – Liga Adelante]
+}}</onlyinclude>
+
+== Results ==
+{{#invoke:sports results|main
+|matches_style=FBR
+|team1=ALB|team2=BET|team3=CÁD|team4=CAR|team5=CAS
+|team6=CDV|team7=CÓR|team8=ELC|team9=GIM|team10=GIR
+|team11=HÉR|team12=HUE|team13=LPA|team14=LEV|team15=MUR
+|team16=NUM|team17=RVA|team18=RSO|team19=RUN|team20=REC
+|team21=SAL|team22=VIB
+
+|name_ALB=[[Albacete Balompié|Albacete]]
+|match_ALB_BET=1–3
+|match_ALB_CÁD=0–1
+|match_ALB_CAR=0–0
+|match_ALB_CAS=1–1
+|match_ALB_CDV=0–2
+|match_ALB_CÓR=3–0
+|match_ALB_ELC=2–2
+|match_ALB_GIM=1–1
+|match_ALB_GIR=3–0
+|match_ALB_HÉR=1–2
+|match_ALB_HUE=0–0
+|match_ALB_LPA=3–2
+|match_ALB_LEV=1–0
+|match_ALB_MUR=3–2
+|match_ALB_NUM=2–3
+|match_ALB_RVA=2–2
+|match_ALB_RSO=0–0
+|match_ALB_RUN=1–0
+|match_ALB_REC=1–3
+|match_ALB_SAL=2–1
+|match_ALB_VIB=1–1
+
+|name_BET=[[Real Betis|Betis]]
+|match_BET_ALB=0–0
+|match_BET_CÁD=4–0
+|match_BET_CAR=0–0
+|match_BET_CAS=2–0
+|match_BET_CDV=1–1
+|match_BET_CÓR=3–0
+|match_BET_ELC=0–3
+|match_BET_GIM=3–0
+|match_BET_GIR=0–1
+|match_BET_HÉR=1–1
+|match_BET_HUE=1–1
+|match_BET_LPA=1–0
+|match_BET_LEV=4–0
+|match_BET_MUR=1–1
+|match_BET_NUM=2–0
+|match_BET_RVA=3–1
+|match_BET_RSO=1–0
+|match_BET_RUN=1–1
+|match_BET_REC=3–0
+|match_BET_SAL=1–0
+|match_BET_VIB=4–0
+
+|name_CÁD=[[Cádiz CF|Cádiz]]
+|match_CÁD_ALB=4–3
+|match_CÁD_BET=2–2
+|match_CÁD_CAR=1–3
+|match_CÁD_CAS=1–0
+|match_CÁD_CDV=3–1
+|match_CÁD_CÓR=0–0
+|match_CÁD_ELC=2–1
+|match_CÁD_GIM=0–1
+|match_CÁD_GIR=2–0
+|match_CÁD_HÉR=2–2
+|match_CÁD_HUE=0–0
+|match_CÁD_LPA=0–0
+|match_CÁD_LEV=2–4
+|match_CÁD_MUR=1–0
+|match_CÁD_NUM=4–2
+|match_CÁD_RVA=1–1
+|match_CÁD_RSO=1–3
+|match_CÁD_RUN=2–1
+|match_CÁD_REC=1–0
+|match_CÁD_SAL=0–1
+|match_CÁD_VIB=0–0
+
+|name_CAR=[[FC Cartagena|Cartagena]]
+|match_CAR_ALB=0–4
+|match_CAR_BET=1–2
+|match_CAR_CÁD=4–1
+|match_CAR_CAS=2–1
+|match_CAR_CDV=1–1
+|match_CAR_CÓR=0–0
+|match_CAR_ELC=0–2
+|match_CAR_GIM=0–2
+|match_CAR_GIR=4–1
+|match_CAR_HÉR=0–0
+|match_CAR_HUE=1–0
+|match_CAR_LPA=4–1
+|match_CAR_LEV=3–5
+|match_CAR_MUR=[[2009–10 FC Cartagena season#El Derbi de la Región de Murcia|3–2]]
+|match_CAR_NUM=2–1
+|match_CAR_RVA=2–0
+|match_CAR_RSO=1–1
+|match_CAR_RUN=1–0
+|match_CAR_REC=1–0
+|match_CAR_SAL=3–4
+|match_CAR_VIB=0–0
+
+|name_CAS=[[CD Castellón|Castellón]]
+|match_CAS_ALB=3–5
+|match_CAS_BET=1–0
+|match_CAS_CÁD=4–1
+|match_CAS_CAR=2–2
+|match_CAS_CDV=2–1
+|match_CAS_CÓR=0–1
+|match_CAS_ELC=0–2
+|match_CAS_GIM=0–0
+|match_CAS_GIR=0–1
+|match_CAS_HÉR=0–0
+|match_CAS_HUE=1–2
+|match_CAS_LPA=2–0
+|match_CAS_LEV=0–0
+|match_CAS_MUR=2–1
+|match_CAS_NUM=0–1
+|match_CAS_RVA=1–3
+|match_CAS_RSO=0–1
+|match_CAS_RUN=1–1
+|match_CAS_REC=0–0
+|match_CAS_SAL=1–2
+|match_CAS_VIB=3–2
+
+|name_CDV=[[Celta de Vigo]]
+|match_CDV_ALB=1–1
+|match_CDV_BET=1–1
+|match_CDV_CÁD=2–1
+|match_CDV_CAR=1–0
+|match_CDV_CAS=2–1
+|match_CDV_CÓR=1–0
+|match_CDV_ELC=2–1
+|match_CDV_GIM=3–1
+|match_CDV_GIR=2–1
+|match_CDV_HÉR=0–1
+|match_CDV_HUE=0–1
+|match_CDV_LPA=1–0
+|match_CDV_LEV=1–1
+|match_CDV_MUR=1–1
+|match_CDV_NUM=1–2
+|match_CDV_RVA=0–0
+|match_CDV_RSO=0–1
+|match_CDV_RUN=0–1
+|match_CDV_REC=1–1
+|match_CDV_SAL=0–0
+|match_CDV_VIB=0–2
+
+|name_CÓR=[[Córdoba CF|Córdoba]]
+|match_CÓR_ALB=0–2
+|match_CÓR_BET=0–1
+|match_CÓR_CÁD=1–0
+|match_CÓR_CAR=1–2
+|match_CÓR_CAS=0–0
+|match_CÓR_CDV=1–0
+|match_CÓR_ELC=2–0
+|match_CÓR_GIM=1–1
+|match_CÓR_GIR=2–2
+|match_CÓR_HÉR=1–1
+|match_CÓR_HUE=2–1
+|match_CÓR_LPA=1–0
+|match_CÓR_LEV=2–1
+|match_CÓR_MUR=0–1
+|match_CÓR_NUM=2–1
+|match_CÓR_RVA=0–0
+|match_CÓR_RSO=2–0
+|match_CÓR_RUN=4–0
+|match_CÓR_REC=1–1
+|match_CÓR_SAL=2–0
+|match_CÓR_VIB=3–1
+
+|name_ELC=[[Elche CF|Elche]]
+|match_ELC_ALB=2–1
+|match_ELC_BET=3–0
+|match_ELC_CÁD=1–1
+|match_ELC_CAR=1–1
+|match_ELC_CAS=2–0
+|match_ELC_CDV=1–0
+|match_ELC_CÓR=3–0
+|match_ELC_GIM=2–2
+|match_ELC_GIR=4–0
+|match_ELC_HÉR=2–0
+|match_ELC_HUE=0–2
+|match_ELC_LPA=2–5
+|match_ELC_LEV=0–0
+|match_ELC_MUR=1–2
+|match_ELC_NUM=0–1
+|match_ELC_RVA=2–2
+|match_ELC_RSO=4–1
+|match_ELC_RUN=2–1
+|match_ELC_REC=3–2
+|match_ELC_SAL=2–2
+|match_ELC_VIB=2–3
+
+|name_GIM=[[Gimnàstic de Tarragona|Gimnàstic]]
+|match_GIM_ALB=1–3
+|match_GIM_BET=0–1
+|match_GIM_CÁD=0–2
+|match_GIM_CAR=3–2
+|match_GIM_CAS=2–1
+|match_GIM_CDV=0–2
+|match_GIM_CÓR=0–2
+|match_GIM_ELC=3–1
+|match_GIM_GIR=1–1
+|match_GIM_HÉR=1–1
+|match_GIM_HUE=0–1
+|match_GIM_LPA=2–1
+|match_GIM_LEV=1–0
+|match_GIM_MUR=2–3
+|match_GIM_NUM=0–1
+|match_GIM_RVA=1–1
+|match_GIM_RSO=1–2
+|match_GIM_RUN=1–2
+|match_GIM_REC=1–1
+|match_GIM_SAL=1–2
+|match_GIM_VIB=2–1
+
+|name_GIR=[[Girona FC|Girona]]
+|match_GIR_ALB=2–2
+|match_GIR_BET=0–2
+|match_GIR_CÁD=4–0
+|match_GIR_CAR=0–1
+|match_GIR_CAS=1–0
+|match_GIR_CDV=1–2
+|match_GIR_CÓR=2–1
+|match_GIR_ELC=3–2
+|match_GIR_GIM=0–2
+|match_GIR_HÉR=1–1
+|match_GIR_HUE=2–0
+|match_GIR_LPA=0–2
+|match_GIR_LEV=0–4
+|match_GIR_MUR=1–1
+|match_GIR_NUM=0–0
+|match_GIR_RVA=1–1
+|match_GIR_RSO=1–0
+|match_GIR_RUN=0–2
+|match_GIR_REC=0–0
+|match_GIR_SAL=1–0
+|match_GIR_VIB=3–1
+
+|name_HÉR=[[Hércules CF|Hércules]]
+|match_HÉR_ALB=5–1
+|match_HÉR_BET=3–2
+|match_HÉR_CÁD=1–0
+|match_HÉR_CAR=2–0
+|match_HÉR_CAS=1–2
+|match_HÉR_CDV=1–0
+|match_HÉR_CÓR=4–0
+|match_HÉR_ELC=3–0
+|match_HÉR_GIM=0–1
+|match_HÉR_GIR=2–0
+|match_HÉR_HUE=0–2
+|match_HÉR_LPA=0–1
+|match_HÉR_LEV=2–1
+|match_HÉR_MUR=1–1
+|match_HÉR_NUM=1–0
+|match_HÉR_RVA=2–1
+|match_HÉR_RSO=5–1
+|match_HÉR_RUN=1–0
+|match_HÉR_REC=2–0
+|match_HÉR_SAL=4–0
+|match_HÉR_VIB=4–2
+
+|name_HUE=[[SD Huesca|Huesca]]
+|match_HUE_ALB=2–1
+|match_HUE_BET=0–1
+|match_HUE_CÁD=2–1
+|match_HUE_CAR=0–2
+|match_HUE_CAS=2–0
+|match_HUE_CDV=1–1
+|match_HUE_CÓR=0–0
+|match_HUE_ELC=0–0
+|match_HUE_GIM=0–1
+|match_HUE_GIR=2–2
+|match_HUE_HÉR=1–0
+|match_HUE_LPA=1–1
+|match_HUE_LEV=0–0
+|match_HUE_MUR=1–0
+|match_HUE_NUM=0–0
+|match_HUE_RVA=2–1
+|match_HUE_RSO=1–1
+|match_HUE_RUN=2–3
+|match_HUE_REC=1–2
+|match_HUE_SAL=2–0
+|match_HUE_VIB=0–1
+
+|name_LPA=[[UD Las Palmas|Las Palmas]]
+|match_LPA_ALB=4–0
+|match_LPA_BET=1–1
+|match_LPA_CÁD=1–1
+|match_LPA_CAR=0–1
+|match_LPA_CAS=2–2
+|match_LPA_CDV=1–1
+|match_LPA_CÓR=1–0
+|match_LPA_ELC=4–1
+|match_LPA_GIM=1–0
+|match_LPA_GIR=0–1
+|match_LPA_HÉR=0–0
+|match_LPA_HUE=0–0
+|match_LPA_LEV=0–1
+|match_LPA_MUR=0–3
+|match_LPA_NUM=1–0
+|match_LPA_RVA=2–1
+|match_LPA_RSO=1–1
+|match_LPA_RUN=2–1
+|match_LPA_REC=1–1
+|match_LPA_SAL=2–2
+|match_LPA_VIB=0–0
+
+|name_LEV=[[Levante UD|Levante]]
+|match_LEV_ALB=1–1
+|match_LEV_BET=1–0
+|match_LEV_CÁD=1–1
+|match_LEV_CAR=1–2
+|match_LEV_CAS=3–1
+|match_LEV_CDV=1–0
+|match_LEV_CÓR=0–0
+|match_LEV_ELC=2–1
+|match_LEV_GIM=6–1
+|match_LEV_GIR=3–2
+|match_LEV_HÉR=2–1
+|match_LEV_HUE=1–1
+|match_LEV_LPA=1–1
+|match_LEV_MUR=2–2
+|match_LEV_NUM=3–1
+|match_LEV_RVA=2–1
+|match_LEV_RSO=1–0
+|match_LEV_RUN=1–0
+|match_LEV_REC=1–1
+|match_LEV_SAL=2–0
+|match_LEV_VIB=2–1
+
+|name_MUR=[[Real Murcia|Murcia]]
+|match_MUR_ALB=0–2
+|match_MUR_BET=2–0
+|match_MUR_CÁD=2–2
+|match_MUR_CAR=[[2009–10 FC Cartagena season#El Derbi de la Región de Murcia|1–4]]
+|match_MUR_CAS=1–1
+|match_MUR_CDV=4–1
+|match_MUR_CÓR=1–1
+|match_MUR_ELC=0–2
+|match_MUR_GIM=0–1
+|match_MUR_GIR=0–0
+|match_MUR_HÉR=0–0
+|match_MUR_HUE=1–1
+|match_MUR_LPA=1–0
+|match_MUR_LEV=1–1
+|match_MUR_NUM=1–0
+|match_MUR_RVA=0–3
+|match_MUR_RSO=1–1
+|match_MUR_RUN=3–0
+|match_MUR_REC=0–1
+|match_MUR_SAL=2–2
+|match_MUR_VIB=2–2
+
+|name_NUM=[[CD Numancia|Numancia]]
+|match_NUM_ALB=1–1
+|match_NUM_BET=3–0
+|match_NUM_CÁD=1–3
+|match_NUM_CAR=2–1
+|match_NUM_CAS=2–1
+|match_NUM_CDV=0–0
+|match_NUM_CÓR=2–2
+|match_NUM_ELC=4–1
+|match_NUM_GIM=1–1
+|match_NUM_GIR=3–1
+|match_NUM_HÉR=1–1
+|match_NUM_HUE=1–0
+|match_NUM_LPA=3–1
+|match_NUM_LEV=0–1
+|match_NUM_MUR=1–1
+|match_NUM_RVA=1–1
+|match_NUM_RSO=1–3
+|match_NUM_RUN=1–0
+|match_NUM_REC=1–1
+|match_NUM_SAL=1–1
+|match_NUM_VIB=1–0
+
+|name_RVA=[[Rayo Vallecano]]
+|match_RVA_ALB=3–0
+|match_RVA_BET=2–2
+|match_RVA_CÁD=2–2
+|match_RVA_CAR=2–3
+|match_RVA_CAS=3–0
+|match_RVA_CDV=1–2
+|match_RVA_CÓR=3–2
+|match_RVA_ELC=0–1
+|match_RVA_GIM=2–3
+|match_RVA_GIR=0–3
+|match_RVA_HÉR=4–4
+|match_RVA_HUE=4–1
+|match_RVA_LPA=3–2
+|match_RVA_LEV=0–0
+|match_RVA_MUR=2–0
+|match_RVA_NUM=4–1
+|match_RVA_RSO=3–3
+|match_RVA_RUN=2–0
+|match_RVA_REC=4–0
+|match_RVA_SAL=0–0
+|match_RVA_VIB=0–2
+
+|name_RSO=[[Real Sociedad]]
+|match_RSO_ALB=0–0
+|match_RSO_BET=2–0
+|match_RSO_CÁD=4–1
+|match_RSO_CAR=1–0
+|match_RSO_CAS=0–0
+|match_RSO_CDV=2–0
+|match_RSO_CÓR=1–0
+|match_RSO_ELC=0–1
+|match_RSO_GIM=1–0
+|match_RSO_GIR=2–2
+|match_RSO_HÉR=1–0
+|match_RSO_HUE=2–0
+|match_RSO_LPA=2–2
+|match_RSO_LEV=3–1
+|match_RSO_MUR=0–0
+|match_RSO_NUM=2–1
+|match_RSO_RVA=1–0
+|match_RSO_RUN=4–1
+|match_RSO_REC=1–0
+|match_RSO_SAL=2–0
+|match_RSO_VIB=2–1
+
+|name_RUN=[[Real Unión]]
+|match_RUN_ALB=2–1
+|match_RUN_BET=1–3
+|match_RUN_CÁD=0–0
+|match_RUN_CAR=1–1
+|match_RUN_CAS=3–1
+|match_RUN_CDV=2–0
+|match_RUN_CÓR=2–3
+|match_RUN_ELC=0–3
+|match_RUN_GIM=1–0
+|match_RUN_GIR=1–1
+|match_RUN_HÉR=0–2
+|match_RUN_HUE=1–1
+|match_RUN_LPA=0–0
+|match_RUN_LEV=2–1
+|match_RUN_MUR=2–0
+|match_RUN_NUM=4–3
+|match_RUN_RVA=2–1
+|match_RUN_RSO=0–0
+|match_RUN_REC=0–1
+|match_RUN_SAL=1–1
+|match_RUN_VIB=0–1
+
+|name_REC=[[Recreativo de Huelva|Recreativo]]
+|match_REC_ALB=0–0
+|match_REC_BET=1–1
+|match_REC_CÁD=2–1
+|match_REC_CAR=1–0
+|match_REC_CAS=2–0
+|match_REC_CDV=1–2
+|match_REC_CÓR=0–0
+|match_REC_ELC=2–1
+|match_REC_GIM=0–1
+|match_REC_GIR=2–2
+|match_REC_HÉR=0–0
+|match_REC_HUE=2–0
+|match_REC_LPA=2–0
+|match_REC_LEV=0–1
+|match_REC_MUR=0–2
+|match_REC_NUM=1–3
+|match_REC_RVA=2–0
+|match_REC_RSO=2–0
+|match_REC_RUN=0–0
+|match_REC_SAL=0–2
+|match_REC_VIB=2–1
+
+|name_SAL=[[UD Salamanca|Salamanca]]
+|match_SAL_ALB=3–2
+|match_SAL_BET=1–1
+|match_SAL_CÁD=1–1
+|match_SAL_CAR=1–0
+|match_SAL_CAS=1–1
+|match_SAL_CDV=1–1
+|match_SAL_CÓR=1–0
+|match_SAL_ELC=0–1
+|match_SAL_GIM=1–0
+|match_SAL_GIR=0–1
+|match_SAL_HÉR=0–0
+|match_SAL_HUE=2–1
+|match_SAL_LPA=0–1
+|match_SAL_LEV=3–2
+|match_SAL_MUR=0–2
+|match_SAL_NUM=1–3
+|match_SAL_RVA=0–1
+|match_SAL_RSO=0–0
+|match_SAL_RUN=3–0
+|match_SAL_REC=1–2
+|match_SAL_VIB=2–4
+
+|name_VIB=[[Villarreal CF B|Villarreal B]]
+|match_VIB_ALB=2–2
+|match_VIB_BET=2–2
+|match_VIB_CÁD=2–0
+|match_VIB_CAR=0–0
+|match_VIB_CAS=3–1
+|match_VIB_CDV=1–0
+|match_VIB_CÓR=4–0
+|match_VIB_ELC=2–2
+|match_VIB_GIM=1–0
+|match_VIB_GIR=2–0
+|match_VIB_HÉR=1–0
+|match_VIB_HUE=1–1
+|match_VIB_LPA=2–5
+|match_VIB_LEV=2–2
+|match_VIB_MUR=2–1
+|match_VIB_NUM=1–0
+|match_VIB_RVA=0–2
+|match_VIB_RSO=1–1
+|match_VIB_RUN=3–1
+|match_VIB_REC=1–1
+|match_VIB_SAL=1–2
+
+|update=complete|source=[https://www.bdfutbol.com/t/t2009-102a.html BDFutbol]
+}}
+
+== [[Pichichi Trophy]] for top goalscorers ==
+''Last updated 19 June 2010''
+{| class="wikitable sortable" style="font-size:95%;"
+!Goalscorers
+!Goals
+!Penalties
+!Team
+|-
+|{{flagicon|ESP}} [[Jorge Molina Vidal|Jorge Molina]]
+|{{center|26}}
+|{{center|5}}
+|[[Elche CF|Elche]]
+|-
+|{{flagicon|URU}} [[Cristhian Stuani]]
+|{{center|22}}
+|{{center|4}}
+|[[Albacete Balompié|Albacete]]
+|-
+|{{flagicon|ARG}} [[Marco Rubén]]
+|{{center|18}}
+|{{center|4}}
+|[[Villarreal CF B|Villarreal B]]
+|-
+|{{flagicon|ESP}} [[Toché (footballer)|Toché]]
+|{{center|18}}
+|{{center|1}}
+|[[FC Cartagena|Cartagena]]
+|-
+|{{flagicon|ESP}} [[Pepe Díaz]]
+|{{center|15}}
+|{{center|3}}
+|[[Córdoba CF|Córdoba]]
+|-
+|{{flagicon|ESP}} [[Chando]]
+|{{center|14}}
+|{{center|0}}
+|[[Real Murcia]]
+|-
+|{{flagicon|ESP}} [[Gorka Brit]]
+|{{center|14}}
+|{{center|0}}
+|[[Real Unión]]
+|-
+|{{flagicon|ARG}} [[Leonardo Ulloa]]
+|{{center|14}}
+|{{center|2}}
+|[[CD Castellón|Castellón]]
+|-
+|{{flagicon|ESP}} [[Rubén Castro]]
+|{{center|14}}
+|{{center|1}}
+|[[Rayo Vallecano]]
+|-
+|{{flagicon|ESP}} [[Rubén Suárez]]
+|{{center|13}}
+|{{center|0}}
+|[[Levante UD|Levante]]
+|-
+|}
+
+== [[Ricardo Zamora Trophy|Zamora Trophy]] for top goalkeepers ==
+''Last updated 19 June 2010''
+{| class="wikitable sortable" style="font-size: 95%;"
+!Goalkeeper
+!Goals
+!Matches
+!Average
+!Team
+|-
+|{{flagicon|ESP}} [[Vicente Guaita]]
+|{{center|24}}
+|{{center|30}}
+|{{center|0.8}}
+|[[Recreativo de Huelva|Recreativo]]
+|-
+|{{flagicon|ESP}} [[Juan Calatayud Sánchez|Juan Calatayud]]
+|{{center|34}}
+|{{center|42}}
+|{{center|0.81}}
+|[[Hércules CF|Hércules]]
+|-
+|{{flagicon|ESP}} [[Iñaki Goitia]]
+|{{center|38}}
+|{{center|42}}
+|{{center|0.9}}
+|[[Real Betis]]
+|-
+|{{flagicon|ESP}} [[Toni Doblas]]
+|{{center|27}}
+|{{center|29}}
+|{{center|0.93}}
+|[[SD Huesca|Huesca]]
+|-
+|{{flagicon|ESP}} [[Ismael Falcón]]
+|{{center|34}}
+|{{center|35}}
+|{{center|0.97}}
+|[[Celta de Vigo|Celta Vigo]]
+|-
+|{{flagicon|ESP}} [[Eduardo Navarro (footballer, born 1979)|Eduardo Navarro]]
+|{{center|33}}
+|{{center|32}}
+|{{center|1.03}}
+|[[CD Numancia|Numancia]]
+|-
+|{{flagicon|ESP}} [[Rubén Iván Martínez|Rubén Martínez]]
+|{{center|43}}
+|{{center|40}}
+|{{center|1.08}}
+|[[FC Cartagena|Cartagena]]
+|-
+|{{flagicon|ESP}} [[Raúl Navas (footballer, born 1978)|Raúl Navas]]
+|{{center|39}}
+|{{center|36}}
+|{{center|1.08}}
+|[[Córdoba CF|Córdoba]]
+|-
+|{{flagicon|ESP}} [[Juan Carlos Sánchez Martínez|Juan Carlos]]
+|{{center|43}}
+|{{center|38}}
+|{{center|1.13}}
+|[[Villarreal CF B|Villarreal B]]
+|-
+|{{flagicon|ESP}} [[Jesús Cabrero]]
+|{{center|36}}
+|{{center|29}}
+|{{center|1.24}}
+|[[Albacete Balompié|Albacete]]
+|-
+|{{flagicon|ESP}} [[Biel Ribas]]
+|{{center|51}}
+|{{center|40}}
+|{{center|1.28}}
+|[[UD Salamanca|Salamanca]]
+|-
+|}
+
+== Season statistics ==
+
+=== Scoring ===
+* First goal of the season: [[Enrique de Lucas|Quique de Lucas]] for [[FC Cartagena|Cartagena]] against [[Girona FC|Girona]] (29 August 2009)
+* Fastest goal in a match: '''''46 seconds''' – [[Carlos Carmona Bonet|Carlos Carmona]] for [[Recreativo de Huelva|Recreativo]] against Girona (2 January 2010)''
+* Goal scored at the latest point in a match: '''''90+4 minutes''' ''
+** ''[[Coke (footballer)|Coke]] for [[Rayo Vallecano]] against [[Hércules CF|Hércules]] (17 January 2010) ''
+** ''[[Rafa Jordá]] for [[Levante UD|Levante]] against [[Villarreal CF B|Villarreal B]] (30 January 2010) ''
+** ''[[Kiko Ratón]] for Girona against [[Real Murcia]] (19 June 2010) ''
+* Widest winning margin: '''''5''' ''
+** ''[[Levante UD|Levante]] 6–1 [[Gimnàstic de Tarragona|Gimnàstic]] (13 March 2010)''
+* Most goals in a match: '''''8''' ''
+** ''[[CD Castellón|Castellón]] 3–5 [[Albacete Balompié|Albacete]] (12 September 2009)''
+** ''[[Rayo Vallecano]] 4–4 [[Hércules CF|Hércules]] (17 January 2010)''
+** ''Cartagena 3–5 [[Levante UD|Levante]] (22 May 2010)''
+* First [[hat-trick]] of the season: [[Cristhian Stuani]] for [[Albacete Balompié|Albacete]] against Castellón (12 September 2009)
+* First [[own goal]] of the season: [[Dani Tortolero]] for [[Real Unión]] against Girona (26 September 2009)
+* Most goals by one player in a single match: '''''4''' – [[Jorge Molina Vidal|Jorge Molina]] for [[Elche CF|Elche]] against [[Real Sociedad]] (19 June 2010)''
+* Most goals by one team in a match: '''''6''' ''
+** ''Levante 6–1 Gimnàstic (13 March 2010)''
+* Most goals in one half by one team: '''''4'''''
+** ''Hércules 5–1 Real Sociedad (1 November 2009)''
+** ''Girona 4–0 [[Cádiz CF|Cádiz]] (21 November 2009)''
+** ''Elche 2–5 [[UD Las Palmas|Las Palmas]] (3 January 2010)''
+** ''Rayo Vallecano 4–4 Hércules (17 January 2010)''
+** ''[[UD Salamanca|Salamanca]] 2–4 Villarreal B (23 January 2010) ''
+** ''Levante 6–1 Gimnàstic (13 March 2010)''
+** ''Elche 4–0 Girona (22 May 2010)''
+** ''Cartagena 3–5 Levante (22 May 2010)''
+** ''[[Real Unión]] 4–3 Numancia (22 May 2010)''
+** ''Hércules 5–1 Albacete (30 May 2010)''
+** ''Cartagena 0–4 Albacete (19 June 2010)''
+* Most goals scored by losing team: '''''3'''''
+** ''Castellón 3–5 Albacete (12 September 2009)''
+** ''Cartagena 3–4 Salamanca (12 December 2009)''
+** ''Cádiz 4–3 Albacete (7 March 2010)''
+** ''Cartagena 3–5 Levante (22 May 2010)''
+** ''Real Unión 4–3 Numancia (22 May 2010)''
+
+=== Cards ===
+* First yellow card: ''[[Roberto Trashorras]] for [[Celta de Vigo|Celta]] against Numancia (29 August 2009)''
+* First red card: ''[[Francisco David González Borges|David González]] for Las Palmas against Real Sociedad (29 August 2009)''
+
+== Teams by autonomous community ==
+{| class="wikitable"
+|-
+!
+!Autonomous community
+!Number of teams
+!Teams
+|-
+|rowspan=1 bgcolor=white|1
+|{{flag|Valencia}}||align=center|5||align=center|[[CD Castellón|Castellón]], [[Elche CF|Elche]], [[Hércules CF|Hércules]], [[Levante UD|Levante]] and [[Villarreal CF B|Villarreal B]]
+|-bgcolor="EEEEEE"
+|rowspan=1 bgcolor=white|2
+|{{flag|Andalusia}}||align=center|4||align=center|[[Real Betis|Betis]], [[Cádiz CF|Cádiz]], [[Córdoba CF|Córdoba]] and [[Recreativo de Huelva|Recreativo]]
+|-
+|rowspan=4 bgcolor=white|3
+|{{flag|Basque Country}}||align=center|2||align=center|[[Real Sociedad]] and [[Real Unión]]
+|-bgcolor="EEEEEE"
+|{{flag|Castile and León}}||align=center|2||align=center|[[CD Numancia|Numancia]] and [[UD Salamanca|Salamanca]]
+|-
+|{{flag|Catalonia}}||align=center|2||align=center|[[Gimnàstic de Tarragona|Gimnàstic]] and [[Girona FC|Girona]]
+|-bgcolor="EEEEEE"
+|{{flag|Murcia}}||align=center|2||align=center|[[FC Cartagena|Cartagena]] and [[Real Murcia|Murcia]]
+|-
+|rowspan=5 bgcolor=white|7
+|{{flag|Aragon}}||align=center|1||align=center|[[SD Huesca|Huesca]]
+|-bgcolor="EEEEEE"
+|{{flag|Canary Islands}}||align=center|1||align=center|[[UD Las Palmas|Las Palmas]]
+|-
+|{{flag|Castile-La Mancha}}||align=center|1||align=center|[[Albacete Balompié|Albacete]]
+|-bgcolor="EEEEEE"
+|{{flag|Galicia}}||align=center|1||align=center|[[Celta de Vigo|Celta]]
+|-
+|{{flag|Madrid}}||align=center|1||align=center|[[Rayo Vallecano]]
+|-bgcolor="EEEEEE"
+|}
+
+{{Segunda División de España}}
+{{Segunda División seasons}}
+{{2009-10 in Spanish football}}
+
+{{DEFAULTSORT:Segunda División}}
+[[Category:Segunda División seasons|2009–10]]
+[[Category:2009–10 in Spanish men's football leagues|2]]
+[[Category:2009–10 in European men's second-tier association football leagues|Spain]]

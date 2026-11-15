@@ -1,0 +1,91 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' If teams change position, see the [[#Usage]] section for how to update this template. Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question. 
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|update=complete
+|source=[https://www.laliga.com/en-GB/laliga-smartbank/classification LaLiga]
+
+<!--Update team qualifications here (defined below)-->
+|result1=P |result2=P |result3=PO |result4=PO |result5=PO |result6=PO  |result19=R |result20=R |result21=R |result22=R
+
+<!--Update team results here and then (if needed positions above). Don't forget to update the date above (update parameter)-->
+|team_order=ESP, MLL, LEG, ALM, GIR, RAY, SPO, PON, LPA, MIR, FUE, MGA, OVI, TFE, ZAR, CAR, ALC, LUG, SAB, LOG, CAS, ALB
+
+|win_ALB=9 |draw_ALB=11|loss_ALB=22|gf_ALB=30 |ga_ALB=53 <!-- Albacete -->
+|win_ALC=13|draw_ALC=9 |loss_ALC=20|gf_ALC=32 |ga_ALC=42 <!-- Alcorcon -->
+|win_ALM=21|draw_ALM=10|loss_ALM=11|gf_ALM=61 |ga_ALM=40 <!-- Almeria -->
+|win_CAR=12|draw_CAR=13|loss_CAR=17|gf_CAR=44 |ga_CAR=52 <!-- Cartagena -->
+|win_CAS=11|draw_CAS=8 |loss_CAS=23|gf_CAS=35 |ga_CAS=54 <!-- Castellon -->										
+|win_ESP=24|draw_ESP=10|loss_ESP=8 |gf_ESP=71 |ga_ESP=28 <!-- Espanyol -->
+|win_FUE=12|draw_FUE=18|loss_FUE=12|gf_FUE=45 |ga_FUE=46 <!-- Fuenlabrada -->
+|win_GIR=20|draw_GIR=11|loss_GIR=11|gf_GIR=47 |ga_GIR=36 <!-- Girona -->
+|win_LPA=14|draw_LPA=14|loss_LPA=14|gf_LPA=46 |ga_LPA=53 <!-- Las Palmas -->
+|win_LEG=21|draw_LEG=10|loss_LEG=11|gf_LEG=51 |ga_LEG=32 <!-- Leganes -->
+|win_LUG=11|draw_LUG=14|loss_LUG=17|gf_LUG=38 |ga_LUG=53 <!-- Lugo -->
+|win_MGA=14|draw_MGA=11|loss_MGA=17|gf_MGA=37 |ga_MGA=47 <!-- Malaga -->
+|win_MLL=24|draw_MLL=10|loss_MLL=8 |gf_MLL=54 |ga_MLL=28 <!-- Mallorca -->
+|win_MIR=14|draw_MIR=12|loss_MIR=16|gf_MIR=38 |ga_MIR=41 <!-- Mirandes -->
+|win_OVI=11|draw_OVI=19|loss_OVI=12|gf_OVI=45 |ga_OVI=46 <!-- Real Oviedo -->
+|win_PON=15|draw_PON=12|loss_PON=15|gf_PON=45 |ga_PON=50 <!-- Ponferradina -->
+|win_RAY=19|draw_RAY=10|loss_RAY=13|gf_RAY=52 |ga_RAY=40 <!-- Rayo Vallecano -->
+|win_SAB=11|draw_SAB=13|loss_SAB=18|gf_SAB=40 |ga_SAB=48 <!-- Sabadell -->
+|win_SPO=17|draw_SPO=14|loss_SPO=11|gf_SPO=37 |ga_SPO=28 <!-- Sporting Gijon -->
+|win_TFE=13|draw_TFE=13|loss_TFE=16|gf_TFE=36 |ga_TFE=36 <!-- Tenerife -->
+|win_LOG=11|draw_LOG=11|loss_LOG=20|gf_LOG=28 |ga_LOG=53 <!-- Logrones -->
+|win_ZAR=13|draw_ZAR=11|loss_ZAR=18|gf_ZAR=37 |ga_ZAR=43 <!-- Real Zaragoza -->
+
+<!--Status-->
+|status_text_X=Assured of at least play-offs, but may still qualify for automatic promotion
+|status_ESP=CP
+|status_MLL=P
+|status_RAY=OP
+|status_SAB=R
+|status_LOG=R
+|status_CAS=R
+|status_ALB=R
+
+|hth_ESP=Head-to-head points: Espanyol: 4, Mallorca: 1
+|hth_MLL=ESP
+|hth_LEG=Head-to-head points: Leganés: 4, Almería: 1
+|hth_ALM=LEG
+|hth_MIR=Head-to-head points: Mirandés: 6, Fuenlabrada: 0
+|hth_FUE=MIR
+|hth_OVI=Head-to-head points: Oviedo: 4, Tenerife: 1
+|hth_TFE=OVI
+
+<!--Team definitions (wikilinks in table)-->
+|name_ALB = [[Albacete Balompié|Albacete]]
+|name_ALC = [[AD Alcorcón|Alcorcón]]
+|name_ALM = [[UD Almería|Almería]]
+|name_CAR = [[FC Cartagena|Cartagena]]
+|name_CAS = [[CD Castellón|Castellón]]
+|name_ESP = [[RCD Espanyol|Espanyol]]
+|name_FUE = [[CF Fuenlabrada|Fuenlabrada]]
+|name_GIR = [[Girona FC|Girona]]
+|name_LPA = [[UD Las Palmas|Las Palmas]]
+|name_LEG = [[CD Leganés|Leganés]]
+|name_LUG = [[CD Lugo|Lugo]]
+|name_MGA = [[Málaga CF|Málaga]]
+|name_MLL = [[RCD Mallorca|Mallorca]]
+|name_MIR = [[CD Mirandés|Mirandés]]
+|name_OVI = [[Real Oviedo|Oviedo]]
+|name_PON = [[SD Ponferradina|Ponferradina]]
+|name_RAY = [[Rayo Vallecano]]
+|name_SAB = [[CE Sabadell FC|Sabadell]]
+|name_SPO = [[Sporting de Gijón|Sporting Gijón]]
+|name_TFE = [[CD Tenerife|Tenerife]]
+|name_LOG = [[UD Logroñés]]
+|name_ZAR = [[Real Zaragoza|Zaragoza]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) points; 2) head-to-head points; 3) head-to-head goal difference; 4) goal difference; 5) number of goals scored<ref>{{cite news |title=Reglamento General RFEF - Artículo 201. Sistema de puntos |page=104 |url=http://cdn1.sefutbol.com/sites/default/files/pdf/REGLAMENTO-GENERAL-2015-2016.pdf |publisher=[[Royal Spanish Football Federation|RFEF]] |date=1 May 2015 |access-date=30 June 2020}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=PQR
+|col_P=green1 |text_P=Promotion to [[2021–22 La Liga|La Liga]]
+|col_PO=yellow1 |text_PO=Qualification for [[2021 Segunda División play-offs|promotion play-offs]]
+|col_R=red1 |text_R=Relegation to [[2021–22 Primera División RFEF|Primera División RFEF]]
+}}<noinclude>
+
+[[Category:2020–21 association football standings in Europe templates|Spain]]
+[[Category:2020–21 Segunda División|Template]]
+</noinclude>

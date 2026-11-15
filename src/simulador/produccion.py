@@ -1,0 +1,73 @@
+"""Construcción de las ligas con los datos actuales de la BD (producción)."""
+from __future__ import annotations
+
+import hashlib
+import itertools
+
+import numpy as np
+import pandas as pd
+
+from . import datos
+from . import probabilidades as pr
+from .config import TEMPORADA, TEMPORADA_BD
+from .liga import Liga, rho_division, validar_division
+
+
+def pares_ordenados(equipos: list) -> pd.DataFrame:
+    return pd.DataFrame([{"local_id": a, "visitante_id": b} for a, b in itertools.permutations(equipos, 2)])
+
+
+def construir(con, division: str, con_playoff: bool = True) -> tuple[Liga, dict]:
+    jug = datos.jugados(con, division, TEMPORADA_BD)
+    pend = datos.pendientes(con, division, TEMPORADA_BD)
+    if jug.empty and pend.empty:
+        raise RuntimeError(f"La BD no tiene partidos de {division} {TEMPORADA_BD}.")
+    equipos = datos.equipos_de(jug, pend)
+    validar_division(division, len(equipos))
+    total = datos.calendario_total(con, division, TEMPORADA_BD)
+    avisos = []
+    if len(jug) + len(pend) != len(total):
+        avisos.append(f"{division}: jugados ({len(jug)}) + pendientes ({len(pend)}) != calendario ({len(total)}).")
+    hist = pr.historico_modelo(jug, division, TEMPORADA)
+    corte = pd.Timestamp(jug.fecha.max() if len(jug) else pend.fecha.min()) + pd.Timedelta(days=1)
+    claves_hist = set(hist.home_key) | set(hist.away_key)
+    nuevos = [e for e in equipos if pr.clave_equipo(e) not in claves_hist]
+    if nuevos:
+        avisos.append(f"{division}: equipos sin histórico en el modelo (Elo inicial): {', '.join(nuevos)}.")
+    filas = pend[["local_id", "visitante_id"]].assign(division=division)
+    pares = pares_ordenados(equipos).assign(division=division) if (division == "SP2" and con_playoff) else None
+    if pares is not None:
+        # una sola llamada con todos los pares ordenados: contiene los partidos pendientes (cada par local-visitante es único)
+        pv2_all = pr.p_v2(hist, pares.reset_index(drop=True), TEMPORADA, corte)
+        pv2_all.index = pd.MultiIndex.from_frame(pares[["local_id", "visitante_id"]].reset_index(drop=True))
+        pv2_pend = pv2_all.loc[list(zip(filas.local_id, filas.visitante_id))].reset_index(drop=True)
+    else:
+        pv2_pend = pr.p_v2(hist, filas.reset_index(drop=True), TEMPORADA, corte).reset_index(drop=True)
+    cuotas = pr.cuotas_pendientes(filas.reset_index(drop=True), hist)
+    p, fuente = pr.combinar(pv2_pend, cuotas)
+    pend = pend.copy().reset_index(drop=True).rename(columns={"fuente": "fuente_calendario"})
+    pend[["p1", "pX", "p2"]] = p
+    pend["fuente"] = fuente
+    pend["p_v2_1"], pend["p_v2_X"], pend["p_v2_2"] = pv2_pend.p1, pv2_pend.pX, pv2_pend.p2
+    pend["cuota_avg"] = [cuotas[i]["avg"] if i in cuotas else None for i in range(len(pend))]
+    pend["cuota_captura_utc"] = [cuotas[i]["captura_utc"] if i in cuotas else None for i in range(len(pend))]
+    pares_p = None
+    if pares is not None:
+        pp = pares[["local_id", "visitante_id"]].reset_index(drop=True)
+        pp[["p1", "pX", "p2"]] = pv2_all[["p1", "pX", "p2"]].to_numpy()
+        pares_p = pp
+    liga = Liga(division, equipos, jug[["local_id", "visitante_id", "gl", "gv"]], pend, rho_division(division), pares_p)
+    if len(jug):
+        dias = (pd.Timestamp.now().normalize() - pd.Timestamp(jug.fecha.max())).days
+        if dias > 7:
+            avisos.append(f"{division}: el último resultado de la BD es del {jug.fecha.max()} (hace {dias} días); actualiza los CSV de Football-Data y la BD.")
+    if liga.error_lambda > 1e-6:
+        avisos.append(f"{division}: la calibración de las tasas Poisson no reproduce algún p(1X2) (error máx. {liga.error_lambda:.2e}).")
+    h = hashlib.sha256()
+    h.update(jug.to_csv(index=False).encode())
+    h.update(pend[["jornada", "fecha", "local_id", "visitante_id", "p1", "pX", "p2", "fuente"]].round(10).to_csv(index=False).encode())
+    meta = {"division": division, "n_equipos": len(equipos), "jugados": int(len(jug)), "pendientes": int(len(pend)),
+            "fuentes_p": {k: int(v) for k, v in pend.fuente.value_counts().items()}, "corte_modelo": str(corte),
+            "ultimo_resultado": str(jug.fecha.max()) if len(jug) else None, "rho_dc": liga.rho,
+            "error_max_calibracion_lambda": liga.error_lambda, "huella_entradas": h.hexdigest()[:16], "avisos": avisos}
+    return liga, meta

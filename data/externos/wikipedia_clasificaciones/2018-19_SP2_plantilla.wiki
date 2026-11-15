@@ -1,0 +1,87 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' If teams change position, see the [[#Usage]] section for how to update this template. Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question. 
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|update=complete
+|source=[http://www.laliga.es/en/laliga-123/ La Liga]
+
+<!--Update team qualifications here (defined below)-->
+|result1=P |result2=P |result3=PO |result4=PO |result5=PO |result6=PO  |result19=R |result20=R |result21=R |result22=D
+
+<!--Update team results here and then (if needed positions above). Don't forget to update the date above (update parameter)-->
+|team1 =OSA |win_OSA=26|draw_OSA=9 |loss_OSA=7 |gf_OSA=59|ga_OSA=35
+|team2 =GRA |win_GRA=22|draw_GRA=13|loss_GRA=7 |gf_GRA=52|ga_GRA=28
+|team3 =MGA |win_MGA=21|draw_MGA=11|loss_MGA=10|gf_MGA=51|ga_MGA=31
+|team4 =ALB |win_ALB=19|draw_ALB=14|loss_ALB=9 |gf_ALB=54|ga_ALB=38
+|team5 =MLL |win_MLL=19|draw_MLL=12|loss_MLL=11|gf_MLL=53|ga_MLL=37
+|team6 =DEP |win_DEP=17|draw_DEP=17|loss_DEP=8 |gf_DEP=50|ga_DEP=32
+|team7 =CAD |win_CAD=16|draw_CAD=16|loss_CAD=10|gf_CAD=53|ga_CAD=36
+|team8 =OVI |win_OVI=17|draw_OVI=12|loss_OVI=13|gf_OVI=48|ga_OVI=48
+|team9 =SPO |win_SPO=16|draw_SPO=13|loss_SPO=13|gf_SPO=43|ga_SPO=38
+|team10=ALM |win_ALM=15|draw_ALM=15|loss_ALM=12|gf_ALM=51|ga_ALM=39
+|team11=ELC |win_ELC=13|draw_ELC=16|loss_ELC=13|gf_ELC=49|ga_ELC=52
+|team12=LPA |win_LPA=12|draw_LPA=18|loss_LPA=12|gf_LPA=48|ga_LPA=50
+|team13=EXT |win_EXT=14|draw_EXT=11|loss_EXT=17|gf_EXT=43|ga_EXT=47
+|team14=ALC |win_ALC=14|draw_ALC=10|loss_ALC=18|gf_ALC=36|ga_ALC=42
+|team15=ZAR |win_ZAR=13|draw_ZAR=12|loss_ZAR=17|gf_ZAR=49|ga_ZAR=51
+|team16=TFE |win_TFE=11|draw_TFE=17|loss_TFE=14|gf_TFE=40|ga_TFE=50
+|team17=NUM |win_NUM=11|draw_NUM=16|loss_NUM=15|gf_NUM=44|ga_NUM=50
+|team18=LUG |win_LUG=10|draw_LUG=17|loss_LUG=15|gf_LUG=43|ga_LUG=51
+|team19=MAJ |win_MAJ=12|draw_MAJ=9 |loss_MAJ=21|gf_MAJ=46|ga_MAJ=61
+|team20=GIM |win_GIM=9 |draw_GIM=9 |loss_GIM=24|gf_GIM=30|ga_GIM=63
+|team21=COR |win_COR=7 |draw_COR=13|loss_COR=22|gf_COR=48|ga_COR=79
+|team22=REU |win_REU=5 |draw_REU=6 |loss_REU=31|gf_REU=16|ga_REU=48|adjust_points_REU=-21
+
+|note_REU=Reus were expelled after the end of the first half of the season due to unpaid wages. Their matches of the second half were given as 1–0 wins to their opponents.<ref>{{cite web|url=https://www.sportsmax.tv/index.php/football/international/item/29114-spanish-club-reus-deportiu-expelled-for-three-years-due-to-unpaid-wages |publisher=[[Sports Max]] |date= 28 January 2019|title=Spanish club Reus Deportiu expelled for three years due to unpaid wages }}{{Dead link|date=November 2020}}</ref>
+
+
+<!--Status-->
+|status_OSA = CP
+|status_GRA = P
+|status_MLL = OP
+|status_MAJ = R
+|status_COR = R
+|status_GIM = R
+|status_REU = D
+
+<!--Team definitions (wikilinks in table)-->
+|name_ALB = [[Albacete Balompié|Albacete]]
+|name_ALC = [[AD Alcorcón|Alcorcón]]
+|name_ALM = [[UD Almería|Almería]]
+|name_CAD = [[Cádiz CF|Cádiz]]
+|name_COR = [[Córdoba CF|Córdoba]]
+|name_DEP = [[Deportivo de La Coruña|Deportivo La Coruña]]
+|name_ELC = [[Elche CF|Elche]]
+|name_EXT = [[Extremadura UD|Extremadura]]
+|name_GIM = [[Gimnàstic de Tarragona|Gimnàstic]]
+|name_GRA = [[Granada CF|Granada]]
+|name_LPA = [[UD Las Palmas|Las Palmas]]
+|name_LUG = [[CD Lugo|Lugo]]
+|name_MGA = [[Málaga CF|Málaga]]
+|name_MLL = [[RCD Mallorca|Mallorca]]
+|name_NUM = [[CD Numancia|Numancia]]
+|name_OSA = [[CA Osasuna|Osasuna]]
+|name_OVI = [[Real Oviedo|Oviedo]]
+|name_MAJ = [[CF Rayo Majadahonda|Rayo Majadahonda]]
+|name_REU = [[CF Reus Deportiu|Reus]]
+|name_SPO = [[Sporting de Gijón|Sporting Gijón]]
+|name_TFE = [[CD Tenerife|Tenerife]]
+|name_ZAR = [[Real Zaragoza|Zaragoza]]
+
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) points; 2) head-to-head points; 3) head-to-head goal difference; 4) goal difference; 5) number of goals scored<ref>{{cite news |title=Reglamento General RFEF - Artículo 201. Sistema de puntos. (page 104) |url=http://cdn1.sefutbol.com/sites/default/files/pdf/REGLAMENTO-GENERAL-2015-2016.pdf |publisher=[[Royal Spanish Football Federation|RFEF]] |date=1 May 2015 |access-date=8 April 2015}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=PQR
+<!--|col_I=white1 |text_I=Ineligible for promotion-->
+|col_P=green1 |text_P=Promotion to [[2019–20 La Liga|La Liga]]
+|col_PO=yellow1 |text_PO=Qualification to [[2019 Segunda División play-offs|promotion play-offs]]
+|col_R=red2 |text_R=Relegation to [[2019–20 Segunda División B|Segunda División B]]
+|col_D=black1 |text_D=Expelled from the league by the Federation for financial issues
+
+}}<noinclude>
+{{template reflist}}
+[[Category:2018–19 association football standings in Europe templates|Spain]]
+[[Category:2018–19 Segunda División|Template]]
+[[Category:Spain football standings templates]]
+</noinclude>

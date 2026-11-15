@@ -1,0 +1,103 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|update=complete
+|source=[https://www.laliga.com/en-GB/laliga-smartbank/classification LaLiga SmartBank]
+
+<!--Update team positions here-->
+|team_order=GRA, LPA, LEV, ALA, EIB, ALB, AND, OVI, CAR, TEN, BUR, RAC, ZAR, LEG, HUE, MIR, SPO, VIL, PON, MAL, IBI, LUG
+
+<!--Update team qualifications here (defined below)-->
+|result1=P |result2=P |result3=PO |result4=PO |result5=PO |result6=PO |result18=I |result19=R |result20=R |result21=R |result22=R
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter).-->
+|win_ALA=19|draw_ALA=14|loss_ALA=9|gf_ALA=47|ga_ALA=33<!--Alavés-->
+|win_ALB=17|draw_ALB=16|loss_ALB=9|gf_ALB=58|ga_ALB=47<!--Albacete-->
+|win_AND=16|draw_AND=11|loss_AND=15|gf_AND=47|ga_AND=37<!--Andorra-->
+|win_BUR=13|draw_BUR=15|loss_BUR=14|gf_BUR=33|ga_BUR=35<!--Burgos-->
+|win_CAR=16|draw_CAR=10|loss_CAR=16|gf_CAR=47|ga_CAR=49<!--Cartagena-->
+|win_EIB=19|draw_EIB=14|loss_EIB=9|gf_EIB=45|ga_EIB=36<!--Eibar-->
+|win_GRA=22|draw_GRA=9|loss_GRA=11|gf_GRA=55|ga_GRA=30<!--Granada-->
+|win_HUE=11|draw_HUE=19|loss_HUE=12|gf_HUE=36|ga_HUE=36<!--Huesca-->
+|win_IBI=7|draw_IBI=13|loss_IBI=22|gf_IBI=33|ga_IBI=66<!--Ibiza-->
+|win_LPA=18|draw_LPA=18|loss_LPA=6|gf_LPA=49|ga_LPA=29<!--Las Palmas-->
+|win_LEG=14|draw_LEG=11|loss_LEG=17|gf_LEG=37|ga_LEG=42<!--Leganés-->
+|win_LEV=18|draw_LEV=18|loss_LEV=6|gf_LEV=46|ga_LEV=30<!--Levante-->
+|win_LUG=6|draw_LUG=13|loss_LUG=23|gf_LUG=27|ga_LUG=57<!--Lugo-->
+|win_MAL=10|draw_MAL=14|loss_MAL=18|gf_MAL=37|ga_MAL=44<!--Málaga-->
+|win_MIR=13|draw_MIR=13|loss_MIR=16|gf_MIR=48|ga_MIR=54<!--Mirandés-->
+|win_OVI=16|draw_OVI=11|loss_OVI=15|gf_OVI=34|ga_OVI=35<!--Oviedo-->
+|win_PON=9|draw_PON=17|loss_PON=16|gf_PON=40|ga_PON=53<!--Ponferradina-->
+|win_RAC=14|draw_RAC=12|loss_RAC=16|gf_RAC=39|ga_RAC=40<!--Racing Santander-->
+|win_SPO=11|draw_SPO=17|loss_SPO=14|gf_SPO=43|ga_SPO=48<!--Sporting Gijón-->
+|win_TEN=14|draw_TEN=15|loss_TEN=13|gf_TEN=42|ga_TEN=37<!--Tenerife-->
+|win_VIL=13|draw_VIL=11|loss_VIL=18|gf_VIL=49|ga_VIL=55<!--Villarreal B-->
+|win_ZAR=12|draw_ZAR=17|loss_ZAR=13|gf_ZAR=40|ga_ZAR=39<!--Zaragoza-->
+
+|status_text_X=Assured of promotion playoff, but may still win the league
+|status_GRA=CP|status_LPA=P|status_ALA=OP|status_MAL=R |status_PON=R |status_IBI=R |status_LUG=R
+
+|hth_LPA=Overall goal difference: Las Palmas +20, Levante +16.
+|hth_LEV=LPA
+|hth_ALA=Alavés finished ahead of Eibar on head-to-head points: Eibar 0–0 Alavés, Alavés 2–0 Eibar.
+|hth_EIB=ALA
+|hth_AND=Andorra finished ahead of Oviedo on head-to-head points: Oviedo 0–1 Andorra, Andorra 3–1 Oviedo.
+|hth_OVI=AND
+|hth_BUR=Burgos finished ahead of Racing Santander on head-to-head points: Racing Santander 0–1 Burgos, Burgos 2–1 Racing Santander.
+|hth_RAC=BUR
+|hth_ZAR=Zaragoza finished ahead of Leganés on head-to-head goal difference: Leganés 2–1 Zaragoza, Zaragoza 3–0 Leganés.
+|hth_LEG=ZAR
+|hth_HUE=Huesca finished ahead of Mirandés on head-to-head points: Mirandés 1–1 Huesca, Huesca 1–0 Mirandés.
+|hth_MIR=HUE
+|hth_SPO=Overall goal difference: Sporting Gijón −5, Villarreal B −6.
+|hth_VIL=SPO
+|hth_PON=Ponferradina finished ahead of Málaga on head-to-head goal difference: Málaga 1–0 Ponferradina, Ponferradina 2–0 Málaga.
+|hth_MAL=PON
+
+<!--Team definitions (wikilinks in table)-->
+|name_ALA=[[Deportivo Alavés|Alavés]]
+|name_ALB=[[Albacete Balompié|Albacete]]
+|name_AND=[[FC Andorra|Andorra]]
+|name_BUR=[[Burgos CF|Burgos]]
+|name_CAR=[[FC Cartagena|Cartagena]]
+|name_EIB=[[SD Eibar|Eibar]]
+|name_GRA=[[Granada CF|Granada]]
+|name_HUE=[[SD Huesca|Huesca]]
+|name_IBI=[[UD Ibiza|Ibiza]]
+|name_LPA=[[UD Las Palmas|Las Palmas]]
+|name_LEG=[[CD Leganés|Leganés]]
+|name_LEV=[[Levante UD|Levante]]
+|name_LUG=[[CD Lugo|Lugo]]
+|name_MAL=[[Málaga CF|Málaga]]
+|name_MIR=[[CD Mirandés|Mirandés]]
+|name_OVI=[[Real Oviedo|Oviedo]]
+|name_PON=[[SD Ponferradina|Ponferradina]]
+|name_RAC=[[Racing de Santander|Racing Santander]]
+|name_SPO=[[Sporting de Gijón|Sporting Gijón]]
+|name_TEN=[[CD Tenerife|Tenerife]]
+|name_VIL=[[Villarreal CF B|Villarreal B]]
+|name_ZAR=[[Real Zaragoza|Zaragoza]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) points; 2) head-to-head points; 3) head-to-head goal difference; 4) goal difference; 5) number of goals scored<ref>{{cite news |title=Reglamento General RFEF - Artículo 201. Sistema de puntos |page=104 |url=http://cdn1.sefutbol.com/sites/default/files/pdf/REGLAMENTO-GENERAL-2015-2016.pdf |publisher=[[Royal Spanish Football Federation|RFEF]] |date=1 May 2015 |access-date=30 June 2020}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_I=transparent |text_I=Not eligible for promotion{{Cref2|Note}}
+|col_P=green1 |text_P=Promotion to [[2023–24 La Liga|La Liga]]
+|col_PO=yellow1 |text_PO=Qualification for [[2023 Segunda División play-offs|promotion play-offs]]
+|col_R=red1 |text_R=Relegation to [[2023–24 Primera Federación|Primera Federación]]
+
+}}
+
+'''Notes'''
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|Note VIL|Reserve teams are not eligible for promotion to the same league as the first team.}}
+{{Cnote2 End}}<noinclude>
+
+{{Template reference list}}
+[[Category:2022–23 association football standings in Europe templates|Spain]]
+[[Category:Spain football standings templates]]
+[[Category:2022–23 in Spanish men's football|Template]]
+[[Category:2022–23 in Spanish football leagues|Template]]
+</noinclude>
