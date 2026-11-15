@@ -1,6 +1,6 @@
-# Protocolo del simulador de la Champions League 2026/27 (BORRADOR, pendiente de aprobación de David)
+# Protocolo del simulador de la Champions League 2026/27 (APROBADO por David el 15/11/2026)
 
-Fecha: 15/11/2026. Estado: borrador; no se ha escrito código. David aprobó el 15/11/2026 las seis líneas generales (Wikipedia como fuente, Elo propio sin ClubElo, penaltis 50/50 con ligera ventaja al mejor Elo, validación con 2024/25 y 2025/26, Excel y JSON propios, cuadro reconstruido desde 2025/26). Este documento las concreta; se congela con su huella SHA-256 al aprobarse.
+Fecha: 15/11/2026. Estado: aprobado con las decisiones por defecto de la sección 8; a 15/11/2026 no se ha escrito código. David aprobó el 15/11/2026 las seis líneas generales (Wikipedia como fuente, Elo propio sin ClubElo, penaltis 50/50 con ligera ventaja al mejor Elo, validación con 2024/25 y 2025/26, Excel y JSON propios, cuadro reconstruido desde 2025/26). Este documento las concreta; se congela con su huella SHA-256 al aprobarse.
 
 ## 1. Qué se quiere
 Para cada uno de los 36 equipos de la Champions 2026/27, probabilidad de: acabar en el top 8 (octavos directos), jugar el play-off (9-24), ser eliminado (25-36 o perder el play-off), llegar a octavos, cuartos, semifinales, final y ser campeón; y distribución del puesto en la fase de liga. Hoja especial para los 5 españoles. 10.000 simulaciones.
