@@ -1,0 +1,13 @@
+{
+  "elegida": {
+    "escala_k": 1.0,
+    "ventaja_local": 100.0,
+    "regresion": 0.0,
+    "beta": 2.13610691548521,
+    "c": 0.6408214774391081,
+    "log_loss_sel": 0.8985110900511293
+  },
+  "log_loss_elo_plano_sel": 0.9077173792171979,
+  "log_loss_frecuencias_sel": 1.047473890885546,
+  "partidos_sel": 9800
+}
