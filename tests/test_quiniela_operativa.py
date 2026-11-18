@@ -95,3 +95,18 @@ def test_ev_no_fiable_sin_bote_ni_apuestas(tmp_path, monkeypatch):
                     "--estadisticas", str(FIX / "estadisticas.json"), "--ahora", "2026-11-12T10:00:00", "--no-registrar"])
     ev = json.loads((tmp_path / "j.json").read_text(encoding="utf-8"))["propuesta_ev"]
     assert code == 0 and ev["fiable"] is False and ev["estado"] == "no_fiable" and ev["ev_por_euro"] is None
+
+
+def test_descargar_datos_nota_descarta_jornada_ajena(tmp_path, monkeypatch):
+    """Solo se acepta la nota de la jornada anterior a la abierta; una nota de otra jornada se salta."""
+    import datetime as dt
+
+    notas = {"NOTA_DE_PRENSA_LA_QUINIELA_15_11_26.pdf": 21, "NOTA_DE_PRENSA_LA_QUINIELA_12_11_26.pdf": 20}
+    for nombre in notas:
+        (tmp_path / nombre).write_bytes(nombre.encode())
+    monkeypatch.setattr(pj, "texto_pdf", lambda c: c.decode())
+    monkeypatch.setattr(pj, "extraer_datos_nota", lambda t: {"jornada": notas[t], "bote_eur": 0.0, "apuestas_estimadas": 1.0})
+    f = dt.date(2026, 11, 20)
+    assert pj.descargar_datos_nota(f, tmp_path)["jornada"] == 21          # sin filtro: la más reciente
+    assert pj.descargar_datos_nota(f, tmp_path, jornada_esperada=20)["jornada"] == 20
+    assert pj.descargar_datos_nota(f, tmp_path, jornada_esperada=19) is None

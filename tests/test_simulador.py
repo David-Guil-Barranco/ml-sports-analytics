@@ -287,3 +287,18 @@ def test_diccionario_de_nombres_cubre_los_equipos_de_la_bd():
     con = datos.conectar()
     claves = {r[0] for r in con.execute("SELECT local_id FROM partidos WHERE temporada='2026-27' AND competicion_id IN ('SP1','SP2')")}
     assert claves and all(c in excel._diccionario() for c in claves)
+
+
+def test_tabla_actual_sin_ida_y_vuelta_usa_diferencia_general():
+    """A y B empatan a 3 puntos y solo han jugado la ida (A gana 1-0). Sin la vuelta no vale la mini-liga:
+    manda la diferencia de goles general (B golea 5-0 a C), salvo que se pida lo contrario."""
+    import numpy as np
+    from simulador import desempates as dsp
+    H, A_ = np.array([0, 1]), np.array([1, 2])        # 0=A, 1=B, 2=C
+    GH, GA = np.array([1, 5]), np.array([0, 0])
+    pts, gf, gc = dsp.tabla_de_partidos(3, H, A_, GH, GA)
+    mid = dsp.matriz_partidos(3, H, A_)
+    con, _ = dsp.ordenar_una(pts, gf, gc, GH, GA, mid, np.random.default_rng(0), exigir_ida_vuelta=True)
+    sin, _ = dsp.ordenar_una(pts, gf, gc, GH, GA, mid, np.random.default_rng(0))
+    assert con == [1, 0, 2]
+    assert sin == [0, 1, 2]                            # comportamiento anterior (simulación) intacto

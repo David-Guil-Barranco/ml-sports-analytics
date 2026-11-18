@@ -162,9 +162,12 @@ def descargar_pdf(url: str) -> bytes | None:
     return contenido if contenido[:4] == b"%PDF" else None
 
 
-def descargar_datos_nota(fecha_referencia: date, cache: Path | None = None) -> dict | None:
+def descargar_datos_nota(fecha_referencia: date, cache: Path | None = None,
+                         jornada_esperada: int | None = None) -> dict | None:
     """Busca la nota de prensa más reciente anterior al sorteo (patrón de URL de SELAE; solo se acepta un PDF válido).
 
+    Si se da `jornada_esperada` (la anterior a la abierta), se descartan las notas cuya jornada sea otra
+    (una nota que falte o una jornada entre semana daría bote y recaudación ajenos).
     El PDF válido se guarda en `cache` (data/quiniela/selae_cache/notas_prensa/ por defecto)."""
     cache = cache if cache is not None else ROOT / "data/quiniela/selae_cache/notas_prensa"
     for delta in range(1, 9):
@@ -179,11 +182,22 @@ def descargar_datos_nota(fecha_referencia: date, cache: Path | None = None) -> d
             datos = extraer_datos_nota(texto_pdf(contenido))
         except Exception:  # noqa: BLE001
             continue
+        if jornada_esperada is not None and datos.get("jornada") not in (None, jornada_esperada):
+            continue
         cache.mkdir(parents=True, exist_ok=True)
         if not f_cache.exists():
             f_cache.write_bytes(contenido)
         return {**datos, "url": url, "fecha_nota": f.isoformat()}
     return None
+
+
+def _jornada_previa(j: dict) -> int | None:
+    """Número de la jornada anterior a la abierta; None si no se conoce o es la 1 (cambio de temporada)."""
+    try:
+        n = int(j.get("jornada")) - 1
+    except (TypeError, ValueError):
+        return None
+    return n if n >= 1 else None
 
 
 def cargar_historial(temporada: str):
@@ -341,7 +355,7 @@ def generar(a) -> dict:
             avisos.append(f"No se pudieron descargar los resultados de Football-Data ({e}); se usan los CSV locales.")
     j = obtener_jornada(a)
     fecha_sorteo = dt.date.fromisoformat(j["fecha_sorteo"]) if j.get("fecha_sorteo") else ahora.date()
-    datos_pdf = None if a.sin_red else descargar_datos_nota(fecha_sorteo)
+    datos_pdf = None if a.sin_red else descargar_datos_nota(fecha_sorteo, jornada_esperada=_jornada_previa(j))
     a.datos_nota_pdf = None
     if datos_pdf:
         a.datos_nota_pdf = {k: datos_pdf[k] for k in ("url", "fecha_nota", "jornada", "recaudacion_eur", "bote_eur",

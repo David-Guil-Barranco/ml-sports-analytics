@@ -63,8 +63,16 @@ def ordenar_grupo(T, gh, ga, mid, dg, gf, rng, recursivo=False):
     return out, azar
 
 
-def ordenar_una(pts, gf, gc, gh, ga, mid, rng, recursivo=False):
-    """Clasificación completa de una simulación: lista de equipos de 1.º a último y nº de empates al azar."""
+def _mini_liga_completa(T, mid) -> bool:
+    """True si todos los pares del grupo han jugado ida y vuelta (condición de LaLiga para usar la mini-liga)."""
+    return all(mid[a, b] >= 0 for a in T for b in T if a != b)
+
+
+def ordenar_una(pts, gf, gc, gh, ga, mid, rng, recursivo=False, exigir_ida_vuelta=False):
+    """Clasificación completa de una simulación: lista de equipos de 1.º a último y nº de empates al azar.
+
+    `exigir_ida_vuelta=True` (clasificación a mitad de temporada): si en un grupo empatado falta algún partido
+    entre sus miembros, no se usa la mini-liga y se pasa a la diferencia de goles general."""
     n = len(pts)
     dg = np.asarray(gf) - np.asarray(gc)
     base = sorted(range(n), key=lambda t: -int(pts[t]))
@@ -73,7 +81,11 @@ def ordenar_una(pts, gf, gc, gh, ga, mid, rng, recursivo=False):
         j = i
         while j + 1 < n and pts[base[j + 1]] == pts[base[i]]:
             j += 1
-        r, z = ordenar_grupo(base[i:j + 1], gh, ga, mid, dg, gf, rng, recursivo)
+        grupo = base[i:j + 1]
+        m = mid
+        if exigir_ida_vuelta and len(grupo) > 1 and not _mini_liga_completa(grupo, mid):
+            m = -np.ones_like(mid)
+        r, z = ordenar_grupo(grupo, gh, ga, m, dg, gf, rng, recursivo)
         out += r
         azar += z
         i = j + 1

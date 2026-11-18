@@ -59,3 +59,20 @@ def test_registro_se_niega_si_v4_cambia(tmp_path, monkeypatch):
     monkeypatch.setattr(mv, "comprobar", lambda: (False, "x", "v4 no coincide"))
     with pytest.raises(ValueError, match="NO realizado"):
         mv.registrar(_res(), ruta=tmp_path / "r.csv")
+
+
+def test_segunda_ejecucion_solo_anade_partidos_que_ahora_tienen_cuota(tmp_path, monkeypatch):
+    monkeypatch.setattr(mv, "comprobar", lambda: (True, "abc123", "ok"))
+    ruta = tmp_path / "reg.csv"
+    primera = _res()
+    sin_cuota = {**primera["partidos"][0], "n": 2, "fuente_v4": "v2_respaldo", "cuota_v4": None}
+    primera["partidos"].append(sin_cuota)
+    assert "registrada" in mv.registrar(primera, ruta=ruta)
+    # misma jornada, el partido 2 ya tiene cuota; el 1 no se repite
+    segunda = _res()
+    segunda["partidos"].append({**sin_cuota, "fuente_v4": "v4_mercado", "cuota_v4": {"avg": [2.0, 3.0, 4.0], "captura_utc": "2026-11-14T12:00:00Z"}})
+    assert "R0002" in mv.registrar(segunda, ruta=ruta)
+    df = pd.read_csv(ruta, dtype=str)
+    assert list(df[df.reg_id == "R0002"].n) == ["2"]
+    assert mv.verificar(ruta)[0]
+    assert "no se duplica" in mv.registrar(segunda, ruta=ruta)      # tercera ejecución: nada nuevo

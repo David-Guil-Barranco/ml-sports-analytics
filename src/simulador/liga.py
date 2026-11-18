@@ -71,7 +71,7 @@ class Liga:
         GH = self.jug.gl.to_numpy(int)
         GA = self.jug.gv.to_numpy(int)
         mid = dsp.matriz_partidos(self.n, self.Hj, self.Aj)
-        orden, azar = dsp.ordenar_una(pts, gf, gc, GH, GA, mid, rng)
+        orden, azar = dsp.ordenar_una(pts, gf, gc, GH, GA, mid, rng, exigir_ida_vuelta=True)
         pj = np.bincount(self.Hj, minlength=self.n) + np.bincount(self.Aj, minlength=self.n)
         return {"orden": orden, "pts": pts, "gf": gf, "gc": gc, "pj": pj, "azar": azar}
 

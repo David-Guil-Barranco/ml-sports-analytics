@@ -589,10 +589,16 @@ def copiar_resumen_a_historial(wb, bloques: list[dict]) -> None:
     if not bloque:
         return
     copiados = 0
+    # mientras la jornada está abierta (sin resultados reales) el Resumen manda: un signo cambiado se refleja;
+    # cerrada, el Historial no se toca (puede contener lo realmente jugado)
+    abierta = all(hist[f"{C_REAL}{r}"].value in (None, "") for r in bloque["filas"].values())
     for n in range(1, 16):
         r = bloque["filas"].get(n)
         v = res[f"C{9 + n}"].value
-        if r and v not in (None, "") and hist[f"{C_MIO}{r}"].value in (None, ""):
+        if not r or v in (None, ""):
+            continue
+        actual = hist[f"{C_MIO}{r}"].value
+        if actual in (None, "") or (abierta and str(actual).strip() != str(v).strip()):
             hist[f"{C_MIO}{r}"].value = str(v).strip()
             copiados += 1
     if copiados:
@@ -602,7 +608,8 @@ def copiar_resumen_a_historial(wb, bloques: list[dict]) -> None:
 def actualizar_resumen(wb, datos: dict) -> None:
     ws = wb[HOJA_RESUMEN]
     j_actual = jornada_resumen(ws)
-    if j_actual is not None and datos["jornada"] < j_actual:
+    # una jornada menor es una respuesta atrasada, salvo que la diferencia sea grande (cambio de temporada)
+    if j_actual is not None and j_actual - 10 <= datos["jornada"] < j_actual:
         return
     if j_actual != datos["jornada"]:
         cierre = f" (CIERRE {datos['cierre']})" if datos.get("cierre") else ""

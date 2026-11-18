@@ -192,8 +192,14 @@ def registrar(res: dict, *, permitir_despues_cierre: bool = False, ahora: dt.dat
         raise RuntimeError("El registro v4 tiene columnas de otra versión.")
     jornada, temporada = str(res["jornada"]), str(res["temporada"])
     previos = df[(df.temporada == temporada) & (df.jornada == jornada)] if len(df) else df
+    partidos = res["partidos"]
     if len(previos) and previos.huella_v4.iloc[-1] == huella:
-        return f"v4: ya existe una congelación de la jornada {jornada} con esta huella; no se duplica."
+        # segunda ejecución de la jornada: solo entran los partidos que ahora tienen cuota y antes no
+        # (los ya registrados con cuota no se duplican; el registro previo no se modifica)
+        con_cuota = set(previos[previos.fuente_v4 == "v4_mercado"].n.astype(str))
+        partidos = [d for d in partidos if d["fuente_v4"] == "v4_mercado" and str(d["n"]) not in con_cuota]
+        if not partidos:
+            return f"v4: ya existe una congelación de la jornada {jornada} con esta huella; no se duplica."
     ahora = ahora or dt.datetime.fromisoformat(res["generado_utc"].replace("Z", "+00:00"))
     ahora = (ahora.replace(tzinfo=dt.timezone.utc) if ahora.tzinfo is None else ahora).astimezone(dt.timezone.utc)
     cierre, antes = res.get("cierre"), ""
@@ -205,7 +211,7 @@ def registrar(res: dict, *, permitir_despues_cierre: bool = False, ahora: dt.dat
     reg_id = f"R{len(df.reg_id.unique()) + 1:04d}" if len(df) else "R0001"
     prev = df.hash.iloc[-1] if len(df) else "GENESIS"
     filas = []
-    for d in res["partidos"]:
+    for d in partidos:
         c = d.get("cuota_v4") or {}
         vals = [reg_id, ahora.strftime("%Y-%m-%dT%H:%M:%SZ"), temporada, jornada, res["fecha_corte"], cierre or "", antes,
                 d["n"], d["local"], d["visitante"], d["division"] or "", *d.get("claves_v4", ["", ""]), d["en_modelo"], d["fuente_v4"],

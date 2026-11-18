@@ -1,12 +1,12 @@
 {
  "descripcion": "Congelación de v4 (mercado Avg + calibración M2) para el registro prospectivo 2026/27.",
- "congelado_utc": "2026-11-14T09:57:53Z",
- "motivo": "congelación inicial",
- "huella": "5a518943bc991e30",
+ "congelado_utc": "2026-11-18T16:10:22Z",
+ "motivo": "registrar: una segunda ejecución de la jornada añade los partidos que pasan a tener cuota (antes solo contaba la primera); probabilidades y parámetros sin cambios",
+ "huella": "29d404ed3e586888",
  "archivos": {
   "src/laliga/v4/candidatos_v4.py": "0b9051ba1fc7a1b3d1fa2c18d67ae63dcd73e9be981c6d9587bc9cc0264dda28",
   "src/laliga/v4/evaluar_v4.py": "66b714ac2de246412c0ed93a9091190f384b5f65b7b7518586f338f79228bc27",
-  "src/quiniela/mercado_v4.py": "86bb3e2fbe4cfe186b97fe655825bc6d9289a660dcb8dfbb974c7572127cf05b",
+  "src/quiniela/mercado_v4.py": "21a4150f3bbc8b4841048cac51adcc1d0e5426108e8a9073517751c2a92076db",
   "data/laliga/v4/seleccion.json": "9d6f1dc897a4c41b52f66b5c74220b1ce1311aaa1180aea637064c35d11fdea0",
   "data/laliga/v4/params_m2_produccion.json": "84be5d902ef05edb986fe215d17f95974c14bb24c78887424b1a9fd39879f61a"
  },
@@ -18,5 +18,11 @@
   "b_X": 0.017159872984252006,
   "b_2": -0.05806545302898546
  },
- "historial": []
+ "historial": [
+  {
+   "congelado_utc": "2026-11-14T09:57:53Z",
+   "huella": "5a518943bc991e30",
+   "motivo": "congelación inicial"
+  }
+ ]
 }
