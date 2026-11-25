@@ -1,6 +1,6 @@
 name: Actualizar diario
 
-# Cada día a las 10:00 UTC (11:00 en horario de invierno, 12:00 en verano):
+# Cada día a las 10:10 UTC (11:10 en horario de invierno, 12:10 en verano):
 #  1. actualizar_todo.py  -> resultados 26-27, BD, simulador de ligas y Champions
 #  2. predecir_jornada.py -> jornada abierta de la Quiniela; registra v1/v2/v4 en el registro
 #                            prospectivo si es antes del cierre (lo decide el propio script)
@@ -8,7 +8,7 @@ name: Actualizar diario
 # outputs/ está ignorado por git: se sube como artifact (7 días).
 on:
   schedule:
-    - cron: "0 10 * * *"
+    - cron: "10 10 * * *"
   workflow_dispatch:
 
 permissions:
