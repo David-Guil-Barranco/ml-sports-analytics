@@ -1,0 +1,86 @@
+name: Actualizar diario
+
+# Cada día a las 10:00 UTC (11:00 en horario de invierno, 12:00 en verano):
+#  1. actualizar_todo.py  -> resultados 26-27, BD, simulador de ligas y Champions
+#  2. predecir_jornada.py -> jornada abierta de la Quiniela; registra v1/v2/v4 en el registro
+#                            prospectivo si es antes del cierre (lo decide el propio script)
+#  3. commit de los datos versionados que hayan cambiado (CSV 26-27, registro prospectivo, cuotas, % público)
+# outputs/ está ignorado por git: se sube como artifact (7 días).
+on:
+  schedule:
+    - cron: "0 10 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-diario
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      TZ: Europe/Madrid
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # version_codigo del registro usa el hash de git
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalar dependencias
+        run: |
+          grep -vE '^(streamlit|google-genai|python-dotenv)' requirements.txt > /tmp/req.txt
+          pip install -r /tmp/req.txt
+
+      - name: Actualizar resultados, BD y simuladores
+        id: actualizar
+        continue-on-error: true
+        run: python src/actualizar_todo.py
+
+      - name: Predecir la jornada y registrar
+        id: predecir
+        continue-on-error: true
+        run: python src/quiniela/predecir_jornada.py
+
+      - name: Guardar datos versionados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/laliga/SP1_26-27_*.csv data/laliga/SP2_26-27_*.csv \
+                  data/prospectivo_2026_27 data/quiniela/cuotas data/quiniela/publico/porcentajes_publico.csv
+          if git diff --cached --quiet; then
+            echo "Sin cambios que guardar."
+          else
+            git commit -m "data: actualización automática $(date +%Y-%m-%d)"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+
+      - name: Subir salidas
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: salidas-${{ github.run_id }}
+          retention-days: 7
+          if-no-files-found: warn
+          path: |
+            outputs/jornada_actual.json
+            outputs/jornada_actual.csv
+            outputs/ultima_actualizacion.txt
+            outputs/ultima_actualizacion.json
+            outputs/simulacion_temporada.json
+            outputs/simulacion_temporada.xlsx
+            outputs/simulacion_champions.json
+            outputs/simulacion_champions.xlsx
+            outputs/logs/
+
+      - name: Fallar si algún paso falló
+        if: steps.actualizar.outcome == 'failure' || steps.predecir.outcome == 'failure'
+        run: |
+          echo "actualizar_todo: ${{ steps.actualizar.outcome }} | predecir_jornada: ${{ steps.predecir.outcome }}"
+          exit 1
