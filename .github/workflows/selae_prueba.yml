@@ -1,0 +1,40 @@
+name: SELAE (prueba)
+
+# Prueba: ¿responde SELAE (API y nota de prensa) desde un servidor de GitHub?
+# Ejecuta predecir_jornada SIN registrar (no toca el registro prospectivo) y sube el resultado.
+on:
+  workflow_dispatch:
+  push:
+    branches: [agente/2026-11-13]
+    paths: [.github/workflows/selae_prueba.yml]
+
+jobs:
+  selae:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalar dependencias
+        run: |
+          grep -vE '^(streamlit|google-genai|python-dotenv)' requirements.txt > /tmp/req.txt
+          pip install -r /tmp/req.txt
+      - name: predecir_jornada (sin registrar)
+        run: python src/quiniela/predecir_jornada.py --descargar-resultados --no-registrar
+        env:
+          TZ: Europe/Madrid
+      - name: Subir resultados
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: selae-${{ github.run_id }}
+          retention-days: 7
+          if-no-files-found: warn
+          path: |
+            outputs/jornada_actual.json
+            outputs/jornada_actual.csv
+            data/quiniela/cuotas/
+            data/quiniela/publico/porcentajes_publico.csv
