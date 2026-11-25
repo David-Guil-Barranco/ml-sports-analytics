@@ -57,7 +57,7 @@ jobs:
             echo "Sin cambios que guardar."
           else
             git commit -m "data: actualización automática $(date +%Y-%m-%d)"
-            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
 
