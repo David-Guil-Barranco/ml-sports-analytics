@@ -26,6 +26,18 @@ jobs:
         run: python src/quiniela/predecir_jornada.py --descargar-resultados --no-registrar
         env:
           TZ: Europe/Madrid
+      - name: Diagnóstico nota de prensa
+        if: always()
+        run: |
+          python - <<'PY'
+          import sys; sys.path.insert(0, "src/quiniela")
+          import predecir_jornada as p
+          from curl_cffi import requests as cr
+          for d in ("22_11_26", "15_11_26"):
+              u = f"https://www.loteriasyapuestas.es/f/loterias/documentos/Quiniela/Notas%20de%20prensa/NOTA_DE_PRENSA_LA_QUINIELA_{d}.pdf"
+              r = cr.get(u, impersonate="chrome", timeout=20)
+              print(d, r.status_code, len(r.content), r.content[:4])
+          PY
       - name: Subir resultados
         if: always()
         uses: actions/upload-artifact@v4
