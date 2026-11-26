@@ -30,7 +30,8 @@ Log "== Sincronizacion (raiz $raiz) =="
 Set-Location $raiz
 # Datos que escribe GitHub: si en local se tocaron (p. ej. con actualizar_todo), se descartan; GitHub manda.
 $pertenecen = @("data/laliga/SP1_26-27_*.csv", "data/laliga/SP2_26-27_*.csv", "data/prospectivo_2026_27",
-                "data/quiniela/cuotas", "data/quiniela/publico/porcentajes_publico.csv")
+                "data/quiniela/cuotas", "data/quiniela/publico/porcentajes_publico.csv",
+                "data/champions/predicciones_2026_27", "data/simulador/predicciones_2026_27")
 foreach ($p in $pertenecen) { & git restore --source=HEAD --worktree -- $p 2>$null | Out-Null }
 & git fetch origin main 2>&1 | ForEach-Object { Log "git fetch: $_" }
 $antes = (& git rev-parse --short HEAD).Trim()

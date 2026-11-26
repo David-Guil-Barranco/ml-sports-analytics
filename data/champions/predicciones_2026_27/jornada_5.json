@@ -1,0 +1,5207 @@
+{
+ "schema_version": 1,
+ "generado": "2026-11-26T20:23:45+01:00",
+ "temporada": "2026/27",
+ "modelo": "Elo europeo propio + Poisson/Dixon-Coles",
+ "n_simulaciones": 50000,
+ "semilla": 20261115,
+ "huella_entradas": "b8a0ffc26c481820",
+ "fase_liga": {
+  "jornadas_jugadas": 5,
+  "jornadas_totales": 8,
+  "partidos_jugados": 90,
+  "partidos_pendientes": 54,
+  "ultimo_resultado": "2026-11-25"
+ },
+ "validacion": {
+  "estado": "validado",
+  "aviso_potencia": true,
+  "texto": "Validación retrospectiva (2024/25 y 2025/26, 72 equipos-temporada, potencia muy baja): publicable (no es peor que ambas referencias en el Brier de top 8). Brier de top 8 en C1-C3: simulador 0,1167, Elo sin simulación 0,1759, uniforme 0,1728.",
+  "equipos_temporada": 72
+ },
+ "avisos": [
+  "Incertidumbre mayor en los clubes sin liga en Football-Data (Bodø/Glimt, Shakhtar Donetsk, Slavia de Praga, Slovan Bratislava, LASK, Viking FK, Sabah FK): su Elo parte 60 puntos por debajo de la media de las ligas y solo se corrige con partidos europeos.",
+  "Calendario y resultados de la caché de Wikipedia del 2026-11-26 19:24 (sin petición de red).",
+  "Validación con solo dos temporadas (72 equipos-temporada): potencia estadística muy baja."
+ ],
+ "supuestos": [
+  "Elo europeo propio (K = 16, margen de goles, ventaja de local 55) con ligas nacionales y Champions; un único parámetro ajustado (ancla entre ligas = 0.4) con 2009/10-2022/23 y confirmado en 2023/24-2025/26.",
+  "p(1X2) a partir de la diferencia de Elo, calibrada con partidos de Champions; goles con Poisson y corrección Dixon-Coles (rho congelado del proyecto).",
+  "La p de cada partido es fija durante la simulación (sin rachas, lesiones ni actualización del Elo dentro de la simulación).",
+  "Fase de liga: partidos jugados fijos y pendientes simulados. Desempates: diferencia de goles, goles a favor, goles a favor fuera, victorias, victorias fuera; el resto (rivales, disciplina, coeficiente) no es simulable y se resuelve al azar.",
+  "Play-off y eliminatorias a doble partido: suma de goles, sin gol de visitante, prórroga con las tasas de la vuelta divididas entre 3, penaltis 52/48 para el club de mayor Elo. Final a partido único en campo neutral.",
+  "Cuadro de octavos, cuartos y semifinales reconstruido de forma empírica con 2024/25 y 2025/26 (no se ha podido leer el Anexo B del reglamento); el emparejamiento dentro de cada bloque se sortea y la vuelta en casa de cuartos y semifinales también. No se modelan restricciones por asociación en los sorteos.",
+  "Calendario y resultados de 2026/27 tomados de Wikipedia; la lista de 36 equipos es la de Wikipedia, provisional hasta la admisión final de UEFA.",
+  "No hay cuotas de Champions (Football-Data no las da): los equipos españoles usan el mismo Elo europeo, sin v4."
+ ],
+ "fuentes": [
+  {
+   "nombre": "Wikipedia (en inglés): «2026–27 UEFA Champions League league phase»",
+   "licencia": "CC BY-SA 4.0",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League_league_phase"
+  },
+  {
+   "nombre": "Football-Data.co.uk (ligas nacionales de Inglaterra, Alemania, Italia, Francia, Portugal, Países Bajos, Bélgica, Escocia, Turquía y Grecia)",
+   "licencia": "uso personal con atribución",
+   "url": "https://www.football-data.co.uk"
+  },
+  {
+   "nombre": "Resultados europeos 1992/93-2025/26 y ligas de España (BD local: footballcsv y openfootball, CC0; Football-Data)",
+   "licencia": "CC0 / Football-Data",
+   "url": "data/bd/futbol.sqlite"
+  }
+ ],
+ "empates_residuales": {
+  "simulaciones_con_empate_sin_resolver": 933,
+  "entre_8_y_9": 13,
+  "entre_24_y_25": 31
+ },
+ "rondas": [
+  "top8",
+  "playoff",
+  "eliminado_liga",
+  "eliminado_playoff",
+  "octavos",
+  "cuartos",
+  "semifinales",
+  "final",
+  "campeon"
+ ],
+ "suma_por_ronda": {
+  "top8": 8.0,
+  "playoff": 16.0,
+  "eliminado_liga": 12.0,
+  "eliminado_playoff": 8.0,
+  "octavos": 16.0,
+  "cuartos": 8.0,
+  "semifinales": 4.0,
+  "final": 2.0,
+  "campeon": 1.0
+ },
+ "equipos": [
+  {
+   "clave": "Real Madrid|ESP",
+   "equipo": "Real Madrid",
+   "equipo_wikipedia": "Real Madrid",
+   "pais": "ESP",
+   "bote": 1,
+   "espanol": true,
+   "elo": 2050.2,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 215,
+   "puntos_actuales": 15,
+   "partidos_jugados": 5,
+   "puesto_actual": 1,
+   "puntos_esperados": 20.813,
+   "puesto_medio": 1.935,
+   "posiciones": [
+    0.52204,
+    0.23906,
+    0.11544,
+    0.06846,
+    0.0336,
+    0.0115,
+    0.0054,
+    0.00228,
+    0.00126,
+    0.00062,
+    0.00028,
+    6e-05,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p_top8": 0.99778,
+   "p_playoff": 0.00222,
+   "p_eliminado_liga": 0.0,
+   "p_eliminado_playoff": 0.00028,
+   "p_octavos": 0.99972,
+   "p_cuartos": 0.7873,
+   "p_semifinales": 0.50878,
+   "p_final": 0.27338,
+   "p_campeon": 0.13598,
+   "dg_esperada": 13.054
+  },
+  {
+   "clave": "paris saint germain|FRA",
+   "equipo": "Paris Saint-Germain",
+   "equipo_wikipedia": "Paris Saint-Germain",
+   "pais": "FRA",
+   "bote": 1,
+   "espanol": false,
+   "elo": 2075.9,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 154,
+   "puntos_actuales": 13,
+   "partidos_jugados": 5,
+   "puesto_actual": 2,
+   "puntos_esperados": 18.91,
+   "puesto_medio": 3.246,
+   "posiciones": [
+    0.23504,
+    0.26146,
+    0.17638,
+    0.09692,
+    0.08068,
+    0.05866,
+    0.0328,
+    0.01764,
+    0.00964,
+    0.00872,
+    0.00778,
+    0.0063,
+    0.00386,
+    0.00238,
+    0.00118,
+    0.00046,
+    0.0001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p_top8": 0.95958,
+   "p_playoff": 0.04042,
+   "p_eliminado_liga": 0.0,
+   "p_eliminado_playoff": 0.0046,
+   "p_octavos": 0.9954,
+   "p_cuartos": 0.80466,
+   "p_semifinales": 0.54016,
+   "p_final": 0.32136,
+   "p_campeon": 0.16974,
+   "dg_esperada": 17.8773
+  },
+  {
+   "clave": "Barcelona|ESP",
+   "equipo": "FC Barcelona",
+   "equipo_wikipedia": "Barcelona",
+   "pais": "ESP",
+   "bote": 1,
+   "espanol": true,
+   "elo": 2071.2,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 199,
+   "puntos_actuales": 12,
+   "partidos_jugados": 5,
+   "puesto_actual": 4,
+   "puntos_esperados": 18.064,
+   "puesto_medio": 4.305,
+   "posiciones": [
+    0.12634,
+    0.17758,
+    0.1957,
+    0.14622,
+    0.0945,
+    0.07374,
+    0.0534,
+    0.03764,
+    0.02756,
+    0.01958,
+    0.01366,
+    0.01062,
+    0.00858,
+    0.0055,
+    0.00362,
+    0.00258,
+    0.00164,
+    0.00094,
+    0.00058,
+    2e-05,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p_top8": 0.90512,
+   "p_playoff": 0.09488,
+   "p_eliminado_liga": 0.0,
+   "p_eliminado_playoff": 0.01138,
+   "p_octavos": 0.98862,
+   "p_cuartos": 0.7823,
+   "p_semifinales": 0.51234,
+   "p_final": 0.295,
+   "p_campeon": 0.15784,
+   "dg_esperada": 14.095
+  },
+  {
+   "clave": "arsenal|ENG",
+   "equipo": "Arsenal FC",
+   "equipo_wikipedia": "Arsenal",
+   "pais": "ENG",
+   "bote": 1,
+   "espanol": false,
+   "elo": 2118.8,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 132,
+   "puntos_actuales": 11,
+   "partidos_jugados": 5,
+   "puesto_actual": 7,
+   "puntos_esperados": 17.667,
+   "puesto_medio": 5.135,
+   "posiciones": [
+    0.0477,
+    0.13264,
+    0.14888,
+    0.15526,
+    0.15948,
+    0.11184,
+    0.06512,
+    0.04196,
+    0.03848,
+    0.03398,
+    0.02466,
+    0.01618,
+    0.0105,
+    0.00554,
+    0.00264,
+    0.00166,
+    0.00144,
+    0.0011,
+    0.00048,
+    0.00028,
+    0.00014,
+    4e-05,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p_top8": 0.86288,
+   "p_playoff": 0.13712,
+   "p_eliminado_liga": 0.0,
+   "p_eliminado_playoff": 0.01254,
+   "p_octavos": 0.98746,
+   "p_cuartos": 0.82796,
+   "p_semifinales": 0.59722,
+   "p_final": 0.4037,
+   "p_campeon": 0.24352,
+   "dg_esperada": 9.6714
+  },
+  {
+   "clave": "liverpool|ENG",
+   "equipo": "Liverpool FC",
+   "equipo_wikipedia": "Liverpool",
+   "pais": "ENG",
+   "bote": 1,
+   "espanol": false,
+   "elo": 1962.4,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 116,
+   "puntos_actuales": 12,
+   "partidos_jugados": 5,
+   "puesto_actual": 5,
+   "puntos_esperados": 17.64,
+   "puesto_medio": 5.173,
+   "posiciones": [
+    0.05324,
+    0.11176,
+    0.15732,
+    0.18544,
+    0.13786,
+    0.09572,
+    0.07158,
+    0.05314,
+    0.04146,
+    0.029,
+    0.01858,
+    0.01366,
+    0.00918,
+    0.00784,
+    0.0054,
+    0.00344,
+    0.0027,
+    0.00142,
+    0.00094,
+    0.00028,
+    4e-05,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p_top8": 0.86606,
+   "p_playoff": 0.13394,
+   "p_eliminado_liga": 0.0,
+   "p_eliminado_playoff": 0.03038,
+   "p_octavos": 0.96962,
+   "p_cuartos": 0.62162,
+   "p_semifinales": 0.27794,
+   "p_final": 0.10524,
+   "p_campeon": 0.03992,
+   "dg_esperada": 9.5029
+  },
+  {
+   "clave": "bayern munchen|GER",
+   "equipo": "Bayern de Múnich",
+   "equipo_wikipedia": "Bayern Munich",
+   "pais": "GER",
+   "bote": 1,
+   "espanol": false,
+   "elo": 2073.5,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 211,
+   "puntos_actuales": 8,
+   "partidos_jugados": 5,
+   "puesto_actual": 15,
+   "puntos_esperados": 14.984,
+   "puesto_medio": 9.178,
+   "posiciones": [
+    0.0,
+    0.00064,
+    0.00934,
+    0.05502,
+    0.12282,
+    0.12874,
+    0.08864,
+    0.09184,
+    0.10024,
+    0.09172,
+    0.07848,
+    0.05754,
+    0.03522,
+    0.0247,
+    0.02274,
+    0.02264,
+    0.02088,
+    0.01838,
+    0.01246,
+    0.00772,
+    0.0041,
+    0.00208,
+    0.00162,
+    0.00096,
+    0.00092,
+    0.00038,
+    0.00016,
+    0.0,
+    2e-05,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p_top8": 0.49704,
+   "p_playoff": 0.50148,
+   "p_eliminado_liga": 0.00148,
+   "p_eliminado_playoff": 0.065,
+   "p_octavos": 0.93352,
+   "p_cuartos": 0.68262,
+   "p_semifinales": 0.4207,
+   "p_final": 0.2497,
+   "p_campeon": 0.1311,
+   "dg_esperada": 11.1409
+  },
+  {
+   "clave": "como|ITA",
+   "equipo": "Como 1907",
+   "equipo_wikipedia": "Como",
+   "pais": "ITA",
+   "bote": 4,
+   "espanol": false,
+   "elo": 1875.3,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 5,
+   "puntos_actuales": 12,
+   "partidos_jugados": 5,
+   "puesto_actual": 3,
+   "puntos_esperados": 14.641,
+   "puesto_medio": 9.698,
+   "posiciones": [
+    0.00974,
+    0.02614,
+    0.04166,
+    0.05012,
+    0.05268,
+    0.07364,
+    0.08466,
+    0.09054,
+    0.08386,
+    0.0669,
+    0.062,
+    0.0653,
+    0.06776,
+    0.05938,
+    0.05678,
+    0.04918,
+    0.03434,
+    0.01774,
+    0.00632,
+    0.00114,
+    0.00012,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p_top8": 0.42918,
+   "p_playoff": 0.57082,
+   "p_eliminado_liga": 0.0,
+   "p_eliminado_playoff": 0.21452,
+   "p_octavos": 0.78548,
+   "p_cuartos": 0.31902,
+   "p_semifinales": 0.0953,
+   "p_final": 0.025,
+   "p_campeon": 0.00708,
+   "dg_esperada": 11.4888
+  },
+  {
+   "clave": "manchester city|ENG",
+   "equipo": "Manchester City",
+   "equipo_wikipedia": "Manchester City",
+   "pais": "ENG",
+   "bote": 1,
+   "espanol": false,
+   "elo": 1981.5,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 150,
+   "puntos_actuales": 10,
+   "partidos_jugados": 5,
+   "puesto_actual": 8,
+   "puntos_esperados": 14.89,
+   "puesto_medio": 9.918,
+   "posiciones": [
+    0.00192,
+    0.01738,
+    0.03788,
+    0.03536,
+    0.05502,
+    0.09926,
+    0.11678,
+    0.0931,
+    0.06354,
+    0.06258,
+    0.07156,
+    0.0768,
+    0.06506,
+    0.04992,
+    0.03304,
+    0.02408,
+    0.02046,
+    0.01748,
+    0.01858,
+    0.0161,
+    0.0125,
+    0.00694,
+    0.00338,
+    0.00096,
+    0.00028,
+    2e-05,
+    2e-05,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p_top8": 0.4567,
+   "p_playoff": 0.54298,
+   "p_eliminado_liga": 0.00032,
+   "p_eliminado_playoff": 0.1245,
+   "p_octavos": 0.87518,
+   "p_cuartos": 0.50638,
+   "p_semifinales": 0.23558,
+   "p_final": 0.10034,
+   "p_campeon": 0.04216,
+   "dg_esperada": 6.1315
+  },
+  {
+   "clave": "borussia dortmund|GER",
+   "equipo": "Borussia Dortmund",
+   "equipo_wikipedia": "Borussia Dortmund",
+   "pais": "GER",
+   "bote": 2,
+   "espanol": false,
+   "elo": 1915.9,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 135,
+   "puntos_actuales": 10,
+   "partidos_jugados": 5,
+   "puesto_actual": 10,
+   "puntos_esperados": 15.127,
+   "puesto_medio": 10.158,
+   "posiciones": [
+    0.00078,
+    0.0101,
+    0.03428,
+    0.04898,
+    0.05978,
+    0.08934,
+    0.1059,
+    0.09618,
+    0.0727,
+    0.05564,
+    0.05394,
+    0.0651,
+    0.06542,
+    0.0561,
+    0.04678,
+    0.03558,
+    0.02578,
+    0.01884,
+    0.01552,
+    0.01364,
+    0.01198,
+    0.00812,
+    0.00498,
+    0.00302,
+    0.0011,
+    0.00034,
+    8e-05,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p_top8": 0.44534,
+   "p_playoff": 0.55314,
+   "p_eliminado_liga": 0.00152,
+   "p_eliminado_playoff": 0.18082,
+   "p_octavos": 0.81766,
+   "p_cuartos": 0.38794,
+   "p_semifinales": 0.13552,
+   "p_final": 0.043,
+   "p_campeon": 0.01472,
+   "dg_esperada": 3.6552
+  },
+  {
+   "clave": "Betis|ESP",
+   "equipo": "Real Betis",
+   "equipo_wikipedia": "Real Betis",
+   "pais": "ESP",
+   "bote": 2,
+   "espanol": true,
+   "elo": 1868.1,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 5,
+   "puntos_actuales": 12,
+   "partidos_jugados": 5,
+   "puesto_actual": 6,
+   "puntos_esperados": 15.053,
+   "puesto_medio": 10.471,
+   "posiciones": [
+    0.0028,
+    0.0121,
+    0.03102,
+    0.0515,
+    0.06068,
+    0.05142,
+    0.06328,
+    0.0802,
+    0.09492,
+    0.0954,
+    0.08206,
+    0.0566,
+    0.0453,
+    0.0451,
+    0.05142,
+    0.05436,
+    0.04896,
+    0.0363,
+    0.02382,
+    0.00948,
+    0.00286,
+    0.00038,
+    4e-05,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p_top8": 0.353,
+   "p_playoff": 0.647,
+   "p_eliminado_liga": 0.0,
+   "p_eliminado_playoff": 0.25202,
+   "p_octavos": 0.74798,
+   "p_cuartos": 0.2824,
+   "p_semifinales": 0.08216,
+   "p_final": 0.02066,
+   "p_campeon": 0.00586,
+   "dg_esperada": 2.0917
+  },
+  {
+   "clave": "inter|ITA",
+   "equipo": "Inter de Milán",
+   "equipo_wikipedia": "Inter Milan",
+   "pais": "ITA",
+   "bote": 1,
+   "espanol": false,
+   "elo": 1946.1,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 116,
+   "puntos_actuales": 9,
+   "partidos_jugados": 5,
+   "puesto_actual": 12,
+   "puntos_esperados": 14.149,
+   "puesto_medio": 11.537,
+   "posiciones": [
+    8e-05,
+    0.00346,
+    0.01888,
+    0.04144,
+    0.04468,
+    0.0487,
+    0.06876,
+    0.07432,
+    0.08376,
+    0.08322,
+    0.0712,
+    0.06386,
+    0.0622,
+    0.0609,
+    0.05476,
+    0.04788,
+    0.04326,
+    0.03532,
+    0.02528,
+    0.01916,
+    0.016,
+    0.01294,
+    0.00926,
+    0.00556,
+    0.00334,
+    0.0014,
+    0.0003,
+    6e-05,
+    2e-05,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p_top8": 0.30032,
+   "p_playoff": 0.69456,
+   "p_eliminado_liga": 0.00512,
+   "p_eliminado_playoff": 0.19444,
+   "p_octavos": 0.80044,
+   "p_cuartos": 0.39052,
+   "p_semifinales": 0.1583,
+   "p_final": 0.05766,
+   "p_campeon": 0.02172,
+   "dg_esperada": 5.5924
+  },
+  {
+   "clave": "aston villa|ENG",
+   "equipo": "Aston Villa",
+   "equipo_wikipedia": "Aston Villa",
+   "pais": "ENG",
+   "bote": 2,
+   "espanol": false,
+   "elo": 1885.6,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 17,
+   "puntos_actuales": 9,
+   "partidos_jugados": 5,
+   "puesto_actual": 11,
+   "puntos_esperados": 13.829,
+   "puesto_medio": 12.05,
+   "posiciones": [
+    0.00016,
+    0.00446,
+    0.01904,
+    0.02986,
+    0.03314,
+    0.0459,
+    0.06252,
+    0.07586,
+    0.0837,
+    0.0753,
+    0.06426,
+    0.06382,
+    0.0692,
+    0.06266,
+    0.05528,
+    0.05256,
+    0.04904,
+    0.03812,
+    0.02852,
+    0.02312,
+    0.02094,
+    0.01578,
+    0.01206,
+    0.00724,
+    0.00464,
+    0.00208,
+    0.00064,
+    8e-05,
+    2e-05,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p_top8": 0.27094,
+   "p_playoff": 0.7216,
+   "p_eliminado_liga": 0.00746,
+   "p_eliminado_playoff": 0.27484,
+   "p_octavos": 0.7177,
+   "p_cuartos": 0.27666,
+   "p_semifinales": 0.0869,
+   "p_final": 0.02408,
+   "p_campeon": 0.00724,
+   "dg_esperada": 6.0652
+  },
+  {
+   "clave": "brugge|BEL",
+   "equipo": "Club Brugge",
+   "equipo_wikipedia": "Club Brugge",
+   "pais": "BEL",
+   "bote": 2,
+   "espanol": false,
+   "elo": 1830.8,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 75,
+   "puntos_actuales": 9,
+   "partidos_jugados": 5,
+   "puesto_actual": 13,
+   "puntos_esperados": 13.646,
+   "puesto_medio": 13.567,
+   "posiciones": [
+    4e-05,
+    0.00046,
+    0.00556,
+    0.01896,
+    0.03056,
+    0.03364,
+    0.04056,
+    0.06258,
+    0.07434,
+    0.07614,
+    0.06538,
+    0.05498,
+    0.05486,
+    0.05874,
+    0.06194,
+    0.05906,
+    0.05752,
+    0.05244,
+    0.04242,
+    0.0319,
+    0.02428,
+    0.0216,
+    0.02094,
+    0.01844,
+    0.01624,
+    0.01054,
+    0.0043,
+    0.00134,
+    0.0002,
+    4e-05,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p_top8": 0.19236,
+   "p_playoff": 0.77498,
+   "p_eliminado_liga": 0.03266,
+   "p_eliminado_playoff": 0.37746,
+   "p_octavos": 0.58988,
+   "p_cuartos": 0.1688,
+   "p_semifinales": 0.0406,
+   "p_final": 0.00888,
+   "p_campeon": 0.00254,
+   "dg_esperada": 1.8213
+  },
+  {
+   "clave": "galatasaray|TUR",
+   "equipo": "Galatasaray",
+   "equipo_wikipedia": "Galatasaray",
+   "pais": "TUR",
+   "bote": 3,
+   "espanol": false,
+   "elo": 1824.9,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 69,
+   "puntos_actuales": 9,
+   "partidos_jugados": 5,
+   "puesto_actual": 14,
+   "puntos_esperados": 13.263,
+   "puesto_medio": 14.652,
+   "posiciones": [
+    0.0,
+    0.00058,
+    0.0036,
+    0.00868,
+    0.01108,
+    0.01178,
+    0.02098,
+    0.03934,
+    0.06372,
+    0.08072,
+    0.07602,
+    0.05588,
+    0.04822,
+    0.05768,
+    0.07358,
+    0.08154,
+    0.08094,
+    0.07282,
+    0.05588,
+    0.03442,
+    0.0242,
+    0.02404,
+    0.0232,
+    0.02044,
+    0.01542,
+    0.00952,
+    0.00422,
+    0.00118,
+    0.00026,
+    4e-05,
+    2e-05,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p_top8": 0.09604,
+   "p_playoff": 0.8733,
+   "p_eliminado_liga": 0.03066,
+   "p_eliminado_playoff": 0.4367,
+   "p_octavos": 0.53264,
+   "p_cuartos": 0.1372,
+   "p_semifinales": 0.03408,
+   "p_final": 0.00652,
+   "p_campeon": 0.00146,
+   "dg_esperada": 0.013
+  },
+  {
+   "clave": "sporting cp|POR",
+   "equipo": "Sporting de Portugal",
+   "equipo_wikipedia": "Sporting CP",
+   "pais": "POR",
+   "bote": 2,
+   "espanol": false,
+   "elo": 1853.7,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 73,
+   "puntos_actuales": 10,
+   "partidos_jugados": 5,
+   "puesto_actual": 9,
+   "puntos_esperados": 12.665,
+   "puesto_medio": 15.666,
+   "posiciones": [
+    0.00012,
+    0.00218,
+    0.00494,
+    0.00584,
+    0.01084,
+    0.0217,
+    0.03158,
+    0.0341,
+    0.03076,
+    0.03244,
+    0.04662,
+    0.05932,
+    0.0682,
+    0.07016,
+    0.06552,
+    0.05626,
+    0.05208,
+    0.05296,
+    0.0635,
+    0.07284,
+    0.07124,
+    0.06096,
+    0.0481,
+    0.02462,
+    0.01024,
+    0.00248,
+    0.0004,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p_top8": 0.1113,
+   "p_playoff": 0.87558,
+   "p_eliminado_liga": 0.01312,
+   "p_eliminado_playoff": 0.41686,
+   "p_octavos": 0.57002,
+   "p_cuartos": 0.16634,
+   "p_semifinales": 0.0458,
+   "p_final": 0.01076,
+   "p_campeon": 0.00304,
+   "dg_esperada": 1.5672
+  },
+  {
+   "clave": "Ath Madrid|ESP",
+   "equipo": "Atlético de Madrid",
+   "equipo_wikipedia": "Atlético Madrid",
+   "pais": "ESP",
+   "bote": 1,
+   "espanol": true,
+   "elo": 1905.7,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 154,
+   "puntos_actuales": 7,
+   "partidos_jugados": 5,
+   "puesto_actual": 18,
+   "puntos_esperados": 12.44,
+   "puesto_medio": 15.825,
+   "posiciones": [
+    0.0,
+    0.0,
+    0.0,
+    0.00048,
+    0.00538,
+    0.0204,
+    0.04086,
+    0.04292,
+    0.0322,
+    0.03302,
+    0.05136,
+    0.07326,
+    0.082,
+    0.07534,
+    0.06226,
+    0.0487,
+    0.0441,
+    0.04966,
+    0.05584,
+    0.0589,
+    0.05422,
+    0.0422,
+    0.03306,
+    0.0248,
+    0.01842,
+    0.01722,
+    0.01402,
+    0.01084,
+    0.00596,
+    0.0021,
+    0.00042,
+    6e-05,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p_top8": 0.11004,
+   "p_playoff": 0.82092,
+   "p_eliminado_liga": 0.06904,
+   "p_eliminado_playoff": 0.31008,
+   "p_octavos": 0.62088,
+   "p_cuartos": 0.227,
+   "p_semifinales": 0.07996,
+   "p_final": 0.02474,
+   "p_campeon": 0.00792,
+   "dg_esperada": 3.075
+  },
+  {
+   "clave": "fenerbahce|TUR",
+   "equipo": "Fenerbahçe",
+   "equipo_wikipedia": "Fenerbahçe",
+   "pais": "TUR",
+   "bote": 3,
+   "espanol": false,
+   "elo": 1749.3,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 35,
+   "puntos_actuales": 8,
+   "partidos_jugados": 5,
+   "puesto_actual": 16,
+   "puntos_esperados": 11.997,
+   "puesto_medio": 18.275,
+   "posiciones": [
+    0.0,
+    0.0,
+    6e-05,
+    0.0012,
+    0.00436,
+    0.01046,
+    0.01158,
+    0.00882,
+    0.0137,
+    0.02928,
+    0.04616,
+    0.0581,
+    0.06114,
+    0.0494,
+    0.03596,
+    0.03452,
+    0.04878,
+    0.0673,
+    0.07752,
+    0.07846,
+    0.07336,
+    0.05538,
+    0.04064,
+    0.03758,
+    0.04156,
+    0.04022,
+    0.03434,
+    0.02354,
+    0.0125,
+    0.00362,
+    0.00044,
+    2e-05,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p_top8": 0.03648,
+   "p_playoff": 0.80728,
+   "p_eliminado_liga": 0.15624,
+   "p_eliminado_playoff": 0.53988,
+   "p_octavos": 0.30388,
+   "p_cuartos": 0.04828,
+   "p_semifinales": 0.00762,
+   "p_final": 0.00098,
+   "p_campeon": 0.0002,
+   "dg_esperada": -4.3587
+  },
+  {
+   "clave": "porto|POR",
+   "equipo": "FC Porto",
+   "equipo_wikipedia": "Porto",
+   "pais": "POR",
+   "bote": 2,
+   "espanol": false,
+   "elo": 1836.3,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 119,
+   "puntos_actuales": 6,
+   "partidos_jugados": 5,
+   "puesto_actual": 22,
+   "puntos_esperados": 11.2,
+   "puesto_medio": 18.848,
+   "posiciones": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    4e-05,
+    0.0008,
+    0.00442,
+    0.01252,
+    0.02032,
+    0.02046,
+    0.01814,
+    0.02004,
+    0.03136,
+    0.04524,
+    0.05786,
+    0.0815,
+    0.09748,
+    0.09028,
+    0.06726,
+    0.05972,
+    0.06342,
+    0.06638,
+    0.0572,
+    0.04942,
+    0.04634,
+    0.03396,
+    0.02038,
+    0.0145,
+    0.00976,
+    0.00634,
+    0.00338,
+    0.00118,
+    0.00024,
+    6e-05,
+    0.0,
+    0.0
+   ],
+   "p_top8": 0.01778,
+   "p_playoff": 0.84608,
+   "p_eliminado_liga": 0.13614,
+   "p_eliminado_playoff": 0.45138,
+   "p_octavos": 0.41248,
+   "p_cuartos": 0.09614,
+   "p_semifinales": 0.02596,
+   "p_final": 0.00524,
+   "p_campeon": 0.00128,
+   "dg_esperada": 1.7596
+  },
+  {
+   "clave": "vfb stuttgart|GER",
+   "equipo": "VfB Stuttgart",
+   "equipo_wikipedia": "VfB Stuttgart",
+   "pais": "GER",
+   "bote": 4,
+   "espanol": false,
+   "elo": 1767.1,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 23,
+   "puntos_actuales": 7,
+   "partidos_jugados": 5,
+   "puesto_actual": 17,
+   "puntos_esperados": 11.125,
+   "puesto_medio": 19.156,
+   "posiciones": [
+    0.0,
+    0.0,
+    0.0,
+    0.00016,
+    0.0012,
+    0.00628,
+    0.0147,
+    0.01528,
+    0.01266,
+    0.01554,
+    0.0275,
+    0.04186,
+    0.05096,
+    0.05302,
+    0.04788,
+    0.04304,
+    0.0405,
+    0.04922,
+    0.0662,
+    0.07828,
+    0.0753,
+    0.07072,
+    0.05528,
+    0.04652,
+    0.03914,
+    0.0393,
+    0.0388,
+    0.0349,
+    0.02312,
+    0.01018,
+    0.00214,
+    0.00028,
+    2e-05,
+    2e-05,
+    0.0,
+    0.0
+   ],
+   "p_top8": 0.03762,
+   "p_playoff": 0.77448,
+   "p_eliminado_liga": 0.1879,
+   "p_eliminado_playoff": 0.50164,
+   "p_octavos": 0.31046,
+   "p_cuartos": 0.05572,
+   "p_semifinales": 0.00962,
+   "p_final": 0.0012,
+   "p_campeon": 0.00032,
+   "dg_esperada": 0.9555
+  },
+  {
+   "clave": "manchester united|ENG",
+   "equipo": "Manchester United",
+   "equipo_wikipedia": "Manchester United",
+   "pais": "ENG",
+   "bote": 2,
+   "espanol": false,
+   "elo": 1829.6,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 111,
+   "puntos_actuales": 7,
+   "partidos_jugados": 5,
+   "puesto_actual": 19,
+   "puntos_esperados": 10.952,
+   "puesto_medio": 19.714,
+   "posiciones": [
+    0.0,
+    0.0,
+    2e-05,
+    0.0001,
+    0.0015,
+    0.00552,
+    0.01188,
+    0.01298,
+    0.01024,
+    0.01288,
+    0.02178,
+    0.03424,
+    0.04308,
+    0.04748,
+    0.04784,
+    0.04216,
+    0.03886,
+    0.04566,
+    0.0629,
+    0.07598,
+    0.07798,
+    0.07512,
+    0.06436,
+    0.05506,
+    0.0488,
+    0.04852,
+    0.0445,
+    0.03602,
+    0.0226,
+    0.00942,
+    0.0022,
+    0.0003,
+    2e-05,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p_top8": 0.032,
+   "p_playoff": 0.75562,
+   "p_eliminado_liga": 0.21238,
+   "p_eliminado_playoff": 0.413,
+   "p_octavos": 0.37462,
+   "p_cuartos": 0.09334,
+   "p_semifinales": 0.02352,
+   "p_final": 0.00492,
+   "p_campeon": 0.00136,
+   "dg_esperada": -0.3054
+  },
+  {
+   "clave": "roma|ITA",
+   "equipo": "AS Roma",
+   "equipo_wikipedia": "Roma",
+   "pais": "ITA",
+   "bote": 2,
+   "espanol": false,
+   "elo": 1878.3,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 55,
+   "puntos_actuales": 5,
+   "partidos_jugados": 5,
+   "puesto_actual": 25,
+   "puntos_esperados": 10.461,
+   "puesto_medio": 20.135,
+   "posiciones": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.00034,
+    0.0027,
+    0.01078,
+    0.02658,
+    0.0395,
+    0.03804,
+    0.02574,
+    0.02328,
+    0.03506,
+    0.05486,
+    0.06884,
+    0.07522,
+    0.07486,
+    0.06574,
+    0.05106,
+    0.04226,
+    0.05064,
+    0.06274,
+    0.06498,
+    0.05596,
+    0.0397,
+    0.02746,
+    0.01934,
+    0.016,
+    0.01408,
+    0.0092,
+    0.00408,
+    0.00094,
+    2e-05,
+    0.0
+   ],
+   "p_top8": 0.00304,
+   "p_playoff": 0.7452,
+   "p_eliminado_liga": 0.25176,
+   "p_eliminado_playoff": 0.33926,
+   "p_octavos": 0.40898,
+   "p_cuartos": 0.11942,
+   "p_semifinales": 0.03952,
+   "p_final": 0.01068,
+   "p_campeon": 0.00334,
+   "dg_esperada": 4.0642
+  },
+  {
+   "clave": "Villarreal|ESP",
+   "equipo": "Villarreal CF",
+   "equipo_wikipedia": "Villarreal",
+   "pais": "ESP",
+   "bote": 3,
+   "espanol": true,
+   "elo": 1759.7,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 43,
+   "puntos_actuales": 6,
+   "partidos_jugados": 5,
+   "puesto_actual": 24,
+   "puntos_esperados": 10.916,
+   "puesto_medio": 20.634,
+   "posiciones": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    4e-05,
+    0.00084,
+    0.00454,
+    0.01304,
+    0.02238,
+    0.02372,
+    0.01956,
+    0.0185,
+    0.02688,
+    0.04146,
+    0.04974,
+    0.0623,
+    0.0746,
+    0.06872,
+    0.0538,
+    0.04544,
+    0.05488,
+    0.07124,
+    0.08402,
+    0.07886,
+    0.06002,
+    0.04242,
+    0.02594,
+    0.02234,
+    0.01706,
+    0.01096,
+    0.0049,
+    0.00158,
+    0.00022,
+    0.0,
+    0.0
+   ],
+   "p_top8": 0.00542,
+   "p_playoff": 0.73028,
+   "p_eliminado_liga": 0.2643,
+   "p_eliminado_playoff": 0.48556,
+   "p_octavos": 0.25014,
+   "p_cuartos": 0.03996,
+   "p_semifinales": 0.00678,
+   "p_final": 0.00074,
+   "p_campeon": 0.0002,
+   "dg_esperada": -3.6804
+  },
+  {
+   "clave": "rb leipzig|GER",
+   "equipo": "RB Leipzig",
+   "equipo_wikipedia": "RB Leipzig",
+   "pais": "GER",
+   "bote": 3,
+   "espanol": false,
+   "elo": 1813.3,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 59,
+   "puntos_actuales": 6,
+   "partidos_jugados": 5,
+   "puesto_actual": 23,
+   "puntos_esperados": 10.759,
+   "puesto_medio": 20.922,
+   "posiciones": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.00016,
+    0.00102,
+    0.0045,
+    0.01222,
+    0.0219,
+    0.02226,
+    0.01708,
+    0.0177,
+    0.02592,
+    0.03684,
+    0.0496,
+    0.06136,
+    0.07158,
+    0.06672,
+    0.05506,
+    0.04846,
+    0.05642,
+    0.0722,
+    0.0779,
+    0.07082,
+    0.05952,
+    0.04054,
+    0.0301,
+    0.02832,
+    0.02436,
+    0.0171,
+    0.00828,
+    0.00186,
+    0.0002,
+    0.0,
+    0.0
+   ],
+   "p_top8": 0.00568,
+   "p_playoff": 0.71322,
+   "p_eliminado_liga": 0.2811,
+   "p_eliminado_playoff": 0.41278,
+   "p_octavos": 0.30612,
+   "p_cuartos": 0.06546,
+   "p_semifinales": 0.0159,
+   "p_final": 0.00304,
+   "p_campeon": 0.00082,
+   "dg_esperada": -3.0285
+  },
+  {
+   "clave": "napoli|ITA",
+   "equipo": "SSC Napoli",
+   "equipo_wikipedia": "Napoli",
+   "pais": "ITA",
+   "bote": 3,
+   "espanol": false,
+   "elo": 1765.7,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 75,
+   "puntos_actuales": 4,
+   "partidos_jugados": 5,
+   "puesto_actual": 28,
+   "puntos_esperados": 9.636,
+   "puesto_medio": 22.975,
+   "posiciones": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    6e-05,
+    0.00064,
+    0.00304,
+    0.01038,
+    0.02116,
+    0.03342,
+    0.03664,
+    0.02892,
+    0.02164,
+    0.02538,
+    0.04288,
+    0.06598,
+    0.08134,
+    0.0843,
+    0.08064,
+    0.06526,
+    0.06236,
+    0.06662,
+    0.06862,
+    0.0636,
+    0.04826,
+    0.03214,
+    0.0197,
+    0.01602,
+    0.01386,
+    0.00658,
+    0.00056,
+    0.0
+   ],
+   "p_top8": 0.0,
+   "p_playoff": 0.60168,
+   "p_eliminado_liga": 0.39832,
+   "p_eliminado_playoff": 0.40828,
+   "p_octavos": 0.1934,
+   "p_cuartos": 0.03316,
+   "p_semifinales": 0.00586,
+   "p_final": 0.00076,
+   "p_campeon": 0.00016,
+   "dg_esperada": -2.5721
+  },
+  {
+   "clave": "bodo glimt|NOR",
+   "equipo": "Bodø/Glimt",
+   "equipo_wikipedia": "Bodø/Glimt",
+   "pais": "NOR",
+   "bote": 3,
+   "espanol": false,
+   "elo": 1717.6,
+   "sin_liga": true,
+   "incertidumbre": "mayor",
+   "partidos_europeos": 25,
+   "puntos_actuales": 7,
+   "partidos_jugados": 5,
+   "puesto_actual": 20,
+   "puntos_esperados": 9.892,
+   "puesto_medio": 23.339,
+   "posiciones": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.00012,
+    0.00074,
+    0.0024,
+    0.0049,
+    0.00448,
+    0.00474,
+    0.00738,
+    0.01194,
+    0.01384,
+    0.01812,
+    0.02326,
+    0.02874,
+    0.02704,
+    0.02492,
+    0.03022,
+    0.04594,
+    0.05872,
+    0.06754,
+    0.07348,
+    0.08436,
+    0.0799,
+    0.07434,
+    0.07798,
+    0.07988,
+    0.07164,
+    0.05374,
+    0.02324,
+    0.00568,
+    0.00066,
+    6e-05,
+    0.0,
+    0.0
+   ],
+   "p_top8": 0.00816,
+   "p_playoff": 0.52472,
+   "p_eliminado_liga": 0.46712,
+   "p_eliminado_playoff": 0.3901,
+   "p_octavos": 0.14278,
+   "p_cuartos": 0.01884,
+   "p_semifinales": 0.00246,
+   "p_final": 0.00026,
+   "p_campeon": 0.0,
+   "dg_esperada": -6.05
+  },
+  {
+   "clave": "psv|NED",
+   "equipo": "PSV Eindhoven",
+   "equipo_wikipedia": "PSV Eindhoven",
+   "pais": "NED",
+   "bote": 2,
+   "espanol": false,
+   "elo": 1770.8,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 63,
+   "puntos_actuales": 4,
+   "partidos_jugados": 5,
+   "puesto_actual": 30,
+   "puntos_esperados": 8.733,
+   "puesto_medio": 25.142,
+   "posiciones": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.00012,
+    0.00098,
+    0.00384,
+    0.00992,
+    0.01632,
+    0.0183,
+    0.01804,
+    0.01456,
+    0.0149,
+    0.02666,
+    0.04228,
+    0.05436,
+    0.0628,
+    0.06854,
+    0.06942,
+    0.06422,
+    0.07068,
+    0.0854,
+    0.08698,
+    0.07864,
+    0.06138,
+    0.04554,
+    0.04416,
+    0.02932,
+    0.01114,
+    0.00144,
+    6e-05
+   ],
+   "p_top8": 0.0,
+   "p_playoff": 0.42104,
+   "p_eliminado_liga": 0.57896,
+   "p_eliminado_playoff": 0.28726,
+   "p_octavos": 0.13378,
+   "p_cuartos": 0.02392,
+   "p_semifinales": 0.00442,
+   "p_final": 0.0007,
+   "p_campeon": 0.0001,
+   "dg_esperada": -4.0802
+  },
+  {
+   "clave": "lille osc|FRA",
+   "equipo": "Lille OSC",
+   "equipo_wikipedia": "Lille",
+   "pais": "FRA",
+   "bote": 3,
+   "espanol": false,
+   "elo": 1798.0,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 51,
+   "puntos_actuales": 4,
+   "partidos_jugados": 5,
+   "puesto_actual": 29,
+   "puntos_esperados": 8.45,
+   "puesto_medio": 25.743,
+   "posiciones": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    8e-05,
+    0.00068,
+    0.00296,
+    0.00518,
+    0.01052,
+    0.01032,
+    0.01086,
+    0.00952,
+    0.01326,
+    0.02378,
+    0.03406,
+    0.04652,
+    0.05656,
+    0.06654,
+    0.06488,
+    0.06036,
+    0.07492,
+    0.10158,
+    0.117,
+    0.1051,
+    0.07302,
+    0.04416,
+    0.03338,
+    0.02226,
+    0.00978,
+    0.0025,
+    0.00022
+   ],
+   "p_top8": 0.0,
+   "p_playoff": 0.35572,
+   "p_eliminado_liga": 0.64428,
+   "p_eliminado_playoff": 0.22582,
+   "p_octavos": 0.1299,
+   "p_cuartos": 0.02796,
+   "p_semifinales": 0.00618,
+   "p_final": 0.00138,
+   "p_campeon": 0.00038,
+   "dg_esperada": -4.4045
+  },
+  {
+   "clave": "lask|AUT",
+   "equipo": "LASK",
+   "equipo_wikipedia": "LASK",
+   "pais": "AUT",
+   "bote": 4,
+   "espanol": false,
+   "elo": 1565.4,
+   "sin_liga": true,
+   "incertidumbre": "mayor",
+   "partidos_europeos": 5,
+   "puntos_actuales": 6,
+   "partidos_jugados": 5,
+   "puesto_actual": 21,
+   "puntos_esperados": 8.017,
+   "puesto_medio": 26.429,
+   "posiciones": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    2e-05,
+    0.0,
+    0.00012,
+    0.00036,
+    0.00034,
+    0.00052,
+    0.0008,
+    0.00196,
+    0.00334,
+    0.00542,
+    0.01046,
+    0.01426,
+    0.0162,
+    0.01432,
+    0.0167,
+    0.0263,
+    0.03664,
+    0.04992,
+    0.0699,
+    0.08736,
+    0.08572,
+    0.08596,
+    0.10458,
+    0.12578,
+    0.12402,
+    0.0829,
+    0.0304,
+    0.00534,
+    0.00034,
+    2e-05,
+    0.0
+   ],
+   "p_top8": 0.00014,
+   "p_playoff": 0.26744,
+   "p_eliminado_liga": 0.73242,
+   "p_eliminado_playoff": 0.24172,
+   "p_octavos": 0.02586,
+   "p_cuartos": 0.00102,
+   "p_semifinales": 6e-05,
+   "p_final": 0.0,
+   "p_campeon": 0.0,
+   "dg_esperada": -4.0731
+  },
+  {
+   "clave": "shakhtar donetsk|UKR",
+   "equipo": "Shakhtar Donetsk",
+   "equipo_wikipedia": "Shakhtar Donetsk",
+   "pais": "UKR",
+   "bote": 3,
+   "espanol": false,
+   "elo": 1702.4,
+   "sin_liga": true,
+   "incertidumbre": "mayor",
+   "partidos_europeos": 115,
+   "puntos_actuales": 4,
+   "partidos_jugados": 5,
+   "puesto_actual": 26,
+   "puntos_esperados": 7.007,
+   "puesto_medio": 28.011,
+   "posiciones": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    6e-05,
+    0.00032,
+    0.00112,
+    0.00236,
+    0.00272,
+    0.00272,
+    0.00248,
+    0.00312,
+    0.00604,
+    0.0117,
+    0.01862,
+    0.02558,
+    0.03228,
+    0.03012,
+    0.03112,
+    0.04412,
+    0.06972,
+    0.10212,
+    0.11578,
+    0.10514,
+    0.08694,
+    0.09586,
+    0.10622,
+    0.07392,
+    0.02536,
+    0.00422,
+    0.00024
+   ],
+   "p_top8": 0.0,
+   "p_playoff": 0.17036,
+   "p_eliminado_liga": 0.82964,
+   "p_eliminado_playoff": 0.13296,
+   "p_octavos": 0.0374,
+   "p_cuartos": 0.00464,
+   "p_semifinales": 0.00052,
+   "p_final": 8e-05,
+   "p_campeon": 0.0,
+   "dg_esperada": -2.9091
+  },
+  {
+   "clave": "viking|NOR",
+   "equipo": "Viking FK",
+   "equipo_wikipedia": "Viking",
+   "pais": "NOR",
+   "bote": 4,
+   "espanol": false,
+   "elo": 1553.8,
+   "sin_liga": true,
+   "incertidumbre": "mayor",
+   "partidos_europeos": 5,
+   "puntos_actuales": 4,
+   "partidos_jugados": 5,
+   "puesto_actual": 27,
+   "puntos_esperados": 6.876,
+   "puesto_medio": 28.514,
+   "posiciones": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    2e-05,
+    0.00018,
+    0.00074,
+    0.00146,
+    0.00218,
+    0.0024,
+    0.00236,
+    0.0029,
+    0.00444,
+    0.00896,
+    0.01508,
+    0.02252,
+    0.0289,
+    0.03284,
+    0.03292,
+    0.04024,
+    0.05968,
+    0.08252,
+    0.10054,
+    0.10328,
+    0.09044,
+    0.08954,
+    0.11772,
+    0.11016,
+    0.04266,
+    0.00512,
+    0.0002
+   ],
+   "p_top8": 0.0,
+   "p_playoff": 0.1579,
+   "p_eliminado_liga": 0.8421,
+   "p_eliminado_playoff": 0.14472,
+   "p_octavos": 0.01318,
+   "p_cuartos": 0.00076,
+   "p_semifinales": 0.0,
+   "p_final": 0.0,
+   "p_campeon": 0.0,
+   "dg_esperada": -5.1888
+  },
+  {
+   "clave": "feyenoord|NED",
+   "equipo": "Feyenoord",
+   "equipo_wikipedia": "Feyenoord",
+   "pais": "NED",
+   "bote": 3,
+   "espanol": false,
+   "elo": 1633.6,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 35,
+   "puntos_actuales": 3,
+   "partidos_jugados": 5,
+   "puesto_actual": 32,
+   "puntos_esperados": 5.974,
+   "puesto_medio": 30.519,
+   "posiciones": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    2e-05,
+    2e-05,
+    0.0004,
+    0.00128,
+    0.00246,
+    0.00342,
+    0.00304,
+    0.00226,
+    0.00326,
+    0.00704,
+    0.01242,
+    0.02416,
+    0.03414,
+    0.03882,
+    0.03736,
+    0.04378,
+    0.07576,
+    0.11856,
+    0.13246,
+    0.13678,
+    0.15456,
+    0.12244,
+    0.04106,
+    0.0045
+   ],
+   "p_top8": 0.0,
+   "p_playoff": 0.05978,
+   "p_eliminado_liga": 0.94022,
+   "p_eliminado_playoff": 0.05058,
+   "p_octavos": 0.0092,
+   "p_cuartos": 0.00078,
+   "p_semifinales": 6e-05,
+   "p_final": 0.0,
+   "p_campeon": 0.0,
+   "dg_esperada": -9.9978
+  },
+  {
+   "clave": "aek athen|GRE",
+   "equipo": "AEK Atenas",
+   "equipo_wikipedia": "AEK Athens",
+   "pais": "GRE",
+   "bote": 4,
+   "espanol": false,
+   "elo": 1680.9,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 11,
+   "puntos_actuales": 3,
+   "partidos_jugados": 5,
+   "puesto_actual": 31,
+   "puntos_esperados": 5.682,
+   "puesto_medio": 30.869,
+   "posiciones": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    2e-05,
+    6e-05,
+    0.00018,
+    0.00054,
+    0.00102,
+    0.00198,
+    0.00214,
+    0.00162,
+    0.0012,
+    0.00238,
+    0.00516,
+    0.00992,
+    0.01844,
+    0.02942,
+    0.03322,
+    0.03112,
+    0.03982,
+    0.06652,
+    0.11154,
+    0.14128,
+    0.14898,
+    0.1677,
+    0.13722,
+    0.04362,
+    0.0049
+   ],
+   "p_top8": 0.0,
+   "p_playoff": 0.04466,
+   "p_eliminado_liga": 0.95534,
+   "p_eliminado_playoff": 0.03648,
+   "p_octavos": 0.00818,
+   "p_cuartos": 0.00068,
+   "p_semifinales": 4e-05,
+   "p_final": 0.0,
+   "p_campeon": 0.0,
+   "dg_esperada": -9.5137
+  },
+  {
+   "clave": "lens|FRA",
+   "equipo": "RC Lens",
+   "equipo_wikipedia": "Lens",
+   "pais": "FRA",
+   "bote": 4,
+   "espanol": false,
+   "elo": 1709.6,
+   "sin_liga": false,
+   "incertidumbre": "normal",
+   "partidos_europeos": 11,
+   "puntos_actuales": 3,
+   "partidos_jugados": 5,
+   "puesto_actual": 34,
+   "puntos_esperados": 5.893,
+   "puesto_medio": 31.215,
+   "posiciones": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.00016,
+    0.00042,
+    0.00104,
+    0.00182,
+    0.0024,
+    0.00172,
+    0.00118,
+    0.00204,
+    0.00586,
+    0.01564,
+    0.02872,
+    0.03584,
+    0.0338,
+    0.02978,
+    0.0465,
+    0.09476,
+    0.15496,
+    0.16158,
+    0.1394,
+    0.16018,
+    0.07182,
+    0.01038
+   ],
+   "p_top8": 0.0,
+   "p_playoff": 0.03228,
+   "p_eliminado_liga": 0.96772,
+   "p_eliminado_playoff": 0.02534,
+   "p_octavos": 0.00694,
+   "p_cuartos": 0.00114,
+   "p_semifinales": 0.00012,
+   "p_final": 0.0,
+   "p_campeon": 0.0,
+   "dg_esperada": -16.2206
+  },
+  {
+   "clave": "sabah|AZE",
+   "equipo": "Sabah FK",
+   "equipo_wikipedia": "Sabah",
+   "pais": "AZE",
+   "bote": 4,
+   "espanol": false,
+   "elo": 1528.5,
+   "sin_liga": true,
+   "incertidumbre": "mayor",
+   "partidos_europeos": 5,
+   "puntos_actuales": 3,
+   "partidos_jugados": 5,
+   "puesto_actual": 33,
+   "puntos_esperados": 4.474,
+   "puesto_medio": 32.897,
+   "posiciones": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    2e-05,
+    0.0,
+    2e-05,
+    0.00012,
+    0.0001,
+    0.0001,
+    0.00012,
+    0.00018,
+    0.0004,
+    0.00148,
+    0.00432,
+    0.00724,
+    0.00798,
+    0.00656,
+    0.00884,
+    0.02104,
+    0.05024,
+    0.0914,
+    0.11634,
+    0.17286,
+    0.34478,
+    0.14708,
+    0.01878
+   ],
+   "p_top8": 0.0,
+   "p_playoff": 0.00686,
+   "p_eliminado_liga": 0.99314,
+   "p_eliminado_playoff": 0.00638,
+   "p_octavos": 0.00048,
+   "p_cuartos": 6e-05,
+   "p_semifinales": 2e-05,
+   "p_final": 0.0,
+   "p_campeon": 0.0,
+   "dg_esperada": -14.3952
+  },
+  {
+   "clave": "slavia praha|CZE",
+   "equipo": "Slavia de Praga",
+   "equipo_wikipedia": "Slavia Prague",
+   "pais": "CZE",
+   "bote": 4,
+   "espanol": false,
+   "elo": 1528.0,
+   "sin_liga": true,
+   "incertidumbre": "mayor",
+   "partidos_europeos": 27,
+   "puntos_actuales": 1,
+   "partidos_jugados": 5,
+   "puesto_actual": 35,
+   "puntos_esperados": 2.068,
+   "puesto_medio": 34.894,
+   "posiciones": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    2e-05,
+    0.0001,
+    2e-05,
+    6e-05,
+    0.0003,
+    0.00038,
+    0.00126,
+    0.00206,
+    0.00394,
+    0.00474,
+    0.01254,
+    0.03762,
+    0.07138,
+    0.07476,
+    0.43604,
+    0.35478
+   ],
+   "p_top8": 0.0,
+   "p_playoff": 0.0002,
+   "p_eliminado_liga": 0.9998,
+   "p_eliminado_playoff": 0.00018,
+   "p_octavos": 2e-05,
+   "p_cuartos": 0.0,
+   "p_semifinales": 0.0,
+   "p_final": 0.0,
+   "p_campeon": 0.0,
+   "dg_esperada": -11.0959
+  },
+  {
+   "clave": "slovan bratislava|SVK",
+   "equipo": "Slovan Bratislava",
+   "equipo_wikipedia": "Slovan Bratislava",
+   "pais": "SVK",
+   "bote": 4,
+   "espanol": false,
+   "elo": 1535.2,
+   "sin_liga": true,
+   "incertidumbre": "mayor",
+   "partidos_europeos": 41,
+   "puntos_actuales": 0,
+   "partidos_jugados": 5,
+   "puesto_actual": 36,
+   "puntos_esperados": 1.997,
+   "puesto_medio": 35.255,
+   "posiciones": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    2e-05,
+    0.00024,
+    0.00052,
+    0.0006,
+    0.0009,
+    0.0014,
+    0.00394,
+    0.00932,
+    0.01568,
+    0.0209,
+    0.03078,
+    0.06326,
+    0.2465,
+    0.60594
+   ],
+   "p_top8": 0.0,
+   "p_playoff": 0.00026,
+   "p_eliminado_liga": 0.99974,
+   "p_eliminado_playoff": 0.00026,
+   "p_octavos": 0.0,
+   "p_cuartos": 0.0,
+   "p_semifinales": 0.0,
+   "p_final": 0.0,
+   "p_campeon": 0.0,
+   "dg_esperada": -21.7483
+  }
+ ],
+ "partidos_pendientes": [
+  {
+   "jornada": 6,
+   "fecha": "2026-12-08",
+   "local": "viking|NOR",
+   "visitante": "feyenoord|NED",
+   "p": [
+    0.388827,
+    0.241463,
+    0.36971
+   ]
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-12-08",
+   "local": "Villarreal|ESP",
+   "visitante": "sabah|AZE",
+   "p": [
+    0.73158,
+    0.164272,
+    0.104148
+   ]
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-12-08",
+   "local": "aek athen|GRE",
+   "visitante": "galatasaray|TUR",
+   "p": [
+    0.315059,
+    0.241422,
+    0.443519
+   ]
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-12-08",
+   "local": "roma|ITA",
+   "visitante": "sporting cp|POR",
+   "p": [
+    0.514403,
+    0.227036,
+    0.258561
+   ]
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-12-08",
+   "local": "aston villa|ENG",
+   "visitante": "paris saint germain|FRA",
+   "p": [
+    0.266013,
+    0.237169,
+    0.496818
+   ]
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-12-08",
+   "local": "Barcelona|ESP",
+   "visitante": "manchester city|ENG",
+   "p": [
+    0.590173,
+    0.210506,
+    0.199321
+   ]
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-12-08",
+   "local": "bayern munchen|GER",
+   "visitante": "slavia praha|CZE",
+   "p": [
+    0.908146,
+    0.072903,
+    0.018952
+   ]
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-12-08",
+   "local": "manchester united|ENG",
+   "visitante": "rb leipzig|GER",
+   "p": [
+    0.504419,
+    0.228788,
+    0.266793
+   ]
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-12-08",
+   "local": "napoli|ITA",
+   "visitante": "brugge|BEL",
+   "p": [
+    0.406388,
+    0.240483,
+    0.353129
+   ]
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-12-09",
+   "local": "Betis|ESP",
+   "visitante": "como|ITA",
+   "p": [
+    0.476247,
+    0.233187,
+    0.290566
+   ]
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-12-09",
+   "local": "slovan bratislava|SVK",
+   "visitante": "shakhtar donetsk|UKR",
+   "p": [
+    0.290016,
+    0.239717,
+    0.470266
+   ]
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-12-09",
+   "local": "arsenal|ENG",
+   "visitante": "Real Madrid|ESP",
+   "p": [
+    0.566182,
+    0.216353,
+    0.217464
+   ]
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-12-09",
+   "local": "borussia dortmund|GER",
+   "visitante": "inter|ITA",
+   "p": [
+    0.44841,
+    0.236725,
+    0.314866
+   ]
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-12-09",
+   "local": "lask|AUT",
+   "visitante": "fenerbahce|TUR",
+   "p": [
+    0.272504,
+    0.237951,
+    0.489545
+   ]
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-12-09",
+   "local": "liverpool|ENG",
+   "visitante": "porto|POR",
+   "p": [
+    0.630024,
+    0.199536,
+    0.17044
+   ]
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-12-09",
+   "local": "psv|NED",
+   "visitante": "Ath Madrid|ESP",
+   "p": [
+    0.32513,
+    0.241851,
+    0.433019
+   ]
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-12-09",
+   "local": "lens|FRA",
+   "visitante": "bodo glimt|NOR",
+   "p": [
+    0.475198,
+    0.233335,
+    0.291467
+   ]
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-12-09",
+   "local": "vfb stuttgart|GER",
+   "visitante": "lille osc|FRA",
+   "p": [
+    0.447468,
+    0.23683,
+    0.315702
+   ]
+  },
+  {
+   "jornada": 7,
+   "fecha": "2027-01-19",
+   "local": "bodo glimt|NOR",
+   "visitante": "Ath Madrid|ESP",
+   "p": [
+    0.268194,
+    0.237439,
+    0.494367
+   ]
+  },
+  {
+   "jornada": 7,
+   "fecha": "2027-01-19",
+   "local": "galatasaray|TUR",
+   "visitante": "feyenoord|NED",
+   "p": [
+    0.695715,
+    0.177963,
+    0.126321
+   ]
+  },
+  {
+   "jornada": 7,
+   "fecha": "2027-01-19",
+   "local": "aek athen|GRE",
+   "visitante": "roma|ITA",
+   "p": [
+    0.258863,
+    0.236224,
+    0.504913
+   ]
+  },
+  {
+   "jornada": 7,
+   "fecha": "2027-01-19",
+   "local": "aston villa|ENG",
+   "visitante": "borussia dortmund|GER",
+   "p": [
+    0.448188,
+    0.23675,
+    0.315063
+   ]
+  },
+  {
+   "jornada": 7,
+   "fecha": "2027-01-19",
+   "local": "inter|ITA",
+   "visitante": "liverpool|ENG",
+   "p": [
+    0.465216,
+    0.234686,
+    0.300098
+   ]
+  },
+  {
+   "jornada": 7,
+   "fecha": "2027-01-19",
+   "local": "porto|POR",
+   "visitante": "slavia praha|CZE",
+   "p": [
+    0.791594,
+    0.138076,
+    0.07033
+   ]
+  },
+  {
+   "jornada": 7,
+   "fecha": "2027-01-19",
+   "local": "lille osc|FRA",
+   "visitante": "slovan bratislava|SVK",
+   "p": [
+    0.757697,
+    0.153398,
+    0.088905
+   ]
+  },
+  {
+   "jornada": 7,
+   "fecha": "2027-01-19",
+   "local": "Real Madrid|ESP",
+   "visitante": "lask|AUT",
+   "p": [
+    0.886409,
+    0.086791,
+    0.0268
+   ]
+  },
+  {
+   "jornada": 7,
+   "fecha": "2027-01-19",
+   "local": "vfb stuttgart|GER",
+   "visitante": "brugge|BEL",
+   "p": [
+    0.407969,
+    0.240377,
+    0.351654
+   ]
+  },
+  {
+   "jornada": 7,
+   "fecha": "2027-01-20",
+   "local": "fenerbahce|TUR",
+   "visitante": "Villarreal|ESP",
+   "p": [
+    0.472386,
+    0.233726,
+    0.293888
+   ]
+  },
+  {
+   "jornada": 7,
+   "fecha": "2027-01-20",
+   "local": "sabah|AZE",
+   "visitante": "napoli|ITA",
+   "p": [
+    0.220943,
+    0.229635,
+    0.549422
+   ]
+  },
+  {
+   "jornada": 7,
+   "fecha": "2027-01-20",
+   "local": "como|ITA",
+   "visitante": "paris saint germain|FRA",
+   "p": [
+    0.255652,
+    0.23577,
+    0.508577
+   ]
+  },
+  {
+   "jornada": 7,
+   "fecha": "2027-01-20",
+   "local": "manchester united|ENG",
+   "visitante": "bayern munchen|GER",
+   "p": [
+    0.214871,
+    0.228312,
+    0.556816
+   ]
+  },
+  {
+   "jornada": 7,
+   "fecha": "2027-01-20",
+   "local": "rb leipzig|GER",
+   "visitante": "shakhtar donetsk|UKR",
+   "p": [
+    0.613755,
+    0.204205,
+    0.18204
+   ]
+  },
+  {
+   "jornada": 7,
+   "fecha": "2027-01-20",
+   "local": "lens|FRA",
+   "visitante": "manchester city|ENG",
+   "p": [
+    0.19084,
+    0.222257,
+    0.586903
+   ]
+  },
+  {
+   "jornada": 7,
+   "fecha": "2027-01-20",
+   "local": "Betis|ESP",
+   "visitante": "arsenal|ENG",
+   "p": [
+    0.208895,
+    0.226932,
+    0.564173
+   ]
+  },
+  {
+   "jornada": 7,
+   "fecha": "2027-01-20",
+   "local": "sporting cp|POR",
+   "visitante": "Barcelona|ESP",
+   "p": [
+    0.239227,
+    0.233157,
+    0.527616
+   ]
+  },
+  {
+   "jornada": 7,
+   "fecha": "2027-01-20",
+   "local": "viking|NOR",
+   "visitante": "psv|NED",
+   "p": [
+    0.239753,
+    0.233249,
+    0.526998
+   ]
+  },
+  {
+   "jornada": 8,
+   "fecha": "2027-01-27",
+   "local": "arsenal|ENG",
+   "visitante": "sabah|AZE",
+   "p": [
+    0.921479,
+    0.063893,
+    0.014629
+   ]
+  },
+  {
+   "jornada": 8,
+   "fecha": "2027-01-27",
+   "local": "roma|ITA",
+   "visitante": "lille osc|FRA",
+   "p": [
+    0.57954,
+    0.213167,
+    0.207293
+   ]
+  },
+  {
+   "jornada": 8,
+   "fecha": "2027-01-27",
+   "local": "Ath Madrid|ESP",
+   "visitante": "fenerbahce|TUR",
+   "p": [
+    0.661614,
+    0.189714,
+    0.148672
+   ]
+  },
+  {
+   "jornada": 8,
+   "fecha": "2027-01-27",
+   "local": "borussia dortmund|GER",
+   "visitante": "aek athen|GRE",
+   "p": [
+    0.734954,
+    0.162911,
+    0.102135
+   ]
+  },
+  {
+   "jornada": 8,
+   "fecha": "2027-01-27",
+   "local": "brugge|BEL",
+   "visitante": "bodo glimt|NOR",
+   "p": [
+    0.616207,
+    0.203518,
+    0.180275
+   ]
+  },
+  {
+   "jornada": 8,
+   "fecha": "2027-01-27",
+   "local": "bayern munchen|GER",
+   "visitante": "Betis|ESP",
+   "p": [
+    0.708782,
+    0.173137,
+    0.118081
+   ]
+  },
+  {
+   "jornada": 8,
+   "fecha": "2027-01-27",
+   "local": "Barcelona|ESP",
+   "visitante": "como|ITA",
+   "p": [
+    0.700087,
+    0.176369,
+    0.123544
+   ]
+  },
+  {
+   "jornada": 8,
+   "fecha": "2027-01-27",
+   "local": "shakhtar donetsk|UKR",
+   "visitante": "Real Madrid|ESP",
+   "p": [
+    0.135499,
+    0.202254,
+    0.662248
+   ]
+  },
+  {
+   "jornada": 8,
+   "fecha": "2027-01-27",
+   "local": "feyenoord|NED",
+   "visitante": "rb leipzig|GER",
+   "p": [
+    0.276842,
+    0.238435,
+    0.484723
+   ]
+  },
+  {
+   "jornada": 8,
+   "fecha": "2027-01-27",
+   "local": "lask|AUT",
+   "visitante": "porto|POR",
+   "p": [
+    0.191695,
+    0.222497,
+    0.585808
+   ]
+  },
+  {
+   "jornada": 8,
+   "fecha": "2027-01-27",
+   "local": "liverpool|ENG",
+   "visitante": "lens|FRA",
+   "p": [
+    0.74967,
+    0.156824,
+    0.093506
+   ]
+  },
+  {
+   "jornada": 8,
+   "fecha": "2027-01-27",
+   "local": "manchester city|ENG",
+   "visitante": "sporting cp|POR",
+   "p": [
+    0.63198,
+    0.198957,
+    0.169063
+   ]
+  },
+  {
+   "jornada": 8,
+   "fecha": "2027-01-27",
+   "local": "paris saint germain|FRA",
+   "visitante": "galatasaray|TUR",
+   "p": [
+    0.748246,
+    0.157424,
+    0.09433
+   ]
+  },
+  {
+   "jornada": 8,
+   "fecha": "2027-01-27",
+   "local": "psv|NED",
+   "visitante": "vfb stuttgart|GER",
+   "p": [
+    0.489369,
+    0.231239,
+    0.279392
+   ]
+  },
+  {
+   "jornada": 8,
+   "fecha": "2027-01-27",
+   "local": "slavia praha|CZE",
+   "visitante": "aston villa|ENG",
+   "p": [
+    0.12938,
+    0.199394,
+    0.671226
+   ]
+  },
+  {
+   "jornada": 8,
+   "fecha": "2027-01-27",
+   "local": "napoli|ITA",
+   "visitante": "viking|NOR",
+   "p": [
+    0.71471,
+    0.170886,
+    0.114403
+   ]
+  },
+  {
+   "jornada": 8,
+   "fecha": "2027-01-27",
+   "local": "Villarreal|ESP",
+   "visitante": "manchester united|ENG",
+   "p": [
+    0.400584,
+    0.240846,
+    0.35857
+   ]
+  },
+  {
+   "jornada": 8,
+   "fecha": "2027-01-27",
+   "local": "slovan bratislava|SVK",
+   "visitante": "inter|ITA",
+   "p": [
+    0.099815,
+    0.183132,
+    0.717054
+   ]
+  }
+ ],
+ "por_puntos": {
+  "n_simulaciones": 1000000,
+  "semilla": 20261115,
+  "global": [
+   {
+    "puntos": 0,
+    "casos": 256248,
+    "en_top24": 0,
+    "en_top8": 0
+   },
+   {
+    "puntos": 1,
+    "casos": 729842,
+    "en_top24": 0,
+    "en_top8": 0
+   },
+   {
+    "puntos": 2,
+    "casos": 338717,
+    "en_top24": 0,
+    "en_top8": 0
+   },
+   {
+    "puntos": 3,
+    "casos": 1067412,
+    "en_top24": 0,
+    "en_top8": 0
+   },
+   {
+    "puntos": 4,
+    "casos": 1411679,
+    "en_top24": 0,
+    "en_top8": 0
+   },
+   {
+    "puntos": 5,
+    "casos": 867858,
+    "en_top24": 0,
+    "en_top8": 0
+   },
+   {
+    "puntos": 6,
+    "casos": 1617086,
+    "en_top24": 0,
+    "en_top8": 0
+   },
+   {
+    "puntos": 7,
+    "casos": 2303403,
+    "en_top24": 863,
+    "en_top8": 0
+   },
+   {
+    "puntos": 8,
+    "casos": 1851436,
+    "en_top24": 69401,
+    "en_top8": 0
+   },
+   {
+    "puntos": 9,
+    "casos": 1904612,
+    "en_top24": 651636,
+    "en_top8": 0
+   },
+   {
+    "puntos": 10,
+    "casos": 2997071,
+    "en_top24": 2625536,
+    "en_top8": 0
+   },
+   {
+    "puntos": 11,
+    "casos": 2413685,
+    "en_top24": 2411614,
+    "en_top8": 0
+   },
+   {
+    "puntos": 12,
+    "casos": 2723421,
+    "en_top24": 2723420,
+    "en_top8": 0
+   },
+   {
+    "puntos": 13,
+    "casos": 3281629,
+    "en_top24": 3281629,
+    "en_top8": 474
+   },
+   {
+    "puntos": 14,
+    "casos": 2065582,
+    "en_top24": 2065582,
+    "en_top8": 34609
+   },
+   {
+    "puntos": 15,
+    "casos": 2458284,
+    "en_top24": 2458284,
+    "en_top8": 623496
+   },
+   {
+    "puntos": 16,
+    "casos": 2150830,
+    "en_top24": 2150830,
+    "en_top8": 1784870
+   },
+   {
+    "puntos": 17,
+    "casos": 1314015,
+    "en_top24": 1314015,
+    "en_top8": 1309382
+   },
+   {
+    "puntos": 18,
+    "casos": 1386650,
+    "en_top24": 1386650,
+    "en_top8": 1386629
+   },
+   {
+    "puntos": 19,
+    "casos": 1055187,
+    "en_top24": 1055187,
+    "en_top8": 1055187
+   },
+   {
+    "puntos": 20,
+    "casos": 565830,
+    "en_top24": 565830,
+    "en_top8": 565830
+   },
+   {
+    "puntos": 21,
+    "casos": 743719,
+    "en_top24": 743719,
+    "en_top8": 743719
+   },
+   {
+    "puntos": 22,
+    "casos": 368361,
+    "en_top24": 368361,
+    "en_top8": 368361
+   },
+   {
+    "puntos": 24,
+    "casos": 127443,
+    "en_top24": 127443,
+    "en_top8": 127443
+   }
+  ],
+  "equipos": {
+   "paris saint germain|FRA": [
+    {
+     "puntos": 13,
+     "casos": 6315,
+     "en_top24": 6315,
+     "en_top8": 0
+    },
+    {
+     "puntos": 14,
+     "casos": 22271,
+     "en_top24": 22271,
+     "en_top8": 741
+    },
+    {
+     "puntos": 15,
+     "casos": 24474,
+     "en_top24": 24474,
+     "en_top8": 12805
+    },
+    {
+     "puntos": 16,
+     "casos": 84045,
+     "en_top24": 84045,
+     "en_top8": 82253
+    },
+    {
+     "puntos": 17,
+     "casos": 155706,
+     "en_top24": 155706,
+     "en_top8": 155667
+    },
+    {
+     "puntos": 18,
+     "casos": 79531,
+     "en_top24": 79531,
+     "en_top8": 79531
+    },
+    {
+     "puntos": 19,
+     "casos": 221184,
+     "en_top24": 221184,
+     "en_top8": 221184
+    },
+    {
+     "puntos": 20,
+     "casos": 217165,
+     "en_top24": 217165,
+     "en_top8": 217165
+    },
+    {
+     "puntos": 22,
+     "casos": 189309,
+     "en_top24": 189309,
+     "en_top8": 189309
+    }
+   ],
+   "bayern munchen|GER": [
+    {
+     "puntos": 8,
+     "casos": 479,
+     "en_top24": 70,
+     "en_top8": 0
+    },
+    {
+     "puntos": 9,
+     "casos": 3035,
+     "en_top24": 2025,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 5419,
+     "en_top24": 5399,
+     "en_top8": 0
+    },
+    {
+     "puntos": 11,
+     "casos": 30039,
+     "en_top24": 30039,
+     "en_top8": 0
+    },
+    {
+     "puntos": 12,
+     "casos": 79329,
+     "en_top24": 79329,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 54566,
+     "en_top24": 54566,
+     "en_top8": 84
+    },
+    {
+     "puntos": 14,
+     "casos": 205270,
+     "en_top24": 205270,
+     "en_top8": 9392
+    },
+    {
+     "puntos": 15,
+     "casos": 264131,
+     "en_top24": 264131,
+     "en_top8": 131244
+    },
+    {
+     "puntos": 17,
+     "casos": 357732,
+     "en_top24": 357732,
+     "en_top8": 357327
+    }
+   ],
+   "Real Madrid|ESP": [
+    {
+     "puntos": 15,
+     "casos": 2129,
+     "en_top24": 2129,
+     "en_top8": 751
+    },
+    {
+     "puntos": 16,
+     "casos": 10379,
+     "en_top24": 10379,
+     "en_top8": 9532
+    },
+    {
+     "puntos": 17,
+     "casos": 13733,
+     "en_top24": 13733,
+     "en_top8": 13716
+    },
+    {
+     "puntos": 18,
+     "casos": 83068,
+     "en_top24": 83068,
+     "en_top8": 83068
+    },
+    {
+     "puntos": 19,
+     "casos": 167021,
+     "en_top24": 167021,
+     "en_top8": 167021
+    },
+    {
+     "puntos": 20,
+     "casos": 54970,
+     "en_top24": 54970,
+     "en_top8": 54970
+    },
+    {
+     "puntos": 21,
+     "casos": 362205,
+     "en_top24": 362205,
+     "en_top8": 362205
+    },
+    {
+     "puntos": 22,
+     "casos": 179052,
+     "en_top24": 179052,
+     "en_top8": 179052
+    },
+    {
+     "puntos": 24,
+     "casos": 127443,
+     "en_top24": 127443,
+     "en_top8": 127443
+    }
+   ],
+   "liverpool|ENG": [
+    {
+     "puntos": 12,
+     "casos": 7307,
+     "en_top24": 7307,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 24937,
+     "en_top24": 24937,
+     "en_top8": 8
+    },
+    {
+     "puntos": 14,
+     "casos": 25008,
+     "en_top24": 25008,
+     "en_top8": 867
+    },
+    {
+     "puntos": 15,
+     "casos": 99170,
+     "en_top24": 99170,
+     "en_top8": 32797
+    },
+    {
+     "puntos": 16,
+     "casos": 173257,
+     "en_top24": 173257,
+     "en_top8": 161173
+    },
+    {
+     "puntos": 17,
+     "casos": 67819,
+     "en_top24": 67819,
+     "en_top8": 67770
+    },
+    {
+     "puntos": 18,
+     "casos": 276015,
+     "en_top24": 276015,
+     "en_top8": 276014
+    },
+    {
+     "puntos": 19,
+     "casos": 184757,
+     "en_top24": 184757,
+     "en_top8": 184757
+    },
+    {
+     "puntos": 21,
+     "casos": 141730,
+     "en_top24": 141730,
+     "en_top8": 141730
+    }
+   ],
+   "inter|ITA": [
+    {
+     "puntos": 9,
+     "casos": 13156,
+     "en_top24": 8066,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 42097,
+     "en_top24": 41708,
+     "en_top8": 0
+    },
+    {
+     "puntos": 11,
+     "casos": 37817,
+     "en_top24": 37817,
+     "en_top8": 0
+    },
+    {
+     "puntos": 12,
+     "casos": 136879,
+     "en_top24": 136879,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 200027,
+     "en_top24": 200027,
+     "en_top8": 33
+    },
+    {
+     "puntos": 14,
+     "casos": 73395,
+     "en_top24": 73395,
+     "en_top8": 1675
+    },
+    {
+     "puntos": 15,
+     "casos": 232239,
+     "en_top24": 232239,
+     "en_top8": 52372
+    },
+    {
+     "puntos": 16,
+     "casos": 159164,
+     "en_top24": 159164,
+     "en_top8": 141632
+    },
+    {
+     "puntos": 18,
+     "casos": 105226,
+     "en_top24": 105226,
+     "en_top8": 105226
+    }
+   ],
+   "manchester city|ENG": [
+    {
+     "puntos": 10,
+     "casos": 18998,
+     "en_top24": 18677,
+     "en_top8": 0
+    },
+    {
+     "puntos": 11,
+     "casos": 51474,
+     "en_top24": 51471,
+     "en_top8": 0
+    },
+    {
+     "puntos": 12,
+     "casos": 41909,
+     "en_top24": 41909,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 144836,
+     "en_top24": 144836,
+     "en_top8": 43
+    },
+    {
+     "puntos": 14,
+     "casos": 213362,
+     "en_top24": 213362,
+     "en_top8": 3655
+    },
+    {
+     "puntos": 15,
+     "casos": 62954,
+     "en_top24": 62954,
+     "en_top8": 22298
+    },
+    {
+     "puntos": 16,
+     "casos": 263211,
+     "en_top24": 263211,
+     "en_top8": 227180
+    },
+    {
+     "puntos": 17,
+     "casos": 129135,
+     "en_top24": 129135,
+     "en_top8": 128512
+    },
+    {
+     "puntos": 19,
+     "casos": 74121,
+     "en_top24": 74121,
+     "en_top8": 74121
+    }
+   ],
+   "arsenal|ENG": [
+    {
+     "puntos": 11,
+     "casos": 684,
+     "en_top24": 684,
+     "en_top8": 0
+    },
+    {
+     "puntos": 12,
+     "casos": 4267,
+     "en_top24": 4267,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 6725,
+     "en_top24": 6725,
+     "en_top8": 1
+    },
+    {
+     "puntos": 14,
+     "casos": 48345,
+     "en_top24": 48345,
+     "en_top8": 965
+    },
+    {
+     "puntos": 15,
+     "casos": 106373,
+     "en_top24": 106373,
+     "en_top8": 33364
+    },
+    {
+     "puntos": 16,
+     "casos": 60811,
+     "en_top24": 60811,
+     "en_top8": 56889
+    },
+    {
+     "puntos": 17,
+     "casos": 227096,
+     "en_top24": 227096,
+     "en_top8": 226200
+    },
+    {
+     "puntos": 18,
+     "casos": 252004,
+     "en_top24": 252004,
+     "en_top8": 252004
+    },
+    {
+     "puntos": 20,
+     "casos": 293695,
+     "en_top24": 293695,
+     "en_top8": 293695
+    }
+   ],
+   "Barcelona|ESP": [
+    {
+     "puntos": 12,
+     "casos": 6005,
+     "en_top24": 6005,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 20258,
+     "en_top24": 20258,
+     "en_top8": 9
+    },
+    {
+     "puntos": 14,
+     "casos": 23275,
+     "en_top24": 23275,
+     "en_top8": 899
+    },
+    {
+     "puntos": 15,
+     "casos": 72079,
+     "en_top24": 72079,
+     "en_top8": 31498
+    },
+    {
+     "puntos": 16,
+     "casos": 141710,
+     "en_top24": 141710,
+     "en_top8": 137307
+    },
+    {
+     "puntos": 17,
+     "casos": 78044,
+     "en_top24": 78044,
+     "en_top8": 78022
+    },
+    {
+     "puntos": 18,
+     "casos": 210722,
+     "en_top24": 210722,
+     "en_top8": 210722
+    },
+    {
+     "puntos": 19,
+     "casos": 228847,
+     "en_top24": 228847,
+     "en_top8": 228847
+    },
+    {
+     "puntos": 21,
+     "casos": 219060,
+     "en_top24": 219060,
+     "en_top8": 219060
+    }
+   ],
+   "Ath Madrid|ESP": [
+    {
+     "puntos": 7,
+     "casos": 13014,
+     "en_top24": 3,
+     "en_top8": 0
+    },
+    {
+     "puntos": 8,
+     "casos": 37746,
+     "en_top24": 1878,
+     "en_top8": 0
+    },
+    {
+     "puntos": 9,
+     "casos": 35596,
+     "en_top24": 19184,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 109806,
+     "en_top24": 104582,
+     "en_top8": 0
+    },
+    {
+     "puntos": 11,
+     "casos": 179649,
+     "en_top24": 179620,
+     "en_top8": 0
+    },
+    {
+     "puntos": 12,
+     "casos": 79905,
+     "en_top24": 79905,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 214687,
+     "en_top24": 214687,
+     "en_top8": 9
+    },
+    {
+     "puntos": 14,
+     "casos": 187935,
+     "en_top24": 187935,
+     "en_top8": 1527
+    },
+    {
+     "puntos": 16,
+     "casos": 141662,
+     "en_top24": 141662,
+     "en_top8": 108571
+    }
+   ],
+   "borussia dortmund|GER": [
+    {
+     "puntos": 10,
+     "casos": 14501,
+     "en_top24": 13002,
+     "en_top8": 0
+    },
+    {
+     "puntos": 11,
+     "casos": 41302,
+     "en_top24": 41284,
+     "en_top8": 0
+    },
+    {
+     "puntos": 12,
+     "casos": 35153,
+     "en_top24": 35153,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 143771,
+     "en_top24": 143771,
+     "en_top8": 0
+    },
+    {
+     "puntos": 14,
+     "casos": 200134,
+     "en_top24": 200134,
+     "en_top8": 1001
+    },
+    {
+     "puntos": 15,
+     "casos": 70350,
+     "en_top24": 70350,
+     "en_top8": 18654
+    },
+    {
+     "puntos": 16,
+     "casos": 235400,
+     "en_top24": 235400,
+     "en_top8": 169326
+    },
+    {
+     "puntos": 17,
+     "casos": 155416,
+     "en_top24": 155416,
+     "en_top8": 154411
+    },
+    {
+     "puntos": 19,
+     "casos": 103973,
+     "en_top24": 103973,
+     "en_top8": 103973
+    }
+   ],
+   "roma|ITA": [
+    {
+     "puntos": 5,
+     "casos": 13859,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 6,
+     "casos": 39058,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 7,
+     "casos": 36596,
+     "en_top24": 138,
+     "en_top8": 0
+    },
+    {
+     "puntos": 8,
+     "casos": 104268,
+     "en_top24": 12355,
+     "en_top8": 0
+    },
+    {
+     "puntos": 9,
+     "casos": 175306,
+     "en_top24": 108095,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 81680,
+     "en_top24": 81285,
+     "en_top8": 0
+    },
+    {
+     "puntos": 11,
+     "casos": 206876,
+     "en_top24": 206873,
+     "en_top8": 0
+    },
+    {
+     "puntos": 12,
+     "casos": 192024,
+     "en_top24": 192024,
+     "en_top8": 0
+    },
+    {
+     "puntos": 14,
+     "casos": 150333,
+     "en_top24": 150333,
+     "en_top8": 2907
+    }
+   ],
+   "sporting cp|POR": [
+    {
+     "puntos": 10,
+     "casos": 171652,
+     "en_top24": 158456,
+     "en_top8": 0
+    },
+    {
+     "puntos": 11,
+     "casos": 206510,
+     "en_top24": 206465,
+     "en_top8": 0
+    },
+    {
+     "puntos": 12,
+     "casos": 81301,
+     "en_top24": 81301,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 220308,
+     "en_top24": 220308,
+     "en_top8": 5
+    },
+    {
+     "puntos": 14,
+     "casos": 163832,
+     "en_top24": 163832,
+     "en_top8": 968
+    },
+    {
+     "puntos": 15,
+     "casos": 31821,
+     "en_top24": 31821,
+     "en_top8": 7229
+    },
+    {
+     "puntos": 16,
+     "casos": 82485,
+     "en_top24": 82485,
+     "en_top8": 59422
+    },
+    {
+     "puntos": 17,
+     "casos": 31708,
+     "en_top24": 31708,
+     "en_top8": 31489
+    },
+    {
+     "puntos": 19,
+     "casos": 10383,
+     "en_top24": 10383,
+     "en_top8": 10383
+    }
+   ],
+   "aston villa|ENG": [
+    {
+     "puntos": 9,
+     "casos": 20079,
+     "en_top24": 12957,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 56294,
+     "en_top24": 55913,
+     "en_top8": 0
+    },
+    {
+     "puntos": 11,
+     "casos": 45717,
+     "en_top24": 45716,
+     "en_top8": 0
+    },
+    {
+     "puntos": 12,
+     "casos": 155588,
+     "en_top24": 155588,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 212132,
+     "en_top24": 212132,
+     "en_top8": 46
+    },
+    {
+     "puntos": 14,
+     "casos": 71163,
+     "en_top24": 71163,
+     "en_top8": 1769
+    },
+    {
+     "puntos": 15,
+     "casos": 221853,
+     "en_top24": 221853,
+     "en_top8": 61751
+    },
+    {
+     "puntos": 16,
+     "casos": 137268,
+     "en_top24": 137268,
+     "en_top8": 125830
+    },
+    {
+     "puntos": 18,
+     "casos": 79906,
+     "en_top24": 79906,
+     "en_top8": 79905
+    }
+   ],
+   "porto|POR": [
+    {
+     "puntos": 6,
+     "casos": 8394,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 7,
+     "casos": 29302,
+     "en_top24": 49,
+     "en_top8": 0
+    },
+    {
+     "puntos": 8,
+     "casos": 27892,
+     "en_top24": 3196,
+     "en_top8": 0
+    },
+    {
+     "puntos": 9,
+     "casos": 129671,
+     "en_top24": 60873,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 207497,
+     "en_top24": 202744,
+     "en_top8": 0
+    },
+    {
+     "puntos": 11,
+     "casos": 56607,
+     "en_top24": 56606,
+     "en_top8": 0
+    },
+    {
+     "puntos": 12,
+     "casos": 324864,
+     "en_top24": 324864,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 136316,
+     "en_top24": 136316,
+     "en_top8": 4
+    },
+    {
+     "puntos": 15,
+     "casos": 79457,
+     "en_top24": 79457,
+     "en_top8": 17973
+    }
+   ],
+   "manchester united|ENG": [
+    {
+     "puntos": 7,
+     "casos": 59271,
+     "en_top24": 69,
+     "en_top8": 0
+    },
+    {
+     "puntos": 8,
+     "casos": 110744,
+     "en_top24": 6392,
+     "en_top8": 0
+    },
+    {
+     "puntos": 9,
+     "casos": 66535,
+     "en_top24": 29916,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 201392,
+     "en_top24": 186870,
+     "en_top8": 0
+    },
+    {
+     "puntos": 11,
+     "casos": 215581,
+     "en_top24": 215523,
+     "en_top8": 0
+    },
+    {
+     "puntos": 12,
+     "casos": 58242,
+     "en_top24": 58242,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 164634,
+     "en_top24": 164634,
+     "en_top8": 4
+    },
+    {
+     "puntos": 14,
+     "casos": 84519,
+     "en_top24": 84519,
+     "en_top8": 640
+    },
+    {
+     "puntos": 16,
+     "casos": 39082,
+     "en_top24": 39082,
+     "en_top8": 29774
+    }
+   ],
+   "brugge|BEL": [
+    {
+     "puntos": 9,
+     "casos": 30072,
+     "en_top24": 6626,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 68656,
+     "en_top24": 60863,
+     "en_top8": 0
+    },
+    {
+     "puntos": 11,
+     "casos": 50417,
+     "en_top24": 50397,
+     "en_top8": 0
+    },
+    {
+     "puntos": 12,
+     "casos": 165715,
+     "en_top24": 165715,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 209747,
+     "en_top24": 209747,
+     "en_top8": 3
+    },
+    {
+     "puntos": 14,
+     "casos": 70388,
+     "en_top24": 70388,
+     "en_top8": 361
+    },
+    {
+     "puntos": 15,
+     "casos": 198832,
+     "en_top24": 198832,
+     "en_top8": 23903
+    },
+    {
+     "puntos": 16,
+     "casos": 129662,
+     "en_top24": 129662,
+     "en_top8": 89759
+    },
+    {
+     "puntos": 18,
+     "casos": 76511,
+     "en_top24": 76511,
+     "en_top8": 76503
+    }
+   ],
+   "Betis|ESP": [
+    {
+     "puntos": 12,
+     "casos": 116177,
+     "en_top24": 116177,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 168329,
+     "en_top24": 168329,
+     "en_top8": 0
+    },
+    {
+     "puntos": 14,
+     "casos": 71630,
+     "en_top24": 71630,
+     "en_top8": 450
+    },
+    {
+     "puntos": 15,
+     "casos": 261652,
+     "en_top24": 261652,
+     "en_top8": 27739
+    },
+    {
+     "puntos": 16,
+     "casos": 191492,
+     "en_top24": 191492,
+     "en_top8": 134156
+    },
+    {
+     "puntos": 17,
+     "casos": 33506,
+     "en_top24": 33506,
+     "en_top8": 33441
+    },
+    {
+     "puntos": 18,
+     "casos": 109748,
+     "en_top24": 109748,
+     "en_top8": 109741
+    },
+    {
+     "puntos": 19,
+     "casos": 35904,
+     "en_top24": 35904,
+     "en_top8": 35904
+    },
+    {
+     "puntos": 21,
+     "casos": 11562,
+     "en_top24": 11562,
+     "en_top8": 11562
+    }
+   ],
+   "psv|NED": [
+    {
+     "puntos": 4,
+     "casos": 28869,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 5,
+     "casos": 68577,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 6,
+     "casos": 52471,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 7,
+     "casos": 149915,
+     "en_top24": 32,
+     "en_top8": 0
+    },
+    {
+     "puntos": 8,
+     "casos": 205357,
+     "en_top24": 4298,
+     "en_top8": 0
+    },
+    {
+     "puntos": 9,
+     "casos": 74754,
+     "en_top24": 26543,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 197639,
+     "en_top24": 164389,
+     "en_top8": 0
+    },
+    {
+     "puntos": 11,
+     "casos": 138981,
+     "en_top24": 138837,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 83437,
+     "en_top24": 83437,
+     "en_top8": 1
+    }
+   ],
+   "feyenoord|NED": [
+    {
+     "puntos": 3,
+     "casos": 131364,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 4,
+     "casos": 179671,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 5,
+     "casos": 77660,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 6,
+     "casos": 233823,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 7,
+     "casos": 185099,
+     "en_top24": 4,
+     "en_top8": 0
+    },
+    {
+     "puntos": 8,
+     "casos": 34792,
+     "en_top24": 223,
+     "en_top8": 0
+    },
+    {
+     "puntos": 9,
+     "casos": 106875,
+     "en_top24": 18067,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 37726,
+     "en_top24": 28282,
+     "en_top8": 0
+    },
+    {
+     "puntos": 12,
+     "casos": 12990,
+     "en_top24": 12990,
+     "en_top8": 0
+    }
+   ],
+   "lille osc|FRA": [
+    {
+     "puntos": 4,
+     "casos": 23060,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 5,
+     "casos": 60596,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 6,
+     "casos": 40174,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 7,
+     "casos": 229045,
+     "en_top24": 61,
+     "en_top8": 0
+    },
+    {
+     "puntos": 8,
+     "casos": 228531,
+     "en_top24": 5084,
+     "en_top8": 0
+    },
+    {
+     "puntos": 9,
+     "casos": 56479,
+     "en_top24": 21613,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 214076,
+     "en_top24": 179843,
+     "en_top8": 0
+    },
+    {
+     "puntos": 11,
+     "casos": 98358,
+     "en_top24": 98298,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 49681,
+     "en_top24": 49681,
+     "en_top8": 0
+    }
+   ],
+   "bodo glimt|NOR": [
+    {
+     "puntos": 7,
+     "casos": 144832,
+     "en_top24": 2,
+     "en_top8": 0
+    },
+    {
+     "puntos": 8,
+     "casos": 188288,
+     "en_top24": 1143,
+     "en_top8": 0
+    },
+    {
+     "puntos": 9,
+     "casos": 80572,
+     "en_top24": 17888,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 221073,
+     "en_top24": 150510,
+     "en_top8": 0
+    },
+    {
+     "puntos": 11,
+     "casos": 177551,
+     "en_top24": 176913,
+     "en_top8": 0
+    },
+    {
+     "puntos": 12,
+     "casos": 36557,
+     "en_top24": 36557,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 97275,
+     "en_top24": 97275,
+     "en_top8": 0
+    },
+    {
+     "puntos": 14,
+     "casos": 39857,
+     "en_top24": 39857,
+     "en_top8": 58
+    },
+    {
+     "puntos": 16,
+     "casos": 13995,
+     "en_top24": 13995,
+     "en_top8": 7885
+    }
+   ],
+   "napoli|ITA": [
+    {
+     "puntos": 4,
+     "casos": 8856,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 5,
+     "casos": 28807,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 6,
+     "casos": 29329,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 7,
+     "casos": 97551,
+     "en_top24": 70,
+     "en_top8": 0
+    },
+    {
+     "puntos": 8,
+     "casos": 170233,
+     "en_top24": 6872,
+     "en_top8": 0
+    },
+    {
+     "puntos": 9,
+     "casos": 78261,
+     "en_top24": 32681,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 228152,
+     "en_top24": 206265,
+     "en_top8": 0
+    },
+    {
+     "puntos": 11,
+     "casos": 199505,
+     "en_top24": 199405,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 159306,
+     "en_top24": 159306,
+     "en_top8": 2
+    }
+   ],
+   "rb leipzig|GER": [
+    {
+     "puntos": 6,
+     "casos": 25262,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 7,
+     "casos": 61802,
+     "en_top24": 1,
+     "en_top8": 0
+    },
+    {
+     "puntos": 8,
+     "casos": 47416,
+     "en_top24": 875,
+     "en_top8": 0
+    },
+    {
+     "puntos": 9,
+     "casos": 155159,
+     "en_top24": 41026,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 209211,
+     "en_top24": 177104,
+     "en_top8": 0
+    },
+    {
+     "puntos": 11,
+     "casos": 69343,
+     "en_top24": 69292,
+     "en_top8": 0
+    },
+    {
+     "puntos": 12,
+     "casos": 218541,
+     "en_top24": 218541,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 133587,
+     "en_top24": 133587,
+     "en_top8": 0
+    },
+    {
+     "puntos": 15,
+     "casos": 79679,
+     "en_top24": 79679,
+     "en_top8": 5783
+    }
+   ],
+   "Villarreal|ESP": [
+    {
+     "puntos": 6,
+     "casos": 17661,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 7,
+     "casos": 48178,
+     "en_top24": 4,
+     "en_top8": 0
+    },
+    {
+     "puntos": 8,
+     "casos": 38504,
+     "en_top24": 535,
+     "en_top8": 0
+    },
+    {
+     "puntos": 9,
+     "casos": 163844,
+     "en_top24": 40578,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 209655,
+     "en_top24": 170312,
+     "en_top8": 0
+    },
+    {
+     "puntos": 11,
+     "casos": 68327,
+     "en_top24": 68260,
+     "en_top8": 0
+    },
+    {
+     "puntos": 12,
+     "casos": 228344,
+     "en_top24": 228344,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 139354,
+     "en_top24": 139354,
+     "en_top8": 0
+    },
+    {
+     "puntos": 15,
+     "casos": 86133,
+     "en_top24": 86133,
+     "en_top8": 5785
+    }
+   ],
+   "fenerbahce|TUR": [
+    {
+     "puntos": 8,
+     "casos": 53031,
+     "en_top24": 112,
+     "en_top8": 0
+    },
+    {
+     "puntos": 9,
+     "casos": 103662,
+     "en_top24": 18284,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 61989,
+     "en_top24": 44579,
+     "en_top8": 0
+    },
+    {
+     "puntos": 11,
+     "casos": 202448,
+     "en_top24": 201677,
+     "en_top8": 0
+    },
+    {
+     "puntos": 12,
+     "casos": 221807,
+     "en_top24": 221806,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 51534,
+     "en_top24": 51534,
+     "en_top8": 0
+    },
+    {
+     "puntos": 14,
+     "casos": 193462,
+     "en_top24": 193462,
+     "en_top8": 154
+    },
+    {
+     "puntos": 15,
+     "casos": 77462,
+     "en_top24": 77462,
+     "en_top8": 4102
+    },
+    {
+     "puntos": 17,
+     "casos": 34605,
+     "en_top24": 34605,
+     "en_top8": 33316
+    }
+   ],
+   "shakhtar donetsk|UKR": [
+    {
+     "puntos": 4,
+     "casos": 118092,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 5,
+     "casos": 172115,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 6,
+     "casos": 74096,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 7,
+     "casos": 259971,
+     "en_top24": 151,
+     "en_top8": 0
+    },
+    {
+     "puntos": 8,
+     "casos": 189617,
+     "en_top24": 10028,
+     "en_top8": 0
+    },
+    {
+     "puntos": 9,
+     "casos": 34954,
+     "en_top24": 16424,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 103512,
+     "en_top24": 97621,
+     "en_top8": 0
+    },
+    {
+     "puntos": 11,
+     "casos": 36050,
+     "en_top24": 36047,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 11593,
+     "en_top24": 11593,
+     "en_top8": 0
+    }
+   ],
+   "galatasaray|TUR": [
+    {
+     "puntos": 9,
+     "casos": 29488,
+     "en_top24": 8460,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 70995,
+     "en_top24": 61946,
+     "en_top8": 0
+    },
+    {
+     "puntos": 11,
+     "casos": 45807,
+     "en_top24": 45784,
+     "en_top8": 0
+    },
+    {
+     "puntos": 12,
+     "casos": 217095,
+     "en_top24": 217095,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 236145,
+     "en_top24": 236145,
+     "en_top8": 1
+    },
+    {
+     "puntos": 14,
+     "casos": 42942,
+     "en_top24": 42942,
+     "en_top8": 117
+    },
+    {
+     "puntos": 15,
+     "casos": 256956,
+     "en_top24": 256956,
+     "en_top8": 20675
+    },
+    {
+     "puntos": 16,
+     "casos": 71605,
+     "en_top24": 71605,
+     "en_top8": 45735
+    },
+    {
+     "puntos": 18,
+     "casos": 28967,
+     "en_top24": 28967,
+     "en_top8": 28963
+    }
+   ],
+   "slavia praha|CZE": [
+    {
+     "puntos": 1,
+     "casos": 482552,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 2,
+     "casos": 265976,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 3,
+     "casos": 43608,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 4,
+     "casos": 147916,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 5,
+     "casos": 44558,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 6,
+     "casos": 2862,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 7,
+     "casos": 11060,
+     "en_top24": 2,
+     "en_top8": 0
+    },
+    {
+     "puntos": 8,
+     "casos": 1299,
+     "en_top24": 48,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 169,
+     "en_top24": 161,
+     "en_top8": 0
+    }
+   ],
+   "slovan bratislava|SVK": [
+    {
+     "puntos": 0,
+     "casos": 256248,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 1,
+     "casos": 247290,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 2,
+     "casos": 72741,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 3,
+     "casos": 229623,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 4,
+     "casos": 120303,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 5,
+     "casos": 15574,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 6,
+     "casos": 44602,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 7,
+     "casos": 11126,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 9,
+     "casos": 2493,
+     "en_top24": 291,
+     "en_top8": 0
+    }
+   ],
+   "vfb stuttgart|GER": [
+    {
+     "puntos": 7,
+     "casos": 54168,
+     "en_top24": 12,
+     "en_top8": 0
+    },
+    {
+     "puntos": 8,
+     "casos": 103532,
+     "en_top24": 5529,
+     "en_top8": 0
+    },
+    {
+     "puntos": 9,
+     "casos": 64451,
+     "en_top24": 36116,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 184098,
+     "en_top24": 173037,
+     "en_top8": 0
+    },
+    {
+     "puntos": 11,
+     "casos": 211111,
+     "en_top24": 211079,
+     "en_top8": 0
+    },
+    {
+     "puntos": 12,
+     "casos": 63260,
+     "en_top24": 63260,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 168983,
+     "en_top24": 168983,
+     "en_top8": 8
+    },
+    {
+     "puntos": 14,
+     "casos": 99680,
+     "en_top24": 99680,
+     "en_top8": 680
+    },
+    {
+     "puntos": 16,
+     "casos": 50717,
+     "en_top24": 50717,
+     "en_top8": 37700
+    }
+   ],
+   "aek athen|GRE": [
+    {
+     "puntos": 3,
+     "casos": 164127,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 4,
+     "casos": 203527,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 5,
+     "casos": 78707,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 6,
+     "casos": 233562,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 7,
+     "casos": 168375,
+     "en_top24": 8,
+     "en_top8": 0
+    },
+    {
+     "puntos": 8,
+     "casos": 28278,
+     "en_top24": 264,
+     "en_top8": 0
+    },
+    {
+     "puntos": 9,
+     "casos": 87853,
+     "en_top24": 15939,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 27181,
+     "en_top24": 20882,
+     "en_top8": 0
+    },
+    {
+     "puntos": 12,
+     "casos": 8390,
+     "en_top24": 8390,
+     "en_top8": 0
+    }
+   ],
+   "lask|AUT": [
+    {
+     "puntos": 6,
+     "casos": 254031,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 7,
+     "casos": 245448,
+     "en_top24": 151,
+     "en_top8": 0
+    },
+    {
+     "puntos": 8,
+     "casos": 68109,
+     "en_top24": 3249,
+     "en_top8": 0
+    },
+    {
+     "puntos": 9,
+     "casos": 236844,
+     "en_top24": 78525,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 122764,
+     "en_top24": 114893,
+     "en_top8": 0
+    },
+    {
+     "puntos": 11,
+     "casos": 10526,
+     "en_top24": 10525,
+     "en_top8": 0
+    },
+    {
+     "puntos": 12,
+     "casos": 53536,
+     "en_top24": 53536,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 7400,
+     "en_top24": 7400,
+     "en_top8": 0
+    },
+    {
+     "puntos": 15,
+     "casos": 1342,
+     "en_top24": 1342,
+     "en_top8": 168
+    }
+   ],
+   "como|ITA": [
+    {
+     "puntos": 12,
+     "casos": 169474,
+     "en_top24": 169474,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 205036,
+     "en_top24": 205036,
+     "en_top8": 213
+    },
+    {
+     "puntos": 14,
+     "casos": 78781,
+     "en_top24": 78781,
+     "en_top8": 5783
+    },
+    {
+     "puntos": 15,
+     "casos": 229198,
+     "en_top24": 229198,
+     "en_top8": 112605
+    },
+    {
+     "puntos": 16,
+     "casos": 164885,
+     "en_top24": 164885,
+     "en_top8": 160746
+    },
+    {
+     "puntos": 17,
+     "casos": 29515,
+     "en_top24": 29515,
+     "en_top8": 29511
+    },
+    {
+     "puntos": 18,
+     "casos": 84952,
+     "en_top24": 84952,
+     "en_top8": 84952
+    },
+    {
+     "puntos": 19,
+     "casos": 28997,
+     "en_top24": 28997,
+     "en_top8": 28997
+    },
+    {
+     "puntos": 21,
+     "casos": 9162,
+     "en_top24": 9162,
+     "en_top8": 9162
+    }
+   ],
+   "lens|FRA": [
+    {
+     "puntos": 3,
+     "casos": 128349,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 4,
+     "casos": 177839,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 5,
+     "casos": 70382,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 6,
+     "casos": 275771,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 7,
+     "casos": 183769,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 8,
+     "casos": 28187,
+     "en_top24": 38,
+     "en_top8": 0
+    },
+    {
+     "puntos": 9,
+     "casos": 99149,
+     "en_top24": 9257,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 28119,
+     "en_top24": 14790,
+     "en_top8": 0
+    },
+    {
+     "puntos": 12,
+     "casos": 8435,
+     "en_top24": 8435,
+     "en_top8": 0
+    }
+   ],
+   "viking|NOR": [
+    {
+     "puntos": 4,
+     "casos": 138910,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 5,
+     "casos": 185845,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 6,
+     "casos": 76495,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 7,
+     "casos": 241866,
+     "en_top24": 106,
+     "en_top8": 0
+    },
+    {
+     "puntos": 8,
+     "casos": 180859,
+     "en_top24": 7192,
+     "en_top8": 0
+    },
+    {
+     "puntos": 9,
+     "casos": 31968,
+     "en_top24": 17599,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 100342,
+     "en_top24": 89710,
+     "en_top8": 0
+    },
+    {
+     "puntos": 11,
+     "casos": 33005,
+     "en_top24": 33002,
+     "en_top8": 0
+    },
+    {
+     "puntos": 13,
+     "casos": 10710,
+     "en_top24": 10710,
+     "en_top8": 0
+    }
+   ],
+   "sabah|AZE": [
+    {
+     "puntos": 3,
+     "casos": 370341,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 4,
+     "casos": 264636,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 5,
+     "casos": 51178,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 6,
+     "casos": 209495,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 7,
+     "casos": 73015,
+     "en_top24": 0,
+     "en_top8": 0
+    },
+    {
+     "puntos": 8,
+     "casos": 4274,
+     "en_top24": 20,
+     "en_top8": 0
+    },
+    {
+     "puntos": 9,
+     "casos": 24356,
+     "en_top24": 4603,
+     "en_top8": 0
+    },
+    {
+     "puntos": 10,
+     "casos": 2378,
+     "en_top24": 1713,
+     "en_top8": 0
+    },
+    {
+     "puntos": 12,
+     "casos": 327,
+     "en_top24": 327,
+     "en_top8": 0
+    }
+   ]
+  },
+  "corte_24": {
+   "7": 0.000823,
+   "8": 0.058545,
+   "9": 0.392088,
+   "10": 0.52971,
+   "11": 0.018791,
+   "12": 4.3e-05
+  },
+  "corte_8": {
+   "13": 0.000454,
+   "14": 0.030177,
+   "15": 0.410602,
+   "16": 0.517324,
+   "17": 0.040498,
+   "18": 0.000945
+  }
+ },
+ "instantanea": {
+  "jornada": 5,
+  "commit": "b6cbc0d"
+ }
+}

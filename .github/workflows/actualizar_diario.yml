@@ -47,12 +47,23 @@ jobs:
         continue-on-error: true
         run: python src/quiniela/predecir_jornada.py
 
+      - name: Guardar las predicciones de la Champions de la jornada
+        id: instantanea
+        continue-on-error: true
+        run: PYTHONPATH=src python -m champions.instantaneas
+
+      - name: Guardar la copia semanal de la simulación de las ligas
+        id: instantanea_ligas
+        continue-on-error: true
+        run: PYTHONPATH=src python -m simulador.instantaneas
+
       - name: Guardar datos versionados
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/laliga/SP1_26-27_*.csv data/laliga/SP2_26-27_*.csv \
-                  data/prospectivo_2026_27 data/quiniela/cuotas data/quiniela/publico/porcentajes_publico.csv
+                  data/prospectivo_2026_27 data/quiniela/cuotas data/quiniela/publico/porcentajes_publico.csv \
+                  data/champions/predicciones_2026_27 data/simulador/predicciones_2026_27
           if git diff --cached --quiet; then
             echo "Sin cambios que guardar."
           else
@@ -80,7 +91,7 @@ jobs:
             outputs/logs/
 
       - name: Fallar si algún paso falló
-        if: steps.actualizar.outcome == 'failure' || steps.predecir.outcome == 'failure'
+        if: steps.actualizar.outcome == 'failure' || steps.predecir.outcome == 'failure' || steps.instantanea.outcome == 'failure' || steps.instantanea_ligas.outcome == 'failure'
         run: |
-          echo "actualizar_todo: ${{ steps.actualizar.outcome }} | predecir_jornada: ${{ steps.predecir.outcome }}"
+          echo "actualizar_todo: ${{ steps.actualizar.outcome }} | predecir_jornada: ${{ steps.predecir.outcome }} | champions: ${{ steps.instantanea.outcome }} | ligas: ${{ steps.instantanea_ligas.outcome }}"
           exit 1
