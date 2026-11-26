@@ -37,6 +37,8 @@ class ErrorPaso(Exception):
 
 # ------------------------------------------------------------------ utilidades
 def python_venv(raiz: Path) -> str:
+    if os.name != "nt":  # WSL/Linux: el .exe de la .venv de Windows no sirve
+        return sys.executable
     p = raiz / ".venv" / "Scripts" / "python.exe"
     return str(p) if p.exists() else sys.executable
 

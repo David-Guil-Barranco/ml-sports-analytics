@@ -1,0 +1,50 @@
+=====================================================================
+  COMANDOS PARA ACTUALIZAR (usar WSL: Windows bloquea la .venv)
+=====================================================================
+Windows (Smart App Control) bloquea a veces .venv\Scripts\python.exe
+(error 0x800711C7 / "directiva de Device Guard"). En WSL no pasa.
+Entorno de WSL: ~/venv_quiniela (Ubuntu). Se lanza desde PowerShell o CMD,
+desde cualquier carpeta, copiando la linea tal cual:
+
+---------------------------------------------------------------------
+1) EXCEL DE SEGUIMIENTO DE LA QUINIELA  (outputs\Quiniela_seguimiento.xlsx)
+---------------------------------------------------------------------
+wsl -d Ubuntu -- bash /mnt/c/Users/David/Desktop/proyecto_verano_laliga/src/wsl/seguimiento_excel.sh
+
+---------------------------------------------------------------------
+2) ACTUALIZACION SEMANAL: resultados 26-27, BD, simulador y Champions
+   (outputs\simulacion_temporada.xlsx, simulacion_champions.xlsx, JSON)
+   Tarda unos minutos.
+---------------------------------------------------------------------
+wsl -d Ubuntu -- bash /mnt/c/Users/David/Desktop/proyecto_verano_laliga/src/wsl/actualizar_todo.sh
+
+---------------------------------------------------------------------
+3) PREDECIR LA JORNADA (outputs\jornada_actual.json y .csv; captura cuotas
+   y % del publico; registra en el prospectivo si es antes del cierre)
+   NO probado todavia en WSL.
+---------------------------------------------------------------------
+wsl -d Ubuntu -- bash /mnt/c/Users/David/Desktop/proyecto_verano_laliga/src/wsl/predecir_jornada.sh
+
+Se pueden anadir opciones al final, p. ej.:  ... predecir_jornada.sh --presupuesto 6
+                                              ... actualizar_todo.sh --sin-red
+
+=====================================================================
+  TAREAS PROGRAMADAS (Programador de tareas de Windows)
+=====================================================================
+  Quiniela - actualizar semanal          lunes 10:00            (.venv de Windows)
+  Quiniela - actualizar semanal (WSL)    lunes 10:05            (respaldo, WSL)
+  Quiniela - seguimiento Excel           martes y viernes 18:00 (.venv de Windows)
+  Quiniela - seguimiento Excel (WSL)     martes y viernes 18:05 (respaldo, WSL)
+Las de WSL se ejecutan siempre 5 min despues; si la de Windows ya funciono,
+repetir es inocuo. Requieren sesion iniciada y el PC encendido.
+Registrar/re-registrar las de WSL:
+  powershell -NoProfile -ExecutionPolicy Bypass -File src\wsl\programar_tareas_wsl.ps1
+
+=====================================================================
+  SI WSL FALLA
+=====================================================================
+- Reinstalar el entorno (una vez):  wsl -d Ubuntu -- bash <ruta>/src/wsl/...  no hace falta;
+  basta con:  wsl -d Ubuntu -- python3 -m venv ~/venv_quiniela
+              wsl -d Ubuntu -- ~/venv_quiniela/bin/pip install -r /mnt/c/Users/David/Desktop/proyecto_verano_laliga/requirements.txt
+  (si falta el paquete venv:  wsl -d Ubuntu -u root -- apt-get install -y python3.14-venv)
+- Logs: outputs\logs\ y outputs\ultima_actualizacion.txt
