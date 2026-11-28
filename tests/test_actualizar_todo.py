@@ -22,6 +22,7 @@ def doc(p_a, p_b):
 
 def escribir(raiz, d, jugados):
     (raiz / "outputs").mkdir(exist_ok=True)
+    (raiz / "EXCELS").mkdir(exist_ok=True)
     (raiz / "outputs" / "simulacion_temporada.json").write_text(json.dumps(d), encoding="utf-8")
     meta = {"divisiones": {"SP1": {"jugados": jugados, "pendientes": 10, "ultimo_resultado": "2026-11-14", "avisos": []}}}
     (raiz / "outputs" / "simulacion_meta.json").write_text(json.dumps(meta), encoding="utf-8")
@@ -44,9 +45,9 @@ class Runner:
         if "simulador" in nombre:
             escribir(self.raiz, self.nuevo, 12)
             if self.bloqueado:
-                (self.raiz / "outputs" / "simulacion_temporada.tmp.xlsx").write_text("x")
+                (self.raiz / "EXCELS" / "simulacion_temporada.tmp.xlsx").write_text("x")
                 return 1
-            (self.raiz / "outputs" / "simulacion_temporada.xlsx").write_text("x")
+            (self.raiz / "EXCELS" / "simulacion_temporada.xlsx").write_text("x")
         return 0
 
 
@@ -114,7 +115,7 @@ def test_solo_simulador_omite_descarga_y_bd(raiz):
 
 def test_excel_abierto_guarda_con_fecha(raiz):
     assert lanzar(raiz, Runner(raiz, nuevo=doc(0.5, 0.5), excel_bloqueado=True), ("--solo-simulador",)) == 0
-    assert (raiz / "outputs" / "simulacion_temporada_2026-11-16.xlsx").exists()
+    assert (raiz / "EXCELS" / "simulacion_temporada_2026-11-16.xlsx").exists()
     assert any("abierto" in a for a in leer(raiz)["avisos"])
 
 

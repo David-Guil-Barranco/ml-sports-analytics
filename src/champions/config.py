@@ -38,8 +38,9 @@ INFORME_VALIDACION = ROOT / "docs/champions/validacion_champions.md"
 INFORME_ELO = ROOT / "docs/champions/elo_europeo.md"
 
 DIR_SALIDA = ROOT / "outputs"
+DIR_EXCELS = ROOT / "EXCELS"   # los Excel para abrir a mano, separados del resto de salidas
 JSON_SALIDA = DIR_SALIDA / "simulacion_champions.json"
-EXCEL_SALIDA = DIR_SALIDA / "simulacion_champions.xlsx"
+EXCEL_SALIDA = DIR_EXCELS / "simulacion_champions.xlsx"
 RHO_JSON = ROOT / "data/laliga/v2/rho_dc_v2.json"
 
 # Elo (punto de partida: Elo v2 del proyecto, src/laliga/v2/elo_v2.py; NO se buscan más hiperparámetros)

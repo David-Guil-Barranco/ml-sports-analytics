@@ -7,13 +7,13 @@ Entorno de WSL: ~/venv_quiniela (Ubuntu). Se lanza desde PowerShell o CMD,
 desde cualquier carpeta, copiando la linea tal cual:
 
 ---------------------------------------------------------------------
-1) EXCEL DE SEGUIMIENTO DE LA QUINIELA  (outputs\Quiniela_seguimiento.xlsx)
+1) EXCEL DE SEGUIMIENTO DE LA QUINIELA  (EXCELS\Quiniela_seguimiento.xlsx)
 ---------------------------------------------------------------------
 wsl -d Ubuntu -- bash /mnt/c/Users/David/Desktop/proyecto_verano_laliga/src/wsl/seguimiento_excel.sh
 
 ---------------------------------------------------------------------
 2) ACTUALIZACION SEMANAL: resultados 26-27, BD, simulador y Champions
-   (outputs\simulacion_temporada.xlsx, simulacion_champions.xlsx, JSON)
+   (EXCELS\simulacion_temporada.xlsx y simulacion_champions.xlsx; JSON en outputs\)
    Tarda unos minutos.
 ---------------------------------------------------------------------
 wsl -d Ubuntu -- bash /mnt/c/Users/David/Desktop/proyecto_verano_laliga/src/wsl/actualizar_todo.sh

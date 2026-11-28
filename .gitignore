@@ -141,6 +141,7 @@ data/laliga/analisis_partido_partido_2023-2026.csv
 data/quiniela/football_data/
 # Hojas de trabajo semanales
 outputs/
+EXCELS/
 /*.xlsx
 
 # Caché de descargas de SELAE (PDF y xls re-descargables)

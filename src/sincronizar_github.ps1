@@ -8,6 +8,8 @@ param([switch]$SinExcel, [switch]$Forzar)
 $ErrorActionPreference = "Continue"
 $raiz = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 $out = Join-Path $raiz "outputs"
+$excels = Join-Path $raiz "EXCELS"
+if (-not (Test-Path $excels)) { New-Item -ItemType Directory -Path $excels | Out-Null }
 $logs = Join-Path $out "logs"
 New-Item -ItemType Directory -Force $logs | Out-Null
 $hoy = Get-Date -Format "yyyy-MM-dd"
@@ -74,11 +76,17 @@ try {
         $copiados = @(); $alternos = @()
         foreach ($f in $lista) {
             $o = Join-Path $raizArt $f
-            if (-not (Test-Path $o)) { continue }
-            $dest = Join-Path $out $f
+            $carpeta = $out
+            if ($f -like "*.xlsx") {
+                # Los Excel van a la carpeta EXCELS; en el artifact pueden venir en outputs/ o en EXCELS/
+                $carpeta = $excels
+                if (-not (Test-Path $o)) { $o = Get-ChildItem $tmp -Recurse -File -Filter $f | Select-Object -First 1 | ForEach-Object { $_.FullName } }
+            }
+            if (-not $o -or -not (Test-Path $o)) { continue }
+            $dest = Join-Path $carpeta $f
             try { Copy-Item $o $dest -Force -ErrorAction Stop; $copiados += $f }
             catch {
-                $alt = Join-Path $out ([System.IO.Path]::GetFileNameWithoutExtension($f) + "_" + $hoy + [System.IO.Path]::GetExtension($f))
+                $alt = Join-Path $carpeta ([System.IO.Path]::GetFileNameWithoutExtension($f) + "_" + $hoy + [System.IO.Path]::GetExtension($f))
                 Copy-Item $o $alt -Force; $alternos += (Split-Path $alt -Leaf)
             }
         }
@@ -104,7 +112,7 @@ elseif ($hechoHoy -and -not $Forzar) { Resumen "Excel de seguimiento: ya actuali
 else {
     $rutaSh = "/mnt/c/" + ($raiz.Substring(3) -replace "\\", "/") + "/src/wsl/seguimiento_excel.sh"
     & wsl -d Ubuntu -- bash $rutaSh *> $null
-    if ($LASTEXITCODE -eq 0) { Set-Content -Path $marcaX -Value $hoy -Encoding ASCII; Resumen "Excel de seguimiento: actualizado (outputs\Quiniela_seguimiento.xlsx)." }
+    if ($LASTEXITCODE -eq 0) { Set-Content -Path $marcaX -Value $hoy -Encoding ASCII; Resumen "Excel de seguimiento: actualizado (EXCELS\Quiniela_seguimiento.xlsx)." }
     else { $estado = "CON AVISOS"; Resumen "Excel de seguimiento: FALLO (codigo $LASTEXITCODE); mira outputs\seguimiento_quiniela.log. Se reintenta en la proxima sincronizacion." }
 }
 

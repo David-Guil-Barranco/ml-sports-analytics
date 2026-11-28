@@ -39,7 +39,7 @@ $disparador = New-ScheduledTaskTrigger -Weekly -DaysOfWeek Tuesday, Friday -At $
 $ajustes = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries `
     -DontStopIfGoingOnBatteries -ExecutionTimeLimit (New-TimeSpan -Minutes 10)
 Register-ScheduledTask -TaskName $Nombre -Action $accion -Trigger $disparador -Settings $ajustes `
-    -Description "Rellena resultados, beneficio y % del publico en outputs\Quiniela_seguimiento.xlsx" `
+    -Description "Rellena resultados, beneficio y % del publico en EXCELS\Quiniela_seguimiento.xlsx" `
     -Force | Out-Null
 
 Write-Host ""

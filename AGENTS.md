@@ -150,7 +150,7 @@ Este contrato lo definió la sesión del dashboard (`Desktop\dashboard`, secció
 - Siguiente: simulador de temporadas sobre `partidos_pendientes` y las p de v4/v2.
 
 ## Simulador de ligas (15/11/2026)
-- Protocolo aprobado `docs/protocolo_simulador.md`; código `src/simulador/`; ejecutar `PYTHONPATH=src .venv\Scripts\python.exe -m simulador --liga SP1|SP2|todas --sims 10000` (~16 s por división); salidas `outputs/simulacion_temporada.json` (contrato del dashboard), `outputs/simulacion_meta.json` y `outputs/simulacion_temporada.xlsx` (clasificación, posiciones, zonas con gráficas, partidos clave, calendario, selector de equipo; sin abrir aún en Excel: revisar fórmulas y gráficas a mano). `outputs/` está ignorado por git.
+- Protocolo aprobado `docs/protocolo_simulador.md`; código `src/simulador/`; ejecutar `PYTHONPATH=src .venv\Scripts\python.exe -m simulador --liga SP1|SP2|todas --sims 10000` (~16 s por división); salidas `outputs/simulacion_temporada.json` (contrato del dashboard), `outputs/simulacion_meta.json` y `EXCELS/simulacion_temporada.xlsx` (clasificación, posiciones, zonas con gráficas, partidos clave, calendario, selector de equipo; sin abrir aún en Excel: revisar fórmulas y gráficas a mano). `outputs/` y `EXCELS/` están ignorados por git.
 - p por partido: v4_M2 si hay cuota capturada, v2 en el resto. Desempates LaLiga con enfrentamiento directo: reproducen 32 de 34 clasificaciones finales 2009/10-2025/26 (las 2 que fallan, SP2 2013/14 y 2020/21, difieren en los datos de partidos; `docs/simulador/verificacion_desempates.md`).
 - Validación retrospectiva (84 cortes, jornadas 10/19/28, 2012/13-2025/26; `docs/simulador/validacion_simulador.md`): Brier 0,0676 frente a 0,1045 y 0,1075 de las referencias, mejora 14/14 temporadas, **cumple el criterio**. Las referencias son clasificadores 0/1 (literal del protocolo), por lo que la ventaja está inflada; optimismo declarado (parámetros fijados con todo el histórico, cuotas sin hora).
 - Desviación del protocolo: el playoff de Segunda es a ida y vuelta (fuente laliga.com), no a partido único; no se valida retrospectivamente. Antes de usar el JSON, actualizar los CSV 26-27 y la BD (aviso si el último resultado tiene > 7 días).
@@ -231,3 +231,10 @@ Punto de partida medido: el mercado supera a v2 en 0,018-0,021 de log loss; el m
 - Cada instantánea incluye `por_puntos` (P(top 24) y P(top 8) según los puntos finales, 1.000.000 de fases de liga).
 - Ligas: `src/simulador/instantaneas.py` (paso siguiente de la tarea) copia cada semana, de martes en adelante, la simulación de SP1/SP2 a `data/simulador/predicciones_2026_27/AAAA-Snn.json` (solo escribe GitHub; la 2026-S48 se creó a mano). Medidas fijadas en su README; comprobar al final de la temporada.
 - **Pendiente: comprobar la Champions tras la jornada 8 (27/01/2027)** y escribir entonces el script de evaluación.
+
+## Carpeta EXCELS (28/11/2026)
+
+- Todos los Excel para abrir a mano viven en `EXCELS/`: `Quiniela_seguimiento.xlsx` (lo mantiene `src/quiniela/seguimiento_excel.py`, con copias en `EXCELS/copias_seguridad/`), `simulacion_temporada.xlsx` (`src/simulador`, `DIR_EXCELS` en `config.py`) y `simulacion_champions.xlsx` (`src/champions`). Los antiguos, en `EXCELS/antiguos/`.
+- `outputs/` queda para JSON, CSV, logs, marcas y el historial de simulaciones. No escribir Excel en `outputs/`.
+- Lo usan también: `src/actualizar_todo.py` (Excel con fecha si el normal está bloqueado), `src/sincronizar_github.ps1` (copia los Excel del artifact a `EXCELS/`), `.github/workflows/actualizar_diario.yml` (sube `EXCELS/*.xlsx` al artifact), `../dashboard/config.toml` (`[quiniela].excel`) y el Centro de control.
+- `EXCELS/` está en `.gitignore`, igual que `outputs/`.

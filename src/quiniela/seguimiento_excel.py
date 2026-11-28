@@ -20,7 +20,7 @@ Uso (desde la raíz del repositorio):
     python src/quiniela/seguimiento_excel.py --excel ruta\\a\\otro.xlsx
     python src/quiniela/seguimiento_excel.py --sin-red --sorteos s.json --proximos p.json --fecha f.json --estadisticas e.json
 
-Antes de guardar deja una copia en outputs/copias_seguridad/. Si el Excel está
+Antes de guardar deja una copia en EXCELS/copias_seguridad/. Si el Excel está
 abierto en Windows no puede guardarse: el script lo avisa en el log y lo
 intenta de nuevo en la siguiente ejecución.
 """
@@ -48,7 +48,7 @@ from openpyxl.worksheet.cell_range import MultiCellRange
 from openpyxl.worksheet.datavalidation import DataValidation
 
 RAIZ = Path(__file__).resolve().parents[2]
-EXCEL_POR_DEFECTO = RAIZ / "outputs" / "Quiniela_seguimiento.xlsx"
+EXCEL_POR_DEFECTO = RAIZ / "EXCELS" / "Quiniela_seguimiento.xlsx"
 LOG = RAIZ / "outputs" / "seguimiento_quiniela.log"
 
 PRECIO_APUESTA = 0.75  # euros por columna (incluye Pleno al 15)
@@ -727,7 +727,7 @@ def procesar(wb, sorteos: list[dict], datos_abierta: dict | None, proximos: list
 
 def guardar(wb, ruta: Path) -> bool:
     copias = ruta.parent / "copias_seguridad"
-    copias.mkdir(exist_ok=True)
+    copias.mkdir(parents=True, exist_ok=True)
     if ruta.exists():
         shutil.copy2(ruta, copias / f"{ruta.stem}_{dt.datetime.now():%Y%m%d_%H%M%S}{ruta.suffix}")
         antiguas = sorted(copias.glob(f"{ruta.stem}_*{ruta.suffix}"))

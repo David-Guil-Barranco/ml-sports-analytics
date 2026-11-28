@@ -153,14 +153,14 @@ def paso_simulador(raiz: Path, sims: int, hoy: dt.date, run=ejecutar) -> tuple[s
     json_nuevo = js.exists() and js.stat().st_mtime >= t0
     if codigo == 0:
         return "Simulación terminada (JSON y Excel)", []
-    tmp = raiz / "outputs" / "simulacion_temporada.tmp.xlsx"
+    tmp = raiz / "EXCELS" / "simulacion_temporada.tmp.xlsx"
     if json_nuevo and tmp.exists() and tmp.stat().st_mtime >= t0:
-        dest = raiz / "outputs" / f"simulacion_temporada_{hoy.isoformat()}.xlsx"
+        dest = raiz / "EXCELS" / f"simulacion_temporada_{hoy.isoformat()}.xlsx"
         try:
             shutil.move(str(tmp), str(dest))
         except OSError as e:
             raise ErrorPaso(f"Paso 3 (simulador): no se pudo guardar el Excel con fecha: {e}") from e
-        aviso = (f"El Excel outputs/simulacion_temporada.xlsx está abierto (o bloqueado); se ha guardado como "
+        aviso = (f"El Excel EXCELS/simulacion_temporada.xlsx está abierto (o bloqueado); se ha guardado como "
                  f"{dest.name}. Ciérralo para que la próxima vez se actualice el archivo normal.")
         log.warning(aviso)
         return "Simulación terminada (JSON; Excel con sufijo de fecha)", [aviso]

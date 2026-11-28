@@ -88,6 +88,8 @@ jobs:
             outputs/simulacion_temporada.xlsx
             outputs/simulacion_champions.json
             outputs/simulacion_champions.xlsx
+            EXCELS/simulacion_temporada.xlsx
+            EXCELS/simulacion_champions.xlsx
             outputs/logs/
 
       - name: Fallar si algún paso falló
