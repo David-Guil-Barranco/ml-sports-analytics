@@ -1,6 +1,8 @@
 name: Actualizar diario
 
-# Cada día a las 10:10 UTC (11:10 en horario de invierno, 12:10 en verano):
+# Cada día a las 10:10 UTC (11:10 en horario de invierno, 12:10 en verano) y, de respaldo, a las 16:17 UTC (GitHub a veces
+# retrasa o se salta las ejecuciones programadas; repetir en el mismo día es inocuo: no sobrescribe instantáneas ni duplica
+# filas del registro prospectivo):
 #  1. actualizar_todo.py  -> resultados 26-27, BD, simulador de ligas (y su simulación por jornada cerrada) y Champions
 #  2. predecir_jornada.py -> jornada abierta de la Quiniela; registra v1/v2/v4 en el registro
 #                            prospectivo si es antes del cierre (lo decide el propio script)
@@ -9,6 +11,7 @@ name: Actualizar diario
 on:
   schedule:
     - cron: "10 10 * * *"
+    - cron: "17 16 * * *"
   workflow_dispatch:
 
 permissions:

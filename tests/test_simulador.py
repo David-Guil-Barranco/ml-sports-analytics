@@ -406,3 +406,8 @@ def test_excel_con_jornadas_guardadas_tiene_listas_y_cambios(tmp_path):
     assert wb["Cambios"]["C2"].value == "Primera · jornada 2"
     claves_dj = {c.value for c in wb["Datos_jornadas"]["A"][1:]}
     assert "SP1|Tras la jornada 1 (20/08/2026)|8" in claves_dj
+    # Posiciones y Equipo con lista desplegable; evolución por jornada (más antigua primero, hoy al final)
+    assert wb["Posiciones"]["B5"].value.startswith("Hoy (")
+    assert wb["Equipo"]["B4"].value.startswith("Hoy (")
+    ev = {c.value: wb["Datos_evolucion"].cell(c.row, 2).value for c in wb["Datos_evolucion"]["A"][1:]}
+    assert ev["Atlético de Madrid|1"] == "J1" and ev["Atlético de Madrid|2"] == "J2" and ev["Atlético de Madrid|3"] == "Hoy"
