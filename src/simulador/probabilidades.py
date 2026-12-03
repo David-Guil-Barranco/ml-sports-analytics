@@ -60,8 +60,10 @@ def p_v2(hist: pd.DataFrame, filas: pd.DataFrame, temporada: str, corte: pd.Time
                          "lam_h": res.lambda_home.to_numpy(), "lam_a": res.lambda_away.to_numpy()}, index=filas.index)
 
 
-def cuotas_pendientes(filas: pd.DataFrame, hist: pd.DataFrame) -> dict:
+def cuotas_pendientes(filas: pd.DataFrame, hist: pd.DataFrame, hasta: pd.Timestamp | None = None) -> dict:
     """posición en `filas` -> {'m': prob. mercado sin margen, 'avg', 'captura_utc'}, con la última captura de fixtures.csv.
+
+    Con `hasta` solo cuenta las capturas anteriores a ese instante (hora de Madrid), para reconstruir una fecha pasada.
 
     Usa mercado_v4.cuotas_de_partidos (casa los nombres de Football-Data con las claves internas).
     """
@@ -69,6 +71,12 @@ def cuotas_pendientes(filas: pd.DataFrame, hist: pd.DataFrame) -> dict:
     if not CAPTURADAS.exists() or not len(filas):
         return {}
     fix = pd.read_csv(CAPTURADAS)
+    if hasta is not None:
+        cap = pd.to_datetime(fix.captura_utc, utc=True)
+        lim = pd.Timestamp(hasta).tz_localize("Europe/Madrid").tz_convert("UTC")
+        fix = fix[cap < lim]
+        if fix.empty:
+            return {}
     fix = fix.sort_values("captura_utc").drop_duplicates(["Div", "HomeTeam", "AwayTeam"], keep="last")
     partidos = []
     for i, r in enumerate(filas.itertuples(index=False)):

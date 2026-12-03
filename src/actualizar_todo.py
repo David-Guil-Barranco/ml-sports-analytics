@@ -144,10 +144,11 @@ def archivar_json_anterior(raiz: Path) -> Path | None:
     return dest
 
 
-def paso_simulador(raiz: Path, sims: int, hoy: dt.date, run=ejecutar) -> tuple[str, list[str]]:
-    """Devuelve (descripción, avisos). Si el Excel está bloqueado lo guarda con sufijo de fecha."""
+def paso_simulador(raiz: Path, sims: int, hoy: dt.date, run=ejecutar, guardar_jornadas: bool = False) -> tuple[str, list[str]]:
+    """Devuelve (descripción, avisos). Si el Excel está bloqueado lo guarda con sufijo de fecha.
+    Con guardar_jornadas, el simulador guarda antes las jornadas cerradas que falten (solo la tarea de GitHub)."""
     t0 = dt.datetime.now().timestamp() - 1
-    cmd = [python_venv(raiz), "-m", "simulador", "--liga", "todas", "--sims", str(sims)]
+    cmd = [python_venv(raiz), "-m", "simulador", "--liga", "todas", "--sims", str(sims)] + (["--guardar-jornadas"] if guardar_jornadas else [])
     codigo = run(cmd, raiz, {"PYTHONPATH": str(raiz / "src")})
     js = raiz / "outputs" / "simulacion_temporada.json"
     json_nuevo = js.exists() and js.stat().st_mtime >= t0
@@ -276,6 +277,8 @@ def main(argv=None, raiz: Path = RAIZ, descargar=None, run=ejecutar, ahora: dt.d
     ap.add_argument("--sims", type=int, default=SIMS_DEFECTO)
     ap.add_argument("--solo-simulador", action="store_true", help="omite descarga y BD")
     ap.add_argument("--sin-champions", action="store_true", help="omite el simulador de la Champions (paso opcional)")
+    ap.add_argument("--guardar-jornadas", action="store_true",
+                    help="guarda en data/simulador/jornadas_2026_27 las jornadas cerradas que falten (solo la tarea de GitHub)")
     ap.add_argument("--refrescar-calendario", action="store_true", help="vuelve a descargar el calendario (usa red)")
     a = ap.parse_args(argv)
     ahora = ahora or dt.datetime.now()
@@ -316,7 +319,7 @@ def main(argv=None, raiz: Path = RAIZ, descargar=None, run=ejecutar, ahora: dt.d
         if archivado:
             log.info("JSON anterior archivado en %s", archivado)
         try:
-            detalle, av = paso_simulador(raiz, a.sims, hoy, run)
+            detalle, av = paso_simulador(raiz, a.sims, hoy, run, a.guardar_jornadas)
         except ErrorPaso as e:
             hecho("3. Simulador", str(e), False)
             raise

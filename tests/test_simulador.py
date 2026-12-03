@@ -267,10 +267,11 @@ def test_excel_tiene_las_hojas_esperadas_y_nombres_completos(tmp_path):
     divs = {"SP1": (l1, l1.simular(3000, 1))}
     ruta = excel.construir(divs, {"SP1": {"avisos": []}}, 3000, 1, tmp_path / "t.xlsx")
     wb = openpyxl.load_workbook(ruta)
-    for h in ("Resumen Primera", "Posiciones", "Partidos clave", "Calendario", "Equipo", "Ayuda"):
+    for h in ("Resumen Primera", "Cambios", "Posiciones", "Partidos clave", "Calendario", "Equipo", "Ayuda", "Datos_jornadas"):
         assert h in wb.sheetnames
-    textos = {c.value for row in wb["Resumen Primera"].iter_rows() for c in row if isinstance(c.value, str)}
+    textos = {c.value for row in wb["Datos_jornadas"].iter_rows() for c in row if isinstance(c.value, str)}
     assert "Atlético de Madrid" in textos and "RCD Espanyol" in textos and "Ath Madrid" not in textos
+    assert wb["Resumen Primera"]["C2"].value.startswith("Hoy (")       # por defecto, la situación de hoy
 
 
 def test_excel_falla_con_aviso_si_falta_un_nombre(tmp_path):
@@ -302,3 +303,106 @@ def test_tabla_actual_sin_ida_y_vuelta_usa_diferencia_general():
     sin, _ = dsp.ordenar_una(pts, gf, gc, GH, GA, mid, np.random.default_rng(0))
     assert con == [1, 0, 2]
     assert sin == [0, 1, 2]                            # comportamiento anterior (simulación) intacto
+
+
+# ------------------------------------------------------------------ jornadas guardadas y cambios
+def _doc(equipos_pos, puntos, partidos=(), jugados=0, pe=None, jornada=1, corte="2026-09-01"):
+    """Foto mínima: equipos_pos = {clave: lista de probabilidades de puesto}."""
+    eqs = []
+    for k, (e, pos) in enumerate(equipos_pos.items(), 1):
+        eqs.append({"equipo": e, "puesto": k, "pj": 1, "puntos": puntos[e], "gf": 0, "gc": 0,
+                    "puntos_esperados": (pe or {}).get(e, 50.0), "posiciones": pos})
+    return {"division": "SP1", "jornada": jornada, "fecha_corte": corte, "equipos": eqs, "jugados": jugados,
+            "partidos_desde_la_anterior": list(partidos), "fuentes_p": {"v2": 10}, "n_simulaciones": 1000, "calculado": "2026-12-03T10:00:00+01:00"}
+
+
+def _pos(n, puesto_prob):
+    v = [0.0] * n
+    for i, p in puesto_prob.items():
+        v[i - 1] = p
+    return v
+
+
+def test_cambios_umbral_orden_y_resultados():
+    from simulador import historial
+    n = 20
+    antes = _doc({"A": _pos(n, {18: 0.5, 10: 0.5}), "B": _pos(n, {18: 0.40, 10: 0.60}), "C": _pos(n, {1: 1.0}),
+                  **{f"X{i}": _pos(n, {i + 3: 1.0}) for i in range(n - 3)}}, {"A": 10, "B": 10, "C": 30, **{f"X{i}": 5 for i in range(n - 3)}})
+    despues = _doc({"A": _pos(n, {18: 0.70, 10: 0.30}), "B": _pos(n, {18: 0.42, 10: 0.58}), "C": _pos(n, {1: 0.9, 2: 0.1}),
+                    **{f"X{i}": _pos(n, {i + 3: 1.0}) for i in range(n - 3)}}, {"A": 10, "B": 13, "C": 30, **{f"X{i}": 5 for i in range(n - 3)}},
+                   partidos=[{"fecha": "2026-09-01", "jornada": 2, "local": "B", "visitante": "A", "gl": 2, "gv": 0}],
+                   pe={"A": 40.0, "B": 52.5})
+    c = historial.cambios(antes, despues, "SP1")
+    bloques = {b["titulo"]: b for b in c["bloques"]}
+    desc = bloques["Descenso (18º-20º)"]
+    assert [f["equipo"] for f in desc["subidas"]] == ["A"]          # B sube 2 pp: por debajo del umbral de 3 pp
+    assert desc["subidas"][0]["cambio"] == 20.0 and desc["subidas"][0]["antes"] == "50,0 %"
+    assert desc["subidas"][0]["resultados"] == "Derrota 0-2 ante B (fuera)"
+    assert [f["equipo"] for f in bloques["Título"]["bajadas"]] == ["C"] and bloques["Título"]["bajadas"][0]["resultados"] == "Sin partido"
+    pts = bloques["Puntos esperados al final"]
+    assert [f["equipo"] for f in pts["subidas"]] == ["B"] and [f["equipo"] for f in pts["bajadas"]] == ["A"]
+    assert c["destacados"][0]["equipo"] == "A" and c["destacados"][0]["zona"] == "Descenso (18º-20º)"
+
+
+def test_vistas_y_pares_de_cambios():
+    from simulador import historial
+    import datetime as dt
+    n = 20
+    base = {f"E{i}": _pos(n, {i + 1: 1.0}) for i in range(n)}
+    pts = {f"E{i}": 0 for i in range(n)}
+    fotos = {0: _doc(base, pts, jornada=0, corte="2026-08-14"), 1: _doc(base, pts, jugados=10, jornada=1, corte="2026-08-19")}
+    hoy_igual = _doc(base, pts, jugados=10, jornada=None, corte=None)
+    v = historial.vistas("SP1", fotos, hoy_igual, dt.date(2026, 12, 3))
+    assert [x["etiqueta"] for x in v] == ["Hoy (03/12/2026)", "Tras la jornada 1 (19/08/2026)", "Inicio de temporada"]
+    assert [p["etiqueta_corta"] for p in historial.pares_cambios("SP1", v)] == ["jornada 1"]   # hoy sin partidos nuevos: no se compara
+    hoy_mas = _doc(base, pts, jugados=13, jornada=None, corte=None)
+    v = historial.vistas("SP1", fotos, hoy_mas, dt.date(2026, 12, 3))
+    assert [p["etiqueta_corta"] for p in historial.pares_cambios("SP1", v)] == ["desde la jornada 1 hasta hoy", "jornada 1"]
+
+
+def test_calendario_de_jornadas_aplazados_y_cierre():
+    import datetime as dt
+    from simulador import jornadas
+    cal = pd.DataFrame({"jornada": [1, 1, 1, 2, 2, 2], "fecha": ["2026-08-15", "2026-08-16", "2026-08-16", "2026-08-22", "2026-08-23", "2026-08-24"],
+                        "local_id": list("ABCDEF"), "visitante_id": list("GHIJKL")})
+    # jornada 1: C-I se aplaza (sin resultado y fecha pasada hace más de 3 días); jornada 2: falta el del lunes 24
+    jug = pd.DataFrame({"fecha": ["2026-08-15", "2026-08-17", "2026-08-22", "2026-08-23"], "local_id": list("ABDE"), "visitante_id": list("GHJK")})
+    j = {x["jornada"]: x for x in jornadas.calendario_jornadas(cal, jug, dt.date(2026, 8, 25))}
+    assert j[1]["cerrada"] and j[1]["fecha_corte"] == "2026-08-17"
+    assert not j[2]["cerrada"]                               # el partido del 24 aún puede llegar a la BD
+    j = {x["jornada"]: x for x in jornadas.calendario_jornadas(cal, jug, dt.date(2026, 8, 30))}
+    assert j[2]["cerrada"] and j[2]["fecha_corte"] == "2026-08-23"   # E-L se da por aplazado
+    # un aplazado muy posterior a la jornada queda fuera del bloque aunque se juegue
+    jug2 = pd.concat([jug, pd.DataFrame({"fecha": ["2026-10-01"], "local_id": ["C"], "visitante_id": ["I"]})])
+    j = {x["jornada"]: x for x in jornadas.calendario_jornadas(cal, jug2, dt.date(2026, 10, 5))}
+    assert j[1]["fecha_corte"] == "2026-08-17" and j[1]["aplazados"] == ["C-I"]
+
+
+def test_pendientes_a_fecha_son_el_calendario_menos_los_jugados():
+    from simulador import produccion
+    cal = pd.DataFrame({"jornada": [1, 1, 2], "fecha": ["2026-08-15"] * 2 + ["2026-08-22"], "local_id": ["A", "B", "A"], "visitante_id": ["B", "A", "C"]})
+    jug = pd.DataFrame({"local_id": ["A"], "visitante_id": ["B"]})
+    pend = produccion.pendientes_a_fecha(cal, jug)
+    assert list(zip(pend.local_id, pend.visitante_id)) == [("B", "A"), ("A", "C")]
+
+
+def test_excel_con_jornadas_guardadas_tiene_listas_y_cambios(tmp_path):
+    import openpyxl
+    from simulador import excel, jornadas
+    claves = ["Ath Madrid", "Ath Bilbao", "Espanol", "Sp Gijon", "La Coruna", "Vallecano", "Sociedad", "Celta"]
+    l = _liga(n=len(claves))
+    ren = dict(zip(l.equipos, claves))
+    liga = Liga("SP1", claves, l.jug.assign(local_id=l.jug.local_id.map(ren), visitante_id=l.jug.visitante_id.map(ren)),
+                l.pend.assign(local_id=l.pend.local_id.map(ren), visitante_id=l.pend.visitante_id.map(ren)), -0.03)
+    r1, r2 = liga.simular(3000, 1), liga.simular(3000, 2)
+    f1 = jornadas.foto(liga, r1, "SP1", 1, "2026-08-20", {"jugados": 4}, 500, 1, None)
+    f2 = jornadas.foto(liga, r2, "SP1", 2, "2026-08-27", {"jugados": 8}, 500, 2, None)
+    ruta = excel.construir({"SP1": (liga, r2)}, {"SP1": {"avisos": [], "jugados": 8}}, 500, 1, tmp_path / "t.xlsx",
+                           fotos={("SP1", 1): f1, ("SP1", 2): f2})
+    wb = openpyxl.load_workbook(ruta)
+    lista = [c.value for c in wb["Datos_listas"]["A"][1:] if c.value]
+    assert lista[1:] == ["Tras la jornada 2 (27/08/2026)", "Tras la jornada 1 (20/08/2026)"] and lista[0].startswith("Hoy (")
+    assert [c.value for c in wb["Datos_listas"]["D"][1:] if c.value] == ["Primera · jornada 2"]
+    assert wb["Cambios"]["C2"].value == "Primera · jornada 2"
+    claves_dj = {c.value for c in wb["Datos_jornadas"]["A"][1:]}
+    assert "SP1|Tras la jornada 1 (20/08/2026)|8" in claves_dj

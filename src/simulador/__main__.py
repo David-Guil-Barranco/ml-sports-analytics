@@ -4,8 +4,9 @@ from __future__ import annotations
 import argparse
 import sys
 import time
+from pathlib import Path
 
-from . import config, datos, excel, produccion, salida
+from . import config, datos, excel, jornadas, produccion, salida
 
 
 def main(argv=None) -> int:
@@ -17,6 +18,11 @@ def main(argv=None) -> int:
     ap.add_argument("--sims", type=int, default=config.N_SIMS)
     ap.add_argument("--semilla", type=int, default=config.SEMILLA)
     ap.add_argument("--sin-excel", action="store_true")
+    ap.add_argument("--guardar-jornadas", action="store_true",
+                    help="antes de simular, guarda las jornadas cerradas que falten en data/simulador/jornadas_2026_27 (solo la tarea de GitHub)")
+    ap.add_argument("--dir-jornadas", type=Path, default=jornadas.DIR, help="carpeta de las simulaciones por jornada")
+    ap.add_argument("--max-minutos-jornadas", type=float, default=20, help="tiempo máximo para guardar jornadas en esta ejecución")
+    ap.add_argument("--excel", type=Path, default=config.EXCEL_SALIDA, help="ruta del Excel")
     ap.add_argument("--recursivo", action="store_true", help="desempate: repetir la mini-liga entre los que sigan empatados (no es el protocolo)")
     a = ap.parse_args(argv)
     if a.sims < 100:
@@ -27,6 +33,11 @@ def main(argv=None) -> int:
         print(f"ERROR: {e}", file=sys.stderr)
         return 1
     divisiones = ["SP1", "SP2"] if a.liga == "todas" else [a.liga]
+    if a.guardar_jornadas:
+        try:
+            jornadas.guardar_pendientes(con, divisiones, a.sims, a.dir_jornadas, limite_segundos=60 * a.max_minutos_jornadas)
+        except Exception as e:  # noqa: BLE001 - no frena la simulación de hoy
+            print(f"AVISO: no se pudieron guardar las simulaciones por jornada: {e}", file=sys.stderr)
     res_div, metas = {}, {}
     for k, d in enumerate(divisiones):
         t0 = time.time()
@@ -49,7 +60,14 @@ def main(argv=None) -> int:
     salida.escribir_meta(metas, a.semilla, a.sims, {"modelo": "v4/v2", "recursivo": a.recursivo, "validacion": excel._estado_validacion()})
     print("Escrito", config.JSON_SALIDA, "y", config.META_SALIDA)
     if not a.sin_excel:
-        print("Escrito", excel.construir(res_div, metas, a.sims, a.semilla))
+        fotos = jornadas.cargar(a.dir_jornadas)
+        hoy_docs = {}
+        for k, (d, (liga, res)) in enumerate(res_div.items()):
+            previas = [j for (c, j) in fotos if c == d]
+            desde = fotos[(d, max(previas))]["fecha_corte"] if previas else None
+            hoy_docs[d] = jornadas.foto(liga, res, d, None, None, metas[d], a.sims, a.semilla + k,
+                                        jornadas.partidos_entre(con, d, desde, None))
+        print("Escrito", excel.construir(res_div, metas, a.sims, a.semilla, a.excel, fotos=fotos, hoy_docs=hoy_docs))
     return 0
 
 
