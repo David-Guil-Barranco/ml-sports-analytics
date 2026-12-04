@@ -8,7 +8,7 @@ data/laliga/predicciones_poisson_sp1_sp2_walk_forward.csv). SPI solo publica gol
 Poisson independiente con ellos (aproximacion). Las cuotas de Football-Data no incluyen marcador exacto.
 IC95 %: bootstrap por temporada (remuestreo de temporadas completas, ponderado por partidos).
 
-Uso (raiz):  python -I src/laliga/v2/comparar_modelos_publicos.py     Salida: docs/comparativa_modelos_<fecha>_tablas.md
+Uso (raiz):  python -I src/laliga/v2/comparar_modelos_publicos.py     Salida: docs/laliga/comparativa_modelos_<fecha>_tablas.md
 """
 from __future__ import annotations
 
@@ -239,7 +239,7 @@ def main():
             m_ = metricas(P[msk], y[msk])
             L.append(f"| {nombre} | {int(msk.sum()):,} | {100 * m_['ac'].mean():.1f} % | {m_['ll'].mean():.4f} | {m_['br'].mean():.4f} | {m_['ece']:.4f} |")
     L.append("")
-    out = ROOT / f"docs/comparativa_modelos_{dt.date.today():%Y-%m-%d}_tablas.md"
+    out = ROOT / f"docs/laliga/comparativa_modelos_{dt.date.today():%Y-%m-%d}_tablas.md"
     out.write_text("\n".join(L) + "\n", encoding="utf-8")
     print("\n".join(L))
 

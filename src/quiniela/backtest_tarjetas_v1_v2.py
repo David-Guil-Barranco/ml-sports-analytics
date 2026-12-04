@@ -195,7 +195,7 @@ def main():
             n = bootstrap_mean((a.net_eur - o.net_eur).to_numpy())
             L.append(f"| {strat} | {b} € | {h[0]:+.2f} [{h[1]:+.2f}, {h[2]:+.2f}] | {n[0]:+.2f} [{n[1]:+.2f}, {n[2]:+.2f}] |")
     L += ["", "## Lectura", "",
-          "Con 62 tarjetas, un puñado de 13+ decide el ROI, y esos premios dependen de la recaudación, del bote y del reparto entre acertantes (datos de terceros). Las diferencias entre v1 y v2 en ROI son ruido salvo que su intervalo excluya 0 y aun así no prueban ventaja futura. La mejora de v2 se juzga mejor en log loss por partido (tabla de arriba y `docs/informe_mejoras_2026-11-12.md`). Ninguna estrategia es rentable: la Quiniela devuelve el 55 % de lo recaudado.", "",
+          "Con 62 tarjetas, un puñado de 13+ decide el ROI, y esos premios dependen de la recaudación, del bote y del reparto entre acertantes (datos de terceros). Las diferencias entre v1 y v2 en ROI son ruido salvo que su intervalo excluya 0 y aun así no prueban ventaja futura. La mejora de v2 se juzga mejor en log loss por partido (tabla de arriba y `docs/historico/informe_mejoras_2026-11-12.md`). Ninguna estrategia es rentable: la Quiniela devuelve el 55 % de lo recaudado.", "",
           "Detalle: `data/quiniela/v2/`."]
     REPORT.write_text("\n".join(L) + "\n", encoding="utf-8")
     print("\n".join(L))

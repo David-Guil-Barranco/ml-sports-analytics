@@ -7,7 +7,6 @@
 # -----------------------------------------------------------------------------
 .env
 .env.*
-!.env.example
 *.key
 *_key.txt
 API_proyecto_laliga.txt
@@ -69,9 +68,6 @@ models/
 # -----------------------------------------------------------------------------
 # DATOS — excluir datasets grandes; incluir solo muestras o fixtures de test
 # -----------------------------------------------------------------------------
-# Descomenta las siguientes líneas si tus datos son privados o muy pesados:
-# data/laliga/*.csv
-# data/tenis/*.xlsx
 
 # -----------------------------------------------------------------------------
 # SISTEMA OPERATIVO
@@ -118,9 +114,22 @@ Session.vim
 *.sublime-workspace
 
 # -----------------------------------------------------------------------------
-# STREAMLIT
+# RETIRADO DE GITHUB EL 04/12/2026 (se conserva solo en el PC de David)
+# Código heredado (tenis, app de Streamlit + Gemini) y scripts que ya no se usan.
+# Sigue en el historial de git hasta el commit anterior a la limpieza.
 # -----------------------------------------------------------------------------
-.streamlit/secrets.toml
+src/tenis/
+data/tenis/
+src/laliga/app.py
+src/laliga/simulador.py
+.streamlit/
+.env.example
+src/quiniela/recolector_modelos_publicos.py
+tests/test_modelos_publicos.py
+src/actualizar_todo.cmd
+src/programar_tarea_semanal.ps1
+src/quitar_tarea_semanal.ps1
+.venv_codex_old/
 
 # -----------------------------------------------------------------------------
 # LOGS Y TEMPORALES
@@ -146,6 +155,9 @@ EXCELS/
 
 # Caché de descargas de SELAE (PDF y xls re-descargables)
 data/quiniela/selae_cache/
+
+# API-Football: condiciones de almacenamiento sin revisar, no subir las respuestas
+data/externos/apifootball/
 
 # Base de datos local (se recrea con python src/bd/cargar.py)
 data/bd/*.sqlite

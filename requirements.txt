@@ -1,8 +1,5 @@
-# Dependencias del proyecto — generado manualmente a partir del análisis de código
+# Dependencias del proyecto
 # Instalar con: pip install -r requirements.txt
-
-# Interfaz web interactiva
-streamlit>=1.35.0
 
 # Manipulacion y analisis de datos
 pandas>=2.2.0
@@ -15,14 +12,10 @@ scipy>=1.11.0            # Modelos de goles Poisson / Dixon-Coles
 xgboost>=2.0.0
 numba>=0.59.0            # opcional: acelera src/quiniela/ev_quiniela.py (sin numba usa NumPy, más lento)
 
-# Integracion con Google Gemini
-google-genai>=1.0.0
-
-# Utilidades de entorno
-python-dotenv>=1.0.0
-
 # Tests
 pytest>=8.0.0
+
+# Descargas y lectura de SELAE
 pypdf>=5.0.0
 pdfplumber>=0.11.0     # notas de prensa y estadísticas de SELAE (parseo por coordenadas)
 curl_cffi>=0.7.0        # descargas de SELAE (el antibots da 403 a urllib)

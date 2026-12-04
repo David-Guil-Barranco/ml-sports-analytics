@@ -1,7 +1,16 @@
 # Modelos matemáticos
 
 > [!NOTE]
-> Este documento explica **las matemáticas** de cada modelo del proyecto, con las mismas constantes que usa el código. Cada sección indica el archivo donde vive la fórmula. Para el *qué* y el *para qué* de cada pieza, ver [`GUIA_COMPLETA.md`](docs/GUIA_COMPLETA.md); para ejecutar cosas, [`GUIA_DE_USO.md`](docs/GUIA_DE_USO.md).
+> Este documento explica **las matemáticas** de cada modelo del proyecto, con las mismas constantes que usa el código. Cada sección indica el archivo donde vive la fórmula. Para el *qué* y el *para qué* de cada pieza, ver [`GUIA_COMPLETA.md`](docs/guias/GUIA_COMPLETA.md); para ejecutar cosas, [`GUIA_DE_USO.md`](docs/guias/GUIA_DE_USO.md).
+
+**Los cuatro modelos de partido.** El código y los archivos de datos los llaman por su número; la documentación añade un nombre que dice qué son.
+
+| Código | Nombre | Qué es | Estado |
+|---|---|---|---|
+| v1 | **Elo clásico** | Elo + forma reciente + regresión softmax | Archivado: v2 lo mejora en 17/17 temporadas |
+| v2 | **Elo + XGBoost + goles** | Tres modelos de solo resultados combinados | Oficial cuando no hay cuota |
+| v3 | **Variables extra** | 33 intentos de mejorar v2 | Descartado: ninguno cumplió el criterio |
+| v4 | **Mercado calibrado** | Cuota sin margen + corrección de sus sesgos | Oficial cuando hay cuota |
 
 Las fórmulas se escriben en LaTeX y GitHub las muestra renderizadas. Los números usan coma decimal en el texto y punto dentro de las fórmulas. Las citas siguen el estilo APA (7.ª edición): (autor, año) en el texto y la referencia completa, con DOI cuando existe, en la [sección 15](#15-referencias). Las fuentes de datos se citan en la [sección 16](#16-fuentes-de-datos).
 
@@ -10,10 +19,10 @@ Las fórmulas se escriben en LaTeX y GitHub las muestra renderizadas. Los númer
 1. [El problema y la notación](#1-el-problema-y-la-notación)
 2. [Cómo se mide un modelo](#2-cómo-se-mide-un-modelo)
 3. [El mercado como referencia](#3-el-mercado-como-referencia)
-4. [v1: Elo + forma + regresión softmax](#4-v1-elo--forma--regresión-softmax)
+4. [v1, Elo clásico (archivado)](#4-v1-elo-clásico-archivado)
 5. [Poisson y Dixon-Coles: modelo de goles](#5-poisson-y-dixon-coles-modelo-de-goles)
-6. [v2: Elo v2 + XGBoost + Dixon-Coles en ensamble](#6-v2-elo-v2--xgboost--dixon-coles-en-ensamble)
-7. [v4: el mercado calibrado](#7-v4-el-mercado-calibrado)
+6. [v2, Elo + XGBoost + goles (oficial sin cuotas)](#6-v2-elo--xgboost--goles-oficial-sin-cuotas)
+7. [v4, Mercado calibrado (oficial con cuotas)](#7-v4-mercado-calibrado-oficial-con-cuotas)
 8. [La Quiniela: de probabilidades a boletos](#8-la-quiniela-de-probabilidades-a-boletos)
 9. [Valor esperado pari-mutuel](#9-valor-esperado-pari-mutuel)
 10. [Simulador de temporadas (Monte Carlo)](#10-simulador-de-temporadas-monte-carlo)
@@ -125,7 +134,9 @@ Con la cuota media de Football-Data (`Avg`), este $`\boldsymbol\pi`$ es la vara 
 
 ---
 
-## 4. v1: Elo + forma + regresión softmax
+## 4. v1, Elo clásico (archivado)
+
+Elo + forma reciente + regresión softmax.
 
 **Archivo:** `src/laliga/modelo_base.py` (congelado). Estado: archivado, se sigue calculando en paralelo.
 
@@ -245,7 +256,9 @@ p_1 = \sum_{i > j} P(i,j), \qquad p_X = \sum_{i} P(i,i), \qquad p_2 = \sum_{i < 
 
 ---
 
-## 6. v2: Elo v2 + XGBoost + Dixon-Coles en ensamble
+## 6. v2, Elo + XGBoost + goles (oficial sin cuotas)
+
+Tres modelos distintos (un Elo mejorado con softmax, un XGBoost y un modelo de goles Poisson/Dixon-Coles) que se combinan en una sola probabilidad.
 
 **Archivos:** `src/laliga/v2/elo_v2.py`, `evaluar_v2.py`, `predecir_v2.py` (congelados). Estado: **modelo estadístico oficial** y respaldo de v4.
 
@@ -294,13 +307,13 @@ El 695 convierte residuos de puntuación esperada en puntos Elo: la pendiente de
 
 XGBoost (Chen y Guestrin, 2016) es un *gradient boosting* de árboles; con variables construidas a mano ganó el *2017 Soccer Prediction Challenge* (Hubáček et al., 2019). Aquí es poco profundo y muy regularizado a propósito: con unas 14.000 filas y un problema muy ruidoso, árboles profundos sobreajustarían.
 
-### 6.3 Ensamble por media geométrica
+### 6.3 Cómo se combinan: media geométrica
 
 ```math
 p_k^{\text{v2}} = \frac{\left(p_k^{A}\, p_k^{B}\, p_k^{C}\right)^{1/3}}{\sum_{j}\left(p_j^{A}\, p_j^{B}\, p_j^{C}\right)^{1/3}}.
 ```
 
-Es el *logarithmic opinion pool*: la media aritmética de los logaritmos. Castiga los desacuerdos (si un componente da probabilidad muy baja a un signo, el ensamble también), lo que suele dar mejor log loss que la media aritmética cuando los componentes están bien calibrados (Genest y Zidek, 1986).
+Es el *logarithmic opinion pool*: la media aritmética de los logaritmos. Castiga los desacuerdos (si un componente da probabilidad muy baja a un signo, la combinación también), lo que suele dar mejor log loss que la media aritmética cuando los componentes están bien calibrados (Genest y Zidek, 1986).
 
 ### 6.4 Resultado
 
@@ -310,9 +323,13 @@ $`\bar\Delta = -0{,}0070`$, IC95 % $`[-0{,}0087;\ -0{,}0055]`$, mejora en 17 de 
 
 <p align="center"><img src="docs/img/calibracion_v2.png" width="520" alt="Diagrama de calibración de v2"></p>
 
+### 6.5 ¿Y v3? Variables extra (descartado)
+
+El número v3 se reservó para el siguiente paso de v2 y se quedó sin usar: 33 configuraciones (descanso y calendario, ratings de ataque y defensa, tiros a puerta como aproximación del xG, Poisson bivariado, Dixon-Coles con otra rejilla, calibración por división y *stacking*) se evaluaron con el protocolo de la [sección 2.6](#26-protocolo-de-selección-y-confirmación-ciega). Ninguna cumplió el criterio; la mejor, el *stacking*, dio $`ar\Delta = -0{,}0020`$ con un IC95 % que incluye el 0. Por eso no hay fórmulas de v3 y se pasa de v2 a v4.
+
 ---
 
-## 7. v4: el mercado calibrado
+## 7. v4, Mercado calibrado (oficial con cuotas)
 
 **Archivos:** `src/laliga/v4/candidatos_v4.py`, `src/quiniela/mercado_v4.py`. Estado: **probabilidad oficial** de la Quiniela cuando hay cuota.
 

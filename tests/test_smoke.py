@@ -14,10 +14,7 @@ DEPENDENCIAS = [
     "numpy",
     "sklearn",
     "xgboost",
-    "streamlit",
-    "google.genai",
     "openpyxl",
-    "dotenv",
 ]
 
 

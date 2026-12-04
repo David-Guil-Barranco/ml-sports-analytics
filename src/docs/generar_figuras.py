@@ -84,8 +84,8 @@ def f_logloss_modelos():
     t = tabla_md(ROOT / "docs/laliga/v2_vs_mercado.md", "| División | Partidos | Mercado")
     tot = t[t["División"] == "Total"].iloc[0]
     frec = 1.0632  # docs/ESTADO.md (frecuencia histórica walk-forward, mismo periodo)
-    datos = [("Frecuencia histórica", frec, GRIS), ("v1 · Elo + forma", float(tot["v1"]), AZUL),
-             ("v2 · ensamble", float(tot["v2"]), AZUL), ("Mercado (cuota media sin margen)", float(tot["Mercado"]), NARANJA)]
+    datos = [("Frecuencia histórica", frec, GRIS), ("v1 · Elo clásico", float(tot["v1"]), AZUL),
+             ("v2 · Elo + XGBoost + goles", float(tot["v2"]), AZUL), ("Mercado (cuota media sin margen)", float(tot["Mercado"]), NARANJA)]
     fig, ax = plt.subplots(figsize=(8.6, 3.6))
     y = np.arange(len(datos))[::-1]
     for yi, (n, v, c) in zip(y, datos):
@@ -107,7 +107,7 @@ def f_brecha_temporadas():
     g = t.groupby("Temporada").apply(lambda d: pd.Series({c: np.average(d[c], weights=d.Partidos) for c in ("Mercado", "v1", "v2")}))
     x = np.arange(len(g))
     fig, ax = plt.subplots(figsize=(9.6, 4.2))
-    for col, color, et in (("v1", GRIS, "v1"), ("v2", AZUL, "v2 (oficial estadístico)"), ("Mercado", NARANJA, "Mercado")):
+    for col, color, et in (("v1", GRIS, "v1 · Elo clásico"), ("v2", AZUL, "v2 · Elo + XGBoost + goles"), ("Mercado", NARANJA, "Mercado")):
         ax.plot(x, g[col], color=color, lw=2.2, marker="o", ms=5, label=et)
     ax.fill_between(x, g["Mercado"], g["v2"], color=AZUL, alpha=0.08)
     ax.set_xticks(x, [f"{s[:2]}/{s[3:]}" for s in g.index], rotation=45)
@@ -150,7 +150,7 @@ def f_v4():
     ax.text(len(d) - 0.45, hi, f"IC95 % [{coma(lo)}, {coma(hi)}]", color=AZUL, fontsize=9, ha="right", va="bottom")
     ax.set_xticks(x, [f"{t[:2]}/{t[3:]}" for t in s])
     ax.set_ylabel("Δ log loss (v4 − mercado)")
-    ax.set_title("v4 (mercado calibrado) supera al mercado en 5 de 5 temporadas ciegas")
+    ax.set_title("v4 · Mercado calibrado supera al mercado en 5 de 5 temporadas ciegas")
     pie(fig, "Confirmación ciega 2021/22–2025/26, ejecutada una sola vez. Fuente: data/laliga/v4/confirmacion.json.")
     guardar(fig, "v4_confirmacion")
 
@@ -350,7 +350,7 @@ def f_quiniela_roi():
     x = np.arange(len(combos))
     for k, (mod, col) in enumerate((("v1", GRIS), ("v2", AZUL))):
         v = [float(r[(r.model == mod) & (r.strategy == s) & (r.budget_eur == b)].roi.iloc[0]) for s, b in combos]
-        ax.bar(x + (k - 0.5) * 0.36, np.array(v) * 100, width=0.34, color=col, label=mod)
+        ax.bar(x + (k - 0.5) * 0.36, np.array(v) * 100, width=0.34, color=col, label={"v1": "v1 · Elo clásico", "v2": "v2 · Elo + XGBoost + goles"}[mod])
     for s, b in combos:
         etiquetas.append(("Máx. prob." if s.startswith("Máx") else "Sistema 13+") + f"\n{b} €/jornada")
     ax.axhline(0, color=GRIS_OSCURO, lw=1)

@@ -42,6 +42,6 @@ Mismo protocolo que `docs/quiniela/backtest_premios_modelo_2024_2026.md`: 62 tar
 
 ## Lectura
 
-Con 62 tarjetas, un puñado de 13+ decide el ROI, y esos premios dependen de la recaudación, del bote y del reparto entre acertantes (datos de terceros). Las diferencias entre v1 y v2 en ROI son ruido salvo que su intervalo excluya 0 y aun así no prueban ventaja futura. La mejora de v2 se juzga mejor en log loss por partido (tabla de arriba y `docs/informe_mejoras_2026-11-12.md`). Ninguna estrategia es rentable: la Quiniela devuelve el 55 % de lo recaudado.
+Con 62 tarjetas, un puñado de 13+ decide el ROI, y esos premios dependen de la recaudación, del bote y del reparto entre acertantes (datos de terceros). Las diferencias entre v1 y v2 en ROI son ruido salvo que su intervalo excluya 0 y aun así no prueban ventaja futura. La mejora de v2 se juzga mejor en log loss por partido (tabla de arriba y `docs/historico/informe_mejoras_2026-11-12.md`). Ninguna estrategia es rentable: la Quiniela devuelve el 55 % de lo recaudado.
 
 Detalle: `data/quiniela/v2/`.

@@ -35,7 +35,7 @@ Conclusiones:
 
 ## Etapa 5: comparativa
 
-Detalle en `docs/comparativa_modelos_2026-11-12.md` y `docs/comparativa_modelos_2026-11-12_tablas.md`. En 11.259 partidos comunes: v2 1,0205, mercado medio 1,0036, Pinnacle 1,0025, Pinnacle de cierre 0,9998. SPI 2016-2020 empata con v2 (4 temporadas, IC amplios). El acierto de marcador modal ronda el 13 %, casi igual que apostar siempre 1-1 (12,8 %).
+Detalle en `docs/laliga/comparativa_modelos_2026-11-12.md` y `docs/laliga/comparativa_modelos_2026-11-12_tablas.md`. En 11.259 partidos comunes: v2 1,0205, mercado medio 1,0036, Pinnacle 1,0025, Pinnacle de cierre 0,9998. SPI 2016-2020 empata con v2 (4 temporadas, IC amplios). El acierto de marcador modal ronda el 13 %, casi igual que apostar siempre 1-1 (12,8 %).
 
 Limitaciones: ClubElo devuelve HTTP 502 (comprobado también desde esta máquina). BeSoccer exige API de pago; Opta y Forebet sin histórico descargable ni permiso de automatización verificado. El recolector `src/quiniela/recolector_modelos_publicos.py` es un esqueleto con adaptadores desactivados y **sin probar contra páginas reales**.
 

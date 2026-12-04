@@ -1,7 +1,7 @@
 # Guía completa del proyecto
 
 > [!NOTE]
-> Este es el documento largo: qué hace cada parte del proyecto, por qué está hecha así, de dónde salen los datos, qué se ha probado y qué ha salido mal. Las fórmulas están en [`MODELOS_MATEMATICOS.md`](../MODELOS_MATEMATICOS.md) y los comandos paso a paso en [`GUIA_DE_USO.md`](GUIA_DE_USO.md). El estado del día a día está en [`ESTADO.md`](ESTADO.md).
+> Este es el documento largo: qué hace cada parte del proyecto, por qué está hecha así, de dónde salen los datos, qué se ha probado y qué ha salido mal. Las fórmulas están en [`MODELOS_MATEMATICOS.md`](../../MODELOS_MATEMATICOS.md) y los comandos paso a paso en [`GUIA_DE_USO.md`](GUIA_DE_USO.md). El estado del día a día está en [`ESTADO.md`](../ESTADO.md).
 
 ## Índice
 
@@ -10,7 +10,7 @@
 3. [Arquitectura](#3-arquitectura)
 4. [Estructura del repositorio](#4-estructura-del-repositorio)
 5. [Datos y fuentes](#5-datos-y-fuentes)
-6. [Los modelos de partido](#6-los-modelos-de-partido)
+6. [Los cuatro modelos de partido, de v1 a v4](#6-los-cuatro-modelos-de-partido-de-v1-a-v4)
 7. [La herramienta de jornada](#7-la-herramienta-de-jornada)
 8. [Congelación y registro prospectivo](#8-congelación-y-registro-prospectivo)
 9. [Simulador de Primera y Segunda](#9-simulador-de-primera-y-segunda)
@@ -40,9 +40,9 @@
 
 | Pieza | Para qué sirve | Estado |
 |---|---|---|
-| **v4** (mercado calibrado) | Probabilidad oficial cuando hay cuota | En producción, registro propio |
-| **v2** (Elo v2 + XGBoost + Dixon-Coles) | Probabilidad sin cuotas; respaldo de v4 | Oficial estadístico, congelado |
-| **v1** (Elo + forma) | Referencia histórica | Archivado, sigue en paralelo |
+| **v4 · Mercado calibrado** | Probabilidad oficial cuando hay cuota | En producción, registro propio |
+| **v2 · Elo + XGBoost + goles** | Probabilidad sin cuotas; respaldo de v4 | Oficial estadístico, congelado |
+| **v1 · Elo clásico** | Referencia histórica | Archivado, sigue en paralelo |
 | **Simulador de ligas** | Probabilidad de cada puesto final | En producción, validado |
 | **Simulador de Champions** | Probabilidad de cada ronda | En producción, validado con reservas |
 | **Elo de selecciones** | Partidos de selecciones en la Quiniela | Validado, sin integrar |
@@ -76,7 +76,7 @@ timeline
     3 dic : Excel del simulador por jornada
 ```
 
-El detalle de cada fase está en el historial de [`AGENTS.md`](../AGENTS.md) y en los informes fechados de `docs/` (`informe_mejoras_2026-11-12.md`, `PLAN_2026-11-13.md`, `PLAN_2026-11-14.md`).
+El detalle de cada fase está en el historial de [`AGENTS.md`](../../AGENTS.md) y en los informes fechados de [`docs/historico/`](../historico/).
 
 ---
 
@@ -93,9 +93,9 @@ flowchart TB
     end
 
     subgraph Modelos["Modelos (congelados en 2026/27)"]
-        V1["v1<br/>Elo + forma"]
-        V2["v2<br/>Elo v2 + XGB + DC"]
-        V4["v4<br/>mercado + M2"]
+        V1["v1<br/>Elo clásico"]
+        V2["v2<br/>Elo + XGBoost + goles"]
+        V4["v4<br/>Mercado calibrado"]
         ELOEU["Elo europeo"]
     end
 
@@ -137,43 +137,47 @@ flowchart TB
 
 ```
 proyecto_verano_laliga/
-├── README.md                    portada
+├── README.md / README.en.md     portada en español y en inglés
+├── MODELOS_MATEMATICOS.md       fórmulas, referencias y fuentes de datos
 ├── AGENTS.md                    contexto para agentes (Claude Code, Codex…); CLAUDE.md solo lo incluye
+├── CITATION.cff                 cómo citar el proyecto
 ├── LEEME_COMANDOS.txt           chuleta de comandos por WSL
 ├── requirements.txt
 ├── .github/workflows/
 │   └── actualizar_diario.yml    actualización diaria en GitHub Actions
 ├── src/
 │   ├── laliga/                  modelos de partido
-│   │   ├── modelo_base.py       núcleo v1: nombres, Elo, forma, softmax, semanas de Quiniela
+│   │   ├── modelo_base.py       v1 Elo clásico: nombres, Elo, forma, softmax, semanas de Quiniela
 │   │   ├── evaluar_*.py         evaluaciones walk-forward (v1, Poisson/DC, calibración, xG)
-│   │   ├── v2/                  Elo v2, evaluación, predicción, comparativas
-│   │   ├── v3/                  arnés de candidatos (resultado negativo)
-│   │   └── v4/                  candidatos de mercado calibrado
-│   ├── quiniela/                herramienta de jornada, cartera, EV, registro, congelación, backtests
+│   │   ├── v2/                  v2 Elo + XGBoost + goles: Elo v2, evaluación, predicción, comparativas
+│   │   ├── v3/                  v3 Variables extra: arnés de candidatos (descartado)
+│   │   └── v4/                  v4 Mercado calibrado: candidatos y evaluación
+│   ├── quiniela/                herramienta de jornada, cartera, EV, registro, congelación, backtests, Excel de seguimiento
 │   ├── simulador/               Monte Carlo de Primera y Segunda + Excel
 │   ├── champions/               Elo europeo, torneo, Wikipedia, Excel
 │   ├── selecciones/             Elo de selecciones
 │   ├── bd/                      carga de la BD SQLite (ligas, Champions, calendario)
-│   ├── apifootball/             pruebas de API-Football (sin versionar aún)
 │   ├── docs/                    generador de las figuras de la documentación
 │   ├── wsl/                     lanzadores para WSL
-│   ├── tenis/                   código heredado, fuera del flujo
 │   ├── actualizar_todo.py       actualización completa
-│   └── *.ps1                    tareas programadas de Windows
+│   └── *.ps1                    sincronización con GitHub y tareas programadas de Windows
 ├── data/
-│   ├── laliga/                  CSV de Football-Data SP1/SP2 y salidas walk-forward (v2/, v4/)
+│   ├── laliga/                  CSV de Football-Data SP1/SP2 y salidas walk-forward (v2/, v3/, v4/)
 │   ├── quiniela/                tarjetas, premios, % del público, cuotas capturadas
 │   ├── prospectivo_2026_27/     congelaciones y registros prospectivos (cadena de hashes)
-│   ├── simulador/               validación e instantáneas semanales
+│   ├── simulador/               validación, jornadas e instantáneas semanales
 │   ├── champions/               Elo europeo, validación, instantáneas por jornada
 │   ├── selecciones/             selección y confirmación
 │   ├── externos/                descargas cacheadas (no repetir)
 │   └── bd/                      futbol.sqlite (ignorada por git)
-├── docs/                        documentación e informes generados
-│   ├── img/                     figuras (src/docs/generar_figuras.py)
-│   ├── laliga/ quiniela/ simulador/ champions/ selecciones/ bd/
-│   └── protocolo_*.md           protocolos aprobados antes de cada experimento
+├── docs/
+│   ├── README.md                índice de la documentación
+│   ├── ESTADO.md                dónde está el proyecto hoy
+│   ├── guias/                   guía completa, guía de uso y guía de los Excel
+│   ├── protocolo_*.md           protocolos aprobados antes de cada experimento (su ruta forma parte de la huella)
+│   ├── laliga/ quiniela/ simulador/ champions/ selecciones/ bd/   informes generados por scripts
+│   ├── historico/               planes e informes fechados, ya no se actualizan
+│   └── img/                     figuras (src/docs/generar_figuras.py) y capturas de los Excel (img/excel/)
 ├── tests/                       pytest (≈190 tests) y fixtures
 ├── outputs/                     JSON, CSV, logs (ignorada por git)
 └── EXCELS/                      Excel para abrir a mano (ignorada por git)
@@ -195,7 +199,7 @@ proyecto_verano_laliga/
 | [martj42/international_results](https://github.com/martj42/international_results) | Partidos de selecciones | 1872–hoy | CC0 | `data/externos/selecciones/` |
 | Understat | xG de Primera | 2014/15–2019/20 | Solo experimento | `data/laliga/` |
 
-Las citas formales de cada fuente (APA 7, con fecha de consulta y licencia) están en [`MODELOS_MATEMATICOS.md` §16](../MODELOS_MATEMATICOS.md#16-fuentes-de-datos).
+Las citas formales de cada fuente (APA 7, con fecha de consulta y licencia) están en [`MODELOS_MATEMATICOS.md` §16](../../MODELOS_MATEMATICOS.md#16-fuentes-de-datos).
 
 **Precauciones con los datos:**
 
@@ -203,37 +207,57 @@ Las citas formales de cada fuente (APA 7, con fecha de consulta y licencia) est�
 - El % del público de SELAE a veces devuelve la foto de *otra* temporada. Solo se usan filas con `valida == True` (suma 100 ± 1, foto a ≤ 2 días del sorteo, sin discrepancias con el TXT oficial).
 - Las cuotas históricas de Football-Data no tienen hora de captura. Las de 2026/27 sí (`cuotas_capturadas.csv`).
 
-<p align="center"><img src="img/reparto_resultados.png" width="760" alt="Reparto de resultados 1, X y 2 por temporada"></p>
+<p align="center"><img src="../img/reparto_resultados.png" width="760" alt="Reparto de resultados 1, X y 2 por temporada"></p>
 
 En la última década ganan los locales en torno al 45 % de los partidos, empatan alrededor del 28 % y ganan los visitantes el 27 % restante. El empate casi nunca es el signo más probable de un partido concreto, aunque sea uno de cada cuatro resultados.
 
 ---
 
-## 6. Los modelos de partido
+## 6. Los cuatro modelos de partido, de v1 a v4
 
-### 6.1 v1: Elo + forma (archivado)
+Todos responden a la misma pregunta: la probabilidad de 1, X y 2 de un partido de Primera o Segunda. El código, el JSON del dashboard y los registros los llaman por su número (`v1`, `v2`, `v4`) y ese código no cambia; aquí se añade un nombre que dice qué es cada uno.
 
-Elo clásico ($`K = 20`$, ventaja local 55, vuelta a 1500 con vida media de un año) y medias móviles de goles y puntos con vida media de 35 días, combinados con una regresión softmax. Es el modelo con el que empezó el proyecto y el que se auditó para descartar fugas temporales. Log loss 1,0245. Sigue calculándose en paralelo para tener una referencia estable.
+| Código | Nombre | Qué usa | Log loss | Frente al mercado | Estado |
+|---|---|---|---:|---:|---|
+| v1 | **Elo clásico** | Resultados: Elo + forma reciente | 1,0245 | +0,025 | Archivado (sigue en paralelo) |
+| v2 | **Elo + XGBoost + goles** | Resultados: tres modelos combinados | 1,0173 | +0,018 | Oficial cuando no hay cuota |
+| v3 | **Variables extra** | v2 + descanso, tiros, ataque-defensa… | ≈ v2 | ≈ +0,018 | Descartado: no existe |
+| v4 | **Mercado calibrado** | Cuotas de las casas, corregidas | — | **−0,0022** | Oficial cuando hay cuota |
+| — | *Mercado bruto* | Cuota media sin margen | 0,9992 | 0 | Referencia |
 
-<p align="center"><img src="img/elo_actual_primera.png" width="560" alt="Ranking Elo de Primera"></p>
+<sub>Walk-forward 2009/10–2025/26, 14.293 partidos; v3 y v4 se miden en el periodo ciego 2021/22–2025/26. Log loss: cuanto más bajo, mejor; «frente al mercado» negativo = mejor que el mercado.</sub>
 
-### 6.2 v2: el oficial estadístico
+La historia es una cadena de preguntas: cada modelo se retiró porque el siguiente lo superó con el criterio fijado de antemano (log loss con intervalos por temporada), no porque acertara menos signos.
 
-Ensamble de tres modelos por media geométrica:
+### 6.1 v1, Elo clásico (archivado)
 
-- **Softmax** sobre un Elo mejorado (margen de goles, $`K = 16`$, ventaja de local propia de cada equipo) y las variables de forma de v1.
-- **XGBoost** poco profundo sobre las mismas variables.
-- **Poisson + Dixon-Coles** sobre los goles.
+**Qué es.** El modelo con el que empezó el proyecto. Cada equipo tiene un Elo ($`K = 20`$, ventaja local 55, vuelta a 1500 con vida media de un año) y unas medias de goles y puntos recientes (vida media de 35 días); una regresión softmax convierte todo eso en 1-X-2. Se auditó a fondo para descartar fugas temporales.
 
-Mejora a v1 en las 17 temporadas (Δ log loss −0,007) y queda a 0,018 del mercado. El peso óptimo de v2 en una mezcla con el mercado es 0: no aporta información que el mercado no tenga.
+**Por qué se archivó.** v2 lo mejora en las 17 temporadas evaluadas (Δ log loss −0,0070, IC95 % [−0,0087; −0,0055]). No se borra: está congelado y se sigue calculando en paralelo en el registro prospectivo, como vara de medir estable.
 
-### 6.3 v3: el intento que no salió
+<p align="center"><img src="../img/elo_actual_primera.png" width="560" alt="Ranking Elo de Primera"></p>
 
-33 configuraciones (descanso, calendario, ataque-defensa, tiros a puerta como proxy de xG, Poisson bivariado, calibración, stacking). Ninguna superó a v2 con el criterio fijado de antemano; la mejor (stacking) dio Δ −0,002 con un IC que incluía el 0. **No existe v3.** El arnés queda en `src/laliga/v3/` y su veredicto en `data/laliga/v3/resumen_v3.md`.
+### 6.2 v2, Elo + XGBoost + goles (oficial sin cuotas)
 
-### 6.4 v4: el mercado calibrado
+**Qué es.** Tres modelos que miran los mismos resultados de forma distinta y cuyas probabilidades se combinan por media geométrica:
 
-Si el mercado gana, se parte de él: cuota media sin margen y una calibración de tres parámetros (temperatura común y sesgo para X y 2). Gana al mercado bruto en las 5 temporadas ciegas (Δ −0,0022). Se usa cuando hay cuota; si no, v2 (`fuente_v4 = v2_respaldo`). Partidos fuera de Primera y Segunda (femenino, selecciones, otras ligas) usan el % del público de LAE o la frecuencia histórica.
+- **Elo mejorado + softmax**: el Elo cuenta el margen de goles ($`K = 16`$) y cada equipo tiene su propia ventaja de local.
+- **XGBoost**: árboles de decisión poco profundos sobre las mismas variables, que captan relaciones no lineales.
+- **Goles (Poisson + Dixon-Coles)**: estima cuántos goles marcará cada equipo y de ahí saca la probabilidad de cada marcador y de 1-X-2.
+
+**Por qué no es el oficial cuando hay cuota.** Queda 0,018 por detrás del mercado, y en una mezcla con el mercado su peso óptimo es 0: no aporta nada que las cuotas no sepan. Sigue siendo imprescindible para los partidos sin cuota capturada y para simular la temporada.
+
+### 6.3 v3, Variables extra (descartado)
+
+**Qué fue.** El intento de mejorar v2 añadiéndole información: descanso y calendario, ratings de ataque y defensa, tiros a puerta como aproximación del xG, Poisson bivariado, otra calibración por división y *stacking*. 33 configuraciones en total.
+
+**Por qué se descartó.** Ninguna cumplió el criterio fijado antes de ejecutar (mejora media con un IC95 % que excluya el 0 y en al menos 4 de 5 temporadas ciegas). La mejor, el *stacking*, mejoró 0,002 con un intervalo que incluía el 0. Por eso **no existe v3** y se salta de v2 a v4. El arnés queda en `src/laliga/v3/` y su veredicto en `data/laliga/v3/resumen_v3.md`.
+
+### 6.4 v4, Mercado calibrado (oficial con cuotas)
+
+**Qué es.** Si el mercado gana a cualquier modelo de resultados, se parte de él: la cuota media de las casas de apuestas, sin su margen, y una corrección de tres parámetros (un factor que estira o encoge las probabilidades y un pequeño ajuste para la X y el 2) que arregla los sesgos conocidos del mercado, como el del favorito y el tapado.
+
+**Por qué es el oficial.** Gana al mercado bruto en las 5 temporadas ciegas (Δ −0,0022, IC95 % [−0,0029; −0,0016]). Se usa siempre que hay cuota capturada; si no, v2 (`fuente_v4 = v2_respaldo`). Los partidos fuera de Primera y Segunda (femenino, selecciones, otras ligas) usan el % del público de LAE o la frecuencia histórica.
 
 ### 6.5 Cómo se elige qué probabilidad usar
 
@@ -259,7 +283,7 @@ flowchart TD
 4. **Baja `fixtures.csv`** de Football-Data, guarda una copia con hora de captura y calcula v4 donde haya cuota.
 5. **Construye las propuestas:** la de máxima P(13+) con el modelo oficial, la del modelo archivado y la de máximo EV pari-mutuel (con `fiable: false` si no hay bote o apuestas verificables).
 6. **Pleno al 15** con las tasas de goles del modelo.
-7. **Escribe** `outputs/jornada_actual.json` y `.csv` (contrato `schema_version 2`, descrito campo a campo en [`AGENTS.md`](../AGENTS.md#predecir_jornada-comando-y-formato-de-salida)).
+7. **Escribe** `outputs/jornada_actual.json` y `.csv` (contrato `schema_version 2`, descrito campo a campo en [`AGENTS.md`](../../AGENTS.md#predecir_jornada-comando-y-formato-de-salida)).
 8. **Registra** v1, v2 y v4 en los registros prospectivos si es antes del cierre y las huellas coinciden.
 
 Lo que **no** hace: recomendar apostar. Todas las propuestas llevan la advertencia de que el ROI histórico es negativo.
@@ -299,7 +323,7 @@ Evaluar: `python src/quiniela/registro_prospectivo.py evaluar` y `python src/qui
 
 Simula 10.000 veces lo que queda de temporada. Cada partido pendiente se juega con su probabilidad (v4 si hay cuota, v2 si no), convertida en marcadores con Poisson + Dixon-Coles para poder aplicar los desempates de LaLiga (enfrentamiento directo, diferencia de goles, goles a favor). En Segunda se simula también el playoff de ascenso a ida y vuelta.
 
-<p align="center"><img src="img/simulador_posiciones_primera.png" width="820" alt="Probabilidad de cada puesto final en Primera"></p>
+<p align="center"><img src="../img/simulador_posiciones_primera.png" width="820" alt="Probabilidad de cada puesto final en Primera"></p>
 
 **Salidas:**
 
@@ -309,7 +333,7 @@ Simula 10.000 veces lo que queda de temporada. Cada partido pendiente se juega c
 
 **Validación** (84 cortes, 14 temporadas): Brier 0,0676 frente a 0,10 de las referencias, mejor en las 14 temporadas. Los desempates reproducen 32 de 34 clasificaciones finales reales (las dos que fallan difieren en los datos de partidos, no en la regla).
 
-<p align="center"><img src="img/simulador_validacion.png" width="760" alt="Validación del simulador por temporada"></p>
+<p align="center"><img src="../img/simulador_validacion.png" width="760" alt="Validación del simulador por temporada"></p>
 
 ---
 
@@ -317,7 +341,7 @@ Simula 10.000 veces lo que queda de temporada. Cada partido pendiente se juega c
 
 Mismo enfoque, con un **Elo europeo propio**: cada club tiene un Elo dentro de su liga y cada liga un desplazamiento que solo se mueve con los partidos europeos. Así se compara a un equipo noruego con uno inglés aunque casi nunca jueguen entre sí. Usa resultados de 10 ligas de Football-Data y la Champions desde 2008/09.
 
-<p align="center"><img src="img/champions_rondas.png" width="720" alt="Probabilidad de llegar a cada ronda de la Champions"></p>
+<p align="center"><img src="../img/champions_rondas.png" width="720" alt="Probabilidad de llegar a cada ronda de la Champions"></p>
 
 - Fase de liga de 36 equipos, play-off, octavos (cuadro reconstruido de 2024/25 y 2025/26), cuartos, semifinales y final en campo neutral.
 - Validación 2024/25–2025/26: Brier del top 8 0,1167 frente a 0,1759 del Elo sin simular. **Para el campeón no supera al reparto uniforme** (solo hay 2 campeones en la validación) y es algo sobreconfiado en probabilidades altas.
@@ -346,13 +370,17 @@ Orden de recreación: `src/bd/cargar.py` (borra todo), luego `src/bd/champions/c
 
 ## 12. Excels y dashboard
 
-| Archivo | Lo genera | Qué muestra |
-|---|---|---|
-| `EXCELS/Quiniela_seguimiento.xlsx` | `src/quiniela/seguimiento_excel.py` | Resumen y pronóstico de la jornada, historial y balance |
-| `EXCELS/simulacion_temporada.xlsx` | `src/simulador` | Simulador de Primera y Segunda (ver sección 9) |
-| `EXCELS/simulacion_champions.xlsx` | `src/champions` | Simulador de la Champions |
+Tres libros de Excel, todos en `EXCELS/` y todos generados por el código: no hay que rellenar nada a mano salvo los pronósticos propios de la Quiniela. Se explican hoja por hoja, con capturas, en la **[guía de los Excel](EXCELS.md)**.
 
-El **dashboard** (proyecto aparte en `Desktop\dashboard`) lee en modo solo lectura `outputs/jornada_actual.json` y `outputs/simulacion_temporada.json`. Los contratos de ambos JSON están en [`AGENTS.md`](../AGENTS.md); cambiarlos exige acordarlo y tocar los dos proyectos.
+| Archivo | Lo genera | Para qué sirve |
+|---|---|---|
+| `simulacion_temporada.xlsx` | `src/simulador` (cada día en GitHub) | Cómo puede acabar Primera y Segunda: zonas, puestos, partidos clave, ficha de cada equipo y cambios jornada a jornada |
+| `simulacion_champions.xlsx` | `src/champions` | Probabilidad de cada club de llegar a cada ronda, clubes españoles y reglas del cuadro |
+| `Quiniela_seguimiento.xlsx` | `src/quiniela/seguimiento_excel.py` | Pronóstico de la jornada, reducción de 16 apuestas, historial de aciertos y balance con premios oficiales |
+
+<p align="center"><img src="../img/excel/excel_sim_resumen.png" width="820" alt="Hoja Resumen del Excel del simulador"></p>
+
+El **dashboard** (proyecto aparte en `Desktop\dashboard`) lee en modo solo lectura `outputs/jornada_actual.json` y `outputs/simulacion_temporada.json`. Los contratos de ambos JSON están en [`AGENTS.md`](../../AGENTS.md); cambiarlos exige acordarlo y tocar los dos proyectos.
 
 ---
 
@@ -382,9 +410,9 @@ flowchart LR
 
 ### 14.1 Predicción de partidos
 
-<p align="center"><img src="img/logloss_modelos.png" width="720" alt="Log loss de cada predictor"></p>
+<p align="center"><img src="../img/logloss_modelos.png" width="720" alt="Log loss de cada predictor"></p>
 
-<p align="center"><img src="img/brecha_mercado_temporadas.png" width="760" alt="Log loss por temporada de v1, v2 y el mercado"></p>
+<p align="center"><img src="../img/brecha_mercado_temporadas.png" width="760" alt="Log loss por temporada de v1, v2 y el mercado"></p>
 
 | Predictor (2009/10–2025/26) | Partidos | Acierto | Log loss |
 |---|---:|---:|---:|
@@ -397,7 +425,7 @@ v4 en el periodo ciego 2021/22–2025/26 baja el log loss del mercado en 0,0022 
 
 ### 14.2 La Quiniela
 
-<p align="center"><img src="img/quiniela_roi.png" width="720" alt="ROI del backtest de tarjetas con premios reales"></p>
+<p align="center"><img src="../img/quiniela_roi.png" width="720" alt="ROI del backtest de tarjetas con premios reales"></p>
 
 - 62 tarjetas oficiales con premios reales (2024/25–2025/26): ROI entre −38 % y −87 % según modelo (v1 o v2), estrategia y presupuesto (10 o 100 €). Ninguna combinación gana. El rendimiento es comparable al de carteras aleatorias del mismo coste.
 - El juego devuelve el 55 % de lo recaudado: sin ventaja sobre el público, la pérdida esperada ronda el 45 %.
@@ -419,7 +447,11 @@ v4 en el periodo ciego 2021/22–2025/26 baja el log loss del mercado en 0,0022 
 | Backtest de 353 tarjetas con Elo aprendido de las tarjetas | Ignoraba tres cuartas partes de los partidos de liga y mezclaba competiciones |
 | Tarjetas sintéticas de liga | Superadas por el backtest de tarjetas oficiales |
 | xG de Understat | No mejora de forma estable y solo cubre Primera 2014/15–2019/20 |
-| v3 (33 configuraciones) | Ninguna cumple el criterio; seguir probando sería sobreajustar al periodo ciego |
+| v3, Variables extra (33 configuraciones) | Ninguna cumple el criterio; seguir probando sería sobreajustar al periodo ciego |
+| v1, Elo clásico, como oficial | v2 lo mejora en 17/17 temporadas; se mantiene archivado en paralelo |
+| v2 como oficial cuando hay cuota | El mercado lo supera en 0,018 y su peso óptimo en una mezcla es 0 |
+| Código heredado (tenis, app de Streamlit + Gemini, value bets con Kelly) | Fuera del flujo y sin reevaluar; retirado de GitHub el 04/12/2026 (sigue en el historial de git) |
+| Tarea semanal de Windows | La sustituye la actualización diaria de GitHub Actions; sus scripts se retiraron el 04/12/2026 |
 | Buscar EV positivo contra el público | Backtest con q real negativo; cerrado salvo datos nuevos |
 | Corrección del Elo europeo | Ningún candidato cumplió en la confirmación ciega |
 | Cuotas de femenino y selecciones | No hay fuente gratuita sin clave; decisión de no usar API de pago por ahora |
@@ -452,7 +484,7 @@ Lo retirado sigue en el historial de git (commit `chore: snapshot del código e 
 - Los informes de `docs/laliga`, `docs/quiniela`, `docs/simulador`, `docs/champions`, `docs/selecciones` y `docs/bd` los **generan sus scripts**: no se editan a mano. Las figuras de `docs/img` las genera `src/docs/generar_figuras.py`.
 - Constantes de v1 solo en `modelo_base.py`; de v2 solo en `src/laliga/v2/`.
 - No se toca `.env` (secretos). Los commits salen a nombre de David, sin atribuciones a agentes.
-- [`AGENTS.md`](../AGENTS.md) se mantiene al día al trabajar en el proyecto.
+- [`AGENTS.md`](../../AGENTS.md) se mantiene al día al trabajar en el proyecto.
 
 ---
 

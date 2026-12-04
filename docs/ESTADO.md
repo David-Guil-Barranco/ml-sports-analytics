@@ -1,12 +1,18 @@
 # Estado del proyecto
 
-Actualizado: 4 de diciembre de 2026. Visión completa en [`GUIA_COMPLETA.md`](GUIA_COMPLETA.md); fórmulas en [`MODELOS_MATEMATICOS.md`](../MODELOS_MATEMATICOS.md); comandos en [`GUIA_DE_USO.md`](GUIA_DE_USO.md).
+Actualizado: 4 de diciembre de 2026.
+
+> [!IMPORTANT]
+> **Proyecto aparcado desde el 04/12/2026.** No se desarrolla nada nuevo. Lo automático sigue funcionando solo: actualización diaria en GitHub Actions (resultados, simulaciones, registro prospectivo, instantáneas), sincronización local y Excel de seguimiento. La lista de «Si se retoma» dice por dónde seguir.
+
+Versión corta: Visión completa en [`GUIA_COMPLETA.md`](guias/GUIA_COMPLETA.md); fórmulas en [`MODELOS_MATEMATICOS.md`](../MODELOS_MATEMATICOS.md); comandos en [`GUIA_DE_USO.md`](guias/GUIA_DE_USO.md).
 
 ## Estado operativo (04/12/2026)
 
 | Pieza | Estado |
 |---|---|
-| Probabilidad oficial de la Quiniela | **v4** (mercado `Avg` sin margen + calibración M2) cuando hay cuota; **v2** (Elo v2 + XGBoost + Dixon-Coles) como respaldo; v1 archivado y calculado en paralelo |
+| Desarrollo | **Aparcado** (04/12/2026) |
+| Probabilidad oficial de la Quiniela | **v4, Mercado calibrado** (cuota `Avg` sin margen + calibración M2) cuando hay cuota; **v2, Elo + XGBoost + goles** como respaldo; **v1, Elo clásico** archivado y calculado en paralelo; **v3, Variables extra** descartado |
 | Congelación 2026/27 | v1 `4b96a1f13544d14d`, v2 `90aafa432799ea31`, v4 `29d404ed3e586888` |
 | Registro prospectivo | Activo; lo escribe GitHub Actions. Jornadas registradas: 21, 25, 26 y 27 (v1/v2 y v4) |
 | Actualización | Diaria en GitHub Actions (10:10 y 16:17 UTC); sincronización local al iniciar sesión y a las 13:00 |
@@ -15,7 +21,8 @@ Actualizado: 4 de diciembre de 2026. Visión completa en [`GUIA_COMPLETA.md`](GU
 | Elo de selecciones | Cumple el criterio; **sin integrar** (faltan alias, comparación con el público y congelación) |
 | API-Football | En pruebas: descarga diaria de 2024/25 con el plan gratuito |
 | Windows | Smart App Control bloquea a veces la `.venv`; se trabaja por WSL y GitHub |
-| Documentación | Reescrita el 04/12/2026 (README, guías, modelos matemáticos, figuras en `docs/img/`) |
+| Documentación | Reescrita y reorganizada el 04/12/2026: README en español e inglés, `docs/guias/` (completa, uso, Excel), `docs/historico/`, figuras y capturas en `docs/img/` |
+| Repositorio | Retirados de GitHub el 04/12/2026 (se conservan en el PC): código heredado de tenis, app de Streamlit + Gemini, recolector de modelos públicos sin probar y scripts de la tarea semanal |
 
 ## Resultados clave
 
@@ -23,7 +30,7 @@ Actualizado: 4 de diciembre de 2026. Visión completa en [`GUIA_COMPLETA.md`](GU
 |---|---|---|
 | ¿Gana un modelo de resultados al mercado? | No: v2 queda +0,018 de log loss por detrás; peso óptimo en mezcla = 0 | [`laliga/v2_vs_mercado.md`](laliga/v2_vs_mercado.md) |
 | ¿Se puede mejorar el mercado? | Sí, poco y de forma estable: v4 −0,0022, 5/5 temporadas ciegas | [`laliga/v4_vs_mercado.md`](laliga/v4_vs_mercado.md) |
-| ¿Mejoran variables nuevas (v3)? | No: 33 configuraciones, ninguna cumple | `data/laliga/v3/resumen_v3.md` |
+| ¿Mejoran variables nuevas (v3, Variables extra)? | No: 33 configuraciones, ninguna cumple | `data/laliga/v3/resumen_v3.md` |
 | ¿Da dinero la Quiniela? | No: ROI −38 % a −87 % en 62 jornadas con premios reales | [`quiniela/backtest_tarjetas_v1_v2.md`](quiniela/backtest_tarjetas_v1_v2.md) |
 | ¿Hay EV positivo contra el público? | No: jugar solo si EV > 1 dio −74 % | [`quiniela/backtest_ev_real.md`](quiniela/backtest_ev_real.md) |
 | ¿Sirve el simulador de ligas? | Sí: Brier 0,068 frente a 0,10, 14/14 temporadas | [`simulador/validacion_simulador.md`](simulador/validacion_simulador.md) |
@@ -39,7 +46,7 @@ Predictor base walk-forward, Primera y Segunda, 2009/10–2025/26 ([informe](lal
 | Predictor | Partidos | Acierto | Log loss ↓ |
 |---|---:|---:|---:|
 | Mercado (cuota media sin margen) | 14.293 | 50,5% | 0,9992 |
-| Elo + forma/goles | 14.293 | 48,5% | 1,0245 |
+| v1, Elo clásico (Elo + forma/goles) | 14.293 | 48,5% | 1,0245 |
 | Solo Elo | 14.293 | 48,6% | 1,0259 |
 | Frecuencia histórica | 14.314 | 46,1% | 1,0632 |
 
@@ -62,7 +69,7 @@ Quiniela, 62 tarjetas oficiales completas de 2024/25 y 2025/26 con premios reale
 
 Todo sigue disponible en el commit `chore: snapshot del código e informes antes de la limpieza`.
 
-## Siguiente fase
+## Si se retoma
 
 1. **Seguir el registro prospectivo** de v1, v2 y v4 durante 2026/27 y evaluarlo al final (`registro_prospectivo.py evaluar`, `mercado_v4.py evaluar`).
 2. **Evaluar la Champions** tras la jornada 8 (27/01/2027) con las medidas fijadas en `data/champions/predicciones_2026_27/README.md`.
@@ -70,7 +77,7 @@ Todo sigue disponible en el commit `chore: snapshot del código e informes antes
 4. **Cobertura de v4**: ejecutar `predecir_jornada` cerca del cierre para capturar más cuotas.
 5. **API-Football**: terminar la descarga de 2024/25 y decidir, revisando antes las condiciones, si merece la pena el plan de pago.
 
-Ideas ordenadas por valor esperado en `AGENTS.md` («Ideas para mejorar el predictor»). Cualquier candidato nuevo necesita protocolo previo y se evalúa con el registro prospectivo.
+Hasta entonces, solo hay que vigilar que la actualización diaria de GitHub siga en verde (GitHub desactiva los workflows programados tras 60 días sin actividad; los commits diarios la mantienen). Ideas ordenadas por valor esperado en `AGENTS.md` («Ideas para mejorar el predictor»). Cualquier candidato nuevo necesita protocolo previo y se evalúa con el registro prospectivo.
 
 ## Índice de informes vigentes
 
@@ -89,4 +96,4 @@ Quiniela (`docs/quiniela/`):
 - `sistema_5fijos_9dobles_9columnas.md`: reducida de 9 columnas.
 - `premios_historicos_y_senales_2024_2026.md`: premios y popularidad de signos (descriptivo).
 
-Todos los informes los generan sus scripts (orden y comandos en [`GUIA_DE_USO.md`](GUIA_DE_USO.md#reproducir-las-evaluaciones-históricas)).
+Todos los informes los generan sus scripts (orden y comandos en [`GUIA_DE_USO.md`](guias/GUIA_DE_USO.md#reproducir-las-evaluaciones-históricas)).

@@ -1,7 +1,7 @@
 # Guía de uso
 
 > [!TIP]
-> Recetas para hacer cosas concretas. Si buscas *por qué* funciona así, está en [`GUIA_COMPLETA.md`](GUIA_COMPLETA.md); las fórmulas, en [`MODELOS_MATEMATICOS.md`](../MODELOS_MATEMATICOS.md).
+> Recetas para hacer cosas concretas. Si buscas *por qué* funciona así, está en [`GUIA_COMPLETA.md`](GUIA_COMPLETA.md); las fórmulas, en [`MODELOS_MATEMATICOS.md`](../../MODELOS_MATEMATICOS.md).
 
 Todos los comandos se lanzan **desde la raíz del repositorio**.
 
@@ -41,7 +41,7 @@ python3 -m venv ~/venv_quiniela
 Si falta el módulo `venv`: `sudo apt-get install -y python3-venv`. Python 3.12 en Windows y en GitHub Actions; 3.14 en la WSL actual.
 
 > [!NOTE]
-> `numba` es opcional (acelera el cálculo del EV). `streamlit`, `google-genai` y `python-dotenv` solo los usa la app heredada `src/laliga/app.py`.
+> `numba` es opcional (acelera el cálculo del EV). Las figuras de la documentación necesitan además `matplotlib`, que no está en `requirements.txt` (ver [Regenerar las figuras](#regenerar-las-figuras-de-la-documentación)).
 
 ---
 
@@ -58,7 +58,7 @@ Con la automatización en marcha, casi no hay que hacer nada:
 Lo que sí conviene hacer a mano:
 
 1. **Mirar** `outputs/ultima_sincronizacion.txt` y `outputs/ultima_actualizacion.txt`: si traen avisos (datos antiguos, fallos de descarga).
-2. **Abrir** los Excel de `EXCELS/`.
+2. **Abrir** los Excel de `EXCELS/` (qué hay en cada hoja: [guía de los Excel](EXCELS.md)).
 3. **Si una tarea falla con `0x800711C7`**, no es un error del código: ver [Problemas frecuentes](#problemas-frecuentes).
 
 ---
@@ -203,7 +203,7 @@ Escribe los PNG en `docs/img/`. Solo lee artefactos ya generados; si falta uno, 
 pytest tests/
 ```
 
-Unos 190 tests; la suite completa tarda unos minutos. `tests/test_smoke.py` falla si no están instalados `streamlit`, `google-genai` y `python-dotenv` (solo los usa la app heredada). `test_congelacion_real_intacta` falla **a propósito** si alguien cambia un archivo congelado.
+Unos 190 tests; la suite completa tarda unos minutos. `tests/test_smoke.py` comprueba que las dependencias de `requirements.txt` se pueden importar. `test_congelacion_real_intacta` falla **a propósito** si alguien cambia un archivo congelado.
 
 ---
 

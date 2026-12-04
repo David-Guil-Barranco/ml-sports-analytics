@@ -1,0 +1,106 @@
+# Guía de los Excel
+
+> [!NOTE]
+> Los tres libros viven en `EXCELS/` (ignorada por git) y los genera el código. Cada día GitHub Actions regenera los del simulador y la Champions, y `sincronizar_github.ps1` los copia al PC. Si un Excel está abierto al copiarlo, se guarda otro con la fecha en el nombre. Las capturas son de la temporada 2026/27 a 3 de diciembre de 2026.
+
+| Libro | Lo genera | Se actualiza |
+|---|---|---|
+| [`simulacion_temporada.xlsx`](#1-simulador-de-primera-y-segunda) | `python -m simulador` (`src/simulador/excel.py`) | Cada día (GitHub Actions) |
+| [`simulacion_champions.xlsx`](#2-simulador-de-la-champions) | `python -m champions` (`src/champions/excel.py`) | Cada día (GitHub Actions) |
+| [`Quiniela_seguimiento.xlsx`](#3-seguimiento-de-la-quiniela) | `src/quiniela/seguimiento_excel.py` | Martes y viernes a las 18:00, y al sincronizar |
+
+Todos siguen las mismas reglas: **las celdas amarillas se pueden cambiar** (listas desplegables) y todo lo demás se recalcula solo con fórmulas de Excel. Las hojas grises `Datos_*` alimentan las gráficas y no hace falta tocarlas. Cada libro trae una hoja **Ayuda** que explica cómo leerlo, con qué datos y con qué limitaciones.
+
+---
+
+## 1. Simulador de Primera y Segunda
+
+`EXCELS/simulacion_temporada.xlsx` cuenta lo que queda de temporada simulado 10.000 veces. Cada partido pendiente se juega con la probabilidad del Mercado calibrado (v4) si hay cuota, o con la de Elo + XGBoost + goles (v2) si no. La gracia del libro es que **se puede volver atrás en el tiempo**: hay una simulación guardada tras cada jornada terminada, así que se puede ver qué se esperaba de un equipo después de la jornada 10 y compararlo con lo que pasó.
+
+### Resumen Primera / Resumen Segunda
+
+<p align="center"><img src="../img/excel/excel_sim_resumen.png" width="900" alt="Hoja Resumen Primera: probabilidad de título, Champions, Europa y descenso de cada equipo"></p>
+
+Una fila por equipo, ordenada por puesto medio esperado: puesto y puntos actuales, puntos esperados al final y la probabilidad de cada zona con barras de datos (título, Champions 1.º-4.º, Europa League/Conference 5.º-7.º y descenso; en Segunda, ascenso directo, playoff, ascenso total y descenso). La franja de color de la izquierda marca la zona que ocupa hoy cada equipo. En la celda amarilla se elige **«Hoy» o cualquier jornada ya jugada**. Debajo hay dos gráficas: el reparto de zonas por equipo y los puntos frente a los puntos esperados.
+
+### Cambios
+
+<p align="center"><img src="../img/excel/excel_sim_cambios.png" width="900" alt="Hoja Cambios: equipos que más ganan o pierden opciones en una jornada"></p>
+
+Eliges una jornada y te dice **quién ha ganado y quién ha perdido más opciones** en cada zona respecto a la jornada anterior, con el resultado que lo explica («Derrota 0-1 ante Rayo Vallecano (casa)»). Primero sale lo más destacado y después un bloque por zona. Solo aparecen los cambios de 3 puntos porcentuales o más (1 punto en los puntos esperados), porque por debajo puede ser ruido de la simulación. El cambio suma dos efectos: los resultados de la jornada y las nuevas probabilidades de los partidos que quedan.
+
+### Posiciones
+
+<p align="center"><img src="../img/excel/excel_sim_posiciones.png" width="900" alt="Hoja Posiciones: mapa de calor de la probabilidad de acabar en cada puesto"></p>
+
+Un mapa de calor con la probabilidad de que cada equipo acabe en cada puesto, del 1.º al último. Cada fila suma 100 %, las celdas por debajo del 0,5 % se dejan en blanco y unas líneas verticales separan las zonas. Tiene una lista desplegable por división para ver cualquier jornada.
+
+### Partidos clave
+
+<p align="center"><img src="../img/excel/excel_sim_partidos_clave.png" width="760" alt="Hoja Partidos clave: partidos pendientes que más mueven las opciones"></p>
+
+Los 25 partidos pendientes de cada división cuyo resultado más cambia la probabilidad de alguna zona, con P(1), P(X), P(2), la fuente de la probabilidad (v4 o v2), el equipo afectado y una frase que lo explica. Tiene filtros por división, equipo y zona. Es una asociación dentro de las simulaciones, no una relación causal.
+
+### Equipo
+
+<p align="center"><img src="../img/excel/excel_sim_equipo.png" width="900" alt="Hoja Equipo: ficha, distribución de puestos y evolución jornada a jornada"></p>
+
+La ficha de un equipo: se elige el equipo y la situación en las celdas amarillas. Arriba, puesto, puntos, puntos esperados, probabilidad de cada zona y una gráfica con su distribución de puestos finales, coloreada por zonas. Debajo, **su evolución jornada a jornada** desde el inicio de la temporada (puesto, puntos, puntos esperados y probabilidad de cada zona) con una gráfica de puntos reales frente a puntos esperados, y sus próximos partidos.
+
+### Calendario y Ayuda
+
+- **Calendario**: todos los partidos de la temporada. Los jugados aparecen en gris con su resultado y los pendientes con P(1), P(X), P(2) y la fuente de la probabilidad.
+- **Ayuda**: cómo leer cada hoja, qué significa una probabilidad, de dónde sale cada partido (v4 o v2), cómo se simulan los goles y los desempates, el playoff de Segunda, las limitaciones y los datos de la ejecución (número de simulaciones, semilla, último resultado y huella de las entradas).
+
+---
+
+## 2. Simulador de la Champions
+
+`EXCELS/simulacion_champions.xlsx` simula 10.000 veces la fase de liga pendiente y todas las eliminatorias con el Elo europeo propio (ver la [guía completa](GUIA_COMPLETA.md#10-simulador-de-la-champions)).
+
+### Resumen
+
+<p align="center"><img src="../img/excel/excel_ucl_resumen.png" width="860" alt="Hoja Resumen de la Champions: probabilidad de cada ronda por equipo"></p>
+
+Los 36 clubes con su país, puesto y puntos actuales, puesto medio final y la probabilidad de cada desenlace: top 8 (octavos directos), play-off, eliminado en la fase de liga, octavos, cuartos, semifinales, final y campeón. Los clubes en rojo no tienen liga en Football-Data, por lo que su Elo es más incierto.
+
+### Españoles
+
+<p align="center"><img src="../img/excel/excel_ucl_espanoles.png" width="760" alt="Hoja Españoles: los clubes españoles en la Champions"></p>
+
+Las mismas probabilidades, solo para los clubes españoles, con tres cifras de conjunto: la probabilidad de que al menos un español sea campeón y el número esperado de españoles en octavos y en el top 8.
+
+### Cuadro
+
+<p align="center"><img src="../img/excel/excel_ucl_cuadro.png" width="760" alt="Hoja Cuadro: reglas de la fase de liga y de las eliminatorias"></p>
+
+Las reglas que usa la simulación, fase por fase: quién pasa directo, cómo se cruza el play-off, cómo se reconstruyó el cuadro de octavos con 2024/25 y 2025/26, cómo se sortean cuartos y semifinales, prórroga y penaltis, y lo que **no** se modela (restricciones de los sorteos). También dice cuántas simulaciones acabaron con empates que los criterios no resuelven.
+
+### Fase de liga, Calendario pendiente y Ayuda
+
+- **Fase de liga**: mapa de calor con la probabilidad de cada club de acabar en cada uno de los 36 puestos (1-8 octavos directos, 9-24 play-off, 25-36 eliminado), con puesto medio, puntos actuales y esperados.
+- **Calendario pendiente**: los partidos que quedan de la fase de liga, con fecha y hora, P(1), P(X), P(2) y los goles esperados de cada equipo. Tiene filtros.
+- **Ayuda**: qué es la simulación, avisos, supuestos, la cautela con los clubes sin liga, el estado de la validación y las fuentes con su licencia (Wikipedia, CC BY-SA 4.0).
+
+---
+
+## 3. Seguimiento de la Quiniela
+
+`EXCELS/Quiniela_seguimiento.xlsx` es el cuaderno de juego: **los pronósticos los pone David** y el script se encarga de todo lo demás. No hay capturas porque contiene apuestas y premios reales.
+
+| Hoja | Qué hace |
+|---|---|
+| **Resumen y Pronóstico** | La jornada abierta: los 14 partidos y el Pleno al 15, donde se escriben los signos (fijos, dobles o triples). Explica la **reducción oficial 2.ª de 7 dobles al 13**: 16 apuestas (12 €) en lugar de 128, con la garantía de tener 13 aciertos si se aciertan todos los fijos y los dobles. |
+| **Desarrollo 16 Apuestas** | La matriz completa de las 16 columnas de la reducción, construida con fórmulas a partir de los signos del Resumen. Si no hay exactamente 7 dobles, se queda en blanco. |
+| **Simulador de Cobertura** | Se introduce el resultado real (o uno hipotético) y calcula cuántos aciertos tendría cada una de las 16 columnas. |
+| **Historial** | Una fila por partido de cada jornada jugada, agrupada y plegable por jornada: mis signos, el resultado real (lo rellena el script desde SELAE), si es acierto o fallo, los pronósticos de ChatGPT, Claude y Gemini para comparar, qué IA acertó, un diagnóstico de la sorpresa y el **% de lo que apostó el público** en cada signo. |
+| **Balance** | Una fila por jornada: sistema jugado, apuestas y coste, mejor columna, número de columnas con 14, 13, 12, 11 y 10 aciertos, Pleno al 15, **premio según el escrutinio oficial de SELAE** y beneficio. |
+
+**Qué hace el script en cada ejecución** (`python src/quiniela/seguimiento_excel.py`, programado los martes y viernes a las 18:00 y ejecutado también al sincronizar):
+
+1. Busca en la API de SELAE los resultados de las jornadas con resultados pendientes, rellena «Resultado real» y recalcula el Balance con los premios oficiales.
+2. Añade la jornada abierta al Historial y escribe los porcentajes del público, que se refrescan mientras la jornada siga abierta.
+3. Copia al Historial los signos escritos en «Resumen y Pronóstico». Mientras la jornada está abierta, un cambio en el Resumen sobrescribe el Historial; una vez cerrada, ya no se toca.
+4. Antes de guardar deja una copia en `EXCELS/copias_seguridad/`. Si el libro está abierto, lo avisa en el log y lo intenta en la siguiente ejecución.
+
+Las probabilidades del modelo para la jornada no están en este libro: salen de `predecir_jornada.py` en `outputs/jornada_actual.json` y `.csv` (ver la [guía de uso](GUIA_DE_USO.md#predecir-una-jornada-de-quiniela)).
