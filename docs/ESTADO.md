@@ -1,13 +1,32 @@
 # Estado del proyecto
 
-Actualizado: 13 de noviembre de 2026 (estado operativo abajo; cifras históricas del 11/11). Sustituye a los antiguos `informe_avances_y_obstaculos.md` e `informe_completo_intentos_modelo_quiniela_2026-10-17.md`, que mezclaban cifras de modelos ya retirados (siguen en el historial de git).
+Actualizado: 4 de diciembre de 2026. Visión completa en [`GUIA_COMPLETA.md`](GUIA_COMPLETA.md); fórmulas en [`MODELOS_MATEMATICOS.md`](MODELOS_MATEMATICOS.md); comandos en [`GUIA_DE_USO.md`](GUIA_DE_USO.md).
 
-## Estado operativo (13/11/2026)
+## Estado operativo (04/12/2026)
 
-- **Modelo oficial: v2** (ensamble Elo v2 + XGBoost + Dixon-Coles); **v1 archivado**. Detalle en `AGENTS.md` e `informe_mejoras_2026-11-12.md`. El intento de v3 (12/11) fue negativo.
-- **v1 y v2 congelados para 2026/27** (`data/prospectivo_2026_27/congelacion_modelos.json`; huellas v1 `4b96a1f13544d14d`, v2 `90aafa432799ea31`). No se modifican durante la temporada.
-- **Registro prospectivo activo**: cada `predecir_jornada.py` antes del cierre registra v1 y v2 en paralelo; `registro_prospectivo.py evaluar` los compara entre sí y con el mercado. Aún sin filas reales: la primera jornada real debe ejecutarse desde Windows.
-- **Herramienta de jornada**: es `predecir_jornada.py` (JSON/CSV que lee el dashboard). Valor esperado: hecho el 12/11, sin evidencia de EV positivo (`docs/quiniela/ev_pari_mutuel.md`).
+| Pieza | Estado |
+|---|---|
+| Probabilidad oficial de la Quiniela | **v4** (mercado `Avg` sin margen + calibración M2) cuando hay cuota; **v2** (Elo v2 + XGBoost + Dixon-Coles) como respaldo; v1 archivado y calculado en paralelo |
+| Congelación 2026/27 | v1 `4b96a1f13544d14d`, v2 `90aafa432799ea31`, v4 `29d404ed3e586888` |
+| Registro prospectivo | Activo; lo escribe GitHub Actions. Jornadas registradas: 21, 25, 26 y 27 (v1/v2 y v4) |
+| Actualización | Diaria en GitHub Actions (10:10 y 16:17 UTC); sincronización local al iniciar sesión y a las 13:00 |
+| Simulador de ligas | En producción; Excel por jornada con hoja de cambios (03/12) |
+| Simulador de la Champions | En producción; evaluación prevista tras la jornada 8 (27/01/2027) |
+| Elo de selecciones | Cumple el criterio; **sin integrar** (faltan alias, comparación con el público y congelación) |
+| API-Football | En pruebas: descarga diaria de 2024/25 con el plan gratuito |
+| Windows | Smart App Control bloquea a veces la `.venv`; se trabaja por WSL y GitHub |
+| Documentación | Reescrita el 04/12/2026 (README, guías, modelos matemáticos, figuras en `docs/img/`) |
+
+## Resultados clave
+
+| Pregunta | Respuesta | Fuente |
+|---|---|---|
+| ¿Gana un modelo de resultados al mercado? | No: v2 queda +0,018 de log loss por detrás; peso óptimo en mezcla = 0 | [`laliga/v2_vs_mercado.md`](laliga/v2_vs_mercado.md) |
+| ¿Se puede mejorar el mercado? | Sí, poco y de forma estable: v4 −0,0022, 5/5 temporadas ciegas | [`laliga/v4_vs_mercado.md`](laliga/v4_vs_mercado.md) |
+| ¿Mejoran variables nuevas (v3)? | No: 33 configuraciones, ninguna cumple | `data/laliga/v3/resumen_v3.md` |
+| ¿Da dinero la Quiniela? | No: ROI −38 % a −87 % en 62 jornadas con premios reales | [`quiniela/backtest_tarjetas_v1_v2.md`](quiniela/backtest_tarjetas_v1_v2.md) |
+| ¿Hay EV positivo contra el público? | No: jugar solo si EV > 1 dio −74 % | [`quiniela/backtest_ev_real.md`](quiniela/backtest_ev_real.md) |
+| ¿Sirve el simulador de ligas? | Sí: Brier 0,068 frente a 0,10, 14/14 temporadas | [`simulador/validacion_simulador.md`](simulador/validacion_simulador.md) |
 
 ## Conclusión
 
@@ -45,16 +64,13 @@ Todo sigue disponible en el commit `chore: snapshot del código e informes antes
 
 ## Siguiente fase
 
-1. **Mejorar el modelo, midiendo siempre contra el mercado** (log loss en los mismos partidos):
-   - Elo con margen de goles y K ajustada en validación.
-   - Regresión hacia la media de cada división en verano, en lugar de hacia 1500 común.
-   - Ponderación temporal o pi-ratings; comparar con Dixon-Coles.
-   - Reservar 2026/27 como prueba prospectiva con el modelo congelado. **Hecho el 13/11/2026** (ver Estado operativo).
-2. **Volver a la Quiniela por valor esperado, no por aciertos**:
-   - Guardar cada jornada los porcentajes LAE por signo y partido (son públicos al jugar). El archivo actual de premios solo tiene resúmenes agregados por jornada, no el porcentaje de cada signo.
-   - Estimar, para cada columna, P(aciertos) × premio esperado por acertante, usando la distribución del público.
-   - Priorizar jornadas con bote.
-3. **Herramienta de jornada** que genere el boleto desde el núcleo y deje constancia de modelo, fuente y fecha de corte. **Hecho**: `predecir_jornada.py` (fecha de corte y modelos en el JSON; versión de código y huellas en el registro prospectivo).
+1. **Seguir el registro prospectivo** de v1, v2 y v4 durante 2026/27 y evaluarlo al final (`registro_prospectivo.py evaluar`, `mercado_v4.py evaluar`).
+2. **Evaluar la Champions** tras la jornada 8 (27/01/2027) con las medidas fijadas en `data/champions/predicciones_2026_27/README.md`.
+3. **Integrar el Elo de selecciones** cuando estén la tabla de alias, la comparación con el % del público y su congelación.
+4. **Cobertura de v4**: ejecutar `predecir_jornada` cerca del cierre para capturar más cuotas.
+5. **API-Football**: terminar la descarga de 2024/25 y decidir, revisando antes las condiciones, si merece la pena el plan de pago.
+
+Ideas ordenadas por valor esperado en `AGENTS.md` («Ideas para mejorar el predictor»). Cualquier candidato nuevo necesita protocolo previo y se evalúa con el registro prospectivo.
 
 ## Índice de informes vigentes
 
@@ -73,4 +89,4 @@ Quiniela (`docs/quiniela/`):
 - `sistema_5fijos_9dobles_9columnas.md`: reducida de 9 columnas.
 - `premios_historicos_y_senales_2024_2026.md`: premios y popularidad de signos (descriptivo).
 
-Todos los informes los generan sus scripts (ver el pipeline en el `README.md`).
+Todos los informes los generan sus scripts (orden y comandos en [`GUIA_DE_USO.md`](GUIA_DE_USO.md#reproducir-las-evaluaciones-históricas)).

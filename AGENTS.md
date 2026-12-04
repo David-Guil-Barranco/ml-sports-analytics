@@ -10,6 +10,7 @@ Predice el signo 1-X-2 de Primera (SP1) y Segunda (SP2) para quinielas con solo 
 - **Archivado: v1** (Elo + forma/goles, `src/laliga/modelo_base.py`, `data/laliga/predicciones_sp1_sp2_walk_forward.csv`, `docs/laliga/evaluacion_modelo_sp1_sp2.md`). No se ha borrado ni movido: sigue funcionando, se calcula en paralelo en el JSON (`propuesta_archivada`, campos `v1`) y en el registro prospectivo. Para cambiar de oficial basta editar `config_modelo.json`.
 
 ## Estado (leer `docs/ESTADO.md` y `README.md` antes de añadir experimentos)
+- **Documentación (04/12/2026):** `README.md` (portada), `docs/README.md` (índice), `docs/GUIA_COMPLETA.md` (todo el sistema), `docs/MODELOS_MATEMATICOS.md` (fórmulas con las constantes del código), `docs/GUIA_DE_USO.md` (comandos y problemas frecuentes), `docs/ESTADO.md`. Si cambia un modelo, una constante o un comando, actualizar también estos documentos. Figuras en `docs/img/` generadas por `src/docs/generar_figuras.py [--solo NOMBRE...]` (necesita matplotlib, que no está en `requirements.txt`; en este PC se ejecuta con el entorno WSL `~/venv_docs`: `wsl -d Ubuntu -- bash -lc "cd /mnt/c/Users/David/Desktop/proyecto_verano_laliga && ~/venv_docs/bin/python -W ignore src/docs/generar_figuras.py"`). Varias figuras leen `outputs/` (ignorado por git): regenerarlas tras actualizar. `docs/img/banner.svg` está hecho a mano.
 - **v1 (ARCHIVADO; congelado, no modificar; sigue en paralelo en el registro prospectivo):** Elo + forma/goles, softmax. `src/laliga/modelo_base.py` y sus salidas en `data/laliga/predicciones_sp1_sp2_walk_forward.csv`. NO modificar; cualquier mejora va como versión nueva.
 - Acierto v1 ~48,6 % (log loss 1,0241); el mercado (cuota media sin margen) va por delante (log loss 0,9992). Backtest de 62 tarjetas oficiales: ROI negativo en todas las estrategias.
 - La línea "empates / dobles con X" está retirada (ver ESTADO.md): que la X casi nunca sea el signo modal es normal, también en el mercado.
@@ -125,7 +126,7 @@ Este contrato lo definió la sesión del dashboard (`Desktop\dashboard`, secció
 
 ## Reglas
 - Constantes Elo y variables de v1 solo en `modelo_base.py`; v2 en `src/laliga/v2/`.
-- Los informes de `docs/laliga` y `docs/quiniela` los generan sus scripts; no se editan a mano.
+- Los informes de `docs/laliga` y `docs/quiniela` los generan sus scripts; no se editan a mano. Las figuras de `docs/img/` las genera `src/docs/generar_figuras.py`.
 - Decidir por log loss/Brier con bootstrap por temporada, no por acierto.
 - No tocar `.env` (secretos). `.venv` es de Windows.
 - Mantener este archivo actualizado al trabajar en el proyecto; `CLAUDE.md` solo contiene `@AGENTS.md`.
@@ -189,6 +190,14 @@ Orden: 0 -> 1 (decide qué p se usa en todo lo demás) -> 4 (BD mínima: partido
 - `predecir_jornada` registra v1/v2 automáticamente antes del cierre; `--registrar` permite forzarlo después y `--no-registrar` lo desactiva. Usa Europe/Madrid. Para pruebas, inyectar hora y ruta CSV temporal.
 - `--descargar-resultados` solo actualiza SP1/SP2 26-27 tras validar datos, con backup `.bak` y reemplazo atómico.
 - Recaudación/apuestas pueden leerse de la nota de prensa PDF SELAE; apuestas estimadas = recaudación / 0,75. El PDF observado no siempre incluye bote: si falta, se usa bote manual o 0 por defecto. Formato revisado en la nota real del 08/11/2026 ([PDF](https://www.loteriasyapuestas.es/f/loterias/documentos/Quiniela/Notas%20de%20prensa/NOTA_DE_PRENSA_LA_QUINIELA_08_11_26.pdf)); la descarga/parsing local y otros formatos quedan pendientes de probar.
+
+## API-Football (28/11/2026): en fase de comprobación
+- David quiere probar API-Football para añadir estadísticas detalladas (equipo y jugador). `python src/apifootball/comprobar.py cobertura` y `... muestra --temporada AAAA`; clave en `apifootball_key.txt` (ignorada por git); respuestas en `data/externos/apifootball/` (ignoradas: condiciones de almacenamiento sin revisar). `tests/test_apifootball.py` usa respuestas inventadas.
+- **Probado con clave gratuita (28/11/2026).** Cobertura declarada (ids 140/141): Primera estadísticas de equipo desde 2014/15 y de jugador desde 2015/16; Segunda ambas desde 2016/17. El plan gratuito (100/día) solo deja las temporadas 2022-2024 y no admite el parámetro `ids` (lotes de 20, solo de pago), pero **`/fixtures?id=N` sí funciona y devuelve en 1 petición eventos, alineaciones y estadísticas de equipo y jugador** (probado con Betis-Sevilla 2024/25, id 1208748): 3 temporadas ≈ 2.544 partidos ≈ 26 días. `comprobar.py muestra` aún usa 2 peticiones por partido. Muestra de 3 partidos por división de 2024/25: campos de equipo y jugador presentes, **sin despejes**, xG en Primera pero 0/6 en Segunda; temporadas antiguas sin comprobar.
+- **Descarga 2024/25 en curso (David, 28/11/2026):** `python src/apifootball/descargar.py` (1 vez al día, reanudable, deja 5 solicitudes de reserva; Primera y luego Segunda; no está programada) -> `cargar_bd.py` (recrea `data/bd/apifootball.sqlite`, aparte de `futbol.sqlite`, enlazada con Football-Data) -> `analizar.py` (informe en `outputs/apifootball_analisis.md`). A 28/11: 77 de 848 partidos (SP1 jornadas 1-8 parcial).
+- **Programada (28/11/2026):** tarea «Quiniela - descarga API-Football», a diario 12:15 por WSL (`src/wsl/apifootball_diario.sh`, registro con `src/wsl/programar_apifootball.ps1`; log `outputs/logs/apifootball_AAAA-MM-DD.log`). Probada una vez con el cupo agotado (resultado 0). Quitarla cuando acabe la temporada.
+- Primeras comprobaciones (SP1, 77 partidos): córners idénticos a Football-Data, tiros 79 % y a puerta 71 % idénticos; `shots.total` del jugador **excluye los tiros bloqueados** (suma + bloqueados = total del equipo, 154/154); `goals_prevented` viene igual en los dos equipos (76/76): no usar.
+- Antes de pagar: comprobar si las condiciones permiten conservar los datos al dejar de pagar. No toca v1/v2/v4.
 
 ## Commits y autoría
 - Los commits deben aparecer hechos solo por David: NO añadir líneas `Co-Authored-By: Claude ...` ni "Generated with Claude Code" ni `Claude-Session: ...` ni ninguna otra atribución a Claude o a cualquier otro agente (Codex, Gemini...) en mensajes de commit ni en descripciones de PR. Se reescribió el historial el 2026-11-12 para eliminarlas; no volver a introducirlas.

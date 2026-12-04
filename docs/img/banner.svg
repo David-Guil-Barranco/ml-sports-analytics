@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Predictor 1-X-2 de Primera y Segunda: probabilidades, simulaciones y Quiniela">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b3d2e"/>
+      <stop offset="1" stop-color="#0d5a40"/>
+    </linearGradient>
+    <pattern id="cesped" width="120" height="300" patternUnits="userSpaceOnUse">
+      <rect width="60" height="300" fill="#ffffff" opacity="0.025"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#fondo)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#cesped)"/>
+  <!-- líneas del campo -->
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.13" stroke-width="2">
+    <rect x="24" y="24" width="1152" height="252" rx="6"/>
+    <line x1="600" y1="24" x2="600" y2="276"/>
+    <circle cx="600" cy="150" r="62"/>
+    <rect x="24" y="80" width="110" height="140"/>
+    <rect x="1066" y="80" width="110" height="140"/>
+  </g>
+  <!-- texto -->
+  <text x="72" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#ffffff">Predictor 1-X-2</text>
+  <text x="72" y="164" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="25" fill="#cfe9dc">Primera · Segunda · Champions · La Quiniela</text>
+  <text x="72" y="214" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#9fd1b8">Elo · XGBoost · Poisson/Dixon-Coles · mercado calibrado · Monte Carlo</text>
+  <!-- barra de probabilidades 1 X 2 -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">
+    <rect x="760" y="104" width="190" height="56" rx="8" fill="#257de0"/>
+    <rect x="954" y="104" width="104" height="56" rx="8" fill="#f47230"/>
+    <rect x="1062" y="104" width="76" height="56" rx="8" fill="#00b894"/>
+    <text x="855" y="140" text-anchor="middle">1 · 48 %</text>
+    <text x="1006" y="140" text-anchor="middle">X · 27 %</text>
+    <text x="1100" y="140" text-anchor="middle">2</text>
+  </g>
+  <text x="760" y="192" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#cfe9dc">probabilidades, no corazonadas</text>
+</svg>
