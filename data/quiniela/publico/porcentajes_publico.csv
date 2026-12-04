@@ -97,3 +97,17 @@ capturado_utc,fuente,temporada,jornada,n,local,visitante,pct1,pctX,pct2,hash_cap
 2026-12-03T12:09:28Z,api_selae,26-27,27,12,Córdoba (M),Las Palmas (M),46,29,25,5d810e4d3552
 2026-12-03T12:09:28Z,api_selae,26-27,27,13,Sabadell (M),Eibar (M),24,29,47,5d810e4d3552
 2026-12-03T12:09:28Z,api_selae,26-27,27,14,Sporting (M),Granada (M),35,27,38,5d810e4d3552
+2026-12-04T08:57:55Z,api_selae,26-27,27,1,Racing Santander (M),Deportivo (M),53,27,20,a6a17e2774b4
+2026-12-04T08:57:55Z,api_selae,26-27,27,2,Rayo Vallecano (M),Levante (M),66,22,12,a6a17e2774b4
+2026-12-04T08:57:55Z,api_selae,26-27,27,3,Villarreal (M),Real Sociedad (M),61,23,16,a6a17e2774b4
+2026-12-04T08:57:55Z,api_selae,26-27,27,4,Barcelona (M),Celta (M),88,7,5,a6a17e2774b4
+2026-12-04T08:57:55Z,api_selae,26-27,27,5,Osasuna (M),Elche (M),64,24,12,a6a17e2774b4
+2026-12-04T08:57:55Z,api_selae,26-27,27,6,Athletic Club (M),Real Madrid (M),12,14,74,a6a17e2774b4
+2026-12-04T08:57:55Z,api_selae,26-27,27,7,Getafe (M),Valencia (M),33,38,29,a6a17e2774b4
+2026-12-04T08:57:55Z,api_selae,26-27,27,8,At. Madrid (M),Betis (M),69,19,12,a6a17e2774b4
+2026-12-04T08:57:55Z,api_selae,26-27,27,9,Burgos (M),Cádiz (M),70,19,11,a6a17e2774b4
+2026-12-04T08:57:55Z,api_selae,26-27,27,10,Castellón (M),Almería (M),43,31,26,a6a17e2774b4
+2026-12-04T08:57:55Z,api_selae,26-27,27,11,Ceuta (M),Albacete (M),21,25,54,a6a17e2774b4
+2026-12-04T08:57:55Z,api_selae,26-27,27,12,Córdoba (M),Las Palmas (M),46,30,24,a6a17e2774b4
+2026-12-04T08:57:55Z,api_selae,26-27,27,13,Sabadell (M),Eibar (M),24,31,45,a6a17e2774b4
+2026-12-04T08:57:55Z,api_selae,26-27,27,14,Sporting (M),Granada (M),35,28,37,a6a17e2774b4
