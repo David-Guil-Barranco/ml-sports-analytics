@@ -306,7 +306,7 @@ sequenceDiagram
     PJ->>RG: ¿ya hay fila de esta jornada con esta huella?
     RG-->>PJ: no
     PJ->>RG: añade fila con hash = SHA256(hash anterior | valores)
-    Note over RG: append-only; cambiar una fila rompe la cadena
+    Note over RG: solo se añaden filas, cambiar una rompe la cadena
 ```
 
 - **Congelación v1/v2** (`data/prospectivo_2026_27/congelacion_modelos.json`): huella v1 `4b96a1f13544d14d`, v2 `90aafa432799ea31`. Incluye código, parámetros y datos de entrenamiento 2008/09–2025/26.
