@@ -584,11 +584,11 @@ de modo que modificar o borrar una fila antigua rompe todas las siguientes. Es l
 
 ## 15. Referencias
 
-Estilo APA, 7.ª edición. Agrupadas por tema; dentro de cada grupo, por orden alfabético. Los DOI se han comprobado en el registro del editor o en Crossref/RePEc (diciembre de 2026). Cuando una obra no tiene DOI se da su URL estable.
+Estilo APA, 7.ª edición. Agrupadas por tema; dentro de cada grupo, por orden alfabético. Los 28 DOI se han comprobado contra el sistema de resolución de doi.org (4 de diciembre de 2026). Cuando una obra no tiene DOI se da su URL estable.
 
 ### Evaluación de predicciones
 
-- Brier, G. W. (1950). Verification of forecasts expressed in terms of probability. *Monthly Weather Review*, *78*(1), 1–3. https://doi.org/10.1175/1520-0493(1950)078<0001:VOFEIT>2.0.CO;2
+- Brier, G. W. (1950). Verification of forecasts expressed in terms of probability. *Monthly Weather Review*, *78*(1), 1–3. [https://doi.org/10.1175/1520-0493(1950)078&lt;0001:VOFEIT&gt;2.0.CO;2](https://doi.org/10.1175/1520-0493%281950%29078%3C0001%3AVOFEIT%3E2.0.CO%3B2)
 - Constantinou, A. C. y Fenton, N. E. (2012). Solving the problem of inadequate scoring rules for assessing probabilistic football forecast models. *Journal of Quantitative Analysis in Sports*, *8*(1). https://doi.org/10.1515/1559-0410.1418
 - Efron, B. (1979). Bootstrap methods: Another look at the jackknife. *The Annals of Statistics*, *7*(1), 1–26. https://doi.org/10.1214/aos/1176344552
 - Efron, B. y Tibshirani, R. J. (1993). *An introduction to the bootstrap*. Chapman & Hall.
