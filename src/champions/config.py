@@ -14,7 +14,7 @@ DIR_WIKI = ROOT / "data/externos/champions_2026_27"
 WIKI_PAGINA = "2026–27 UEFA Champions League league phase"
 WIKI_API = "https://en.wikipedia.org/w/api.php"
 WIKI_JSON = DIR_WIKI / "api_response.json"
-USER_AGENT_WIKI = "SimuladorChampionsPersonal/1.0 (proyecto docente personal sin fines comerciales; una peticion por ejecucion)"
+USER_AGENT_WIKI = "SimuladorChampionsPersonal/1.0 (proyecto personal sin fines comerciales; una peticion por ejecucion)"
 USER_AGENT_FD = "Mozilla/5.0 (cliente de datos; uso personal)"
 
 DIR_LIGAS = ROOT / "data/externos/ligas_europa"

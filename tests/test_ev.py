@@ -13,8 +13,12 @@ import ev_quiniela as evq  # noqa: E402
 import reglas_premios as rg  # noqa: E402
 
 
+PREMIOS_TERCEROS = ROOT / "data/quiniela/premios_apuestaquiniela_2024_2026.csv"
+
+
+@pytest.mark.skipif(not PREMIOS_TERCEROS.exists(), reason="archivo de premios de terceros: solo en local, no se publica")
 def test_reglas_coinciden_con_el_archivo_de_premios():
-    obs = rg.verificar_reglas(ROOT / "data/quiniela/premios_apuestaquiniela_2024_2026.csv")
+    obs = rg.verificar_reglas(PREMIOS_TERCEROS)
     for k, s in rg.SHARE.items():
         assert abs(obs[k]["mediana_observada"] - s) < 1e-3, k
     assert abs(sum(rg.SHARE.values()) - rg.PORCENTAJE_ORDINARIAS) < 1e-12

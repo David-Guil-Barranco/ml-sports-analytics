@@ -162,3 +162,6 @@ data/externos/apifootball/
 # Base de datos local (se recrea con python src/bd/cargar.py)
 data/bd/*.sqlite
 data/bd/*.sqlite-*
+
+# Datos de terceros sin licencia clara (solo en local; retirado también del historial el 04/12/2026)
+data/quiniela/premios_apuestaquiniela_2024_2026.csv

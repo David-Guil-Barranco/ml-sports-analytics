@@ -21,7 +21,7 @@ PAUSA_S = 9
 
 
 def _get(url: str) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (uso personal, proyecto docente)"})
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (uso personal, proyecto sin fines comerciales)"})
     with urllib.request.urlopen(req, timeout=60) as r:
         return r.read()
 

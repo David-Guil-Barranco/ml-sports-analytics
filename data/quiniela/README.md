@@ -14,6 +14,9 @@ El CSV maestro contiene 74 jornadas en 2025/26; el archivo histórico de consult
 
 ## Premios históricos y popularidad de signos
 
+> [!NOTE]
+> `premios_apuestaquiniela_2024_2026.csv` **no está en el repositorio público**: es una copia de datos de terceros y solo se conserva en local. Los scripts que lo leen (backtests de premios, `test_ev.py`) necesitan ese archivo; sus resultados están en los informes de `docs/quiniela/`. Los premios oficiales que sí se publican son los de las notas de prensa de SELAE (`premios_selae_notas.csv`).
+
 `premios_apuestaquiniela_2024_2026.csv` contiene 62 jornadas recuperadas del archivo público de [ApuestaQuiniela](https://www.apuestaquiniela.es/quiniela): 32 de 2024/25 y 30 de 2025/26. Incluye recaudación, bote, número de apuestas, ganadores y premio unitario de 14 a 10 aciertos. También resume, para los 14 signos ordinarios, cuántos resultados reales tuvieron un porcentaje LAE inferior al 10%, 15% y 20%, y la popularidad media del signo que realmente salió.
 
 La captura abarcó 67 fichas visibles. Se excluyeron cinco: tres con aritmética de premios incompatible con el fondo publicado (2024/25 jornadas 57 y 63; 2025/26 jornada 44), una con ocho partidos sin datos (2025/26 jornada 46) y una que informaba cero recaudación/premios pese a millones de apuestas (2025/26 jornada 40). Son exclusiones por calidad, no jornadas sin Quiniela. El archivo cubre las fichas recuperadas, no todas las jornadas de ambas temporadas.
