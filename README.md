@@ -42,7 +42,7 @@
 
 | Pieza | Qué produce |
 |---|---|
-| **Predictor de partidos** | $p(1), p(X), p(2)$ para cada partido de Primera y Segunda: mercado calibrado (v4) cuando hay cuota y un ensamble propio (v2: Elo + XGBoost + Dixon-Coles) cuando no |
+| **Predictor de partidos** | $`p(1), p(X), p(2)`$ para cada partido de Primera y Segunda: mercado calibrado (v4) cuando hay cuota y un ensamble propio (v2: Elo + XGBoost + Dixon-Coles) cuando no |
 | **Herramienta de jornada** | Lee la jornada abierta de La Quiniela, propone el sistema de máxima P(13+) y el de máximo valor esperado pari-mutuel, y predice el Pleno al 15 |
 | **Simulador de ligas** | 10.000 temporadas Monte Carlo con los desempates de LaLiga y el playoff de Segunda: probabilidad de cada puesto final |
 | **Simulador de Champions** | Fase de liga y eliminatorias con un Elo europeo propio que conecta las ligas entre sí |
@@ -139,7 +139,7 @@ E_H = \frac{1}{1 + 10^{-(R_H + 55 - R_A)/400}}, \qquad
 \log\lambda = \beta_0 + \alpha_{\text{ataque}} + \delta_{\text{defensa}} + \eta\,\mathbb 1[\text{local}], \qquad P(i,j) \propto \tau_\rho(i,j)\,\mathrm{Pois}(i;\lambda_H)\,\mathrm{Pois}(j;\lambda_A).
 ```
 
-**v2** combina softmax, XGBoost y Dixon-Coles por media geométrica. **v4** recalibra el mercado sin margen $\boldsymbol\pi$:
+**v2** combina softmax, XGBoost y Dixon-Coles por media geométrica. **v4** recalibra el mercado sin margen $`\boldsymbol\pi`$:
 
 ```math
 \mathbf p = \mathrm{softmax}\big(1.11\,\boldsymbol\ell(\boldsymbol\pi) + (0,\ 0.017,\ -0.058)\big).

@@ -213,7 +213,7 @@ En la última década ganan los locales en torno al 45 % de los partidos, empata
 
 ### 6.1 v1: Elo + forma (archivado)
 
-Elo clásico ($K = 20$, ventaja local 55, vuelta a 1500 con vida media de un año) y medias móviles de goles y puntos con vida media de 35 días, combinados con una regresión softmax. Es el modelo con el que empezó el proyecto y el que se auditó para descartar fugas temporales. Log loss 1,0245. Sigue calculándose en paralelo para tener una referencia estable.
+Elo clásico ($`K = 20`$, ventaja local 55, vuelta a 1500 con vida media de un año) y medias móviles de goles y puntos con vida media de 35 días, combinados con una regresión softmax. Es el modelo con el que empezó el proyecto y el que se auditó para descartar fugas temporales. Log loss 1,0245. Sigue calculándose en paralelo para tener una referencia estable.
 
 <p align="center"><img src="img/elo_actual_primera.png" width="560" alt="Ranking Elo de Primera"></p>
 
@@ -221,7 +221,7 @@ Elo clásico ($K = 20$, ventaja local 55, vuelta a 1500 con vida media de un añ
 
 Ensamble de tres modelos por media geométrica:
 
-- **Softmax** sobre un Elo mejorado (margen de goles, $K = 16$, ventaja de local propia de cada equipo) y las variables de forma de v1.
+- **Softmax** sobre un Elo mejorado (margen de goles, $`K = 16`$, ventaja de local propia de cada equipo) y las variables de forma de v1.
 - **XGBoost** poco profundo sobre las mismas variables.
 - **Poisson + Dixon-Coles** sobre los goles.
 
@@ -437,7 +437,7 @@ Lo retirado sigue en el historial de git (commit `chore: snapshot del código e 
 - **Cuotas históricas sin hora.** El mercado histórico puede estar mejor informado (cierre) que lo disponible al sellar el boleto.
 - **Independencia entre partidos** en P(13+) y en el EV. El público no elige de forma independiente: el EV sale sobreestimado.
 - **Premios de terceros** para 2024/25–2025/26; los de SELAE solo cubren el 66–72 % de las jornadas.
-- **Optimismo declarado en el simulador:** parámetros de Elo, XGBoost y $\rho$ fijados con todo el histórico, incluidos los años que se validan.
+- **Optimismo declarado en el simulador:** parámetros de Elo, XGBoost y $`\rho`$ fijados con todo el histórico, incluidos los años que se validan.
 - **Champions:** solo 72 equipos-temporada y 2 campeones en la validación; equipos sin liga en Football-Data con más incertidumbre.
 - **Smart App Control** bloquea a veces la `.venv` de Windows; por eso existen WSL y GitHub Actions.
 - **Partidos fuera del modelo** (femenino, selecciones) se cubren con el % del público, no con un modelo.
