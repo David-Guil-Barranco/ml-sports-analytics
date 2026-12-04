@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-Actualizado: 4 de diciembre de 2026. Visión completa en [`GUIA_COMPLETA.md`](GUIA_COMPLETA.md); fórmulas en [`MODELOS_MATEMATICOS.md`](MODELOS_MATEMATICOS.md); comandos en [`GUIA_DE_USO.md`](GUIA_DE_USO.md).
+Actualizado: 4 de diciembre de 2026. Visión completa en [`GUIA_COMPLETA.md`](GUIA_COMPLETA.md); fórmulas en [`MODELOS_MATEMATICOS.md`](../MODELOS_MATEMATICOS.md); comandos en [`GUIA_DE_USO.md`](GUIA_DE_USO.md).
 
 ## Estado operativo (04/12/2026)
 

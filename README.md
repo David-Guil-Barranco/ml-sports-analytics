@@ -14,7 +14,7 @@
 
 **Probabilidades 1-X-2 para Primera y Segunda, simulaciones de liga y Champions, y un banco de pruebas honesto para La Quiniela.**
 
-[Guía completa](docs/GUIA_COMPLETA.md) · [Modelos matemáticos](docs/MODELOS_MATEMATICOS.md) · [Guía de uso](docs/GUIA_DE_USO.md) · [Estado](docs/ESTADO.md)
+[Guía completa](docs/GUIA_COMPLETA.md) · [Modelos matemáticos](MODELOS_MATEMATICOS.md) · [Guía de uso](docs/GUIA_DE_USO.md) · [Estado](docs/ESTADO.md)
 
 </div>
 
@@ -142,10 +142,10 @@ E_H = \frac{1}{1 + 10^{-(R_H + 55 - R_A)/400}}, \qquad
 **v2** combina softmax, XGBoost y Dixon-Coles por media geométrica. **v4** recalibra el mercado sin margen $\boldsymbol\pi$:
 
 ```math
-\mathbf p = \operatorname{softmax}\big(1.11\,\boldsymbol\ell(\boldsymbol\pi) + (0,\ 0.017,\ -0.058)\big).
+\mathbf p = \mathrm{softmax}\big(1.11\,\boldsymbol\ell(\boldsymbol\pi) + (0,\ 0.017,\ -0.058)\big).
 ```
 
-Todo se decide por **log loss** con intervalos de confianza por temporada. Desarrollo completo en [`docs/MODELOS_MATEMATICOS.md`](docs/MODELOS_MATEMATICOS.md).
+Todo se decide por **log loss** con intervalos de confianza por temporada. Desarrollo completo en [`MODELOS_MATEMATICOS.md`](MODELOS_MATEMATICOS.md).
 
 ---
 
@@ -217,7 +217,7 @@ tests/              ~190 tests con pytest
 | Documento | Qué cubre |
 |---|---|
 | [**Guía completa**](docs/GUIA_COMPLETA.md) | Arquitectura, datos, cada modelo y herramienta, automatización, resultados, limitaciones y glosario |
-| [**Modelos matemáticos**](docs/MODELOS_MATEMATICOS.md) | Todas las fórmulas con las constantes reales del código y referencias |
+| [**Modelos matemáticos**](MODELOS_MATEMATICOS.md) | Todas las fórmulas con las constantes reales del código, bibliografía APA con DOI y fuentes de datos citadas |
 | [**Guía de uso**](docs/GUIA_DE_USO.md) | Instalar, rutina semanal, comandos y problemas frecuentes |
 | [**Estado**](docs/ESTADO.md) | Dónde está el proyecto hoy y qué viene después |
 | [**Índice de documentación**](docs/README.md) | Protocolos, informes generados y galería de figuras |
@@ -250,7 +250,7 @@ Lista completa en la [guía](docs/GUIA_COMPLETA.md#16-limitaciones-conocidas).
 
 ## Fuentes de datos
 
-[Football-Data.co.uk](https://www.football-data.co.uk) (resultados y cuotas) · SELAE (jornadas, % del público, notas de prensa) · [QuinielaProData](https://github.com/QuinielaProData/quinielapro-data) (tarjetas) · ApuestaQuiniela (premios 2024–2026) · footballcsv y openfootball (Champions y calendario, CC0) · TheSportsDB (calendario de Segunda, uso personal) · Wikipedia (Champions 2026/27, CC BY-SA 4.0) · [martj42/international_results](https://github.com/martj42/international_results) (selecciones, CC0). Detalle y precauciones en la [guía](docs/GUIA_COMPLETA.md#5-datos-y-fuentes).
+[Football-Data.co.uk](https://www.football-data.co.uk) (resultados y cuotas) · SELAE (jornadas, % del público, notas de prensa) · [QuinielaProData](https://github.com/QuinielaProData/quinielapro-data) (tarjetas) · ApuestaQuiniela (premios 2024–2026) · footballcsv y openfootball (Champions y calendario, CC0) · TheSportsDB (calendario de Segunda, uso personal) · Wikipedia (Champions 2026/27, CC BY-SA 4.0) · [martj42/international_results](https://github.com/martj42/international_results) (selecciones, CC0). Citas completas (APA 7, con licencias) en [`MODELOS_MATEMATICOS.md` §16](MODELOS_MATEMATICOS.md#16-fuentes-de-datos); precauciones de uso en la [guía](docs/GUIA_COMPLETA.md#5-datos-y-fuentes). La bibliografía académica (unos 35 artículos con DOI) está en la [§15](MODELOS_MATEMATICOS.md#15-referencias).
 
 <details>
 <summary><b>Código heredado</b></summary>

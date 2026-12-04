@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "Si usas este proyecto, cítalo con estos metadatos."
+title: "Predictor 1-X-2 de Primera y Segunda: simuladores de liga y Champions y backtests de La Quiniela"
+type: software
+authors:
+  - family-names: "Guil Barranco"
+    given-names: "David"
+repository-code: "https://github.com/David-Guil-Barranco/ml-sports-analytics"
+license: MIT
+date-released: "2026-12-04"
+keywords:
+  - fútbol
+  - predicción probabilística
+  - Elo
+  - Dixon-Coles
+  - XGBoost
+  - Monte Carlo
+  - La Quiniela
+references:
+  - type: article
+    authors:
+      - family-names: "Dixon"
+        given-names: "Mark J."
+      - family-names: "Coles"
+        given-names: "Stuart G."
+    title: "Modelling association football scores and inefficiencies in the football betting market"
+    journal: "Journal of the Royal Statistical Society: Series C (Applied Statistics)"
+    volume: 46
+    issue: 2
+    start: 265
+    end: 280
+    year: 1997
+    doi: "10.1111/1467-9876.00065"
+  - type: article
+    authors:
+      - family-names: "Hvattum"
+        given-names: "Lars Magnus"
+      - family-names: "Arntzen"
+        given-names: "Halvard"
+    title: "Using ELO ratings for match result prediction in association football"
+    journal: "International Journal of Forecasting"
+    volume: 26
+    issue: 3
+    start: 460
+    end: 470
+    year: 2010
+    doi: "10.1016/j.ijforecast.2009.10.002"
+  - type: data
+    authors:
+      - name: "Football-Data"
+    title: "Spain football results and betting odds data"
+    url: "https://www.football-data.co.uk/spainm.php"

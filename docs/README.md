@@ -8,7 +8,7 @@ La documentación está organizada según qué necesitas en cada momento (inspir
 |---|---|---|
 | [`../README.md`](../README.md) | Portada: qué es, resultados, inicio rápido | Primera visita |
 | [`GUIA_COMPLETA.md`](GUIA_COMPLETA.md) | Todo el proyecto en detalle: arquitectura, datos, modelos, herramientas, automatización, resultados, limitaciones, glosario | Para entender cómo encaja todo |
-| [`MODELOS_MATEMATICOS.md`](MODELOS_MATEMATICOS.md) | Las fórmulas de cada modelo con sus constantes reales: Elo, softmax, Poisson/Dixon-Coles, ensamble, v4, EV pari-mutuel, Monte Carlo | Para entender o revisar las matemáticas |
+| [`../MODELOS_MATEMATICOS.md`](../MODELOS_MATEMATICOS.md) | Las fórmulas de cada modelo con sus constantes reales: Elo, softmax, Poisson/Dixon-Coles, ensamble, v4, EV pari-mutuel, Monte Carlo | Para entender o revisar las matemáticas |
 | [`GUIA_DE_USO.md`](GUIA_DE_USO.md) | Recetas: instalar, rutina semanal, comandos, problemas frecuentes | Para hacer algo concreto |
 | [`ESTADO.md`](ESTADO.md) | Estado actual, cifras de referencia y próximos pasos | Antes de empezar un experimento |
 | [`../AGENTS.md`](../AGENTS.md) | Contexto operativo completo y contratos de los JSON (para agentes y para consulta fina) | Referencia |

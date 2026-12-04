@@ -1,7 +1,7 @@
 # Guía completa del proyecto
 
 > [!NOTE]
-> Este es el documento largo: qué hace cada parte del proyecto, por qué está hecha así, de dónde salen los datos, qué se ha probado y qué ha salido mal. Las fórmulas están en [`MODELOS_MATEMATICOS.md`](MODELOS_MATEMATICOS.md) y los comandos paso a paso en [`GUIA_DE_USO.md`](GUIA_DE_USO.md). El estado del día a día está en [`ESTADO.md`](ESTADO.md).
+> Este es el documento largo: qué hace cada parte del proyecto, por qué está hecha así, de dónde salen los datos, qué se ha probado y qué ha salido mal. Las fórmulas están en [`MODELOS_MATEMATICOS.md`](../MODELOS_MATEMATICOS.md) y los comandos paso a paso en [`GUIA_DE_USO.md`](GUIA_DE_USO.md). El estado del día a día está en [`ESTADO.md`](ESTADO.md).
 
 ## Índice
 
@@ -194,6 +194,8 @@ proyecto_verano_laliga/
 | Wikipedia (en) | Champions 2026/27 | Temporada en curso | CC BY-SA 4.0 | `data/externos/champions_2026_27/` |
 | [martj42/international_results](https://github.com/martj42/international_results) | Partidos de selecciones | 1872–hoy | CC0 | `data/externos/selecciones/` |
 | Understat | xG de Primera | 2014/15–2019/20 | Solo experimento | `data/laliga/` |
+
+Las citas formales de cada fuente (APA 7, con fecha de consulta y licencia) están en [`MODELOS_MATEMATICOS.md` §16](../MODELOS_MATEMATICOS.md#16-fuentes-de-datos).
 
 **Precauciones con los datos:**
 

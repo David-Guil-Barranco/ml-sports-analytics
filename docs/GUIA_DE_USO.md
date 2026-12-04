@@ -1,7 +1,7 @@
 # Guía de uso
 
 > [!TIP]
-> Recetas para hacer cosas concretas. Si buscas *por qué* funciona así, está en [`GUIA_COMPLETA.md`](GUIA_COMPLETA.md); las fórmulas, en [`MODELOS_MATEMATICOS.md`](MODELOS_MATEMATICOS.md).
+> Recetas para hacer cosas concretas. Si buscas *por qué* funciona así, está en [`GUIA_COMPLETA.md`](GUIA_COMPLETA.md); las fórmulas, en [`MODELOS_MATEMATICOS.md`](../MODELOS_MATEMATICOS.md).
 
 Todos los comandos se lanzan **desde la raíz del repositorio**.
 
