@@ -6,7 +6,7 @@ import sys
 import time
 from pathlib import Path
 
-from . import config, datos, excel, jornadas, produccion, salida
+from . import config, datos, excel, jornadas, produccion, rendimiento, salida
 
 
 def main(argv=None) -> int:
@@ -67,7 +67,12 @@ def main(argv=None) -> int:
             desde = fotos[(d, max(previas))]["fecha_corte"] if previas else None
             hoy_docs[d] = jornadas.foto(liga, res, d, None, None, metas[d], a.sims, a.semilla + k,
                                         jornadas.partidos_entre(con, d, desde, None))
-        print("Escrito", excel.construir(res_div, metas, a.sims, a.semilla, a.excel, fotos=fotos, hoy_docs=hoy_docs))
+        try:
+            rend = rendimiento.calcular(res_div, guardar=a.guardar_jornadas)
+        except Exception as e:  # noqa: BLE001 - sin esta hoja el resto del Excel sigue valiendo
+            print(f"AVISO: no se pudo calcular la hoja Rendimiento: {e}", file=sys.stderr)
+            rend = None
+        print("Escrito", excel.construir(res_div, metas, a.sims, a.semilla, a.excel, fotos=fotos, hoy_docs=hoy_docs, partidos_rend=rend))
     return 0
 
 

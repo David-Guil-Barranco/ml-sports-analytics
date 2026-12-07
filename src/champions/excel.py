@@ -18,6 +18,7 @@ from openpyxl.utils import get_column_letter as L
 
 from simulador.excel import BANDA, OSCURO, PCT_MAPA, PCT_OCULTA, _cabecera, _celda, _f, _titulo
 
+from . import calculadora as CAL
 from . import config as C
 from . import datos as D
 from . import salida as S
@@ -203,6 +204,7 @@ def construir(prod: dict, res: dict, doc: dict, ruta: Path = C.EXCEL_SALIDA) -> 
     _calendario(wb, doc, prod, res)
     _espanoles(wb, doc)
     _cuadro(wb, doc)
+    CAL.hoja(wb, prod)
     _ayuda(wb, doc)
     wb["Resumen"].sheet_properties.tabColor = OSCURO
     for ws in wb.worksheets:

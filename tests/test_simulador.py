@@ -267,11 +267,15 @@ def test_excel_tiene_las_hojas_esperadas_y_nombres_completos(tmp_path):
     divs = {"SP1": (l1, l1.simular(3000, 1))}
     ruta = excel.construir(divs, {"SP1": {"avisos": []}}, 3000, 1, tmp_path / "t.xlsx")
     wb = openpyxl.load_workbook(ruta)
-    for h in ("Resumen Primera", "Cambios", "Posiciones", "Partidos clave", "Calendario", "Equipo", "Calculadora Primera", "Ayuda", "Datos_jornadas"):
+    for h in ("Resumen Primera", "Cambios", "Posiciones", "Calendario", "Equipo", "Calculadora Primera", "Ayuda", "Datos_jornadas"):
         assert h in wb.sheetnames
     textos = {c.value for row in wb["Datos_jornadas"].iter_rows() for c in row if isinstance(c.value, str)}
     assert "Atlético de Madrid" in textos and "RCD Espanyol" in textos and "Ath Madrid" not in textos
-    assert wb["Resumen Primera"]["C2"].value.startswith("Hoy (")       # por defecto, la situación de hoy
+    assert wb["Resumen Primera"]["B2"].value.startswith("Hoy (")       # por defecto, la situación de hoy
+    assert wb["Resumen Primera"]["I2"].value == "General" and wb["Resumen Primera"]["B4"].value == "Equipo"
+    r1 = wb["Resumen Primera"]
+    assert r1["V4"].value is None and r1["W4"].value.startswith("Próximo 1")      # columna en blanco antes de los próximos
+    assert "Partidos clave" not in wb.sheetnames and "Clasificaciones" not in wb.sheetnames
 
 
 def test_excel_falla_con_aviso_si_falta_un_nombre(tmp_path):
@@ -439,3 +443,25 @@ def test_calculadora_aplica_supuestos_y_lee_el_excel(tmp_path):
     wb.save(ruta)
     with pytest.raises(ValueError):
         calculadora.leer_supuestos(ruta)
+
+
+def test_extras_curva_tablas_y_bloques():
+    import numpy as np
+    import pandas as pd
+    from simulador import extras, rendimiento
+
+    pts = np.array([[10, 20]] * 40 + [[30, 20]] * 40)
+    pos = np.array([[1, 0]] * 40 + [[0, 1]] * 40)
+    c = extras.curva(pts, pos, 1)
+    assert c[10] == 0 and c[30] == 1 and np.all(np.diff(c) >= 0)
+
+    jug = pd.DataFrame([{"fecha": "2026-09-01", "local_id": "A", "visitante_id": "B", "gl": 2, "gv": 0},
+                        {"fecha": "2026-09-08", "local_id": "B", "visitante_id": "A", "gl": 1, "gv": 1}])
+    assert [(x["equipo"], x["pts"]) for x in extras.tabla(jug, ["A", "B"], "General")] == [("A", 4), ("B", 1)]
+    assert [(x["equipo"], x["pj"]) for x in extras.tabla(jug, ["A", "B"], "Como local")] == [("A", 1), ("B", 1)]
+    assert extras.tabla(jug, ["A", "B"], "Últimos 5 partidos")[0]["forma"] == ["G", "E"]
+
+    assert str(rendimiento.inicio_bloque("2026-12-07").date()) == "2026-12-04"   # lunes -> viernes
+    assert str(rendimiento.inicio_bloque("2026-12-03").date()) == "2026-12-01"   # jueves -> martes
+    df = pd.DataFrame([{"local_id": "A", "visitante_id": "B", "gl": 1, "gv": 0, "p1": 0.5, "pX": 0.3, "p2": 0.2}])
+    assert rendimiento.por_equipo(df)["A"] == (1, 3, 1.8)

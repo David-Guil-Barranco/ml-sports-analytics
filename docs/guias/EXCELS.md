@@ -21,7 +21,11 @@ Todos siguen las mismas reglas: **las celdas amarillas se pueden cambiar** (list
 
 <p align="center"><img src="../img/excel/excel_sim_resumen.png" width="900" alt="Hoja Resumen Primera: probabilidad de título, Champions, Europa y descenso de cada equipo"></p>
 
-Una fila por equipo, ordenada por puesto medio esperado: puesto y puntos actuales, puntos esperados al final y la probabilidad de cada zona con barras de datos (título, Champions 1.º-4.º, Europa League/Conference 5.º-7.º y descenso; en Segunda, ascenso directo, playoff, ascenso total y descenso). La franja de color de la izquierda marca la zona que ocupa hoy cada equipo. En la celda amarilla se elige **«Hoy» o cualquier jornada ya jugada**. Debajo hay dos gráficas: el reparto de zonas por equipo y los puntos frente a los puntos esperados.
+Primero la **clasificación** (puesto, partidos, ganados, empatados, perdidos, goles, puntos y forma) y, a la derecha de cada equipo, **cómo puede acabar**: puntos esperados, puesto medio y la probabilidad de cada zona con barras (título, Champions 1.º-4.º, Europa League/Conference 5.º-7.º y descenso; en Segunda, ascenso directo, playoff, ascenso total y descenso).
+
+Hay dos celdas amarillas: **Situación** («Hoy» o cualquier jornada ya jugada) y **Tabla** (general, como local, como visitante o últimos 5 partidos). «Tabla» solo cambia la clasificación; las probabilidades son siempre de la temporada completa. El color del puesto marca la zona (solo en la general). Debajo hay dos gráficas: el reparto de zonas por equipo y los puntos frente a los puntos esperados.
+
+Desplazando a la derecha están **los próximos 5 partidos** de cada equipo (desde hoy), con la probabilidad de ganar, coloreados por dificultad, y los puntos esperados en ellos.
 
 ### Cambios
 
@@ -35,17 +39,19 @@ Eliges una jornada y te dice **quién ha ganado y quién ha perdido más opcione
 
 Un mapa de calor con la probabilidad de que cada equipo acabe en cada puesto, del 1.º al último. Cada fila suma 100 %, las celdas por debajo del 0,5 % se dejan en blanco y unas líneas verticales separan las zonas. Tiene una lista desplegable por división para ver cualquier jornada.
 
-### Partidos clave
-
-<p align="center"><img src="../img/excel/excel_sim_partidos_clave.png" width="760" alt="Hoja Partidos clave: partidos pendientes que más mueven las opciones"></p>
-
-Los 25 partidos pendientes de cada división cuyo resultado más cambia la probabilidad de alguna zona, con P(1), P(X), P(2), la fuente de la probabilidad (v4 o v2), el equipo afectado y una frase que lo explica. Tiene filtros por división, equipo y zona. Es una asociación dentro de las simulaciones, no una relación causal.
-
 ### Equipo
 
 <p align="center"><img src="../img/excel/excel_sim_equipo.png" width="900" alt="Hoja Equipo: ficha, distribución de puestos y evolución jornada a jornada"></p>
 
 La ficha de un equipo: se elige el equipo y la situación en las celdas amarillas. Arriba, puesto, puntos, puntos esperados, probabilidad de cada zona y una gráfica con su distribución de puestos finales, coloreada por zonas. Debajo, **su evolución jornada a jornada** desde el inicio de la temporada (puesto, puntos, puntos esperados y probabilidad de cada zona) con una gráfica de puntos reales frente a puntos esperados, y sus próximos partidos.
+
+### Puntos necesarios
+
+Se elige equipo y objetivo (campeón, Champions, Europa, ascenso, playoff, salvarse). Muestra los puntos finales con los que se consigue al 50, 75 y 95 %, y una tabla con, para cada total de puntos, cuántos le faltan, la probabilidad de lograr el objetivo acabando con ellos (calculada con todos los equipos de la división) y la de que ese equipo llegue.
+
+### Rendimiento
+
+Puntos reales frente a los que Elo + XGBoost + goles (v2) esperaba antes de cada partido. El modelo es prudente, así que los de arriba tienden a salir en positivo y los de abajo en negativo. Las probabilidades de los partidos ya jugados se guardan en `data/simulador/jornadas_2026_27/p_prepartido.csv` (lo escribe GitHub).
 
 ### Calculadora Primera / Calculadora Segunda
 
@@ -91,6 +97,14 @@ Las reglas que usa la simulación, fase por fase: quién pasa directo, cómo se 
 - **Ayuda**: qué es la simulación, avisos, supuestos, la cautela con los clubes sin liga, el estado de la validación y las fuentes con su licencia (Wikipedia, CC BY-SA 4.0).
 
 ---
+
+### Calculadora
+
+Como las de las ligas, para la fase de liga: se escriben goles, la tabla de 36 cambia al momento y `calculadora.cmd` añade a `calculadora_probabilidades.xlsx` la pestaña «Champions» (top 8, pasar de fase, cuartos y campeón).
+
+## Mi quiniela
+
+`EXCELS/mi_quiniela.xlsx` (`src/quiniela/excel_mi_quiniela.py`, lo genera la sincronización local). Se marca el signo, doble o triple de cada uno de los 14 partidos y las fórmulas dan el coste, los aciertos esperados, la probabilidad de acertar 10 o más hasta 14 y en qué partido un doble mejora más las opciones. Conserva los signos mientras la jornada sea la misma. No incluye el Pleno al 15. Los partidos sin modelo usan el % del público.
 
 ## 3. Seguimiento de la Quiniela
 

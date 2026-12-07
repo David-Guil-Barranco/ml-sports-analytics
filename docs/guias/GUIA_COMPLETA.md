@@ -328,7 +328,7 @@ Simula 10.000 veces lo que queda de temporada. Cada partido pendiente se juega c
 **Salidas:**
 
 - `outputs/simulacion_temporada.json`: contrato fijo con el dashboard (zonas, una probabilidad por puesto, puntos esperados).
-- `EXCELS/simulacion_temporada.xlsx`: clasificación, matriz de posiciones, zonas con gráficas, partidos clave, calendario, ficha por equipo con evolución, y una lista desplegable para ver el estado tras cualquier jornada cerrada. La hoja «Cambios» enseña quién sube y baja más en cada zona de una jornada a otra.
+- `EXCELS/simulacion_temporada.xlsx`: clasificación, matriz de posiciones, zonas con gráficas, calendario, ficha por equipo con evolución, y una lista desplegable para ver el estado tras cualquier jornada cerrada. La hoja «Cambios» enseña quién sube y baja más en cada zona de una jornada a otra.
 - `data/simulador/predicciones_2026_27/`: instantánea semanal para evaluar al final de la temporada.
 
 **Validación** (84 cortes, 14 temporadas): Brier 0,0676 frente a 0,10 de las referencias, mejor en las 14 temporadas. Los desempates reproducen 32 de 34 clasificaciones finales reales (las dos que fallan difieren en los datos de partidos, no en la regla).
@@ -374,7 +374,7 @@ Tres libros de Excel, todos en `EXCELS/` y todos generados por el código: no ha
 
 | Archivo | Lo genera | Para qué sirve |
 |---|---|---|
-| `simulacion_temporada.xlsx` | `src/simulador` (cada día en GitHub) | Cómo puede acabar Primera y Segunda: zonas, puestos, partidos clave, ficha de cada equipo y cambios jornada a jornada |
+| `simulacion_temporada.xlsx` | `src/simulador` (cada día en GitHub) | Cómo puede acabar Primera y Segunda: clasificación, zonas, puestos, ficha de cada equipo y cambios jornada a jornada |
 | `simulacion_champions.xlsx` | `src/champions` | Probabilidad de cada club de llegar a cada ronda, clubes españoles y reglas del cuadro |
 | `Quiniela_seguimiento.xlsx` | `src/quiniela/seguimiento_excel.py` | Pronóstico de la jornada, reducción de 16 apuestas, historial de aciertos y balance con premios oficiales |
 

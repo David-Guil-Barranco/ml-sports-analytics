@@ -117,6 +117,15 @@ else {
     else { $estado = "CON AVISOS"; Resumen "Excel de seguimiento: FALLO (codigo $LASTEXITCODE); mira outputs\seguimiento_quiniela.log. Se reintenta en la proxima sincronizacion." }
 }
 
+# ---- 4. Mi quiniela -------------------------------------------------------
+# Se genera aqui (no en GitHub) para conservar los signos marcados durante la jornada.
+if (-not $SinExcel -and (Test-Path (Join-Path $out "jornada_actual.json"))) {
+    $rutaMq = "/mnt/c/" + ($raiz.Substring(3) -replace "\\", "/") + "/src/wsl/mi_quiniela.sh"
+    & wsl -d Ubuntu -- bash $rutaMq *> $null
+    if ($LASTEXITCODE -eq 0) { Resumen "Mi quiniela: actualizado (EXCELS\mi_quiniela.xlsx)." }
+    else { $estado = "CON AVISOS"; Resumen "Mi quiniela: no se pudo actualizar (esta abierto o no hay jornada)." }
+}
+
 $txt = @("Sincronizacion con GitHub del $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss'): $estado", "") + $resumen
 Set-Content -Path (Join-Path $out "ultima_sincronizacion.txt") -Value $txt -Encoding UTF8
 Log "== Fin: $estado =="

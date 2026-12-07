@@ -30,8 +30,9 @@ def theta_para(ch: pd.DataFrame, antes_de: str | None = None) -> np.ndarray:
     return M.ajustar(aj.d.to_numpy(), aj.y.to_numpy())
 
 
-def construir(sin_red: bool = False, con=None) -> dict:
-    """Todo lo necesario para simular y presentar la Champions 2026/27. Falla con mensajes claros (alias, parser, datos)."""
+def construir(sin_red: bool = False, con=None, supuestos: list | None = None) -> dict:
+    """Todo lo necesario para simular y presentar la Champions 2026/27. Falla con mensajes claros (alias, parser, datos).
+    `supuestos`: [(local, visitante, gl, gv)] de partidos pendientes que se tratan como jugados (calculadora); no se guardan."""
     con = con or D.conectar()
     alias = D.cargar_alias()
     texto, info_wiki = DS.descargar_wikipedia(sin_red=sin_red)
@@ -45,6 +46,14 @@ def construir(sin_red: bool = False, con=None) -> dict:
     if falta:
         raise D.ErrorAlias("Partidos con clubes que no están en la lista de equipos: " + ", ".join(falta))
     wiki_df = D.wiki_a_dataframe(pts, mapa)
+    ignorados = []
+    for local, visit, gl, gv in supuestos or []:
+        fila = (wiki_df.local == local) & (wiki_df.visitante == visit) & ~wiki_df.jugado.astype(bool)
+        if not fila.any():
+            ignorados.append((local, visit))
+            continue
+        wiki_df.loc[fila, ["gl", "gv"]] = gl, gv
+        wiki_df.loc[fila, "jugado"] = True
     ent = T.cargar_entrada(con, alias, wiki_df)
     ancla = T.cargar_ancla()
     est = E.construir(ent.partidos, ancla, liga_de_club=ent.liga_de_club)
@@ -72,7 +81,7 @@ def construir(sin_red: bool = False, con=None) -> dict:
         "error_max_calibracion_lambda": t.error_lambda, "huella_entradas": h.hexdigest()[:16],
         "ultimo_partido_ligas": str(ent.partidos[ent.partidos.tipo == "L"].fecha.max().date()),
     }
-    return {"torneo": t, "meta": meta, "wiki_df": wiki_df, "estado_elo": est, "ent": ent, "equipos": eqs, "mapa": mapa}
+    return {"ignorados": ignorados, "torneo": t, "meta": meta, "wiki_df": wiki_df, "estado_elo": est, "ent": ent, "equipos": eqs, "mapa": mapa}
 
 
 def simular(prod: dict, n_sims: int, semilla: int) -> dict:

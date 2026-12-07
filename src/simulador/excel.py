@@ -1,4 +1,4 @@
-"""Excel del simulador (openpyxl, sin macros): resumen por división, posiciones, partidos clave, calendario, ficha de equipo y ayuda.
+"""Excel del simulador (openpyxl, sin macros): resumen por división, posiciones, calendario, ficha de equipo y ayuda.
 
 Solo presentación: las probabilidades vienen de las simulaciones (liga.py) y no se recalculan aquí. Los nombres de equipo se muestran
 con el diccionario `nombres_equipos.json`; las claves internas (y el JSON del dashboard) no cambian.
@@ -131,10 +131,6 @@ def _sin_solape(ch) -> None:
             ax.title.overlay = False
 
 
-def _fmt_pct_texto(x) -> str:
-    return f"{100 * float(x):.0f} %"
-
-
 def _estado_validacion() -> str:
     if RESUMEN_VALIDACION.exists():
         try:
@@ -154,10 +150,10 @@ def _categoria(cod: str, puesto: int):
 
 # ------------------------------------------------------------------ libro
 def construir(divs: dict, metas: dict, n_sims: int, semilla: int, ruta: Path = EXCEL_SALIDA, fotos: dict | None = None,
-              hoy_docs: dict | None = None) -> Path:
+              hoy_docs: dict | None = None, partidos_rend: pd.DataFrame | None = None) -> Path:
     """divs: {codigo: (liga, resultado)} de hoy. fotos: {(codigo, jornada): doc} guardadas por simulador/jornadas.py.
     hoy_docs: {codigo: doc} de la simulación de hoy (si falta, se construye sin los partidos desde la última jornada)."""
-    from . import calculadora
+    from . import calculadora, extras
     from .jornadas import foto
     comprobar_nombres(divs)
     fotos = fotos or {}
@@ -172,24 +168,29 @@ def construir(divs: dict, metas: dict, n_sims: int, semilla: int, ruta: Path = E
     for cod, (liga, res) in divs.items():
         hoy = (hoy_docs or {}).get(cod) or foto(liga, res, cod, None, None, metas.get(cod, {}), n_sims, semilla, None)
         vistas_div[cod] = vistas(cod, {j: d for (c, j), d in fotos.items() if c == cod}, hoy, ahora.date())
-    ult_dj, rangos = _datos_jornadas(wb, vistas_div)
+    ult_dj, rangos, filas_dj = _datos_jornadas(wb, vistas_div)
+    ult_dc = _datos_clasif(wb, divs, vistas_div, filas_dj)
+    ult_dv, anchos_v = extras.datos_viene(wb, divs)
     dz = wb.create_sheet("Datos_zonas")
     fila_dz = 1
     for cod, (liga, res) in divs.items():
-        _resumen(wb, dz, fila_dz, cod, liga.n, vistas_div[cod], rangos[cod], ult_dj, metas.get(cod, {}), ahora)
+        _resumen(wb, dz, fila_dz, cod, liga.n, vistas_div[cod], rangos[cod], ult_dj, ult_dc, ult_dv, anchos_v[cod], metas.get(cod, {}))
         fila_dz += liga.n + 3
     _cambios(wb, vistas_div)
     _posiciones(wb, vistas_div, rangos, ult_dj)
-    _partidos_clave(wb, divs)
     _calendario(wb, divs)
     filas_pos, filas_cal = _datos_selector(divs)
     _hoja_equipo(wb, filas_pos, filas_cal, vistas_div, rangos, ult_dj)
+    extras.puntos_necesarios(wb, divs)
+    if partidos_rend is not None:
+        extras.hoja_rendimiento(wb, divs, partidos_rend)
     for cod, (liga, _) in divs.items():
         calculadora.hoja(wb, cod, liga)
     _hoja_ayuda(wb, divs, metas, n_sims, semilla, ahora)
     dz.cell(1, 12, "Datos auxiliares de las gráficas de las hojas Resumen (no editar).").font = _f(italic=True, color="7F7F7F")
-    datos_h = ["Datos_zonas", "Datos_posiciones", "Datos_calendario", "Datos_jornadas", "Datos_cambios", "Datos_listas", "Datos_evolucion"]
-    orden = ["Resumen " + NOMBRES[c] for c in divs] + ["Cambios", "Posiciones", "Partidos clave", "Calendario", "Equipo"] + ["Calculadora " + NOMBRES[c] for c in divs] + ["Ayuda"] + datos_h
+    datos_h = ["Datos_zonas", "Datos_posiciones", "Datos_calendario", "Datos_jornadas", "Datos_cambios", "Datos_listas", "Datos_evolucion", "Datos_clasif", "Datos_viene", "Datos_equipo"] + extras.HOJAS_DATOS
+    orden = ["Resumen " + NOMBRES[c] for c in divs] + ["Cambios", "Posiciones", "Puntos necesarios", "Calendario",
+                                                       "Equipo"] + (["Rendimiento"] if partidos_rend is not None else []) + ["Calculadora " + NOMBRES[c] for c in divs] + ["Ayuda"] + datos_h
     wb._sheets = [wb[n] for n in orden]
     for n in datos_h:
         wb[n].sheet_properties.tabColor = "A6A6A6"
@@ -207,8 +208,10 @@ def construir(divs: dict, metas: dict, n_sims: int, semilla: int, ruta: Path = E
 
 
 # ------------------------------------------------------------------ datos por jornada (selector)
-FILA_CAB = 7          # cabecera de la tabla de las hojas Resumen
-COL_AUX = 26          # columna Z (oculta): fila de la situación elegida en Datos_jornadas
+FILA_CAB = 4          # cabecera de la tabla de las hojas Resumen (lo único fijo va hasta aquí)
+COL_AUX_RES = 40      # primera columna oculta de las hojas Resumen (lejos de lo visible)
+PROXIMOS = 5          # partidos de «lo que viene» en las hojas Resumen
+COL_AUX = 26          # columna Z (oculta): fila de la situación elegida en la hoja de datos
 NZ = 5                # columnas de zonas en Datos_jornadas (I:M)
 NEXC = 5              # columnas de categorías excluyentes (N:R)
 COL_CLAVE_EQ = 19     # S: "equipo|situación"
@@ -219,20 +222,22 @@ MAXP = 22
 def _datos_jornadas(wb, vistas_div: dict) -> tuple[int, dict]:
     """Hoja Datos_jornadas (una fila por situación, división y orden) y Datos_listas (etiquetas de las listas desplegables).
 
-    Devuelve (última fila de Datos_jornadas, {cod: (rango de etiquetas, rango de descripciones)})."""
+    Devuelve (última fila de Datos_jornadas, {cod: (rango de etiquetas, rango de descripciones)},
+    {(cod, etiqueta, equipo): posición de su fila dentro de los datos})."""
     dj = wb.create_sheet("Datos_jornadas")
     cab = ["Clave", "Equipo", "Puesto actual", "Partidos jugados", "Puntos", "Puntos esperados", "Puesto medio", "Franja"] + \
           [f"Zona {k}" for k in range(1, NZ + 1)] + [f"Categoría {k}" for k in range(1, NEXC + 1)] + ["Equipo|situación"] +           [f"Puesto {j}" for j in range(1, MAXP + 1)]
     _cabecera(dj, 1, cab, None, alto=30)
     dj.column_dimensions["A"].width = 46
     dj.column_dimensions["B"].width = 28
-    r = 1
+    r, filas = 1, {}
     for cod, lista in vistas_div.items():
         zonas = ZONAS_EXCEL[cod]
         for v in lista:
             eqs = v["doc"]["equipos"]
             for i, eq in enumerate(sorted(eqs, key=lambda e: (puesto_medio(e), e["puesto"])), 1):
                 r += 1
+                filas[(cod, v["etiqueta"], eq["equipo"])] = r - 1
                 inicio = v["jornada"] == 0          # sin partidos jugados, el puesto no significa nada
                 fila = [f"{cod}|{v['etiqueta']}|{i}", nombre(eq["equipo"]), "" if inicio else eq["puesto"], eq["pj"], eq["puntos"],
                         round(eq["puntos_esperados"], 1), round(puesto_medio(eq), 1), 0 if inicio else (_categoria(cod, eq["puesto"])[0] or 0) + 1]
@@ -251,7 +256,7 @@ def _datos_jornadas(wb, vistas_div: dict) -> tuple[int, dict]:
             dl.cell(i, c + 1, v["descripcion"])
         u = len(lista) + 1
         rangos[cod] = (f"Datos_listas!${L(c)}$2:${L(c)}${u}", f"Datos_listas!${L(c + 1)}$2:${L(c + 1)}${u}")
-    return max(r, 2), rangos
+    return max(r, 2), rangos, filas
 
 
 def _selector(ws, fila, texto, valor, rango_lista, ancho_hasta=8, col_texto=2):
@@ -271,79 +276,166 @@ def _selector(ws, fila, texto, valor, rango_lista, ancho_hasta=8, col_texto=2):
 
 
 # ------------------------------------------------------------------ resumen por división
-def _resumen(wb, dz, r0, cod, n, vistas_cod, rango, ult_dj, meta, ahora):
-    """Hoja Resumen con lista desplegable: todo sale de Datos_jornadas según la situación elegida en C2."""
+def _datos_clasif(wb, divs, vistas_div, filas_dj) -> int:
+    """Datos_clasif: la clasificación de cada división, situación y tipo (general, local, visitante, últimos 5). Devuelve la última fila."""
+    from .extras import TIPOS, _jugados, tabla
+    dd = wb.create_sheet("Datos_clasif")
+    _cabecera(dd, 1, ["Clave", "Equipo", "PJ", "G", "E", "P", "GF", "GC", "DG", "Pts", "F1", "F2", "F3", "F4", "F5", "Zona",
+                      "Fila en Datos_jornadas"], None, alto=30)
+    dd.column_dimensions["A"].width = 60
+    dd.column_dimensions["B"].width = 28
+    r = 1
+    for cod, (liga, _) in divs.items():
+        jug = _jugados(liga)
+        fechas = pd.to_datetime(jug.fecha, errors="coerce")
+        for v in vistas_div[cod]:
+            corte = v["doc"].get("fecha_corte")
+            hasta = jug if corte is None else jug[fechas <= pd.Timestamp(corte)]
+            oficial = {e["equipo"]: e["puesto"] for e in v["doc"]["equipos"]}
+            for tipo in TIPOS:
+                filas = tabla(hasta, liga.equipos, tipo)
+                general = tipo == TIPOS[0] and v["jornada"] != 0
+                if general:          # orden oficial, con los desempates de LaLiga
+                    filas.sort(key=lambda x: oficial[x["equipo"]])
+                for i, x in enumerate(filas, 1):
+                    r += 1
+                    forma = [""] * (5 - len(x["forma"])) + x["forma"]
+                    zona = (_categoria(cod, i)[0] or 0) + 1 if general else 0
+                    vals = [f"{cod}|{v['etiqueta']}|{tipo}|{i}", nombre(x["equipo"]), x["pj"], x["g"], x["e"], x["p"], x["gf"], x["gc"],
+                            x["gf"] - x["gc"], x["pts"]] + forma + [zona, filas_dj[(cod, v["etiqueta"], x["equipo"])]]
+                    for j, val in enumerate(vals, 1):
+                        dd.cell(r, j, val)
+    for i, t in enumerate(TIPOS, 2):
+        dd.cell(i, 19, t)
+    return max(r, 2)
+
+
+def _resumen(wb, dz, r0, cod, n, vistas_cod, rango, ult_dj, ult_dc, ult_dv, anchos_v, meta):
+    """Hoja Resumen: la clasificación (situación y tipo elegibles), a la derecha de cada equipo cómo puede acabar y, al final, lo que le viene."""
+    from .extras import TIPOS
     ws = wb.create_sheet("Resumen " + NOMBRES[cod])
     hoja = f"'Resumen {NOMBRES[cod]}'"
-    _titulo(ws, f"{NOMBRES[cod]} 2026/27: cómo puede acabar la temporada")
-    _selector(ws, 2, "Situación ▸", vistas_cod[0]["etiqueta"], rango[0], 9)
-    ws["B3"] = f'=IFERROR(INDEX({rango[1]},MATCH($C$2,{rango[0]},0)),"")'
-    ws["B3"].font = _f(italic=True, color="404040")
+    zonas = ZONAS_EXCEL[cod]
+    h = FILA_CAB
+    cab = ["Puesto", "Equipo", "PJ", "G", "E", "P", "GF", "GC", "DG", "Pts", "Forma (antiguo → reciente)", "", "", "", "",
+           "Puntos esperados al final", "Puesto medio esperado"] + [z[1] for z in zonas]
+    _titulo(ws, f"{NOMBRES[cod]} 2026/27: clasificación y cómo puede acabar")
+    _cabecera(ws, h, cab, [11, 28, 5.5, 5.5, 5.5, 5.5, 5.5, 5.5, 6, 7, 4, 4, 4, 4, 4, 11, 11] + [13.5] * len(zonas), alto=44)
+    ws.merge_cells(start_row=h, start_column=11, end_row=h, end_column=15)
+    for c in range(16, len(cab) + 1):          # el bloque de predicción, en otro azul
+        ws.cell(h, c).fill = PatternFill("solid", fgColor="2E75B6")
+    _selector(ws, 2, "Situación ▸", vistas_cod[0]["etiqueta"], rango[0], 6, col_texto=1)
+    _selector(ws, 2, "Tabla ▸", TIPOS[0], f"Datos_clasif!$S$2:$S${len(TIPOS) + 1}", 15, col_texto=8)
+
+    # lo que viene: a la derecha de las zonas, con una columna en blanco de separación
+    v0 = len(cab) + 2
+    ws.column_dimensions[L(v0 - 1)].width = 13.4
+    cab_v = [f"Próximo {k} (desde hoy)" if k == 1 else f"Próximo {k}" for k in range(1, PROXIMOS + 1)] + ["Puntos esperados en esos partidos"]
+    _cabecera(ws, h, cab_v, anchos_v + [14], col0=v0, alto=44)
+    for c in range(v0, v0 + PROXIMOS + 1):
+        ws.cell(h, c).fill = PatternFill("solid", fgColor="385723")
+    c_aux = COL_AUX_RES
+    aux, aux_dj, aux_z, aux_v = L(c_aux), L(c_aux + 1), L(c_aux + 2), L(c_aux + 3)
+    desc = f'IFERROR(INDEX({rango[1]},MATCH($B$2,{rango[0]},0)),"")'
     avisos = list(meta.get("avisos") or [])
     if avisos:
-        ws["B4"] = "AVISO (simulación de hoy): " + " ".join(avisos)
-        ws["B4"].font = _f(bold=True, color="7F3F00")
-        for c in range(2, 12):
-            ws.cell(4, c).fill = PatternFill("solid", fgColor="FFE699")
-    elif meta.get("ultimo_resultado"):
-        ws["B4"] = f"Datos al día: último resultado en la base de datos el {_fecha(meta.get('ultimo_resultado')):%d/%m/%Y}."
-        ws["B4"].font = _f(color="2E7D32")
-    zonas = ZONAS_EXCEL[cod]
-    _celda(ws, 5, 2, "Color de la franja = zona según la clasificación de ese momento:", borde=False, italic=True, color="595959")
-    for k, (etq, a, b, col) in enumerate(EXCLUSIVAS[cod]):
-        _celda(ws, 5, 7 + k, etq, fill=col, color="FFFFFF" if col in OSCUROS else "263238", h="center", size=8, wrap=True, bold=True)
-    ws.row_dimensions[5].height = 30
-    h = FILA_CAB
-    cab = ["", "Equipo", "Puesto", "Puntos", "Puntos esperados al final", "Puesto medio esperado"] + [z[1] for z in zonas]
-    _cabecera(ws, h, cab, [2.5, 28, 9, 9, 12, 12] + [15] * len(zonas), alto=44)
-    rj = f"Datos_jornadas!$A$2:$A${ult_dj}"
-    aux = L(COL_AUX)
+        ws.cell(1, c_aux, "AVISO (simulación de hoy): " + " ".join(avisos))
+        ws["B3"] = f'={desc}&"   ·   "&${aux}$1'
+        ws["B3"].font = _f(bold=True, color="7F3F00")
+        for c in range(2, len(cab) + 1):
+            ws.cell(3, c).fill = PatternFill("solid", fgColor="FFE699")
+    else:
+        ws["B3"] = "=" + desc
+        ws["B3"].font = _f(italic=True, color="404040")
+
+    rc = f"Datos_clasif!$A$2:$A${ult_dc}"
     for i in range(1, n + 1):
         r = h + i
-        ws.cell(r, COL_AUX, f'=IFERROR(MATCH("{cod}|"&$C$2&"|{i}",{rj},0),"")')
+        ws.cell(r, c_aux, f'=IFERROR(MATCH("{cod}|"&$B$2&"|"&$I$2&"|{i}",{rc},0),"")')
+        ws.cell(r, c_aux + 1, f'=IF(ISNUMBER(${aux}{r}),INDEX(Datos_clasif!$Q$2:$Q${ult_dc},${aux}{r}),"")')
+        ws.cell(r, c_aux + 2, f'=IF(ISNUMBER(${aux}{r}),INDEX(Datos_clasif!$P$2:$P${ult_dc},${aux}{r}),0)')
+        fondo = BANDA if i % 2 == 0 else None
+        _celda(ws, r, 1, f'=IF(ISNUMBER(${aux}{r}),{i},"")', h="center", bold=True, fill=fondo)
+        for c in range(2, 16):
+            _celda(ws, r, c, f'=IF(ISNUMBER(${aux}{r}),INDEX(Datos_clasif!{L(c)}$2:{L(c)}${ult_dc},${aux}{r}),"")', fill=fondo,
+                   h=None if c == 2 else "center", bold=c in (2, 10), fmt="+0;-0;0" if c == 9 else None)
 
         def val(col):
-            x = f"INDEX(Datos_jornadas!${L(col)}$2:${L(col)}${ult_dj},${aux}{r})"
-            return f'=IF(ISNUMBER(${aux}{r}),IF({x}="","",{x}),"")'
-        fondo = BANDA if i % 2 == 0 else None
-        _celda(ws, r, 1, val(8), borde=False, h="center")
-        _celda(ws, r, 2, val(2), fill=fondo, bold=True)
-        _celda(ws, r, 3, val(3), fmt="0", fill=fondo, h="center")
-        _celda(ws, r, 4, val(5), fmt="0", fill=fondo, h="center")
-        _celda(ws, r, 5, val(6), fmt="0.0", fill=fondo, h="center")
-        _celda(ws, r, 6, val(7), fmt="0.0", fill=fondo, h="center")
+            x = f"INDEX(Datos_jornadas!${L(col)}$2:${L(col)}${ult_dj},${aux_dj}{r})"
+            return f'=IF(ISNUMBER(${aux_dj}{r}),IF({x}="","",{x}),"")'
+        _celda(ws, r, 16, val(6), fmt="0.0", fill=fondo, h="center", bold=True)
+        _celda(ws, r, 17, val(7), fmt="0.0", fill=fondo, h="center")
         for j in range(len(zonas)):
-            _celda(ws, r, 7 + j, val(9 + j), fmt=PCT_OCULTA, fill=fondo, h="right")
+            _celda(ws, r, 18 + j, val(9 + j), fmt=PCT_OCULTA, fill=fondo, h="right")
+        ws.cell(r, c_aux + 3, f'=IFERROR(MATCH($B{r},Datos_viene!$A$2:$A${ult_dv},0),"")')
+        for k in range(PROXIMOS + 1):
+            col = L(2 + k) if k < PROXIMOS else L(2 + 2 * PROXIMOS)
+            _celda(ws, r, v0 + k, f'=IF(ISNUMBER(${aux_v}{r}),INDEX(Datos_viene!${col}$2:${col}${ult_dv},${aux_v}{r}),"")', fill=fondo,
+                   h="center", size=9 if k < PROXIMOS else 10, bold=k == PROXIMOS, fmt="0.0" if k == PROXIMOS else None)
+            if k < PROXIMOS:          # puntos esperados de ese partido, para el color
+                col_xp = L(2 + PROXIMOS + k)
+                ws.cell(r, c_aux + 4 + k, f'=IF(ISNUMBER(${aux_v}{r}),INDEX(Datos_viene!${col_xp}$2:${col_xp}${ult_dv},${aux_v}{r}),"")')
     ult = h + n
-    ws.column_dimensions[aux].hidden = True
+    for k in range(c_aux, c_aux + 4 + PROXIMOS):
+        ws.column_dimensions[L(k)].hidden = True
+    for r in range(h, ult + 1):          # separación entre los tres bloques
+        for c in (16, v0):
+            x = ws.cell(r, c)
+            x.border = Border(left=Side(style="medium", color="263238"), right=x.border.right, top=x.border.top, bottom=x.border.bottom)
+    x0 = f"{L(c_aux + 4)}{h + 1}"
+    for condicion, color in ((f"{x0}<0.95", "F4A6A0"), (f"{x0}<1.2", "F9D0CC"), (f"{x0}>=1.8", "92D0A0"), (f"{x0}>=1.5", "CBE9D2")):
+        ws.conditional_formatting.add(f"{L(v0)}{h + 1}:{L(v0 + PROXIMOS - 1)}{ult}",
+                                      FormulaRule(formula=[f"AND(ISNUMBER({x0}),{condicion})"], fill=PatternFill("solid", bgColor=color), stopIfTrue=True))
+    total = L(v0 + PROXIMOS)
+    ws.conditional_formatting.add(f"{total}{h + 1}:{total}{ult}", ColorScaleRule(start_type="min", start_color="F4C7C3", mid_type="percentile",
+                                                                                mid_value=50, mid_color="FFFFFF", end_type="max", end_color="C6E7CF"))
     for k, (_, _, _, col) in enumerate(EXCLUSIVAS[cod], 1):
-        ws.conditional_formatting.add(f"A{h + 1}:A{ult}", FormulaRule(formula=[f"$A{h + 1}={k}"], fill=PatternFill("solid", bgColor=col),
-                                                                     font=Font(color=col)))
+        ws.conditional_formatting.add(f"A{h + 1}:A{ult}", FormulaRule(formula=[f"${aux_z}{h + 1}={k}"], fill=PatternFill("solid", bgColor=col),
+                                                                     font=Font(color="FFFFFF" if col in OSCUROS else "263238")))
+    for letra, color in (("G", "92D0A0"), ("E", "FFE699"), ("P", "F4A6A0")):
+        ws.conditional_formatting.add(f"K{h + 1}:O{ult}", FormulaRule(formula=[f'K{h + 1}="{letra}"'], fill=PatternFill("solid", bgColor=color)))
     for j, z in enumerate(zonas):
-        rng = f"{L(7 + j)}{h + 1}:{L(7 + j)}{ult}"
+        rng = f"{L(18 + j)}{h + 1}:{L(18 + j)}{ult}"
         ws.conditional_formatting.add(rng, DataBarRule(start_type="num", start_value=0, end_type="num", end_value=1,
-                                                       color=COLOR_TIPO[z[4]], showValue=True))
-    ws.conditional_formatting.add(f"F{h + 1}:F{ult}", ColorScaleRule(start_type="min", start_color="C6E7CF", mid_type="percentile", mid_value=50,
+                                                       color=COLOR_TIPO[z[4]], showValue=True, minLength=0))
+    ws.conditional_formatting.add(f"Q{h + 1}:Q{ult}", ColorScaleRule(start_type="min", start_color="C6E7CF", mid_type="percentile", mid_value=50,
                                                                     mid_color="FFFFFF", end_type="max", end_color="F4C7C3"))
     ws.freeze_panes = f"C{h + 1}"
-    ws.cell(ult + 2, 2, "Cada barra es la probabilidad (0-100 %) de que el equipo acabe en esa zona. «–» = menos de 0,05 %. "
-                        "Elige en la celda amarilla de arriba la situación que quieres ver: hoy o tras cualquier jornada ya jugada.").font = _f(italic=True, color="595959")
+    # --- leyenda y notas, debajo de la tabla
+    r = ult + 2
+    ws.cell(r, 2, "Color del puesto (solo en la tabla General):").font = _f(italic=True, color="595959")
+    for etq, _, _, col in EXCLUSIVAS[cod]:
+        r += 1
+        _celda(ws, r, 2, etq, fill=col, color="FFFFFF" if col in OSCUROS else "263238", h="center", size=9, bold=True)
+    notas = ["G = ganado, E = empatado, P = perdido. «Tabla» cambia solo la clasificación (en local, visitante o últimos 5 el orden es por puntos, "
+             "diferencia de goles y goles a favor); las predicciones de la derecha son siempre de la temporada completa.",
+             "Cada barra es la probabilidad de acabar en esa zona; «–» = menos de 0,05 %. «Situación» permite ver hoy o tras cualquier jornada ya jugada.",
+             "A la derecha del todo, los próximos partidos desde hoy: rival, (C) en casa o (F) fuera y probabilidad de ganar. Verde = favorable, rojo = difícil."]
     if cod == "SP2":
-        ws.cell(ult + 3, 2, "El playoff (3º-6º) no cambia la clasificación de liga: «Ascenso vía playoff» es la probabilidad de ascender ganándolo.").font = _f(italic=True, color="595959")
-    # --- datos de las gráficas: enlazados a la situación elegida (mismo orden que la tabla)
+        notas.append("El playoff (3º-6º) no cambia la clasificación de liga: «Ascenso vía playoff» es la probabilidad de ascender ganándolo.")
+    if not avisos and meta.get("ultimo_resultado"):
+        notas.append(f"Datos al día: último resultado en la base de datos el {_fecha(meta.get('ultimo_resultado')):%d/%m/%Y}.")
+    r += 1
+    for t in notas:
+        r += 1
+        ws.cell(r, 2, t).font = _f(italic=True, color="595959")
+    # --- datos de las gráficas: situación elegida, ordenados por puesto medio esperado
     exc = EXCLUSIVAS[cod]
+    rj = f"Datos_jornadas!$A$2:$A${ult_dj}"
     _cabecera(dz, r0, ["Equipo"] + [e[0] for e in exc], None, alto=30)
     _cabecera(dz, r0, ["Equipo", "Puntos", "Puntos esperados al final"], None, col0=8, alto=30)
     for i in range(1, n + 1):
-        r, rr = r0 + i, h + i
-        ref = f"{hoja}!${aux}${rr}"
-        dz.cell(r, 1, f"={hoja}!B{rr}")
+        rz = r0 + i
+        dz.cell(rz, 13, f'=IFERROR(MATCH("{cod}|"&{hoja}!$B$2&"|{i}",{rj},0),"")')
+
+        def dato(col, vacio):
+            return f"=IF(ISNUMBER($M{rz}),INDEX(Datos_jornadas!${col}$2:${col}${ult_dj},$M{rz}),{vacio})"
+        dz.cell(rz, 1, dato("B", '""'))
         for j in range(len(exc)):
-            col = L(14 + j)
-            dz.cell(r, 2 + j, f"=IF(ISNUMBER({ref}),INDEX(Datos_jornadas!${col}$2:${col}${ult_dj},{ref}),0)").number_format = PCT1
-        dz.cell(r, 8, f"={hoja}!B{rr}")
-        dz.cell(r, 9, f"=N({hoja}!D{rr})")
-        dz.cell(r, 10, f"=N({hoja}!E{rr})")
+            dz.cell(rz, 2 + j, dato(L(14 + j), 0)).number_format = PCT1
+        dz.cell(rz, 8, dato("B", '""'))
+        dz.cell(rz, 9, dato("E", 0))
+        dz.cell(rz, 10, dato("F", 0))
     dz.column_dimensions["A"].width = dz.column_dimensions["H"].width = 28
     for c in "BCDEFIJ":
         dz.column_dimensions[c].width = 16
@@ -365,7 +457,7 @@ def _resumen(wb, dz, r0, cod, n, vistas_cod, rango, ult_dj, meta, ahora):
     ch.legend.position = "b"
     _sin_solape(ch)
     ch.height, ch.width = 0.62 * n + 5, 30
-    fila_g1 = ult + 5
+    fila_g1 = r + 3
     ws.add_chart(ch, f"B{fila_g1}")
     # --- gráfica 2: puntos de ese momento vs esperados
     ch2 = BarChart()
@@ -569,54 +661,6 @@ def _posiciones(wb, vistas_div, rangos, ult_dj):
     ws.freeze_panes = "D4"
 
 
-# ------------------------------------------------------------------ partidos clave
-def _frase(loc, vis, eq, zona, pl, pe_, pv):
-    lab = [f"gana {nombre(loc)}", "empatan", f"gana {nombre(vis)}"]
-    v = [pl, pe_, pv]
-    mx, mn = int(np.argmax(v)), int(np.argmin(v))
-    return (f"Probabilidad de «{zona}» de {nombre(eq)}: {_fmt_pct_texto(v[mx])} si {lab[mx]}; "
-            f"{_fmt_pct_texto(v[mn])} si {lab[mn]}.")
-
-
-def _partidos_clave(wb, divs):
-    ws = wb.create_sheet("Partidos clave")
-    _titulo(ws, "Partidos clave: los que más mueven las opciones",
-            "Para cada división, los 25 partidos pendientes cuyo resultado más cambia la probabilidad de una zona. Es una asociación en las simulaciones, no una causa.")
-    h = 4
-    _cabecera(ws, h, ["División", "Jornada", "Fecha", "Local", "Visitante", "P(1)", "P(X)", "P(2)", "Fuente de p", "Equipo afectado", "Zona",
-                      "Impacto (puntos porcentuales)", "Qué cambia"],
-              [10, 9, 11, 26, 26, 8, 8, 8, 11, 26, 11, 17, 78], alto=36)
-    filas = []
-    for cod, (liga, res) in divs.items():
-        pc = res.partidos_clave(25)
-        if pc.empty:
-            continue
-        idx = {(r.local_id, r.visitante_id): r for r in liga.pend.itertuples(index=False)}
-        for f in pc.itertuples(index=False):
-            p = idx[(f.local, f.visitante)]
-            filas.append((f.oscilacion_pp, [NOMBRES[cod], f.jornada, _fecha(f.fecha), nombre(f.local), nombre(f.visitante), float(p.p1), float(p.pX),
-                                            float(p.p2), p.fuente, nombre(f.equipo_afectado), f.zona, round(float(f.oscilacion_pp), 1),
-                                            _frase(f.local, f.visitante, f.equipo_afectado, f.zona, f.P_si_gana_local, f.P_si_empate,
-                                                   f.P_si_gana_visitante)]))
-    filas.sort(key=lambda x: -x[0])
-    for i, (_, vals) in enumerate(filas):
-        r = h + 1 + i
-        for j, v in enumerate(vals, 1):
-            fmt = {3: "dd/mm/yyyy", 6: "0%", 7: "0%", 8: "0%", 12: "0.0"}.get(j)
-            _celda(ws, r, j, v, fmt=fmt, h="center" if j in (1, 2, 3, 6, 7, 8, 9, 11) else None, wrap=(j == 13), bold=(j == 10))
-        ws.row_dimensions[r].height = 30
-    ult = h + max(len(filas), 1)
-    if filas:
-        ws.conditional_formatting.add(f"L{h + 1}:L{ult}", DataBarRule(start_type="num", start_value=0, end_type="max", color="F4A261", showValue=True))
-        ws.conditional_formatting.add(f"F{h + 1}:H{ult}", ColorScaleRule(start_type="num", start_value=0, start_color="FFFFFF", end_type="num",
-                                                                        end_value=0.7, end_color="6FA8DC"))
-        ws.conditional_formatting.add(f"A{h + 1}:E{ult}", FormulaRule(formula=[f"MOD(ROW(),2)=0"], fill=PatternFill("solid", bgColor=BANDA)))
-    ws.auto_filter.ref = f"A{h}:M{ult}"
-    ws.freeze_panes = f"A{h + 1}"
-    ws.cell(ult + 2, 1, "Cómo se calcula: con las mismas simulaciones se compara, para cada partido, la probabilidad de la zona si gana el local, si empatan y si gana "
-                        "el visitante; el impacto es la diferencia entre el mejor y el peor caso (en puntos porcentuales). Hacen falta al menos 300 simulaciones por resultado.").font = _f(italic=True, color="595959")
-
-
 # ------------------------------------------------------------------ calendario
 def _calendario(wb, divs):
     ws = wb.create_sheet("Calendario")
@@ -740,7 +784,7 @@ def _hoja_equipo(wb, filas_pos, filas_cal, vistas_div, rangos, ult_dj):
     _titulo(ws, "Ficha de equipo", "Elige un equipo y una situación (hoy o tras una jornada) en las celdas amarillas: todo lo demás se actualiza solo.")
     ws.column_dimensions["A"].width = 32
     ws.column_dimensions["B"].width = 30
-    for c, a in zip("CDEFGHI", (10, 11, 11, 11, 12, 13, 13)):
+    for c, a in zip("CDEFGHIJK", (10, 11, 11, 11, 12, 13, 13, 13, 3)):
         ws.column_dimensions[c].width = a
     _celda(ws, 3, 1, "Equipo", bold=True, fill="D9E1F2")
     sel = _celda(ws, 3, 2, sorted(filas_pos, key=lambda x: x["eq"])[0]["eq"], bold=True, fill="FFF2CC", size=11)
@@ -784,27 +828,28 @@ def _hoja_equipo(wb, filas_pos, filas_cal, vistas_div, rangos, ult_dj):
         _celda(ws, r, 1, f'=IF($B$5="{NOMBRES["SP1"]}","{etq["SP1"][z]}","{etq["SP2"][z]}")', bold=True, fill="D9E1F2")
         _celda(ws, r, 2, "=" + dj(9 + z), fmt=PCT1, h="right")
     ws.conditional_formatting.add("B10:B14", DataBarRule(start_type="num", start_value=0, end_type="num", end_value=1, color="63BE7B", showValue=True))
-    # tabla auxiliar de la gráfica (columnas N:U); una serie por zona para colorear cada columna
+    # tabla auxiliar de la gráfica en Datos_equipo; una serie por zona para colorear cada columna
     series = [("Título", "Primera", 1, 1, "1B5E20"), ("Champions (2º-4º)", "Primera", 2, 4, "43A047"),
               ("Europa League / Conference (5º-7º)", "Primera", 5, 7, "AED581"), ("Zona media (Primera)", "Primera", 8, 17, "CFD8DC"),
               ("Descenso (Primera)", "Primera", 18, 20, "C62828"), ("Ascenso directo (1º-2º)", "Segunda", 1, 2, "2E7D32"),
               ("Playoff (3º-6º)", "Segunda", 3, 6, "90A4AE"), ("Zona media (Segunda)", "Segunda", 7, 18, "CFD8DC"),
               ("Descenso (Segunda)", "Segunda", 19, 22, "C62828")]
-    ws.cell(3, 14, "Datos de la gráfica (no editar)").font = _f(italic=True, color="7F7F7F")
-    _cabecera(ws, 4, ["Puesto", "Probabilidad"] + [s[0] for s in series], None, col0=14, alto=30)
-    for c in range(14, 14 + 2 + len(series)):
-        ws.column_dimensions[L(c)].width = 11
+    de = wb.create_sheet("Datos_equipo")
+    _cabecera(de, 1, ["Puesto", "Probabilidad"] + [s[0] for s in series], None, alto=44)
+    for c in range(1, 3 + len(series)):
+        de.column_dimensions[L(c)].width = 14
     for j in range(1, maxn + 1):
-        r = 4 + j
-        ws.cell(r, 14, j)
-        ws.cell(r, 15, f"=N({dj(COL_POS0 + j - 1)})").number_format = PCT1
+        r = 1 + j
+        de.cell(r, 1, j)
+        x = f"INDEX(Datos_jornadas!${L(COL_POS0 + j - 1)}$2:${L(COL_POS0 + j - 1)}${ult_dj},Equipo!{aux})"
+        de.cell(r, 2, f"=IF(ISNUMBER(Equipo!{aux}),N({x}),0)").number_format = PCT1
         for k, (_, div, a, b, _) in enumerate(series):
-            ws.cell(r, 16 + k, f'=IF($B$5="{div}",O{r},0)' if a <= j <= b else 0).number_format = PCT1
+            de.cell(r, 3 + k, f'=IF(Equipo!$B$5="{div}",B{r},0)' if a <= j <= b else 0).number_format = PCT1
     ch = BarChart()
     ch.type, ch.grouping, ch.overlap, ch.gapWidth = "col", "stacked", 100, 30
     ch.title = "Probabilidad de acabar en cada puesto (equipo elegido)"
-    ch.add_data(Reference(ws, min_col=16, max_col=15 + len(series), min_row=4, max_row=4 + maxn), titles_from_data=True)
-    ch.set_categories(Reference(ws, min_col=14, min_row=5, max_row=4 + maxn))
+    ch.add_data(Reference(de, min_col=3, max_col=2 + len(series), min_row=1, max_row=1 + maxn), titles_from_data=True)
+    ch.set_categories(Reference(de, min_col=1, min_row=2, max_row=1 + maxn))
     for s, (_, _, _, _, col) in zip(ch.series, series):
         s.graphicalProperties.solidFill = col
     ch.x_axis.title = "Puesto final en la clasificación"
@@ -825,7 +870,10 @@ def _hoja_equipo(wb, filas_pos, filas_cal, vistas_div, rangos, ult_dj):
     _cabecera(ws, r0 + 1, cab_ev, None, alto=44)
     rk = f"Datos_evolucion!$A$2:$A${ult_ev}"
     cols_ev = [("B", None), ("C", "dd/mm/yyyy"), ("D", "0"), ("E", "0"), ("F", "0.0")] + [(L(7 + z), PCT_OCULTA) for z in range(NZ)]
-    ws.cell(r0, 28, "Datos de la gráfica de evolución (no editar)").font = _f(italic=True, color="7F7F7F")
+    ce = 4 + len(series)          # datos de la gráfica de evolución, a la derecha en Datos_equipo
+    _cabecera(de, 1, ["Situación", "Puntos", "Puntos esperados al final"], None, col0=ce, alto=44)
+    for c in range(ce, ce + 3):
+        de.column_dimensions[L(c)].width = 16
     for k in range(1, maxm + 1):
         r = r0 + 1 + k
         hx = f"${L(COL_AUX)}{r}"
@@ -835,20 +883,17 @@ def _hoja_equipo(wb, filas_pos, filas_cal, vistas_div, rangos, ult_dj):
             fx = f'=IF(ISNUMBER({hx}),IF({x}="","",{x}),"")'
             _celda(ws, r, c, fx, fmt=fmt, h="center" if c > 1 else None, bold=(c == 4), fill=BANDA if k % 2 == 0 else None)
         # serie de la gráfica: #N/A en las filas vacías para que no se dibujen como 0
-        ws.cell(r, 28, f'=IF(ISNUMBER({hx}),A{r},"")')
-        ws.cell(r, 29, f"=IF(ISNUMBER({hx}),D{r},NA())")
-        ws.cell(r, 30, f"=IF(ISNUMBER({hx}),E{r},NA())")
-    ws.cell(r0 + 1, 28, "Situación")
-    ws.cell(r0 + 1, 29, "Puntos")
-    ws.cell(r0 + 1, 30, "Puntos esperados al final")
+        de.cell(1 + k, ce, f'=IF(ISNUMBER(Equipo!{hx}),Equipo!A{r},"")')
+        de.cell(1 + k, ce + 1, f"=IF(ISNUMBER(Equipo!{hx}),Equipo!D{r},NA())")
+        de.cell(1 + k, ce + 2, f"=IF(ISNUMBER(Equipo!{hx}),Equipo!E{r},NA())")
     u_ev = r0 + 1 + maxm
     for z in range(NZ):
         ws.conditional_formatting.add(f"{L(6 + z)}{r0 + 2}:{L(6 + z)}{u_ev}", DataBarRule(start_type="num", start_value=0, end_type="num", end_value=1,
                                                                                          color="63BE7B", showValue=True))
     lc = LineChart()
     lc.title = "Puntos y puntos esperados al final, jornada a jornada"
-    lc.add_data(Reference(ws, min_col=29, max_col=30, min_row=r0 + 1, max_row=u_ev), titles_from_data=True)
-    lc.set_categories(Reference(ws, min_col=28, min_row=r0 + 2, max_row=u_ev))
+    lc.add_data(Reference(de, min_col=ce + 1, max_col=ce + 2, min_row=1, max_row=1 + maxm), titles_from_data=True)
+    lc.set_categories(Reference(de, min_col=ce, min_row=2, max_row=1 + maxm))
     for sr, col in zip(lc.series, ("8EA9DB", OSCURO)):
         sr.graphicalProperties.line.solidFill = col
         sr.graphicalProperties.line.width = 28000
@@ -903,20 +948,21 @@ def _hoja_ayuda(wb, divs, metas, n_sims, semilla, ahora):
     nm = lambda n: f"{n:,}".replace(",", ".")
     filas = [
         ("HOJAS", None),
-        ("Resumen Primera / Resumen Segunda", "Elige en la celda amarilla la situación: hoy o tras cualquier jornada ya jugada (p. ej. cuántos puntos tenía "
-                                              "un equipo tras la jornada 10 y cuántos proyectaba). Una fila por equipo, ordenada por puesto medio esperado. "
-                                              "La franja de color de la izquierda es la zona según la clasificación de ese momento. Las barras muestran la "
-                                              "probabilidad de cada zona (título, Champions, Europa League/Conference, ascenso, playoff, descenso). Debajo hay dos "
-                                              "gráficas de la situación elegida: reparto de zonas por equipo y puntos frente a puntos esperados."),
+        ("Resumen Primera / Resumen Segunda", "La clasificación (puesto, partidos, goles, puntos y forma) y, a la derecha de cada equipo, puntos esperados, "
+                                              "puesto medio y la probabilidad de cada zona. En las celdas amarillas se elige la situación (hoy o tras cualquier "
+                                              "jornada ya jugada) y la tabla (general, como local, como visitante o últimos 5 partidos). Debajo hay dos gráficas: "
+                                              "reparto de zonas por equipo y puntos frente a puntos esperados. Desplazando a la derecha, los próximos 5 partidos de cada "
+                                              "equipo coloreados por dificultad."),
         ("Cambios", "Elige una jornada en la celda amarilla: los equipos que más han ganado o perdido en cada zona respecto a la jornada anterior "
                     f"(cambios de {round(100 * UMBRAL_PP)} puntos porcentuales o más; {UMBRAL_PUNTOS:.0f} punto en los puntos esperados), con sus "
                     "resultados de esa jornada. «Hoy» compara la última jornada terminada con la situación actual."),
         ("Posiciones", "Mapa de calor: probabilidad de que cada equipo acabe en cada puesto, con una lista desplegable por división (hoy o tras "
                        "cualquier jornada). Cada fila suma 100 %. Las líneas verticales separan las zonas."),
-        ("Partidos clave", "Los partidos pendientes cuyo resultado más mueve la probabilidad de una zona, con una frase que lo explica y filtros por equipo, zona y división."),
         ("Calendario", "Todos los partidos de la temporada: los jugados en gris con su resultado y los pendientes con P(1), P(X) y P(2) y la fuente de la probabilidad."),
         ("Equipo", "Elige un equipo y una situación en las celdas amarillas: ficha (puesto, puntos, probabilidades) y gráfica de su distribución de puestos "
                    "en ese momento. Debajo, su evolución jornada a jornada (puesto, puntos, puntos esperados y zonas, con gráfica) y sus próximos partidos de hoy."),
+        ("Puntos necesarios", "Elige equipo y objetivo: con cuántos puntos finales se suele conseguir, cuántos le faltan y qué probabilidad tiene de llegar."),
+        ("Rendimiento", "Puntos reales frente a los que el modelo v2 esperaba antes de cada partido. Positivo = va mejor de lo previsto."),
         ("Calculadora Primera / Segunda", "Para probar resultados que aún no están: escribe los goles en las celdas amarillas y la clasificación cambia "
                                           "al momento. Para las probabilidades, guarda el Excel y haz doble clic en calculadora.cmd (carpeta del proyecto): "
                                           "crea EXCELS/calculadora_probabilidades.xlsx con el antes y el después. Nada queda guardado como real."),
