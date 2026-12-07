@@ -51,7 +51,7 @@ La ficha de un equipo: se elige el equipo y la situación en las celdas amarilla
 
 Para probar resultados que aún no están en los datos. Se escriben los goles en las celdas amarillas y la clasificación de la derecha cambia al momento (desempate aproximado: puntos, diferencia de goles y goles a favor).
 
-Para ver cómo cambian las probabilidades: guardar el Excel y hacer doble clic en `calculadora.cmd`, en la raíz del proyecto (usa WSL, tarda 1-2 minutos). Repite la simulación con y sin esos resultados, actualizando el modelo con ellos, y abre `EXCELS/calculadora_probabilidades.xlsx` con el antes y el después. Cierra ese archivo antes de repetir.
+Para ver cómo cambian las probabilidades: guardar el Excel y hacer doble clic en `calculadora.cmd`, en la raíz del proyecto (usa WSL, tarda 1-2 minutos). Repite la simulación con y sin esos resultados, actualizando el modelo con ellos, y abre `EXCELS/calculadora_probabilidades.xlsx`: la clasificación resultante, con las probabilidades y cuánto cambian; lo supuesto, en la pestaña «Tus resultados». Cierra ese archivo antes de repetir.
 
 Nada se guarda en la base de datos, los CSV ni el registro. Lo escrito se borra cuando se regenera el Excel (cada actualización o sincronización). La calculadora usa la base de datos local: conviene haberla actualizado (`actualizar_todo.py`).
 

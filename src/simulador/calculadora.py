@@ -20,7 +20,7 @@ from openpyxl.styles import Font, PatternFill
 from openpyxl.worksheet.datavalidation import DataValidation
 
 from . import config, datos, produccion
-from .excel import EXCLUSIVAS, OSCUROS, PCT1, _cabecera, _celda, _f, _fecha, _titulo, nombre
+from .excel import EXCLUSIVAS, OSCUROS, PCT_OCULTA, _cabecera, _celda, _f, _fecha, _titulo, nombre
 from .historial import ZONAS_EXCEL
 
 HOJA = "Calculadora "
@@ -153,52 +153,83 @@ def comparar(con, supuestos: dict, n_sims: int, semilla: int) -> dict:
 
 
 def escribir(comparacion: dict, supuestos: dict, n_sims: int, ruta: Path = SALIDA) -> Path:
+    """Una hoja por división con la clasificación resultante arriba del todo; lo supuesto y los avisos van en la última hoja."""
     wb = Workbook()
     wb.remove(wb.active)
     for cod, (base, rb, sup, rs, meta) in comparacion.items():
         ws = wb.create_sheet(config.NOMBRES[cod])
-        _titulo(ws, f"{config.NOMBRES[cod]}: antes y después de tus resultados",
-                f"{n_sims} simulaciones. «Antes» = datos reales; «Con tus resultados» = datos reales más lo supuesto. Cambios de menos de 1 punto pueden ser azar.")
-        r = 3
-        for local, visit, gl, gv in supuestos[cod]:
-            ws.cell(r, 1, f"Supuesto: {nombre(local)} {gl}-{gv} {nombre(visit)}").font = _f(bold=True)
-            r += 1
-        for a in meta["avisos"]:
-            ws.cell(r, 1, "AVISO: " + a).font = _f(bold=True, color="7F3F00")
-            r += 1
-        r += 1
-        medidas = [("Puntos esperados", rb.puntos_esperados(), rs.puntos_esperados(), "0.0", "+0.0;-0.0;0.0")]
+        ta, tn = base.tabla_actual(np.random.default_rng(0)), sup.tabla_actual(np.random.default_rng(0))
+        antes = {base.equipos[e]: k for k, e in enumerate(ta["orden"], 1)}
+        medidas = [("Puntos al final", rb.puntos_esperados(), rs.puntos_esperados(), "0", "+0.0;-0.0;0", 0.5)]
         for z in ZONAS_EXCEL[cod]:
-            if z[2] is None:
-                a, b = rb.p_ascenso_playoff(), rs.p_ascenso_playoff()
-            else:
-                a, b = rb.prob_zona(z[2], z[3]), rs.prob_zona(z[2], z[3])
-            medidas.append((z[1], a, b, PCT1, "+0.0%;-0.0%;0.0%"))
-        cab = ["Equipo"] + [x for m in medidas for x in (f"{m[0]}: antes", f"{m[0]}: con tus resultados", "Cambio")]
-        _cabecera(ws, r, cab, [28] + [13, 13, 9] * len(medidas), alto=44)
-        ws.freeze_panes = ws.cell(r + 1, 2)
-        pm = (rs.posiciones() * np.arange(1, sup.n + 1)).sum(1)
-        primera = r + 1
-        for e in np.argsort(pm, kind="stable"):
-            r += 1
+            a, b = (rb.p_ascenso_playoff(), rs.p_ascenso_playoff()) if z[2] is None else (rb.prob_zona(z[2], z[3]), rs.prob_zona(z[2], z[3]))
+            medidas.append((z[1], a, b, PCT_OCULTA, '+0%;-0%;""', 0.01))
+        ncol = 6 + 2 * len(medidas)
+        _titulo(ws, f"{config.NOMBRES[cod]}: clasificación con tus resultados",
+                "▲▼ = puestos que sube o baja. A la derecha, probabilidades y cuánto cambian."
+                + (" Hay avisos: ver la hoja «Tus resultados»." if meta["avisos"] else ""))
+        _cabecera(ws, 3, ["Puesto", "▲▼", "Equipo", "Puntos", "PJ", "DG"], [7, 6, 28, 8, 5, 6], alto=32)
+        for c, a in enumerate("ABCDEF", 1):
+            ws.merge_cells(f"{a}3:{a}4")
+        for k, m in enumerate(medidas):
+            c = 7 + 2 * k
+            _cabecera(ws, 3, [m[0], ""], [11, 8], col0=c, alto=32)
+            ws.merge_cells(start_row=3, start_column=c, end_row=3, end_column=c + 1)
+            _cabecera(ws, 4, ["Queda", "Cambio"], col0=c, alto=16)
+        for i, e in enumerate(tn["orden"], 1):
+            r = 4 + i
             eq = sup.equipos[e]
             eb = base.idx[eq]
-            _celda(ws, r, 1, nombre(eq), bold=True)
-            c = 2
-            for _, a, b, fmt, fmt_d in medidas:
-                _celda(ws, r, c, float(a[eb]), fmt=fmt, h="center")
-                _celda(ws, r, c + 1, float(b[e]), fmt=fmt, h="center")
-                _celda(ws, r, c + 2, float(b[e] - a[eb]), fmt=fmt_d, h="center", bold=True)
-                c += 3
+            fondo = "F5F7FA" if i % 2 == 0 else None
+            color = next(col for _, a, b, col in EXCLUSIVAS[cod] if a <= i <= b)
+            _celda(ws, r, 1, i, fill=color, color="FFFFFF" if color in OSCUROS else "263238", h="center", bold=True, size=11)
+            _celda(ws, r, 2, antes[eq] - i, fmt='"▲"0;"▼"0;""', fill=fondo, h="center")
+            _celda(ws, r, 3, nombre(eq), fill=fondo, bold=True, size=11)
+            _celda(ws, r, 4, int(tn["pts"][e]), fill=fondo, h="center", bold=True, size=11)
+            _celda(ws, r, 5, int(tn["pj"][e]), fill=fondo, h="center")
+            _celda(ws, r, 6, int(tn["gf"][e] - tn["gc"][e]), fmt="+0;-0;0", fill=fondo, h="center")
+            for k, (_, a, b, fmt, fmt_d, _u) in enumerate(medidas):
+                _celda(ws, r, 7 + 2 * k, float(b[e]), fmt=fmt, fill=fondo, h="center")
+                d = float(b[e] - a[eb])
+                _celda(ws, r, 8 + 2 * k, d if abs(d) >= _u else 0.0, fmt=fmt_d, fill=fondo, h="center", bold=True)
+        fin = 4 + sup.n
+        verde, rojo = Font(color="1B7F2A", bold=True), Font(color="C62828", bold=True)
+
+        def colorear(col, malo=False):
+            rng = f"{col}5:{col}{fin}"
+            ws.conditional_formatting.add(rng, CellIsRule(operator="greaterThan", formula=["0"], font=rojo if malo else verde))
+            ws.conditional_formatting.add(rng, CellIsRule(operator="lessThan", formula=["0"], font=verde if malo else rojo))
+
+        colorear("B")
         for k, m in enumerate(medidas):
-            col = ws.cell(primera, 4 + 3 * k).column_letter
-            rng = f"{col}{primera}:{col}{r}"
-            umbral = 0.5 if k == 0 else 0.01
-            # en la zona de descenso subir es malo
-            malo = "descenso" in m[0].lower()
-            verde, rojo = PatternFill("solid", bgColor="C6E7CF"), PatternFill("solid", bgColor="F4C7C3")
-            ws.conditional_formatting.add(rng, CellIsRule(operator="greaterThanOrEqual", formula=[str(umbral)], fill=rojo if malo else verde))
-            ws.conditional_formatting.add(rng, CellIsRule(operator="lessThanOrEqual", formula=[str(-umbral)], fill=verde if malo else rojo))
+            colorear(ws.cell(5, 8 + 2 * k).column_letter, "descenso" in m[0].lower())   # en descenso, subir es malo
+        for k, (etq, _, _, col) in enumerate(EXCLUSIVAS[cod]):
+            _celda(ws, fin + 2 + k, 3, etq, fill=col, color="FFFFFF" if col in OSCUROS else "263238", size=9)
+        ws.freeze_panes = "D5"
+        ws.sheet_view.showGridLines = False
+        ws.page_setup.orientation = "landscape"
+        ws.page_setup.fitToHeight = ws.page_setup.fitToWidth = 1
+        ws.sheet_properties.pageSetUpPr.fitToPage = True
+        ws.print_area = f"A1:{ws.cell(1, ncol).column_letter}{fin + 1 + len(EXCLUSIVAS[cod])}"
+    ws = wb.create_sheet("Tus resultados")
+    ws.column_dimensions["A"].width = 28
+    ws.column_dimensions["B"].width = 10
+    ws.column_dimensions["C"].width = 28
+    _titulo(ws, "Resultados que has supuesto", f"{n_sims} simulaciones. Los cambios de menos de 1 punto porcentual se dejan en blanco (pueden ser azar).")
+    r = 3
+    for cod, (*_, meta) in comparacion.items():
+        r += 1
+        ws.cell(r, 1, config.NOMBRES[cod]).font = _f(bold=True, size=12)
+        for local, visit, gl, gv in supuestos[cod]:
+            r += 1
+            _celda(ws, r, 1, nombre(local), h="right")
+            _celda(ws, r, 2, f"{gl} - {gv}", h="center", bold=True)
+            _celda(ws, r, 3, nombre(visit))
+        for a in meta["avisos"]:
+            r += 1
+            ws.cell(r, 1, "AVISO: " + a).font = _f(bold=True, color="7F3F00")
+        r += 1
+    ws.sheet_view.showGridLines = False
     ruta.parent.mkdir(parents=True, exist_ok=True)
     wb.save(ruta)
     return ruta
