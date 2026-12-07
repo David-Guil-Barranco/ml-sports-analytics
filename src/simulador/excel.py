@@ -157,6 +157,7 @@ def construir(divs: dict, metas: dict, n_sims: int, semilla: int, ruta: Path = E
               hoy_docs: dict | None = None) -> Path:
     """divs: {codigo: (liga, resultado)} de hoy. fotos: {(codigo, jornada): doc} guardadas por simulador/jornadas.py.
     hoy_docs: {codigo: doc} de la simulación de hoy (si falta, se construye sin los partidos desde la última jornada)."""
+    from . import calculadora
     from .jornadas import foto
     comprobar_nombres(divs)
     fotos = fotos or {}
@@ -183,10 +184,12 @@ def construir(divs: dict, metas: dict, n_sims: int, semilla: int, ruta: Path = E
     _calendario(wb, divs)
     filas_pos, filas_cal = _datos_selector(divs)
     _hoja_equipo(wb, filas_pos, filas_cal, vistas_div, rangos, ult_dj)
+    for cod, (liga, _) in divs.items():
+        calculadora.hoja(wb, cod, liga)
     _hoja_ayuda(wb, divs, metas, n_sims, semilla, ahora)
     dz.cell(1, 12, "Datos auxiliares de las gráficas de las hojas Resumen (no editar).").font = _f(italic=True, color="7F7F7F")
     datos_h = ["Datos_zonas", "Datos_posiciones", "Datos_calendario", "Datos_jornadas", "Datos_cambios", "Datos_listas", "Datos_evolucion"]
-    orden = ["Resumen " + NOMBRES[c] for c in divs] + ["Cambios", "Posiciones", "Partidos clave", "Calendario", "Equipo", "Ayuda"] + datos_h
+    orden = ["Resumen " + NOMBRES[c] for c in divs] + ["Cambios", "Posiciones", "Partidos clave", "Calendario", "Equipo"] + ["Calculadora " + NOMBRES[c] for c in divs] + ["Ayuda"] + datos_h
     wb._sheets = [wb[n] for n in orden]
     for n in datos_h:
         wb[n].sheet_properties.tabColor = "A6A6A6"
@@ -914,6 +917,9 @@ def _hoja_ayuda(wb, divs, metas, n_sims, semilla, ahora):
         ("Calendario", "Todos los partidos de la temporada: los jugados en gris con su resultado y los pendientes con P(1), P(X) y P(2) y la fuente de la probabilidad."),
         ("Equipo", "Elige un equipo y una situación en las celdas amarillas: ficha (puesto, puntos, probabilidades) y gráfica de su distribución de puestos "
                    "en ese momento. Debajo, su evolución jornada a jornada (puesto, puntos, puntos esperados y zonas, con gráfica) y sus próximos partidos de hoy."),
+        ("Calculadora Primera / Segunda", "Para probar resultados que aún no están: escribe los goles en las celdas amarillas y la clasificación cambia "
+                                          "al momento. Para las probabilidades, guarda el Excel y haz doble clic en calculadora.cmd (carpeta del proyecto): "
+                                          "crea EXCELS/calculadora_probabilidades.xlsx con el antes y el después. Nada queda guardado como real."),
         ("Datos_*", "Hojas auxiliares (grises) que alimentan las gráficas y la hoja Equipo. No hace falta tocarlas."),
         ("CÓMO LEER LAS PROBABILIDADES", None),
         ("Qué significan", f"Se simula {nm(n_sims)} veces lo que queda de temporada. Un 30 % de «Europa» quiere decir que en unas {nm(int(n_sims * 0.3))} de las {nm(n_sims)} "

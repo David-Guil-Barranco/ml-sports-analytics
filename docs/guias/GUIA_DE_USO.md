@@ -149,6 +149,10 @@ Validaciones (no hace falta repetirlas):
 
 ---
 
+### Probar resultados supuestos (calculadora)
+
+Escribir los goles en las hojas «Calculadora» de `EXCELS/simulacion_temporada.xlsx`, guardar y hacer doble clic en `calculadora.cmd`. Equivale a `PYTHONPATH=src python -m simulador.calculadora`. Detalle en [EXCELS.md](EXCELS.md).
+
 ## Evaluar el registro prospectivo
 
 ```powershell

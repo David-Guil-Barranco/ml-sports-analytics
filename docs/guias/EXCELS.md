@@ -47,6 +47,14 @@ Los 25 partidos pendientes de cada división cuyo resultado más cambia la proba
 
 La ficha de un equipo: se elige el equipo y la situación en las celdas amarillas. Arriba, puesto, puntos, puntos esperados, probabilidad de cada zona y una gráfica con su distribución de puestos finales, coloreada por zonas. Debajo, **su evolución jornada a jornada** desde el inicio de la temporada (puesto, puntos, puntos esperados y probabilidad de cada zona) con una gráfica de puntos reales frente a puntos esperados, y sus próximos partidos.
 
+### Calculadora Primera / Calculadora Segunda
+
+Para probar resultados que aún no están en los datos. Se escriben los goles en las celdas amarillas y la clasificación de la derecha cambia al momento (desempate aproximado: puntos, diferencia de goles y goles a favor).
+
+Para ver cómo cambian las probabilidades: guardar el Excel y hacer doble clic en `calculadora.cmd`, en la raíz del proyecto (usa WSL, tarda 1-2 minutos). Repite la simulación con y sin esos resultados, actualizando el modelo con ellos, y abre `EXCELS/calculadora_probabilidades.xlsx` con el antes y el después. Cierra ese archivo antes de repetir.
+
+Nada se guarda en la base de datos, los CSV ni el registro. Lo escrito se borra cuando se regenera el Excel (cada actualización o sincronización). La calculadora usa la base de datos local: conviene haberla actualizado (`actualizar_todo.py`).
+
 ### Calendario y Ayuda
 
 - **Calendario**: todos los partidos de la temporada. Los jugados aparecen en gris con su resultado y los pendientes con P(1), P(X), P(2) y la fuente de la probabilidad.

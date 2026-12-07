@@ -26,17 +26,37 @@ def pendientes_a_fecha(total: pd.DataFrame, jug: pd.DataFrame) -> pd.DataFrame:
         ["jornada", "fecha", "local_id"]).reset_index(drop=True)
 
 
-def construir(con, division: str, con_playoff: bool = True, hasta_fecha: str | None = None) -> tuple[Liga, dict]:
+def aplicar_supuestos(jug: pd.DataFrame, pend: pd.DataFrame, supuestos: list) -> tuple[pd.DataFrame, pd.DataFrame, list]:
+    """Pasa de pendientes a jugados los partidos supuestos. Devuelve también los que no estaban pendientes."""
+    marcador = {(a, b): (gl, gv) for a, b, gl, gv in supuestos}
+    es = pd.Series([(a, b) in marcador for a, b in zip(pend.local_id, pend.visitante_id)], index=pend.index, dtype=bool)
+    mov = pend[es]
+    claves = list(zip(mov.local_id, mov.visitante_id))
+    nuevos = pd.DataFrame({"fecha": mov.fecha.to_numpy(), "hora": None, "local_id": mov.local_id.to_numpy(),
+                           "visitante_id": mov.visitante_id.to_numpy(), "gl": [marcador[c][0] for c in claves],
+                           "gv": [marcador[c][1] for c in claves], "jornada_aprox": mov.jornada.to_numpy()})
+    if len(nuevos):
+        jug = pd.concat([jug, nuevos], ignore_index=True).sort_values(["fecha", "local_id"]).reset_index(drop=True)
+    return jug, pend[~es].reset_index(drop=True), [c for c in marcador if c not in claves]
+
+
+def construir(con, division: str, con_playoff: bool = True, hasta_fecha: str | None = None,
+              supuestos: list | None = None) -> tuple[Liga, dict]:
     """Liga con los datos de la BD. Con `hasta_fecha` (AAAA-MM-DD) reconstruye la situación al final de ese día: solo los
-    resultados con fecha <= hasta_fecha, el modelo v2 con el estado de entonces y solo las cuotas capturadas antes."""
+    resultados con fecha <= hasta_fecha, el modelo v2 con el estado de entonces y solo las cuotas capturadas antes.
+    `supuestos`: [(local_id, visitante_id, gl, gv)] de partidos pendientes que se tratan como jugados (calculadora); no se guardan."""
     jug = datos.jugados(con, division, TEMPORADA_BD, hasta_fecha)
     total = datos.calendario_total(con, division, TEMPORADA_BD)
     pend = datos.pendientes(con, division, TEMPORADA_BD) if hasta_fecha is None else pendientes_a_fecha(total, jug)
     if jug.empty and pend.empty:
         raise RuntimeError(f"La BD no tiene partidos de {division} {TEMPORADA_BD}.")
     equipos = datos.equipos_de(jug, pend)
+    ignorados = []
+    if supuestos:
+        jug, pend, ignorados = aplicar_supuestos(jug, pend, supuestos)
     validar_division(division, len(equipos))
-    avisos = []
+    avisos = [f"{division}: {a} - {b} no está entre los pendientes de la base de datos (¿ya tiene resultado real?); no se aplica tu supuesto."
+              for a, b in ignorados]
     if len(jug) + len(pend) != len(total):
         avisos.append(f"{division}: jugados ({len(jug)}) + pendientes ({len(pend)}) != calendario ({len(total)}).")
     hist = pr.historico_modelo(jug, division, TEMPORADA)

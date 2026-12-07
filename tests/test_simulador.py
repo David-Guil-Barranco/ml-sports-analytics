@@ -267,7 +267,7 @@ def test_excel_tiene_las_hojas_esperadas_y_nombres_completos(tmp_path):
     divs = {"SP1": (l1, l1.simular(3000, 1))}
     ruta = excel.construir(divs, {"SP1": {"avisos": []}}, 3000, 1, tmp_path / "t.xlsx")
     wb = openpyxl.load_workbook(ruta)
-    for h in ("Resumen Primera", "Cambios", "Posiciones", "Partidos clave", "Calendario", "Equipo", "Ayuda", "Datos_jornadas"):
+    for h in ("Resumen Primera", "Cambios", "Posiciones", "Partidos clave", "Calendario", "Equipo", "Calculadora Primera", "Ayuda", "Datos_jornadas"):
         assert h in wb.sheetnames
     textos = {c.value for row in wb["Datos_jornadas"].iter_rows() for c in row if isinstance(c.value, str)}
     assert "Atlético de Madrid" in textos and "RCD Espanyol" in textos and "Ath Madrid" not in textos
@@ -411,3 +411,31 @@ def test_excel_con_jornadas_guardadas_tiene_listas_y_cambios(tmp_path):
     assert wb["Equipo"]["B4"].value.startswith("Hoy (")
     ev = {c.value: wb["Datos_evolucion"].cell(c.row, 2).value for c in wb["Datos_evolucion"]["A"][1:]}
     assert ev["Atlético de Madrid|1"] == "J1" and ev["Atlético de Madrid|2"] == "J2" and ev["Atlético de Madrid|3"] == "Hoy"
+
+
+def test_calculadora_aplica_supuestos_y_lee_el_excel(tmp_path):
+    import pandas as pd
+    import pytest
+    from openpyxl import Workbook
+    from simulador import calculadora, produccion
+
+    jug = pd.DataFrame([{"fecha": "2026-11-01", "hora": "18:00", "local_id": "Betis", "visitante_id": "Sevilla", "gl": 1, "gv": 0, "jornada_aprox": 1}])
+    pend = pd.DataFrame([{"jornada": 2, "fecha": "2026-12-06", "local_id": "Sevilla", "visitante_id": "Betis"}])
+    nj, np_, ignorados = produccion.aplicar_supuestos(jug, pend, [("Sevilla", "Betis", 2, 3), ("Betis", "Sevilla", 0, 0)])
+    assert len(nj) == 2 and np_.empty and ignorados == [("Betis", "Sevilla")]
+    assert list(nj.iloc[1][["local_id", "gl", "gv"]]) == ["Sevilla", 2, 3]
+
+    wb = Workbook()
+    ws = wb.active
+    ws.title = "Calculadora Primera"
+    r = calculadora.FILA0
+    for col, v in ((4, 2), (5, 1), (17, "Betis"), (18, "Sevilla")):
+        ws.cell(r, col, v)
+    ws.cell(r + 1, 17, "Sevilla")      # sin goles: se ignora
+    ruta = tmp_path / "c.xlsx"
+    wb.save(ruta)
+    assert calculadora.leer_supuestos(ruta) == {"SP1": [("Betis", "Sevilla", 2, 1)]}
+    ws.cell(r, 5).value = None         # un solo marcador: error claro
+    wb.save(ruta)
+    with pytest.raises(ValueError):
+        calculadora.leer_supuestos(ruta)
