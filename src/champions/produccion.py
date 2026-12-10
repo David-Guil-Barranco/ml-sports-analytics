@@ -30,8 +30,9 @@ def theta_para(ch: pd.DataFrame, antes_de: str | None = None) -> np.ndarray:
     return M.ajustar(aj.d.to_numpy(), aj.y.to_numpy())
 
 
-def construir(sin_red: bool = False, con=None, supuestos: list | None = None) -> dict:
+def construir(sin_red: bool = False, con=None, supuestos: list | None = None, hasta_fecha: str | None = None) -> dict:
     """Todo lo necesario para simular y presentar la Champions 2026/27. Falla con mensajes claros (alias, parser, datos).
+    `hasta_fecha` (AAAA-MM-DD): reconstruye la situación al final de ese día (resultados y Elo solo hasta entonces; el resto, pendientes).
     `supuestos`: [(local, visitante, gl, gv)] de partidos pendientes que se tratan como jugados (calculadora); no se guardan."""
     con = con or D.conectar()
     alias = D.cargar_alias()
@@ -46,6 +47,10 @@ def construir(sin_red: bool = False, con=None, supuestos: list | None = None) ->
     if falta:
         raise D.ErrorAlias("Partidos con clubes que no están en la lista de equipos: " + ", ".join(falta))
     wiki_df = D.wiki_a_dataframe(pts, mapa)
+    if hasta_fecha is not None:
+        despues = wiki_df.fecha > pd.Timestamp(hasta_fecha)
+        wiki_df.loc[despues, "jugado"] = False
+        wiki_df.loc[despues, ["gl", "gv"]] = None
     ignorados = []
     for local, visit, gl, gv in supuestos or []:
         fila = (wiki_df.local == local) & (wiki_df.visitante == visit) & ~wiki_df.jugado.astype(bool)
@@ -54,7 +59,7 @@ def construir(sin_red: bool = False, con=None, supuestos: list | None = None) ->
             continue
         wiki_df.loc[fila, ["gl", "gv"]] = gl, gv
         wiki_df.loc[fila, "jugado"] = True
-    ent = T.cargar_entrada(con, alias, wiki_df)
+    ent = T.cargar_entrada(con, alias, wiki_df, hasta=hasta_fecha)
     ancla = T.cargar_ancla()
     est = E.construir(ent.partidos, ancla, liga_de_club=ent.liga_de_club)
     ch = T.tabla_evaluacion(ent, est)

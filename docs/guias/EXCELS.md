@@ -72,11 +72,25 @@ Nada se guarda en la base de datos, los CSV ni el registro. Lo escrito se borra 
 
 `EXCELS/simulacion_champions.xlsx` simula 10.000 veces la fase de liga pendiente y todas las eliminatorias con el Elo europeo propio (ver la [guía completa](GUIA_COMPLETA.md#10-simulador-de-la-champions)).
 
-### Resumen
+### Resumen (clasificación y cómo puede acabar)
 
-<p align="center"><img src="../img/excel/excel_ucl_resumen.png" width="860" alt="Hoja Resumen de la Champions: probabilidad de cada ronda por equipo"></p>
+Como en las hojas Resumen de Primera y Segunda (3-9 de diciembre de 2026): primero la **clasificación de la fase de liga** (puesto, partidos, ganados, empatados, perdidos, goles, puntos y forma) y, a la derecha de cada club, puntos esperados, puesto medio y la probabilidad de octavos directos (1.º-8.º), play-off (9.º-24.º) y eliminado (25.º-36.º); al final, sus **próximos 5 partidos** con la probabilidad de ganar y los puntos esperados en ellos. Dos listas desplegables: **Situación** (hoy o tras cualquier jornada ya jugada, e «Inicio de temporada») y **Tabla** (general, como local, como visitante, últimos 5). Las predicciones de la derecha son siempre de la fase de liga completa.
 
-Los 36 clubes con su país, puesto y puntos actuales, puesto medio final y la probabilidad de cada desenlace: top 8 (octavos directos), play-off, eliminado en la fase de liga, octavos, cuartos, semifinales, final y campeón. Los clubes en rojo no tienen liga en Football-Data, por lo que su Elo es más incierto.
+### Probabilidades
+
+Los 36 clubes con país, puesto y puntos actuales, puesto medio final y la probabilidad de cada desenlace: top 8, play-off, eliminado, octavos, cuartos, semifinales, final y campeón. Los clubes en rojo no tienen liga en Football-Data, por lo que su Elo es más incierto. (Antes esta tabla era la hoja Resumen.)
+
+### Cambios
+
+Lista desplegable de jornada: los 5 clubes que más suben y bajan en octavos directos, en seguir vivo (top 24) y en eliminado (umbral de 3 puntos porcentuales) y en puntos esperados (1 punto), con sus resultados de esa jornada. El cambio mezcla resultados y nuevas probabilidades de los partidos pendientes.
+
+### Puntos necesarios, Equipo y Rendimiento
+
+- **Puntos necesarios**: se elige club y objetivo (octavos directos o seguir vivo). Da los puntos con los que se consigue al 50, 75 y 95 % y, para cada total (máximo 24), la probabilidad de lograrlo acabando con él (con los 36 clubes) y la de que ese club llegue.
+- **Equipo**: ficha del club elegido (puesto, puntos, Elo, probabilidad de cada ronda), sus próximos partidos y su **evolución tras cada jornada** (puesto, puntos, puntos esperados, probabilidad de octavos directos y de seguir vivo, con gráfica).
+- **Rendimiento**: puntos reales frente a los esperados antes de cada partido con lo que se sabía entonces (Elo de la víspera de cada jornada).
+
+Los datos de las situaciones pasadas salen de una simulación por jornada cerrada (`data/champions/jornadas_2026_27/JNN.json`, reconstruida con el Elo y los resultados hasta el último día de esa jornada; `python -m champions.jornadas`). **Solo las escribe GitHub** (`python -m champions --guardar-jornadas` en la tarea diaria); en local, `--dir` para pruebas. Sin ellas el Excel funciona, pero solo con «Hoy».
 
 ### Españoles
 
@@ -92,7 +106,7 @@ Las reglas que usa la simulación, fase por fase: quién pasa directo, cómo se 
 
 ### Fase de liga, Calendario pendiente y Ayuda
 
-- **Fase de liga**: mapa de calor con la probabilidad de cada club de acabar en cada uno de los 36 puestos (1-8 octavos directos, 9-24 play-off, 25-36 eliminado), con puesto medio, puntos actuales y esperados.
+- **Fase de liga**: mapa de calor con la probabilidad de cada club de acabar en cada uno de los 36 puestos (1-8 octavos directos, 9-24 play-off, 25-36 eliminado), con puesto medio, puntos actuales y esperados; con lista desplegable de situación (hoy o tras cada jornada).
 - **Calendario pendiente**: los partidos que quedan de la fase de liga, con fecha y hora, P(1), P(X), P(2) y los goles esperados de cada equipo. Tiene filtros.
 - **Ayuda**: qué es la simulación, avisos, supuestos, la cautela con los clubes sin liga, el estado de la validación y las fuentes con su licencia (Wikipedia, CC BY-SA 4.0).
 

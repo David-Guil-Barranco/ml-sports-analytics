@@ -168,9 +168,9 @@ def paso_simulador(raiz: Path, sims: int, hoy: dt.date, run=ejecutar, guardar_jo
     raise ErrorPaso(f"Paso 3 (simulador) falló (código {codigo}). Revisa el log.")
 
 
-def paso_champions(raiz: Path, sims: int, sin_red: bool, run=ejecutar) -> tuple[str, list[str]]:
+def paso_champions(raiz: Path, sims: int, sin_red: bool, run=ejecutar, guardar_jornadas: bool = False) -> tuple[str, list[str]]:
     """Paso opcional: simulador de la Champions. Nunca lanza: si falla devuelve un aviso y el flujo continúa."""
-    cmd = [python_venv(raiz), "-m", "champions", "--sims", str(sims)] + (["--sin-red"] if sin_red else [])
+    cmd = [python_venv(raiz), "-m", "champions", "--sims", str(sims)] + (["--sin-red"] if sin_red else []) + (["--guardar-jornadas"] if guardar_jornadas else [])
     try:
         codigo = run(cmd, raiz, {"PYTHONPATH": str(raiz / "src")})
     except Exception as e:  # noqa: BLE001 - un fallo de la Champions no debe parar el resto
@@ -328,7 +328,7 @@ def main(argv=None, raiz: Path = RAIZ, descargar=None, run=ejecutar, ahora: dt.d
         if a.sin_champions:
             hecho("4. Champions", "omitido (--sin-champions)")
         else:
-            detalle, av = paso_champions(raiz, a.sims, a.sin_red, run)
+            detalle, av = paso_champions(raiz, a.sims, a.sin_red, run, a.guardar_jornadas)
             avisos += av
             hecho("4. Champions", detalle, not av)
     except ErrorPaso as e:

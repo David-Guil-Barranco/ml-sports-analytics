@@ -29,10 +29,14 @@ class Entrada:
     wiki_df: pd.DataFrame | None = None
 
 
-def cargar_entrada(con, alias: dict, wiki_df: pd.DataFrame | None) -> Entrada:
+def cargar_entrada(con, alias: dict, wiki_df: pd.DataFrame | None, hasta=None) -> Entrada:
+    """`hasta`: fecha límite (inclusive) de todos los partidos, para reconstruir cómo estaba el Elo en una jornada pasada."""
     ligas = D.ligas_nacionales(alias)
     esp = D.liga_espanola(con)
     ch = D.champions_bd(con)
+    if hasta is not None:
+        hasta = pd.Timestamp(hasta)
+        ligas, esp, ch = (x[x.fecha <= hasta] for x in (ligas, esp, ch))
     partidos, ch_tabla = E.unir_partidos(ligas, esp, ch, wiki_df)
     liga_de_club = {}
     for liga, g in pd.concat([ligas, esp]).groupby("liga"):

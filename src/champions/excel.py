@@ -42,8 +42,8 @@ def _tabla_equipos(ws, eq, fila0, columnas, titulos, anchos):
 
 
 def _resumen(wb, doc):
-    ws = wb.create_sheet("Resumen")
-    _titulo(ws, "Champions League 2026/27 - probabilidades de cada equipo",
+    ws = wb.create_sheet("Probabilidades")
+    _titulo(ws, "Champions League 2026/27 - probabilidades de cada equipo en cada ronda",
             f"{doc['n_simulaciones']:,} simulaciones; {doc['fase_liga']['partidos_jugados']} partidos jugados y {doc['fase_liga']['partidos_pendientes']} pendientes de la fase de liga. "
             "En rojo: clubes sin liga en Football-Data (mayor incertidumbre del Elo).".replace(",", "."))
     ws["A3"] = "Estado de la validación: " + doc["validacion"]["texto"]
@@ -63,27 +63,6 @@ def _resumen(wb, doc):
     ws.freeze_panes = "C6"
     ws.cell(7 + n, 1, "Octavos incluye a los 8 primeros y a los 8 supervivientes del play-off. Las columnas son probabilidades de alcanzar o jugar esa fase.").font = _f(italic=True, color="595959")
     return ws
-
-
-def _fase_liga(wb, doc):
-    ws = wb.create_sheet("Fase de liga")
-    _titulo(ws, "Fase de liga - probabilidad de acabar en cada puesto", "Cada fila suma 100 %. Puestos 1-8: octavos directos; 9-24: play-off; 25-36: eliminado. Más oscuro = más probable.")
-    eq = doc["equipos"]
-    tit = ["Equipo", "Puesto medio", "Puntos actuales", "Puntos esperados"] + [str(p) for p in range(1, 37)]
-    _cabecera(ws, 4, tit, [26, 9, 9, 10] + [5.5] * 36)
-    for i, e in enumerate(eq):
-        r = 5 + i
-        _celda(ws, r, 1, e["equipo"], bold=True, color="C00000" if e["sin_liga"] else None)
-        _celda(ws, r, 2, e["puesto_medio"], "0.0", h="center")
-        _celda(ws, r, 3, e["puntos_actuales"], "0", h="center")
-        _celda(ws, r, 4, e["puntos_esperados"], "0.0", h="center")
-        for p, v in enumerate(e["posiciones"]):
-            _celda(ws, r, 5 + p, v, PCT_MAPA, h="center", size=8)
-    n = len(eq)
-    ws.conditional_formatting.add(f"E5:{L(40)}{4 + n}", ColorScaleRule(start_type="num", start_value=0, start_color="FFFFFF", end_type="num", end_value=0.6, end_color="4472C4"))
-    ws.row_dimensions[4].height = 22
-    _barras(ws, f"B5:B{4 + n}", "FFC000")
-    ws.freeze_panes = "E5"
 
 
 def _calendario(wb, doc, prod, res):
@@ -196,19 +175,44 @@ def _ayuda(wb, doc):
     ws.sheet_view.showGridLines = False
 
 
-def construir(prod: dict, res: dict, doc: dict, ruta: Path = C.EXCEL_SALIDA) -> Path:
+def construir(prod: dict, res: dict, doc: dict, ruta: Path = C.EXCEL_SALIDA, fotos: dict | None = None, pp: dict | None = None) -> Path:
+    """fotos: {jornada: doc} guardadas por champions/jornadas.py. pp: instantaneas.por_puntos (si falta, se calcula con menos simulaciones)."""
+    from . import excel_jornadas as XJ
+    from . import instantaneas as INS
+    from . import jornadas as J
+    fotos = J.cargar() if fotos is None else fotos
     wb = Workbook()
     wb.remove(wb.active)
+    ahora = dt.datetime.now()
+    hoy = J.foto(prod, res, None, prod["meta"]["ultimo_resultado"] or str(ahora.date()), doc["n_simulaciones"], doc["semilla"],
+                 max((f["fecha_corte"] for f in fotos.values()), default=None))
+    vistas = XJ.hacer_vistas(fotos, hoy, ahora.date())
+    ult_dj, rango, filas_dj = XJ.datos_jornadas(wb, vistas)
+    ult_dc = XJ.datos_clasif(wb, vistas, prod["wiki_df"], filas_dj)
+    ult_dv, ancho = XJ.datos_viene(wb, prod)
+    XJ.resumen(wb, vistas, rango, ult_dj, ult_dc, ult_dv, ancho, [a for a in doc["avisos"] if "Incertidumbre" not in a],
+               prod["meta"]["ultimo_resultado"], "Estado de la validación: " + doc["validacion"]["texto"])
     _resumen(wb, doc)
-    _fase_liga(wb, doc)
+    XJ.fase_liga(wb, vistas, rango, ult_dj)
+    XJ.cambios_hoja(wb, vistas)
+    XJ.puntos_necesarios(wb, prod, pp or INS.por_puntos(prod["torneo"], lotes=4))
+    XJ.equipo_hoja(wb, vistas, prod, doc, ult_dj, ult_dv)
+    XJ.rendimiento(wb, vistas, prod)
     _calendario(wb, doc, prod, res)
     _espanoles(wb, doc)
     _cuadro(wb, doc)
     CAL.hoja(wb, prod)
     _ayuda(wb, doc)
+    datos_h = ["Datos_jornadas", "Datos_listas", "Datos_clasif", "Datos_viene", "Datos_cambios", "Datos_puntos", "Datos_equipo"]
+    orden = ["Resumen", "Cambios", "Fase de liga", "Puntos necesarios", "Equipo", "Rendimiento", "Probabilidades", "Calendario pendiente", "Españoles",
+             "Cuadro", CAL.HOJA, "Ayuda"] + datos_h
+    wb._sheets = [wb[n] for n in orden]
+    for n in datos_h:
+        wb[n].sheet_properties.tabColor = "A6A6A6"
     wb["Resumen"].sheet_properties.tabColor = OSCURO
+    wb["Cambios"].sheet_properties.tabColor = OSCURO
     for ws in wb.worksheets:
-        ws.sheet_view.showGridLines = False
+        ws.sheet_view.showGridLines = ws.title.startswith("Datos")
     wb.active = 0
     wb.calculation.fullCalcOnLoad = True
     ruta.parent.mkdir(parents=True, exist_ok=True)

@@ -20,6 +20,8 @@ def main(argv=None) -> int:
     ap.add_argument("--semilla", type=int, default=C.SEMILLA)
     ap.add_argument("--sin-red", action="store_true", help="no descarga nada: usa la caché de Wikipedia y de las ligas")
     ap.add_argument("--sin-excel", action="store_true")
+    ap.add_argument("--guardar-jornadas", action="store_true",
+                    help="guarda antes la simulación de cada jornada cerrada que falte (data/champions/jornadas_2026_27; solo la tarea de GitHub)")
     a = ap.parse_args(argv)
     if a.sims < 100:
         print("Error: --sims debe ser al menos 100.", file=sys.stderr)
@@ -34,6 +36,9 @@ def main(argv=None) -> int:
             DS.descargar_ligas(actual=True)
         prod = P.construir(sin_red=a.sin_red)
         D.comprobar_nombres([e["clave"] for e in prod["meta"]["equipos"]])
+        if a.guardar_jornadas:
+            from . import jornadas as J
+            J.guardar_pendientes(a.sims, limite_segundos=15 * 60)
         res = P.simular(prod, a.sims, a.semilla)
         doc = S.documento(prod, res)
         err = S.validar_documento(doc)
