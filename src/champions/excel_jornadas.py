@@ -16,7 +16,7 @@ from openpyxl.styles import Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter as L
 
 from simulador import historial as H
-from simulador.excel import BANDA, BORDE, FUENTE, OSCURO, PCT1, PCT_MAPA, PCT_OCULTA, _cabecera, _celda, _f, _selector, _titulo
+from simulador.excel import BANDA, BORDE, FUENTE, OSCURO, PCT1, PCT_MAPA, PCT_OCULTA, _cabecera, _celda, _f, _selector, _sin_solape, _titulo
 from simulador.extras import TIPOS, _etiqueta, _lectura, _lista, _nota, tabla
 
 from . import datos as D
@@ -519,7 +519,7 @@ def equipo_hoja(wb, vistas, prod: dict, doc_hoy: dict, ult_dj, ult_dv):
         ws.conditional_formatting.add(f"B{r}", DataBarRule(start_type="num", start_value=0, end_type="num", end_value=1, color="63BE7B", showValue=True))
     r0 = 5 + len(ficha) + 1
     ws.cell(r0, 1, "Próximos partidos").font = _f(bold=True, size=13, color=OSCURO)
-    _cabecera(ws, r0 + 1, ["Partido", "Puntos esperados"], alto=22)
+    _cabecera(ws, r0 + 1, ["Partido", "Puntos esperados"], alto=34)
     ws.merge_cells(start_row=r0 + 1, start_column=2, end_row=r0 + 1, end_column=2)
     ws.cell(r0 + 1, 3, None)
     ws["I3"] = f'=IFERROR(MATCH($B$3,Datos_viene!$A$2:$A${ult_dv},0),"")'
@@ -553,8 +553,17 @@ def equipo_hoja(wb, vistas, prod: dict, doc_hoy: dict, ult_dj, ult_dv):
     ch.y_axis.scaling.min, ch.y_axis.scaling.max = 0, 1
     ch.x_axis.delete = ch.y_axis.delete = False
     ch.legend.position = "b"
-    ch.height, ch.width = 8, 18
-    ws.add_chart(ch, f"D{r0}")
+    for sr, col in zip(ch.series, ("2E7D32", OSCURO)):
+        sr.graphicalProperties.line.solidFill = col
+        sr.graphicalProperties.line.width = 28000
+        sr.marker.symbol = "circle"
+        sr.marker.size = 5
+        sr.marker.graphicalProperties.solidFill = col
+        sr.marker.graphicalProperties.line.solidFill = col
+        sr.smooth = False
+    _sin_solape(ch)
+    ch.height, ch.width = 9, 20
+    ws.add_chart(ch, "D5")  # junto a la ficha: acaba antes de la tabla de evolución
     ws.freeze_panes = "A4"
 
 
