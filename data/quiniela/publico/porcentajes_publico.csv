@@ -153,3 +153,17 @@ capturado_utc,fuente,temporada,jornada,n,local,visitante,pct1,pctX,pct2,hash_cap
 2026-12-10T00:56:04Z,api_selae,26-27,29,12,Alavés (F),Real Madrid (F),11,11,78,67ca4cf93de2
 2026-12-10T00:56:04Z,api_selae,26-27,29,13,Real Sociedad (F),At. Madrid (F),21,25,54,67ca4cf93de2
 2026-12-10T00:56:04Z,api_selae,26-27,29,14,Espanyol (F),Sevilla (F),57,26,17,67ca4cf93de2
+2026-12-11T03:24:12Z,api_selae,26-27,29,1,Levante (M),Alavés (M),31,33,36,a9e187139ac3
+2026-12-11T03:24:12Z,api_selae,26-27,29,2,Villarreal (M),Rayo Vallecano (M),76,16,8,a9e187139ac3
+2026-12-11T03:24:12Z,api_selae,26-27,29,3,Málaga (M),Barcelona (M),6,6,88,a9e187139ac3
+2026-12-11T03:24:12Z,api_selae,26-27,29,4,Betis (M),Racing De Santander (M),76,16,8,a9e187139ac3
+2026-12-11T03:24:12Z,api_selae,26-27,29,5,At. Madrid (M),Valencia (M),79,13,8,a9e187139ac3
+2026-12-11T03:24:12Z,api_selae,26-27,29,6,Deportivo (M),Athletic Club (M),26,34,40,a9e187139ac3
+2026-12-11T03:24:12Z,api_selae,26-27,29,7,Real Sociedad (M),Getafe (M),72,18,10,a9e187139ac3
+2026-12-11T03:24:12Z,api_selae,26-27,29,8,Granada (M),Girona (M),40,33,27,a9e187139ac3
+2026-12-11T03:24:12Z,api_selae,26-27,29,9,Córdoba (M),Castellón (M),28,30,42,a9e187139ac3
+2026-12-11T03:24:12Z,api_selae,26-27,29,10,Mallorca (M),Burgos (M),58,27,15,a9e187139ac3
+2026-12-11T03:24:12Z,api_selae,26-27,29,11,Valencia (F),Barcelona (F),7,6,87,a9e187139ac3
+2026-12-11T03:24:12Z,api_selae,26-27,29,12,Alavés (F),Real Madrid (F),8,9,83,a9e187139ac3
+2026-12-11T03:24:12Z,api_selae,26-27,29,13,Real Sociedad (F),At. Madrid (F),19,26,55,a9e187139ac3
+2026-12-11T03:24:12Z,api_selae,26-27,29,14,Espanyol (F),Sevilla (F),56,27,17,a9e187139ac3
