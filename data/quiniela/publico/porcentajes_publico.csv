@@ -237,3 +237,17 @@ capturado_utc,fuente,temporada,jornada,n,local,visitante,pct1,pctX,pct2,hash_cap
 2026-12-18T16:15:05Z,api_selae,26-27,31,12,Sabadell (M),Las Palmas (M),30,36,34,7966de9a8ec9
 2026-12-18T16:15:05Z,api_selae,26-27,31,13,Sporting (M),Leganés (M),62,26,12,7966de9a8ec9
 2026-12-18T16:15:05Z,api_selae,26-27,31,14,Tenerife (M),R. Oviedo (M),42,34,24,7966de9a8ec9
+2026-12-21T19:49:33Z,api_selae,26-27,32,1,Aston Villa (M),Leeds (M),53,26,21,da2cdfffb2c5
+2026-12-21T19:49:33Z,api_selae,26-27,32,2,Everton (M),Sunderland (M),58,24,18,da2cdfffb2c5
+2026-12-21T19:49:33Z,api_selae,26-27,32,3,Fulham (M),Brighton (M),31,28,41,da2cdfffb2c5
+2026-12-21T19:49:33Z,api_selae,26-27,32,4,Ipswich Town (M),Brentford (M),32,25,43,da2cdfffb2c5
+2026-12-21T19:49:33Z,api_selae,26-27,32,5,Tottenham (M),Bournemouth (M),52,26,22,da2cdfffb2c5
+2026-12-21T19:49:33Z,api_selae,26-27,32,6,Hull City (M),Liverpool (M),26,21,53,da2cdfffb2c5
+2026-12-21T19:49:33Z,api_selae,26-27,32,7,Newcastle (M),Manchester City (M),29,26,45,da2cdfffb2c5
+2026-12-21T19:49:33Z,api_selae,26-27,32,8,Coventry (M),Chelsea (M),26,20,54,da2cdfffb2c5
+2026-12-21T19:49:33Z,api_selae,26-27,32,9,Manchester United (M),Nottingham Forest (M),50,29,21,da2cdfffb2c5
+2026-12-21T19:49:33Z,api_selae,26-27,32,10,Celtic (M),Motherwell (M),65,19,16,da2cdfffb2c5
+2026-12-21T19:49:33Z,api_selae,26-27,32,11,Dundee (M),St. Mirren (M),45,27,28,da2cdfffb2c5
+2026-12-21T19:49:33Z,api_selae,26-27,32,12,Falkirk (M),Dundee United (M),37,34,29,da2cdfffb2c5
+2026-12-21T19:49:33Z,api_selae,26-27,32,13,St. Johnstone (M),Aberdeen (M),42,30,28,da2cdfffb2c5
+2026-12-21T19:49:33Z,api_selae,26-27,32,14,Kilmarnock (M),Rangers (M),27,20,53,da2cdfffb2c5
