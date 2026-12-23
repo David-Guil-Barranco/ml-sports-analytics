@@ -328,7 +328,7 @@ Simula 10.000 veces lo que queda de temporada. Cada partido pendiente se juega c
 **Salidas:**
 
 - `outputs/simulacion_temporada.json`: contrato fijo con el dashboard (zonas, una probabilidad por puesto, puntos esperados).
-- `EXCELS/simulacion_temporada.xlsx`: clasificación, matriz de posiciones, zonas con gráficas, calendario, ficha por equipo con evolución, y una lista desplegable para ver el estado tras cualquier jornada cerrada. La hoja «Cambios» enseña quién sube y baja más en cada zona de una jornada a otra.
+- `EXCELS/simulacion_temporada.xlsx`: clasificación, matriz de posiciones, zonas, barras deslizables, calendario, ficha por equipo con evolución, y una lista desplegable para ver el estado tras cualquier jornada cerrada. La hoja «Cambios» enseña quién sube y baja más en cada zona de una jornada a otra.
 - `data/simulador/predicciones_2026_27/`: instantánea semanal para evaluar al final de la temporada.
 
 **Validación** (84 cortes, 14 temporadas): Brier 0,0676 frente a 0,10 de las referencias, mejor en las 14 temporadas. Los desempates reproducen 32 de 34 clasificaciones finales reales (las dos que fallan difieren en los datos de partidos, no en la regla).

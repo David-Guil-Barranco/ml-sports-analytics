@@ -3,12 +3,13 @@ from __future__ import annotations
 
 import numpy as np
 import pandas as pd
+from openpyxl.chart import AreaChart, LineChart, Reference
 from openpyxl.formatting.rule import ColorScaleRule, DataBarRule, FormulaRule
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter as L
 from openpyxl.worksheet.datavalidation import DataValidation
 
-from . import rendimiento
+from . import proyeccion, rendimiento
 from .config import NOMBRES
 from .excel import BANDA, BORDE, OSCURO, PCT1, _cabecera, _celda, _f, _fecha, _titulo, nombre
 
@@ -213,32 +214,186 @@ def _lectura(d: float) -> str:
 
 def hoja_rendimiento(wb, divs: dict, partidos: pd.DataFrame) -> None:
     ws = wb.create_sheet("Rendimiento")
-    _titulo(ws, "¿Quién rinde por encima de lo esperado?",
-            "Puntos reales frente a los que el modelo (v2) esperaba antes de cada partido, con lo que se sabía entonces. Con pocos partidos, mucha diferencia es azar.")
-    for c, a in zip("ABCDEFG", (28, 8, 8, 14, 16, 12, 18)):
+    _titulo(ws, "¿Quién lleva más puntos de los que tocaban?",
+            "Puntos reales frente a tres referencias. Ordenado por la diferencia con las cuotas. Con pocos partidos, mucha diferencia es azar.")
+    for c, a in zip("ABCDEFGHIJKLM", (28, 8, 6, 9, 11, 11, 11, 11, 11, 11, 3, 17, 25)):
         ws.column_dimensions[c].width = a
     esperados = rendimiento.por_equipo(partidos)
     r = 4
     for cod, (liga, _) in divs.items():
         t = liga.tabla_actual(np.random.default_rng(0))
         puesto = {liga.equipos[e]: k for k, e in enumerate(t["orden"], 1)}
+        otros = proyeccion.segun_cuotas_y_ocasiones(liga, proyeccion.leer_partidos(cod))
         ws.cell(r, 1, NOMBRES[cod]).font = _f(bold=True, size=13, color=OSCURO)
         r += 1
-        _cabecera(ws, r, ["Equipo", "Puesto", "PJ", "Puntos reales", "Puntos esperados", "Diferencia", "Lectura"])
+        for c, txt, color in ((5, "Nuestro modelo", "2E75B6"), (7, "Las cuotas", "385723"), (9, "Las ocasiones", "7F6000"), (12, "¿Es normal, según las cuotas?", "385723")):
+            ws.merge_cells(start_row=r, start_column=c, end_row=r, end_column=c + 1)
+            x = ws.cell(r, c, txt)
+            x.fill, x.font = PatternFill("solid", fgColor=color), _f(bold=True, color="FFFFFF")
+            x.alignment = Alignment(horizontal="center")
+        r += 1
+        _cabecera(ws, r, ["Equipo", "Puesto", "PJ", "Puntos reales"] + ["Puntos esperados", "Diferencia"] * 3, alto=32)
+        _cabecera(ws, r, ["Probabilidad de sumar eso o más", "Lectura"], col0=12, alto=32)
         primera = r + 1
-        filas = [(eq, *esperados.get(eq, (0, 0, 0.0))) for eq in liga.equipos]
-        for i, (eq, pj, reales, esp) in enumerate(sorted(filas, key=lambda x: -(x[2] - x[3]))):
+        filas = [(eq, *esperados.get(eq, (0, 0, 0.0)), otros[eq]) for eq in liga.equipos]
+
+        def dif(x):
+            return x[2] - (x[4]["cuotas"] if x[4]["cuotas"] is not None else x[3])
+        for i, (eq, pj, reales, esp, o) in enumerate(sorted(filas, key=lambda x: -dif(x))):
             r += 1
             fondo = BANDA if i % 2 else None
             _celda(ws, r, 1, nombre(eq), bold=True, fill=fondo)
             _celda(ws, r, 2, puesto[eq], h="center", fill=fondo)
             _celda(ws, r, 3, pj, h="center", fill=fondo)
             _celda(ws, r, 4, reales, h="center", fill=fondo, bold=True)
-            _celda(ws, r, 5, esp, fmt="0.0", h="center", fill=fondo)
-            _celda(ws, r, 6, reales - esp, fmt="+0.0;-0.0;0.0", h="center", bold=True)
-            _celda(ws, r, 7, _lectura(reales - esp), h="center", fill=fondo)
-        ws.conditional_formatting.add(f"F{primera}:F{r}", ColorScaleRule(start_type="num", start_value=-8, start_color="F4A6A0", mid_type="num",
-                                                                        mid_value=0, mid_color="FFFFFF", end_type="num", end_value=8, end_color="92D0A0"))
+            for c, v in ((5, esp), (7, o["cuotas"]), (9, o["ocasiones"])):
+                _celda(ws, r, c, "–" if v is None else v, fmt="0.0", h="center", fill=fondo)
+                _celda(ws, r, c + 1, "–" if v is None else reales - v, fmt="+0.0;-0.0;0.0", h="center", bold=True)
+            _celda(ws, r, 12, "–" if o["p_mas"] is None else o["p_mas"], fmt='[<0.001]"<0,1 %";0.0%', h="center", fill=fondo)
+            _celda(ws, r, 13, _lectura(reales - esp) if o["p_mas"] is None else proyeccion.lectura(o["p_mas"], o["p_menos"]), h="center", fill=fondo)
+        for c in "FHJ":
+            ws.conditional_formatting.add(f"{c}{primera}:{c}{r}", ColorScaleRule(start_type="num", start_value=-8, start_color="F4A6A0", mid_type="num",
+                                                                                mid_value=0, mid_color="FFFFFF", end_type="num", end_value=8, end_color="92D0A0"))
+        for txt, color in (("bien", "92D0A0"), ("Mejor", "CBE9D2"), ("mal", "F4A6A0"), ("Peor", "F9D0CC")):
+            ws.conditional_formatting.add(f"M{primera}:M{r}", FormulaRule(formula=[f'ISNUMBER(FIND("{txt}",$M{primera}))' if txt not in ("mal",) else f'RIGHT($M{primera},8)="para mal"'],
+                                                                         fill=PatternFill("solid", bgColor=color), stopIfTrue=True))
         r += 3
-    _nota(ws, r - 1, "El modelo es prudente: tiende a acercar a todos a la media, así que los de arriba suelen salir en positivo y los de abajo en negativo.")
+    for i, txt in enumerate(("Nuestro modelo es prudente: acerca a todos a la media, así que los de arriba suelen salir en positivo y los de abajo en negativo. Las cuotas afinan más.",
+                             "Las cuotas: media de las casas al cierre, sin su margen. Las ocasiones: los puntos que daban los goles esperados de cada partido; la diferencia es, sobre todo, acierto y suerte.",
+                             "Con 20 equipos, lo normal es que uno o dos salgan como «excepcional» en cada sentido solo por azar.")):
+        _nota(ws, r - 1 + i, txt)
     ws.freeze_panes = "B4"
+
+
+# ------------------------------------------------------------------ rango de puntos, cortes y trayectoria
+def datos_proyeccion(wb, divs: dict) -> None:
+    """Datos_proyeccion (rango de puntos finales por equipo) y Datos_abanico (trayectoria, una fila por equipo y partido)."""
+    dp = wb.create_sheet("Datos_proyeccion")
+    _cabecera(dp, 1, ["Equipo", "Percentil 5", "Percentil 25", "Percentil 75", "Percentil 95", "Rango 90 %", "Rango 50 %"], [28] + [13] * 6, alto=30)
+    da = wb.create_sheet("Datos_abanico")
+    _cabecera(da, 1, ["Clave", "Partidos jugados", "Puntos reales", "Puntos esperados", "Percentil 5", "De 5 a 25", "De 25 a 75", "De 75 a 95"], [34] + [13] * 7, alto=30)
+    r = q = 1
+    for liga, res in divs.values():
+        c = proyeccion.cuantiles(res.pts)
+        tray = proyeccion.trayectoria(liga, res)
+        for e, clave in enumerate(liga.equipos):
+            r += 1
+            a, b, d, f = (int(x) for x in c[:, e])
+            for j, v in enumerate((nombre(clave), a, b, d, f, f"{a}–{f}", f"{b}–{d}"), 1):
+                dp.cell(r, j, v)
+            filas = tray[clave]
+            hueco = proyeccion.MAX_PJ + 1 - len(filas)          # Primera tiene menos partidos: se alinea por el final
+            for k, (real, media, p5, p25, p75, p95) in enumerate(filas):
+                q += 1
+                ultimo_real = real is not None and (k + 1 == len(filas) or filas[k + 1][0] is None)
+                vals = (f"{nombre(clave)}|{hueco + k}", k, "" if real is None else real, media if real is None or ultimo_real else "",
+                        p5, p25 - p5, p75 - p25, p95 - p75)
+                for j, v in enumerate(vals, 1):
+                    da.cell(q, j, v)
+
+
+def cuadro_cortes(ws, r: int, c: int, cod: str, liga, res) -> None:
+    """¿Con cuántos puntos se conseguirá cada objetivo? Debajo de la tabla de las hojas Resumen, desde la fila r y la columna c."""
+    pts = np.sort(liga.tabla_actual(np.random.default_rng(0))["pts"])[::-1]
+    objetivos = [(o, p) for o, p in OBJETIVOS[cod] if p <= liga.n]
+    cortes = proyeccion.cortes(res.pts, [p for _, p in objetivos])
+    ws.cell(r, c, "¿Con cuántos puntos se conseguirá? (desde hoy)").font = _f(bold=True, size=12, color=OSCURO)
+    textos = ["Objetivo", "", "Puesto que lo marca", "Puntos de ese puesto hoy", "Puntos al final (media)", "9 de cada 10 veces"]
+    _cabecera(ws, r + 1, textos, col0=c, alto=32)
+    ws.merge_cells(start_row=r + 1, start_column=c, end_row=r + 1, end_column=c + 1)
+    for i, (obj, p) in enumerate(objetivos, r + 2):
+        media, a, b = cortes[p]
+        ws.merge_cells(start_row=i, start_column=c, end_row=i, end_column=c + 1)
+        for j, (v, fmt) in enumerate(((obj, None), (None, None), (f"{p}º", None), (int(pts[p - 1]), "0"), (media, "0.0"), (f"{a}–{b}", None)), c):
+            _celda(ws, i, j, v, fmt=fmt, h=None if j == c else "center", bold=j in (c, c + 4))
+
+
+def grafica_abanico(ws, de, celda: str) -> None:
+    """Trayectoria de puntos del equipo elegido en la hoja Equipo: real hasta hoy y, después, media y franjas (en conjunto, 9 de cada 10 simulaciones)."""
+    c0, n = 20, proyeccion.MAX_PJ + 1
+    _cabecera(de, 1, ["Fila", "Partidos jugados", " ", "Si va mal", "Lo más normal (la mitad de las veces)", "Si va bien", "Puntos hasta hoy", "Puntos esperados"], None, col0=c0, alto=44)
+    for s in range(n):
+        r = 2 + s
+        h = f"${L(c0)}{r}"
+        de.cell(r, c0, f'=IFERROR(MATCH(Equipo!$B$3&"|{s}",Datos_abanico!$A:$A,0),"")')
+        for j, (col, vacio) in enumerate((("B", '""'), ("E", "0"), ("F", "0"), ("G", "0"), ("H", "0")), 1):
+            de.cell(r, c0 + j, f"=IF(ISNUMBER({h}),INDEX(Datos_abanico!${col}:${col},{h}),{vacio})")
+        for j, col in ((6, "C"), (7, "D")):
+            x = f"INDEX(Datos_abanico!${col}:${col},{h})"
+            de.cell(r, c0 + j, f'=IF(ISNUMBER({h}),IF({x}="",NA(),{x}),NA())')
+    cats = Reference(de, min_col=c0 + 1, min_row=2, max_row=1 + n)
+    ar = AreaChart()
+    ar.grouping = "stacked"
+    ar.add_data(Reference(de, min_col=c0 + 2, max_col=c0 + 5, min_row=1, max_row=1 + n), titles_from_data=True)
+    ar.set_categories(cats)
+    for s, color in zip(ar.series, (None, "F8CBC6", "9DC3E6", "C6E7CF")):
+        s.graphicalProperties.line.noFill = True
+        if color:
+            s.graphicalProperties.solidFill = color
+        else:
+            s.graphicalProperties.noFill = True
+    li = LineChart()
+    li.add_data(Reference(de, min_col=c0 + 6, max_col=c0 + 7, min_row=1, max_row=1 + n), titles_from_data=True)
+    li.set_categories(cats)
+    for s, raya in zip(li.series, ("solid", "sysDash")):
+        s.graphicalProperties.line.solidFill = OSCURO
+        s.graphicalProperties.line.width = 28000
+        s.graphicalProperties.line.dashStyle = raya
+        s.marker.symbol = "none"
+        s.smooth = False
+    ar.title = "Trayectoria de puntos: hasta hoy y lo que puede pasar"
+    ar.x_axis.title, ar.y_axis.title = "Partidos jugados", "Puntos"
+    ar.x_axis.delete = ar.y_axis.delete = False
+    ar.x_axis.tickLblSkip = ar.x_axis.tickMarkSkip = 4
+    ar.legend.position = "b"
+    ar.title.overlay = ar.legend.overlay = ar.x_axis.title.overlay = ar.y_axis.title.overlay = False
+    ar += li
+    ar.height, ar.width = 8.5, 20
+    ws.add_chart(ar, celda)
+
+
+# ------------------------------------------------------------------ notas de 0 a 100
+def datos_notas(wb, divs: dict) -> None:
+    """Datos_notas: una fila por equipo y partido, con la nota de cada faceta (la suya y la del rival). Columna B: 1 = su último partido."""
+    dn = wb.create_sheet("Datos_notas")
+    fac = list(proyeccion.FACETAS)
+    _cabecera(dn, 1, ["Equipo", "Partidos atrás"] + [f"{f} (equipo)" for f in fac] + [f"{f} (rival)" for f in fac], [28] + [12] * (1 + 2 * len(fac)), alto=44)
+    r = 1
+    for cod in divs:
+        for x in proyeccion.notas(cod).itertuples(index=False):
+            r += 1
+            for j, v in enumerate((nombre(x[0]), *x[1:]), 1):
+                dn.cell(r, j, v)
+
+
+def cuadro_notas(ws, r: int, c: int) -> dict:
+    """Notas del equipo de la hoja Equipo en sus últimos partidos, frente a las que dejan hacer a sus rivales. Devuelve su barra."""
+    from . import deslizables
+    fac = list(proyeccion.FACETAS)
+    for k, a in enumerate((30, 11, 11, 12)):
+        ws.column_dimensions[L(c + k)].width = a
+    ws.cell(r, c, "Notas de 0 a 100").font = _f(bold=True, size=13, color=OSCURO)
+    _etiqueta(ws, r + 1, "Contar sus últimos partidos ▸", c)
+    n = f"${L(c + 1)}${r + 1}"
+    _celda(ws, r + 1, c + 1, proyeccion.MAX_PJ, bold=True, fill="FFF2CC", h="center", size=12)
+    _cabecera(ws, r + 2, ["Faceta", "Equipo", "Sus rivales", "Diferencia"], col0=c, alto=20)
+    for i, f in enumerate(["NOTA GLOBAL"] + fac):
+        q = r + 3 + i
+        fondo = "D9E1F2" if i == 0 else (BANDA if i % 2 == 0 else None)
+        _celda(ws, q, c, f, bold=i == 0, fill=fondo)
+        for k in (0, 1):
+            col = L(3 + i - 1 + k * len(fac))
+            fx = (f"=IFERROR(AVERAGE({L(c + 1 + k)}{r + 4}:{L(c + 1 + k)}{r + 3 + len(fac)}),\"–\")" if i == 0 else
+                  f'=IFERROR(AVERAGEIFS(Datos_notas!${col}:${col},Datos_notas!$A:$A,$B$3,Datos_notas!$B:$B,"<="&{n}),"–")')
+            _celda(ws, q, c + 1 + k, fx, fmt="0", h="center", bold=True)
+        a, b = f"{L(c + 1)}{q}", f"{L(c + 2)}{q}"
+        _celda(ws, q, c + 3, f'=IF(AND(ISNUMBER({a}),ISNUMBER({b})),ROUND({a},0)-ROUND({b},0),"–")', fmt="+0;-0;0", h="center", bold=True)
+    fin = r + 3 + len(fac)
+    for k, color in ((1, "8EA9DB"), (2, "F4A6A0")):
+        ws.conditional_formatting.add(f"{L(c + k)}{r + 3}:{L(c + k)}{fin}", DataBarRule(start_type="num", start_value=0, end_type="num", end_value=100, color=color, showValue=True))
+    ws.conditional_formatting.add(f"{L(c + 3)}{r + 3}:{L(c + 3)}{fin}", ColorScaleRule(start_type="num", start_value=-30, start_color="F4A6A0", mid_type="num",
+                                                                                      mid_value=0, mid_color="FFFFFF", end_type="num", end_value=30, end_color="92D0A0"))
+    for i, t in enumerate(("Cada partido se compara con todos los de su división: 50 es lo normal, 100 lo mejor visto y 0 lo peor.",
+                           "«Sus rivales» es lo que hacen los demás cuando juegan contra él: cuanto más bajo, mejor defiende.")):
+        _nota(ws, fin + 1 + i, t, c)
+    return deslizables.barra(n, (c + 1, 8, r, 18, c + 5, 40, r, 40), proyeccion.MAX_PJ, 1, proyeccion.MAX_PJ, 5)

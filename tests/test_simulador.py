@@ -271,10 +271,12 @@ def test_excel_tiene_las_hojas_esperadas_y_nombres_completos(tmp_path):
         assert h in wb.sheetnames
     textos = {c.value for row in wb["Datos_jornadas"].iter_rows() for c in row if isinstance(c.value, str)}
     assert "Atlético de Madrid" in textos and "RCD Espanyol" in textos and "Ath Madrid" not in textos
-    assert wb["Resumen Primera"]["B2"].value.startswith("Hoy (")       # por defecto, la situación de hoy
+    assert _situacion(wb, "Resumen Primera", "B2", "G2").startswith("Hoy (")       # por defecto, la situación de hoy
     assert wb["Resumen Primera"]["I2"].value == "General" and wb["Resumen Primera"]["B4"].value == "Equipo"
     r1 = wb["Resumen Primera"]
-    assert r1["V4"].value is None and r1["W4"].value.startswith("Próximo 1")      # columna en blanco antes de los próximos
+    assert r1["Y4"].value is None and r1["Z4"].value.startswith("Próximo 1")      # columna en blanco antes de los próximos
+    assert r1["X2"].value == 40 and "Llega a" in r1["X4"].value                   # puntos a elegir y su columna
+    assert "Datos_proyeccion" in wb.sheetnames and "Datos_abanico" in wb.sheetnames
     assert "Partidos clave" not in wb.sheetnames and "Clasificaciones" not in wb.sheetnames
 
 
@@ -412,7 +414,7 @@ def test_excel_con_jornadas_guardadas_tiene_listas_y_cambios(tmp_path):
     assert "SP1|Tras la jornada 1 (20/08/2026)|8" in claves_dj
     # Posiciones y Equipo con lista desplegable; evolución por jornada (más antigua primero, hoy al final)
     assert wb["Posiciones"]["B5"].value.startswith("Hoy (")
-    assert wb["Equipo"]["B4"].value.startswith("Hoy (")
+    assert _situacion(wb, "Equipo", "B4", "C4").startswith("Hoy (")
     ev = {c.value: wb["Datos_evolucion"].cell(c.row, 2).value for c in wb["Datos_evolucion"]["A"][1:]}
     assert ev["Atlético de Madrid|1"] == "J1" and ev["Atlético de Madrid|2"] == "J2" and ev["Atlético de Madrid|3"] == "Hoy"
 
@@ -465,3 +467,86 @@ def test_extras_curva_tablas_y_bloques():
     assert str(rendimiento.inicio_bloque("2026-12-03").date()) == "2026-12-01"   # jueves -> martes
     df = pd.DataFrame([{"local_id": "A", "visitante_id": "B", "gl": 1, "gv": 0, "p1": 0.5, "pX": 0.3, "p2": 0.2}])
     assert rendimiento.por_equipo(df)["A"] == (1, 3, 1.8)
+
+
+def test_proyeccion_rangos_cortes_trayectoria_y_cuotas(tmp_path):
+    import numpy as np
+    import pandas as pd
+    from simulador import proyeccion as P
+
+    liga = _liga(n=8)
+    res = liga.simular(2000, 3)
+    c = P.cuantiles(res.pts)
+    assert np.all(np.diff(c, axis=0) >= 0)
+    dentro = ((res.pts >= c[0]) & (res.pts <= c[3])).mean(0)
+    assert np.all(dentro >= 0.89)                                   # el rango del 90 % contiene al menos el 90 %
+    k = P.cortes(res.pts, [1, 8])
+    assert k[1][0] == res.pts.max(1).mean() and k[8][0] == res.pts.min(1).mean() and k[1][1] <= k[1][0] <= k[1][2]
+
+    tray = P.trayectoria(liga, res)
+    t = liga.tabla_actual(np.random.default_rng(0))
+    for e, eq in enumerate(liga.equipos):
+        filas = tray[eq]
+        assert len(filas) == 1 + int((liga.H == e).sum() + (liga.A == e).sum())
+        reales = [f[0] for f in filas if f[0] is not None]
+        assert reales[-1] == t["pts"][e] and len(reales) == t["pj"][e] + 1
+        assert abs(filas[-1][1] - res.pts[:, e].mean()) < 1e-9 and filas[-1][2:] == tuple(c[:, e])   # acaba donde la simulación
+
+    d = P.distribucion([(0.5, 0.3, 0.2), (0.4, 0.3, 0.3)])
+    assert abs(d.sum() - 1) < 1e-12 and abs((d * np.arange(len(d))).sum() - (1.8 + 1.5)) < 1e-12 and abs(d[6] - 0.2) < 1e-12
+    assert P.lectura(0.03, 0.99) == "Excepcional, para bien" and P.lectura(0.99, 0.15) == "Peor de lo normal" and P.lectura(0.5, 0.6) == "Dentro de lo normal"
+
+    ruta = tmp_path / "f.csv"
+    pd.DataFrame([{"HomeTeam": "A", "AwayTeam": "B", "FTR": "H", "AvgCH": 2.0, "AvgCD": 4.0, "AvgCA": 4.0, "HxG": 1.5, "AxG": 1.5}]).to_csv(ruta, index=False)
+    x = P.leer_partidos("SP1", ruta)
+    assert abs(x.q1[0] - 0.5) < 1e-12 and abs(x.o1[0] - x.o2[0]) < 1e-12
+
+    class L:
+        equipos = ["A", "B", "C"]
+        jug_info = pd.DataFrame({"local_id": ["A"], "visitante_id": ["B"], "gl": [1], "gv": [0]})
+    r = P.segun_cuotas_y_ocasiones(L, x)
+    assert abs(r["A"]["cuotas"] - 1.75) < 1e-12 and abs(r["A"]["p_mas"] - 0.5) < 1e-12 and abs(r["B"]["p_menos"] - 0.5) < 1e-12
+    assert r["C"]["cuotas"] is None                                 # sin partidos no hay referencia
+    sin = P.segun_cuotas_y_ocasiones(L, x.iloc[:0])
+    assert sin["A"]["cuotas"] is None and sin["A"]["ocasiones"] is None
+
+
+# ------------------------------------------------------------------ barras deslizables y notas
+def _situacion(wb, hoja, celda, numero):
+    """La etiqueta que da la fórmula de la barra: INDEX(lista, filas - número)."""
+    import re
+    lista = re.search(r"=INDEX\(Datos_listas!(\S+?),", wb[hoja][celda].value).group(1).replace("$", "")
+    valores = [f[0].value for f in wb["Datos_listas"][lista]]
+    return valores[max(1, len(valores) - wb[hoja][numero].value) - 1]
+
+
+def test_barras_deslizables_en_el_xlsx(tmp_path):
+    import zipfile
+    from openpyxl import Workbook, load_workbook
+    from simulador import deslizables
+    wb = Workbook()
+    wb.active.title = "A"
+    wb.create_sheet("B")["A1"] = 3
+    ruta = tmp_path / "b.xlsx"
+    wb.save(ruta)
+    deslizables.anadir(ruta, {"A": [], "B": [deslizables.barra("$A$1", (1, 0, 0, 0, 3, 0, 1, 0), 3, 0, 9)]})
+    with zipfile.ZipFile(ruta) as z:
+        assert z.testzip() is None and "legacyDrawing" in z.read("xl/worksheets/sheet2.xml").decode()
+        assert "legacyDrawing" not in z.read("xl/worksheets/sheet1.xml").decode()
+        assert "<x:FmlaLink>$A$1</x:FmlaLink>" in z.read("xl/drawings/barras1.vml").decode()
+    assert load_workbook(ruta)["B"]["A1"].value == 3
+
+
+def test_notas_de_0_a_100(tmp_path):
+    from simulador import proyeccion
+    ruta = tmp_path / "SP1.csv"
+    pd.DataFrame({"Date": ["01/09/2026", "08/09/2026"], "HomeTeam": ["A", "B"], "AwayTeam": ["B", "A"], "FTHG": [3, 0], "FTAG": [0, 1], "FTR": ["H", "A"],
+                  "HxG": [2.0, .5], "AxG": [.4, 1.0], "HS": [10, 0], "AS": [5, 8], "HST": [5, 0], "AST": [1, 4], "HC": [5, 5], "AC": [5, 5],
+                  "HY": [0, 1], "AY": [2, 3], "HR": [0, 0], "AR": [1, 0]}).to_csv(ruta, index=False)
+    n = proyeccion.notas("SP1", ruta)
+    goles, corners, calidad = (list(proyeccion.FACETAS).index(f) for f in ("Goles", "Córners", "Calidad de cada tiro"))
+    a = n[n.equipo == "A"].set_index("atras")
+    assert a.loc[2, f"e{goles}"] == 100 and a.loc[1, f"e{goles}"] > a.loc[1, f"r{goles}"]      # el 3-0 es el mejor; atras=1 es el último partido
+    assert set(n[f"e{corners}"]) == {50.0}                                                      # todos iguales: la mitad
+    assert n[(n.equipo == "B") & (n.atras == 1)][f"e{calidad}"].iloc[0] is None                  # sin tiros no hay calidad de tiro
+    assert proyeccion.notas("SP1", tmp_path / "no.csv").empty

@@ -9,7 +9,7 @@
 | [`simulacion_champions.xlsx`](#2-simulador-de-la-champions) | `python -m champions` (`src/champions/excel.py`) | Cada día (GitHub Actions) |
 | [`Quiniela_seguimiento.xlsx`](#3-seguimiento-de-la-quiniela) | `src/quiniela/seguimiento_excel.py` | Martes y viernes a las 18:00, y al sincronizar |
 
-Todos siguen las mismas reglas: **las celdas amarillas se pueden cambiar** (listas desplegables) y todo lo demás se recalcula solo con fórmulas de Excel. Las hojas grises `Datos_*` alimentan las gráficas y no hace falta tocarlas. Cada libro trae una hoja **Ayuda** que explica cómo leerlo, con qué datos y con qué limitaciones.
+Todos siguen las mismas reglas: **las celdas amarillas se pueden cambiar** (listas desplegables) y todo lo demás se recalcula solo con fórmulas de Excel. En el simulador de Primera y Segunda hay además **barras deslizables** (sin macros): funcionan en Excel de ordenador; en el móvil o en otros programas se escribe el número en la celda amarilla que las acompaña. Las capturas de Resumen y Equipo son anteriores a las barras. Las hojas grises `Datos_*` alimentan las gráficas y no hace falta tocarlas. Cada libro trae una hoja **Ayuda** que explica cómo leerlo, con qué datos y con qué limitaciones.
 
 ---
 
@@ -23,7 +23,7 @@ Todos siguen las mismas reglas: **las celdas amarillas se pueden cambiar** (list
 
 Primero la **clasificación** (puesto, partidos, ganados, empatados, perdidos, goles, puntos y forma) y, a la derecha de cada equipo, **cómo puede acabar**: puntos esperados, puesto medio y la probabilidad de cada zona con barras (título, Champions 1.º-4.º, Europa League/Conference 5.º-7.º y descenso; en Segunda, ascenso directo, playoff, ascenso total y descenso).
 
-Hay dos celdas amarillas: **Situación** («Hoy» o cualquier jornada ya jugada) y **Tabla** (general, como local, como visitante o últimos 5 partidos). «Tabla» solo cambia la clasificación; las probabilidades son siempre de la temporada completa. El color del puesto marca la zona (solo en la general). Debajo hay dos gráficas: el reparto de zonas por equipo y los puntos frente a los puntos esperados.
+Una **barra** recorre las jornadas ya jugadas (a la derecha del todo, hoy) y la lista **Tabla** elige la clasificación (general, como local, como visitante o últimos 5 partidos). «Tabla» solo cambia la clasificación; las probabilidades son siempre de la temporada completa. El color del puesto marca la zona (solo en la general). También se ve el rango de puntos en el que acaba 9 de cada 10 veces, cuántos puestos subirá o bajará y, con otra barra, la probabilidad de llegar a los puntos que se marquen. Debajo, con cuántos puntos se consigue cada objetivo. El rango y la probabilidad de llegar solo existen para «Hoy».
 
 Desplazando a la derecha están **los próximos 5 partidos** de cada equipo (desde hoy), con la probabilidad de ganar, coloreados por dificultad, y los puntos esperados en ellos.
 
@@ -43,7 +43,7 @@ Un mapa de calor con la probabilidad de que cada equipo acabe en cada puesto, de
 
 <p align="center"><img src="../img/excel/excel_sim_equipo.png" width="900" alt="Hoja Equipo: ficha, distribución de puestos y evolución jornada a jornada"></p>
 
-La ficha de un equipo: se elige el equipo y la situación en las celdas amarillas. Arriba, puesto, puntos, puntos esperados, probabilidad de cada zona y una gráfica con su distribución de puestos finales, coloreada por zonas. Debajo, **su evolución jornada a jornada** desde el inicio de la temporada (puesto, puntos, puntos esperados y probabilidad de cada zona) con una gráfica de puntos reales frente a puntos esperados, y sus próximos partidos.
+La ficha de un equipo: se elige el equipo en la lista y la jornada con la barra. Arriba, puesto, puntos, puntos esperados, probabilidad de cada zona, la probabilidad de llegar a los puntos marcados con otra barra, y dos gráficas: su distribución de puestos finales, coloreada por zonas, y su trayectoria de puntos con lo que puede pasar hasta el final. Debajo, **su evolución jornada a jornada** desde el inicio de la temporada (puesto, puntos, puntos esperados y probabilidad de cada zona), sus próximos partidos y sus **notas de 0 a 100** por faceta (goles, ocasiones, tiros, córners...), con las de sus rivales y la diferencia: cada partido se compara con todos los de su división (50 es lo normal) y una barra elige cuántos de los últimos partidos cuentan.
 
 ### Puntos necesarios
 
@@ -51,7 +51,7 @@ Se elige equipo y objetivo (campeón, Champions, Europa, ascenso, playoff, salva
 
 ### Rendimiento
 
-Puntos reales frente a los que Elo + XGBoost + goles (v2) esperaba antes de cada partido. El modelo es prudente, así que los de arriba tienden a salir en positivo y los de abajo en negativo. Las probabilidades de los partidos ya jugados se guardan en `data/simulador/jornadas_2026_27/p_prepartido.csv` (lo escribe GitHub).
+Puntos reales frente a los que Elo + XGBoost + goles (v2) esperaba antes de cada partido. El modelo es prudente, así que los de arriba tienden a salir en positivo y los de abajo en negativo. Las probabilidades de los partidos ya jugados se guardan en `data/simulador/jornadas_2026_27/p_prepartido.csv` (lo escribe GitHub). La hoja los compara también con lo que pedían las cuotas de cierre y las ocasiones de cada partido.
 
 ### Calculadora Primera / Calculadora Segunda
 
