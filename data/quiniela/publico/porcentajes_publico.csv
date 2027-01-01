@@ -363,3 +363,17 @@ capturado_utc,fuente,temporada,jornada,n,local,visitante,pct1,pctX,pct2,hash_cap
 2026-12-31T17:53:40Z,api_selae,26-27,33,12,Granada (M),Almería (M),29,34,37,9eb042f28a07
 2026-12-31T17:53:40Z,api_selae,26-27,33,13,Las Palmas (M),Tenerife (M),58,30,12,9eb042f28a07
 2026-12-31T17:53:40Z,api_selae,26-27,33,14,R. Oviedo (M),Castellón (M),19,21,60,9eb042f28a07
+2027-01-01T18:11:01Z,api_selae,26-27,33,1,Rayo Vallecano (M),At. Madrid (M),10,15,75,698258f83efa
+2027-01-01T18:11:01Z,api_selae,26-27,33,2,Levante (M),Valencia (M),26,34,40,698258f83efa
+2027-01-01T18:11:01Z,api_selae,26-27,33,3,Real Sociedad (M),Osasuna (M),76,16,8,698258f83efa
+2027-01-01T18:11:01Z,api_selae,26-27,33,4,Villarreal (M),Sevilla (M),57,26,17,698258f83efa
+2027-01-01T18:11:01Z,api_selae,26-27,33,5,Real Madrid (M),Getafe (M),92,5,3,698258f83efa
+2027-01-01T18:11:01Z,api_selae,26-27,33,6,Málaga (M),Elche (M),37,33,30,698258f83efa
+2027-01-01T18:11:01Z,api_selae,26-27,33,7,Racing Santander (M),Athletic Club (M),20,27,53,698258f83efa
+2027-01-01T18:11:01Z,api_selae,26-27,33,8,Celta (M),Deportivo (M),44,35,21,698258f83efa
+2027-01-01T18:11:01Z,api_selae,26-27,33,9,Betis (M),Alavés (M),83,11,6,698258f83efa
+2027-01-01T18:11:01Z,api_selae,26-27,33,10,Girona (M),Sabadell (M),73,19,8,698258f83efa
+2027-01-01T18:11:01Z,api_selae,26-27,33,11,R. Valladolid (M),Burgos (M),46,31,23,698258f83efa
+2027-01-01T18:11:01Z,api_selae,26-27,33,12,Granada (M),Almería (M),29,34,37,698258f83efa
+2027-01-01T18:11:01Z,api_selae,26-27,33,13,Las Palmas (M),Tenerife (M),58,30,12,698258f83efa
+2027-01-01T18:11:01Z,api_selae,26-27,33,14,R. Oviedo (M),Castellón (M),18,21,61,698258f83efa
